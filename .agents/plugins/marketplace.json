@@ -1,0 +1,20 @@
+{
+  "name": "agent-edite-davinci-resolve-dev",
+  "interface": {
+    "displayName": "Agent Edite DaVinci Resolve Dev"
+  },
+  "plugins": [
+    {
+      "name": "agent-edite-davinci-resolve",
+      "source": {
+        "source": "url",
+        "url": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

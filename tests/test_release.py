@@ -84,7 +84,7 @@ def test_preflight_rejects_remote_tag(monkeypatch, tmp_path):
             return "abc123 refs/tags/v1.2.3"
         raise AssertionError(args)
     monkeypatch.setattr(release, "run", fake_run)
-    (tmp_path / "CHANGELOG.md").write_text("# Changelog\\n", encoding="utf-8")
+    (tmp_path / "RELEASE-NOTES.md").write_text("# Changelog\\n", encoding="utf-8")
     try:
         release.preflight("1.2.3", tmp_path)
     except RuntimeError as exc:
@@ -105,7 +105,7 @@ def test_preflight_requires_exactly_one_changelog_header(monkeypatch, tmp_path):
             return ""
         return ""
     monkeypatch.setattr(release, "run", fake_run)
-    (tmp_path / "CHANGELOG.md").write_text("# Changelog\n# Changelog\n", encoding="utf-8")
+    (tmp_path / "RELEASE-NOTES.md").write_text("# Changelog\n# Changelog\n", encoding="utf-8")
     try:
         release.preflight("1.2.3", tmp_path)
     except RuntimeError as exc:
@@ -134,12 +134,12 @@ def test_dry_run_prints_thai_on_a_cp1252_console(tmp_path):
 
 
 NAME_STATUS = "\n".join([
-    "A\t.agents/skills/talking-avatar-vertical-copy/SKILL.md",
-    "A\t.agents/skills/talking-avatar-vertical-copy/scripts/overlay_place.py",
-    "M\t.agents/skills/vertical-video-reframing/SKILL.md",
-    "D\t.agents/skills/old-skill/SKILL.md",
+    "A\tskills/talking-avatar-vertical-copy/SKILL.md",
+    "A\tskills/talking-avatar-vertical-copy/scripts/overlay_place.py",
+    "M\tskills/vertical-video-reframing/SKILL.md",
+    "D\tskills/old-skill/SKILL.md",
     "R100\tscripts/a.py\tscripts/b.py",
-    "M\tCHANGELOG.md",
+    "M\tRELEASE-NOTES.md",
     "M\tVERSION",
     "M\tdocs/channels/laffy.md",
 ])
@@ -156,15 +156,15 @@ def test_summarize_changes_groups_skills_with_status():
 def test_summarize_changes_lists_every_file_except_release_bookkeeping():
     text = release.summarize_changes(NAME_STATUS)
     files = text.split("### ไฟล์ที่เปลี่ยน", 1)[1]
-    assert "- เพิ่ม `.agents/skills/talking-avatar-vertical-copy/SKILL.md`" in files
+    assert "- เพิ่ม `skills/talking-avatar-vertical-copy/SKILL.md`" in files
     assert "- แก้ไข `docs/channels/laffy.md`" in files
-    assert "- ลบ `.agents/skills/old-skill/SKILL.md`" in files
+    assert "- ลบ `skills/old-skill/SKILL.md`" in files
     assert "- เปลี่ยนชื่อ `scripts/a.py` → `scripts/b.py`" in files
-    assert "CHANGELOG.md" not in files and "`VERSION`" not in files
+    assert "RELEASE-NOTES.md" not in files and "`VERSION`" not in files
 
 
 def test_summarize_changes_without_skills_or_files():
-    text = release.summarize_changes("M\tVERSION\nM\tCHANGELOG.md")
+    text = release.summarize_changes("M\tVERSION\nM\tRELEASE-NOTES.md")
     assert "### Skill ที่อัปเดต\n- ไม่มี" in text
     assert "### ไฟล์ที่เปลี่ยน\n- ไม่มี" in text
 

@@ -3,9 +3,29 @@
 ชุด skills, roles, สคริปต์ และบทเรียนจากงานจริงของทีมตัดต่อคลิป VTuber ไทยใน DaVinci Resolve
 ไม่ใช่ MCP server ตัวใหม่ และไม่เก็บ source footage, SRT ของคลิป, render หรือ Project.db
 
-รุ่นของชุด: **v0.17.126** (ไฟล์ `VERSION`) — ดู [CHANGELOG.md](CHANGELOG.md) และ
+รุ่นของชุด: **v0.17.126** (ไฟล์ `VERSION`) — ดู [RELEASE-NOTES.md](RELEASE-NOTES.md) และ
 [GitHub Releases](https://github.com/pong34811/agent-edite-davinci_resolve/releases)
 เลขรุ่นนี้ไม่ใช่เวอร์ชัน Resolve หรือ MCP server
+
+## โครงสร้าง repo (แบบเดียวกับ obra/superpowers)
+
+```
+skills/                 skill ทั้งหมด (<ชื่อ>/SKILL.md + references/ scripts/)
+.claude-plugin/         plugin.json + marketplace.json สำหรับ Claude Code
+.codex-plugin/          plugin.json สำหรับ Codex (ชี้ ./skills/)
+.agents/plugins/        marketplace.json สำหรับ Codex
+.agents/roles/          role ของทีม
+hooks/                  SessionStart hook ส่ง skills catalog ให้ agent
+docs/                   คู่มือ, ช่อง, kernels, plans (docs/superpowers/)
+scripts/                เครื่องมือ Resolve/ffmpeg (ดู scripts/INDEX.md)
+tests/                  pytest ของ scripts และกฎใน skills
+AGENTS.md  CLAUDE.md    กฎทำงาน (CLAUDE.md ชี้ไป AGENTS.md)
+RELEASE-NOTES.md VERSION ประวัติรุ่น
+work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไม่อยู่ใน git)
+```
+
+`.agents/skills` เป็น junction ที่ชี้ไป `skills/` (ไม่อยู่ใน git) ให้ Codex/opencode/Antigravity ที่หา skill ใน
+`.agents/skills` ยังเจอเหมือนเดิม เครื่องใหม่/clone ใหม่ให้รัน `py -3.13 scripts/link_agent_skills.py` หนึ่งครั้ง
 
 ## เริ่มต้นตรงไหน
 
@@ -15,10 +35,10 @@
 | ข้อผิดพลาดที่เคยเจอและกฎกันซ้ำ | [docs/OPERATING-NOTES.md](docs/OPERATING-NOTES.md) |
 | ค่าเฉพาะของแต่ละช่อง (ฟอนต์ซับ, เรขาคณิตอวตาร์, ชื่อ timeline) | [docs/channels/README.md](docs/channels/README.md) |
 | แบ่งงานในทีมหลาย agent | [.agents/roles/README.md](.agents/roles/README.md) |
-| หาว่า skill ไหนรับงานไหน | `.agents/skills/agent-edite-skills-catalog/SKILL.md` |
-| งานไฮไลต์หลายคลิปจากไลฟ์ยาว (16:9 + 9:16) | `.agents/skills/resolve-highlight-batch-production/SKILL.md` |
-| เปิดงาน/ช่องใหม่ | `.agents/skills/new-channel-job-setup/SKILL.md` |
-| บันทึกบทเรียนหลังจบงาน (/learn) | `.agents/skills/project-learning/SKILL.md` |
+| หาว่า skill ไหนรับงานไหน | `skills/agent-edite-skills-catalog/SKILL.md` |
+| งานไฮไลต์หลายคลิปจากไลฟ์ยาว (16:9 + 9:16) | `skills/resolve-highlight-batch-production/SKILL.md` |
+| เปิดงาน/ช่องใหม่ | `skills/new-channel-job-setup/SKILL.md` |
+| บันทึกบทเรียนหลังจบงาน (/learn) | `skills/project-learning/SKILL.md` |
 
 ## ทีมและหน้าที่ (Davinci Team, 2026-11-26)
 
@@ -34,7 +54,7 @@
 
 ## ชุด Skills — 90 ชุดที่เปิดใช้ + 13 ชุดอ้างอิง
 
-อยู่ที่ `.agents/skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json`
+อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json`
 
 ### ชุดหลักงานตัดต่อ — 17 ชุด
 
@@ -119,7 +139,7 @@
 
 ## ใส่ Subtitle และโหลด font preset
 
-อ่าน workflow ที่ `.agents/skills/thai-subtitles-resolve/references/srt-insertion-and-presets.md`:
+อ่าน workflow ที่ `skills/thai-subtitles-resolve/references/srt-insertion-and-presets.md`:
 ใช้ SRT item ที่มีอยู่ใน Media Pool, empty Subtitle track และ bare append payload
 ตรวจทุกข้อความ/เฟรม และอ่าน track กลับก่อน retry หาก script ล้มหลัง append
 ก่อนนำเข้า ตรวจเวลา SRT เทียบเสียงของคลิปเองทุกครั้ง (ทั้ง 16:9 และ 9:16)
@@ -138,7 +158,7 @@ Python/SQLite workaround (ไม่ใช่ native preset API) และ `--app
 
 ## ใช้กับ Hermes
 
-Hermes รองรับ project-local skills ใน `.agents/skills/` แต่ต้อง trust โปรเจกต์ก่อน จากไดเรกทอรีนี้:
+Hermes รองรับ project-local skills ใน `skills/` แต่ต้อง trust โปรเจกต์ก่อน จากไดเรกทอรีนี้:
 
 ```bash
 hermes skills trust

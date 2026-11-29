@@ -1,0 +1,20 @@
+{
+  "name": "agent-edite-davinci-resolve-dev",
+  "description": "Development marketplace for agent-edite-davinci-resolve",
+  "owner": {
+    "name": "pong34811",
+    "url": "https://github.com/pong34811"
+  },
+  "plugins": [
+    {
+      "name": "agent-edite-davinci-resolve",
+      "description": "DaVinci Resolve editing skills for VTuber/game highlight clips: Resolve MCP workflows, 16:9 + 9:16 batch production, Thai subtitles, render QC.",
+      "version": "0.17.126",
+      "source": "./",
+      "author": {
+        "name": "pong34811",
+        "url": "https://github.com/pong34811"
+      }
+    }
+  ]
+}

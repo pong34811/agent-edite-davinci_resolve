@@ -77,14 +77,14 @@
 
 ## [2026-10-04] maintenance | แก้ข้อความผิดใน log ก่อนหน้า (prompt drift)
 
-- ตรวจ sha256 วันนี้: สำเนา [prompt ใน raw](../raw/2026-10-04-project-prompt.md) ตรงกับ prompt.md ปัจจุบัน และสำเนา house-style ตรงกับ `.agents/skills/house-style/SKILL.md`
+- ตรวจ sha256 วันนี้: สำเนา [prompt ใน raw](../raw/2026-10-04-project-prompt.md) ตรงกับ prompt.md ปัจจุบัน และสำเนา house-style ตรงกับ `skills/house-style/SKILL.md`
 - แก้: รายการ maintenance และ lint ก่อนหน้านี้ที่ว่า prompt.md ปัจจุบันต่างจากสำเนาใน raw เป็นข้อมูลผิด ไม่มี drift ณ เวลาตรวจ (ความต่าง auto/ask ยังอยู่ภายในตัวเอกสารเดียวกัน ดู [สรุป prompt](sources/project-prompt.md))
 - ข้อจำกัด: ไม่แก้รายการเก่าตามกฎ append-only
 
 ## [2026-11-02] maintenance | ย้าย vault เข้า repo agent-edite-davinci_resolve
 
 - คัดลอก vault ทั้งหมดจาก `agent-seacrh-virus-cut/llm_wiki/` มาไว้ที่ `docs/highlight/wiki/` ตามคำสั่งผู้ใช้ให้รวมเครื่องมือและสกิลไว้ใน repo เดียว; repo เดิมไม่ถูกแก้
-- path ใหม่: โค้ด pipeline `scripts/highlight/`, ข้อมูลงาน `work/highlight/<channel>/<job>/`, prompt `docs/highlight/prompt-template.md`, skill highlight อยู่ใน `.agents/skills/` ของ repo นี้
+- path ใหม่: โค้ด pipeline `scripts/highlight/`, ข้อมูลงาน `work/highlight/<channel>/<job>/`, prompt `docs/highlight/prompt-template.md`, skill highlight อยู่ใน `skills/` ของ repo นี้
 - ไม่แก้ `raw/` และรายการ log เก่า ข้อความเก่าที่อ้าง `llm_wiki/`, `work/` หรือ Hermes skills นอก repo ให้อ่านตาม path ใหม่ข้างบน
 - ลิงก์ `../../AGENTS.md` ในรายการ log เก่าชี้ AGENTS.md ของ repo เดิม และเสียหลังย้าย; ไม่แก้ตามกฎ append-only (AGENTS.md ของ repo นี้อยู่ที่ `../../../../AGENTS.md`)
 

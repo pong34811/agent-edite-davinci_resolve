@@ -34,7 +34,7 @@ Resolve only when no editor is available and the user agrees.
 
 ## Finish
 
-Follow `.agents/skills/project-learning/SKILL.md`: make sure lessons landed in
+Follow `skills/project-learning/SKILL.md`: make sure lessons landed in
 the right file (channel facts → `docs/channels/`, failure rules →
 `docs/OPERATING-NOTES.md`, workflow → the domain skill). Refresh the manifest,
 run the targeted bundle check, stage only this task's files, then commit and

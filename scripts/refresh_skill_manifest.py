@@ -17,8 +17,8 @@ from verify_skill_bundle import checksum_matches, git_ignored  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'docs/skills-manifest.json'
-DIRS = ('.agents', 'docs', 'resolve-advanced', 'scripts', 'tests')
-TOP = ('.gitignore', 'AGENTS.md', 'README.md', 'CHANGELOG.md', 'VERSION')
+DIRS = ('.agents', '.claude-plugin', '.codex-plugin', 'docs', 'hooks', 'resolve-advanced', 'scripts', 'skills', 'tests')
+TOP = ('.gitignore', 'AGENTS.md', 'README.md', 'RELEASE-NOTES.md', 'VERSION')
 NEW_KIND = {
     'scripts/': 'project_helper',
     'tests/': 'integration_or_validation',
@@ -38,8 +38,8 @@ def digest_for(path, existing=None):
 
 
 def kind_for(relative):
-    if relative.startswith('.agents/skills/'):
-        return 'editing_skill_reference' if relative.count('/') > 3 else 'editing_skill'
+    if relative.startswith('skills/'):
+        return 'editing_skill_reference' if relative.count('/') > 2 else 'editing_skill'
     if relative.startswith('tests/'):
         return 'integration_or_validation'
     if relative.startswith('docs/related-skills/') or relative.startswith('docs/skill-variants/'):
@@ -54,7 +54,7 @@ def sync_skill_declarations(manifest):
     """Keep the curated core and supporting active skills distinct in the manifest."""
     existing = {record['path']: record for record in manifest.get('skills', [])
                 if record['tier'] not in ('editing', 'supporting') or (ROOT / record['path']).is_file()}
-    for skill_file in sorted((ROOT / '.agents/skills').glob('*/SKILL.md')):
+    for skill_file in sorted((ROOT / 'skills').glob('*/SKILL.md')):
         relative = skill_file.relative_to(ROOT).as_posix()
         if relative in existing:
             continue

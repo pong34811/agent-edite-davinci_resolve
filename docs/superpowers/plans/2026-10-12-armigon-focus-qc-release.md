@@ -19,9 +19,9 @@
 
 ### Task 1 — ทำ QC ให้เป็นแนวทางใช้ซ้ำและบันทึกผล Armigon
 
-- ปรับ `.agents/skills/resolve-video-enrichment/references/adjustment-focus.md` ให้กำหนดการตรวจ subject identity, full-frame/no black edges, no added blur, transform keyframe/shake, และการเทียบภาพเวลาเดียวกันตอนเปิด/ปิด Adjustment Clip เพื่อแยก source crop/overlay ออกจาก crop ที่เกิดจาก zoom
-- ปรับ `.agents/skills/house-style/SKILL.md` ให้เก็บข้อกำหนดของผู้ใช้: โฟกัส Armigon, ภาพเต็มจอ, ไม่เพิ่ม blur/ขอบดำ/อาการสั่น, จัดหัวถึงอก/มือพร้อม headroom และห้ามตัดส่วนสำคัญ
-- เพิ่มกติกาเข้า `.agents/skills/resolve-video-enrichment/SKILL.md` ให้ค้น chapter QC นี้เมื่อทำ zoom focus
+- ปรับ `skills/resolve-video-enrichment/references/adjustment-focus.md` ให้กำหนดการตรวจ subject identity, full-frame/no black edges, no added blur, transform keyframe/shake, และการเทียบภาพเวลาเดียวกันตอนเปิด/ปิด Adjustment Clip เพื่อแยก source crop/overlay ออกจาก crop ที่เกิดจาก zoom
+- ปรับ `skills/house-style/SKILL.md` ให้เก็บข้อกำหนดของผู้ใช้: โฟกัส Armigon, ภาพเต็มจอ, ไม่เพิ่ม blur/ขอบดำ/อาการสั่น, จัดหัวถึงอก/มือพร้อม headroom และห้ามตัดส่วนสำคัญ
+- เพิ่มกติกาเข้า `skills/resolve-video-enrichment/SKILL.md` ให้ค้น chapter QC นี้เมื่อทำ zoom focus
 - ปรับ `AGENTS.md` และ `docs/OPERATING-NOTES.md` ให้ใช้ QC gate เดียวกันกับกฎของโปรเจกต์และขั้นตอนปฏิบัติ
 - เพิ่มรายงานภาษาไทย `docs/superpowers/reports/2026-10-12-armigon-focus-qc-th.md` ระบุหลักฐาน 48 Adjustment Clips, ค่าที่อ่านกลับ, T74–T77, A/B ของ T1/T70, สิ่งที่ยังแก้ไม่ได้ใน source, และขอบเขตการตรวจ
 - รวมการเปลี่ยนแปลงที่มีอยู่ใน `scripts/armigon_focus_pilot.py` เฉพาะเมื่อ review แล้วเห็นว่าเป็นการปรับ diagnostic/การรอของ pilot ที่เกี่ยวข้อง; ห้ามแตะไฟล์สำรองหรือ patch

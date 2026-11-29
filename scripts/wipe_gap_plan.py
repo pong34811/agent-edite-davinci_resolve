@@ -6,7 +6,7 @@ GAP source frames before the next piece (hidden by the card) and audio is left e
 record frame W, which may differ from the cut when the chapter's first subtitle cue begins before the cut.
 
 Used by `scripts/scratch/bunny_ep1_gap/gap_edit.py` (Bunny Girl ep1, 2026-11-21); see
-`.agents/skills/pop-kinetic-chapter-gap/SKILL.md`.
+`skills/pop-kinetic-chapter-gap/SKILL.md`.
 """
 from __future__ import annotations
 

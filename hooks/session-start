@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# SessionStart hook: inject the project skills catalog so the agent routes to
+# the right skill under skills/. Layout and polyglot wrapper (run-hook.cmd)
+# follow obra/superpowers (MIT, see docs/upstream-licenses/superpowers-LICENSE).
+set -euo pipefail
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+PLUGIN_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+content=$(cat "${PLUGIN_ROOT}/skills/agent-edite-skills-catalog/SKILL.md" 2>&1 || echo "Error reading agent-edite-skills-catalog skill")
+escape_for_json() {
+    local s="$1"
+    s="${s//\\/\\\\}"
+    s="${s//\"/\\\"}"
+    s="${s//$'\n'/\\n}"
+    s="${s//$'\r'/\\r}"
+    s="${s//$'\t'/\\t}"
+    printf '%s' "$s"
+}
+ctx="<IMPORTANT>\nThis repo ships DaVinci Resolve editing skills in skills/. Rules are in AGENTS.md. Skills catalog:\n\n$(escape_for_json "$content")\n</IMPORTANT>"
+if [ -n "${CLAUDE_PLUGIN_ROOT:-}" ] && [ -z "${COPILOT_CLI:-}" ]; then
+  printf '{\n  "hookSpecificOutput": {\n    "hookEventName": "SessionStart",\n    "additionalContext": "%s"\n  }\n}\n' "$ctx" | cat
+else
+  printf '{\n  "additionalContext": "%s"\n}\n' "$ctx" | cat
+fi
+exit 0

@@ -6,7 +6,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 DOCUMENTS = [
     ROOT / 'docs/channels/README.md',
-    ROOT / '.agents/skills/project-learning/SKILL.md',
+    ROOT / 'skills/project-learning/SKILL.md',
 ]
 
 

@@ -52,10 +52,10 @@ def test_scratch_dir_is_ignored_but_kept():
 
 
 def test_project_learning_skill_is_registered():
-    skill = ROOT / '.agents/skills/project-learning/SKILL.md'
+    skill = ROOT / 'skills/project-learning/SKILL.md'
     text = skill.read_text(encoding='utf-8')
     assert text.startswith('---')
     assert 'name: project-learning' in text
     manifest = json.loads((ROOT / 'docs/skills-manifest.json').read_text(encoding='utf-8'))
     paths = {record['path'] for record in manifest.get('skills', [])}
-    assert '.agents/skills/project-learning/SKILL.md' in paths
+    assert 'skills/project-learning/SKILL.md' in paths

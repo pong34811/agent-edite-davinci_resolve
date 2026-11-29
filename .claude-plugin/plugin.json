@@ -1,0 +1,19 @@
+{
+  "name": "agent-edite-davinci-resolve",
+  "description": "DaVinci Resolve editing skills for VTuber/game highlight clips: Resolve MCP workflows, 16:9 + 9:16 batch production, Thai subtitles, render QC.",
+  "version": "0.17.126",
+  "author": {
+    "name": "pong34811",
+    "url": "https://github.com/pong34811"
+  },
+  "homepage": "https://github.com/pong34811/agent-edite-davinci_resolve",
+  "repository": "https://github.com/pong34811/agent-edite-davinci_resolve",
+  "keywords": [
+    "davinci-resolve",
+    "video-editing",
+    "highlights",
+    "vtuber",
+    "subtitles",
+    "skills"
+  ]
+}

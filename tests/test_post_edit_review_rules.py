@@ -2,9 +2,9 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REFERENCE = ROOT / '.agents/skills/resolve-video-enrichment/references/post-edit-review.md'
-ENTRY = ROOT / '.agents/skills/resolve-video-enrichment/references/youtube-packaging-and-feedback.md'
-LEARNING = ROOT / '.agents/skills/project-learning/SKILL.md'
+REFERENCE = ROOT / 'skills/resolve-video-enrichment/references/post-edit-review.md'
+ENTRY = ROOT / 'skills/resolve-video-enrichment/references/youtube-packaging-and-feedback.md'
+LEARNING = ROOT / 'skills/project-learning/SKILL.md'
 
 
 def test_review_reference_exists():
@@ -20,7 +20,7 @@ def test_shared_start_checklist_routes_editing_to_research_workflow():
     agents = (ROOT / 'AGENTS.md').read_text(encoding='utf-8')
     start = agents.split('## Start of task checklist', 1)[1].split('\n## ', 1)[0]
     assert 'editing' in start.lower()
-    assert '.agents/skills/project-learning/SKILL.md' in start
+    assert 'skills/project-learning/SKILL.md' in start
     assert 'post-edit-review.md' in start
     learning = LEARNING.read_text(encoding='utf-8')
     assert 'at the start' in learning.lower()

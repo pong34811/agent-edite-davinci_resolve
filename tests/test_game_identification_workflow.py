@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / '.agents/skills/video-footage-review/SKILL.md'
+SKILL = ROOT / 'skills/video-footage-review/SKILL.md'
 REFERENCE = SKILL.parent / 'references/game-identification.md'
 
 # Actionable instructions, not unrelated keywords found anywhere in a document.

@@ -4,12 +4,12 @@ This repository packages the user's existing DaVinci Resolve editing skills. It 
 
 ## Start of task checklist (Claude Code, Codex, Hermes)
 
-Entry points: Claude Code reads `CLAUDE.md` (a thin pointer to this file); Codex and Hermes read this file; skills live in `.agents/skills/`. Keep the rules here only.
+Entry points: Claude Code reads `CLAUDE.md` (a thin pointer to this file); Codex and Hermes read this file; skills live in `skills/`. Keep the rules here only.
 
-0. Run `python scripts/check_mcp_update.py` (compares the installed community MCP with the newest tag of https://github.com/samuelgursky/davinci-resolve-mcp). If it says `UPDATE`, read the upstream `CHANGELOG.md` for the new versions, run it with `--apply`, tell the user to restart the agent session so the MCP reloads, and continue with the Studio MCP / scripts until then. `BLOCKED` (local changes in the install) or `UNKNOWN` (offline): report it, do not force.
+0. Run `python scripts/check_mcp_update.py` (compares the installed community MCP with the newest tag of https://github.com/samuelgursky/davinci-resolve-mcp). If it says `UPDATE`, read the upstream `RELEASE-NOTES.md` for the new versions, run it with `--apply`, tell the user to restart the agent session so the MCP reloads, and continue with the Studio MCP / scripts until then. `BLOCKED` (local changes in the install) or `UNKNOWN` (offline): report it, do not force.
    If `BLOCKED` reports a missing configured install, read `.mcp.json` to identify the stale paths, then search local checkouts. Verify the candidate's `origin` is `https://github.com/samuelgursky/davinci-resolve-mcp`, `src/server.py` exists, and the configured venv Python exists and runs; check its version and working tree before use. Update only `mcpServers.davinci-resolve.command` and `args[0]` to the verified paths, preserve `env` and other settings, and rerun the checker. Never clone, overwrite local changes, or guess a replacement path. A corrected project config does not prove the active client attached the server: restart the session and probe `resolve_control get_version`; if its tools remain absent, report that the active client still needs its own MCP configuration.
-1. Read `.agents/skills/house-style/SKILL.md` and `docs/OPERATING-NOTES.md`; load the domain skill that matches the request (`resolve-mcp` is the index). If the user names a channel or project (Katy404, Aomi-mama, Armigon, Tygarina, Sakuyako-Cheris, Laffy, Kael, Hoshi_1489), read its profile in `docs/channels/` first.
-   For an editing assignment, also follow `.agents/skills/project-learning/SKILL.md`: research current guidance at the start per `.agents/skills/resolve-video-enrichment/references/post-edit-review.md`, and prepare its evidence-limited review after edit verification (skip rendering unless explicitly requested).
+1. Read `skills/house-style/SKILL.md` and `docs/OPERATING-NOTES.md`; load the domain skill that matches the request (`resolve-mcp` is the index). If the user names a channel or project (Katy404, Aomi-mama, Armigon, Tygarina, Sakuyako-Cheris, Laffy, Kael, Hoshi_1489), read its profile in `docs/channels/` first.
+   For an editing assignment, also follow `skills/project-learning/SKILL.md`: research current guidance at the start per `skills/resolve-video-enrichment/references/post-edit-review.md`, and prepare its evidence-limited review after edit verification (skip rendering unless explicitly requested).
 2. Check the attached MCP tool catalog and run a read-only probe (`resolve_control get_version`; Studio MCP `get_resolve_status`). If the `davinci-resolve` MCP is disabled or unreachable, say so before falling back.
 3. Search `scripts/INDEX.md` and `grep -r` in `scripts/` for an existing tool. **Never create a tool outside this repository** (no new folders on the Desktop, no temp scripts under `%TEMP%` or the home directory).
 4. Only if nothing exists, print the `MCP-GAP:` line and write the script in `scripts/scratch/` (gitignored, no approval needed). Promote it to `scripts/` only when it is reusable: use `resolve_common`, add a test, add a row to `scripts/INDEX.md`.
@@ -20,8 +20,8 @@ When more than one agent works on a job, each takes one role from `.agents/roles
 
 ## Before editing
 
-- Read `.agents/skills/house-style/SKILL.md` and `docs/OPERATING-NOTES.md`, then load the skill matching the actual request. Use `read_file` if a project skill is not yet registered in `skill_view`.
-- Skills are in `.agents/skills/`; their Resolve manuals retain the original `docs/` and `resolve-advanced/README.md` layout. `docs/related-skills/` and `docs/skill-variants/` are archives, not default editing instructions.
+- Read `skills/house-style/SKILL.md` and `docs/OPERATING-NOTES.md`, then load the skill matching the actual request. Use `read_file` if a project skill is not yet registered in `skill_view`.
+- Skills are in `skills/`; their Resolve manuals retain the original `docs/` and `resolve-advanced/README.md` layout. `docs/related-skills/` and `docs/skill-variants/` are archives, not default editing instructions.
 - Current explicit user instructions govern scope. Historical skill usage does not authorize a new edit, render, import, relink, cleanup, or database patch.
 - **No rendering by default (edit-only completion):** Skip all rendering and Deliver-page exports (including test renders and burn-in QC renders) unless the user explicitly asks to render. Finish all timeline edits cleanly in DaVinci Resolve, save (`SaveProject()`), verify via readback/stills, and wait for the user's explicit command before queuing or running any render.
 - Discover the live project, timeline IDs, exact Resolve build, resolution, both frame-rate settings, media paths, and existing video/audio/subtitle coverage before writing.
@@ -57,7 +57,7 @@ All DaVinci Resolve editing, cutting, conforming, grading, audio mixing, track m
 | Fusion | `fusion_comp` (`get_tool_list`, `add_tool`, `connect_tool`, `set_tool_input`), `fuse_plugin` |
 | Delivery | `render` (`add_render_job`, `start_rendering`, `get_render_job_status`, `delete_all_render_jobs`), `render_presets` |
 
-Matching domain skills in `.agents/skills/`: `resolve-edit`, `resolve-color`, `resolve-audio`, `resolve-fusion`, `resolve-media-pool`, `resolve-media-analysis`, `resolve-conform`, `resolve-delivery`, `resolve-rough-cut`, `resolve-tighten-recording`, `resolve-video-enrichment`, with `resolve-mcp` as the index.
+Matching domain skills in `skills/`: `resolve-edit`, `resolve-color`, `resolve-audio`, `resolve-fusion`, `resolve-media-pool`, `resolve-media-analysis`, `resolve-conform`, `resolve-delivery`, `resolve-rough-cut`, `resolve-tighten-recording`, `resolve-video-enrichment`, with `resolve-mcp` as the index.
 
 **B. `DaVinci Resolve Studio` MCP** (Blackmagic's built-in server, Resolve 21.1+):
 - Discovery (read-only): `get_resolve_status`, `get_whats_new`, `search_scripting_api`, `get_scripting_api`, `get_scripting_docs`.
@@ -110,7 +110,7 @@ For any task touching DaVinci Resolve, follow this exact sequence:
 - **Crop Prohibition**: NEVER cut off the head, face, ears/hair ornaments, or hands. If tight framing risks cropping, reduce zoom level.
 - **Subtitle & HUD Safety**: Ensure no critical HUD or subtitle overlap.
 
-**QC gate สำหรับ Zoom Focus:** ยืนยันว่าตัวละครในทุกช่วงเป็น Armigon ก่อนซูม; ตรวจภาพเต็มเฟรม ไม่มีขอบดำหรือ blur ที่เพิ่มจาก `Adjustment Clip`; อ่าน `Center`/`Size` และ keyframe ของ transform พร้อม `MotionBlur` เพื่อประเมินความเสี่ยงการสั่น แล้วตรวจภาพเคลื่อนไหวเมื่อจำเป็น เทียบภาพเฟรมเดียวกันเมื่อเปิด/ปิด `Adjustment Clip` เพื่อแยกการตัดเขา/มือหรือ overlay ที่มีอยู่ใน source ออกจากผลของ zoom ภาพ still และการไม่พบ keyframe ใน input ที่ตรวจไม่ใช่หลักฐานว่า motion ทุกเฟรมไม่มีอาการสั่น บันทึกผลและขอบเขตหลักฐานตาม `.agents/skills/resolve-video-enrichment/references/adjustment-focus.md`.
+**QC gate สำหรับ Zoom Focus:** ยืนยันว่าตัวละครในทุกช่วงเป็น Armigon ก่อนซูม; ตรวจภาพเต็มเฟรม ไม่มีขอบดำหรือ blur ที่เพิ่มจาก `Adjustment Clip`; อ่าน `Center`/`Size` และ keyframe ของ transform พร้อม `MotionBlur` เพื่อประเมินความเสี่ยงการสั่น แล้วตรวจภาพเคลื่อนไหวเมื่อจำเป็น เทียบภาพเฟรมเดียวกันเมื่อเปิด/ปิด `Adjustment Clip` เพื่อแยกการตัดเขา/มือหรือ overlay ที่มีอยู่ใน source ออกจากผลของ zoom ภาพ still และการไม่พบ keyframe ใน input ที่ตรวจไม่ใช่หลักฐานว่า motion ทุกเฟรมไม่มีอาการสั่น บันทึกผลและขอบเขตหลักฐานตาม `skills/resolve-video-enrichment/references/adjustment-focus.md`.
 
 ### 3. DRT Transfer Pattern for Safe Track Injections
 Direct API insertion (`InsertGeneratorIntoTimeline`) can misplace clips across track indices on complex timelines. The verified bulletproof pattern:
@@ -130,7 +130,7 @@ Direct API insertion (`InsertGeneratorIntoTimeline`) can misplace clips across t
 
 Merged from the `agent-seacrh-virus-cut` repo on 2026-11-02 (that folder is kept unchanged as history). For "find the interesting moments / cut highlights from these stream files":
 
-- Start from `highlight` (`.agents/skills/highlight/SKILL.md`: one-page map, `python pipeline.py status` prints the next step), then `long-video-highlight-clipping` (full funnel + pitfalls), then `new-channel-job-setup` for a new channel/folder, `timeline-naming-convention`, `resolve-project-folder-targeting`, `user-feedback-capture` after the user reviews clips, and `llm-wiki` when maintaining `docs/highlight/wiki/` (follow its own `AGENTS.md`; `raw/` and old log entries are immutable).
+- Start from `highlight` (`skills/highlight/SKILL.md`: one-page map, `python pipeline.py status` prints the next step), then `long-video-highlight-clipping` (full funnel + pitfalls), then `new-channel-job-setup` for a new channel/folder, `timeline-naming-convention`, `resolve-project-folder-targeting`, `user-feedback-capture` after the user reviews clips, and `llm-wiki` when maintaining `docs/highlight/wiki/` (follow its own `AGENTS.md`; `raw/` and old log entries are immutable).
 - Job variables: one `work/highlight/<channel>/<job>/job.json` per job (template and Thai brief: `docs/highlight/prompt-template.md`). Set `HIGHLIGHT_JOB` to its absolute path; `scripts/highlight/config.py` raises without it. All job artifacts stay in that folder; `audio/ frames/ transcripts/ scores/ proxy/` are gitignored.
 - Pipeline: from `scripts/highlight/`, `python pipeline.py status|inventory|features|shortlist|fulltext|readpacks|readbriefs|proposals|sheets|packets|briefs`, then `resolve_clips.py <probe.json>` and `build_timelines.py` / `build_timelines.py calls <start> <end>` for MCP payloads. Catalogue: `scripts/INDEX.md` section 9. Tests: `python -m pytest -q tests/highlight`.
 - Deps (own venv recommended): `numpy faster-whisper pillow pytest`; on Windows NVIDIA also `nvidia-cublas-cu12 nvidia-cudnn-cu12` (`gpu_env.setup()`). Run `tools/gpu_smoke.py` before `transcribe`.
@@ -138,12 +138,12 @@ Merged from the `agent-seacrh-virus-cut` repo on 2026-11-02 (that folder is kept
 
 ## Finish of task: record what you learned
 
-Record reusable learnings in the matching skill/docs and improve a reusable tool when useful. Follow `.agents/skills/project-learning/SKILL.md` for the verification tier. Don't invent a lesson when there was none, change Resolve state without authorization, or publish a release for a live-only edit.
+Record reusable learnings in the matching skill/docs and improve a reusable tool when useful. Follow `skills/project-learning/SKILL.md` for the verification tier. Don't invent a lesson when there was none, change Resolve state without authorization, or publish a release for a live-only edit.
 
 Before reporting done:
 
-- Channel facts -> `docs/channels/`; a new failure rule -> `docs/OPERATING-NOTES.md`; reusable workflow/trap -> matching `.agents/skills/<domain>/SKILL.md`; user taste correction -> `house-style/SKILL.md`.
-- Skills live only in this repo's `.agents/skills/`, never only in a global folder (`~/.claude`, `~/.codex`, `~/.hermes`, `~/.agents`). Search existing skills first: if one covers the work, update it and bump its `version`; create a new skill only when none fits (project-learning, "Writing or updating a skill").
+- Channel facts -> `docs/channels/`; a new failure rule -> `docs/OPERATING-NOTES.md`; reusable workflow/trap -> matching `skills/<domain>/SKILL.md`; user taste correction -> `house-style/SKILL.md`.
+- Skills live only in this repo's `skills/`, never only in a global folder (`~/.claude`, `~/.codex`, `~/.hermes`, `~/.agents`). Search existing skills first: if one covers the work, update it and bump its `version`; create a new skill only when none fits (project-learning, "Writing or updating a skill").
 - Reusable scripts belong in `scripts/`, use `resolve_common` for Resolve work, have tests, and appear in `scripts/INDEX.md`; one-offs remain in `scripts/scratch/`.
 - Skip pytest in the live Resolve iteration loop; use a test timeline and read back the edits. For tracked skill, script, or docs changes, refresh the manifest first and run the targeted bundle check plus any affected code tests. Run the full suite before release or when changing shared validation, packaging, or test infrastructure.
 - For repo-level Python checks, inspect the root `.venv` before creating one and record whether it pre-existed. Reuse a suitable environment. From the repository root, remove a test-only `.venv` after checks only if this task created it; in PowerShell, verify the resolved target before deletion and confirm cleanup with `Test-Path` because `.venv` is ignored by Git:
@@ -156,10 +156,10 @@ Before reporting done:
   ```
   Never remove a pre-existing or nested environment.
 - Read `git status` and stage only this task's intended files. Never stage footage, renders, `.drp`/`.drt`, `.env`, credentials, or unrelated pre-existing changes.
-- Write release notes in Thai as bullet points, include only verified changes/results, and save the bullets to a notes file under `scripts/scratch/`. Preview the default patch bump with `python scripts/release.py --title "<หัวข้อไทย>" --notes-file <ไฟล์>`; publish with the same command plus `--publish`. Use `--bump minor|major` only when the change warrants it. The helper updates `VERSION` and `CHANGELOG.md`, commits those two paths only, creates a version tag, pushes `main` and the tag, and creates a GitHub Release. Verify the tag/release and report failures honestly; never force-push or move an existing tag.
-- Every release entry (CHANGELOG and GitHub Release) has three parts, in order:
+- Write release notes in Thai as bullet points, include only verified changes/results, and save the bullets to a notes file under `scripts/scratch/`. Preview the default patch bump with `python scripts/release.py --title "<หัวข้อไทย>" --notes-file <ไฟล์>`; publish with the same command plus `--publish`. Use `--bump minor|major` only when the change warrants it. The helper updates `VERSION` and `RELEASE-NOTES.md`, commits those two paths only, creates a version tag, pushes `main` and the tag, and creates a GitHub Release. Verify the tag/release and report failures honestly; never force-push or move an existing tag.
+- Every release entry (RELEASE-NOTES.md and GitHub Release) has three parts, in order:
   1. `### รายละเอียด`: your Thai bullets, saying what changed and why, and the verified result.
-  2. `### Skill ที่อัปเดต`: one line per skill under `.agents/skills/`, with ใหม่/แก้ไข/ลบ and the files touched inside it.
+  2. `### Skill ที่อัปเดต`: one line per skill under `skills/`, with ใหม่/แก้ไข/ลบ and the files touched inside it.
   3. `### ไฟล์ที่เปลี่ยน`: every file changed since the previous tag, marked เพิ่ม/แก้ไข/ลบ/เปลี่ยนชื่อ, capped at 40 lines.
   `release.py` generates parts 2 and 3 from `git diff --name-status <previous tag> HEAD`. Do not type them into the notes file. Commit and push the task's content commit before running `--publish`: the helper needs a clean tree with `HEAD == origin/main`, and it reads the diff from `HEAD`. A local-only `.mcp.json` blocks the clean check, so stash just that path around the release. Check the dry-run preview: if part 2 or 3 lists files that are not this task's, say so in the bullets instead of hiding them.
 - Include the release URL/version and Thai bullet summary in the final report. If auth, network, tests, or push prevent release, state the exact blocker; never claim a release that was not verified.

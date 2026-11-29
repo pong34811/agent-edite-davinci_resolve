@@ -31,25 +31,25 @@ class SkillBundleTests(unittest.TestCase):
             self.assertFalse(fnmatch.fnmatchcase('tests/test_apply_video_style.py', rule['path']))
 
     def test_current_house_style_is_preserved(self):
-        text = (ROOT/'.agents/skills/house-style/SKILL.md').read_text(encoding='utf-8')
+        text = (ROOT/'skills/house-style/SKILL.md').read_text(encoding='utf-8')
         self.assertIn('1.5 seconds', text)
         self.assertIn('three short', text)
         self.assertIn('14 Thai characters', text)
 
     def test_subtitle_rules_agree_with_house_style(self):
-        text = (ROOT/'.agents/skills/thai-subtitles-resolve/SKILL.md').read_text(encoding='utf-8')
+        text = (ROOT/'skills/thai-subtitles-resolve/SKILL.md').read_text(encoding='utf-8')
         self.assertIn('MAX_DISPLAY_S = 1.5', text)
         self.assertNotIn('MAX_DISPLAY_S ≈ 2.2', text)
         self.assertIn('BARE', text)
         self.assertIn('at least ~1.2s', text)
 
     def test_cleanup_needs_approval(self):
-        text = (ROOT/'.agents/skills/resolve-rough-cut/SKILL.md').read_text(encoding='utf-8')
+        text = (ROOT/'skills/resolve-rough-cut/SKILL.md').read_text(encoding='utf-8')
         self.assertIn('delete only after explicit user approval', text)
         self.assertNotIn('Clean them up before handing over.', text)
 
     def test_archives_are_not_active_project_skills(self):
-        active = {p.parent.name for p in (ROOT/'.agents/skills').glob('*/SKILL.md')}
+        active = {p.parent.name for p in (ROOT/'skills').glob('*/SKILL.md')}
         self.assertNotIn('brainstorming', active)
         self.assertNotIn('release-check', active)
         self.assertNotIn('codex', active)

@@ -8,7 +8,7 @@
 
 **Tech Stack:** DaVinci Resolve Studio 21.1.0.17, live `davinci-resolve` MCP, Resolve Python API via `scripts/resolve_common.py`, Python 3, FFmpeg/FFprobe only if the live viewer capture cannot provide the required frames.
 
-**Spec:** The user's VTuber Focus request in this conversation and repository rules in `AGENTS.md`, `docs/OPERATING-NOTES.md`, `.agents/skills/resolve-video-enrichment/SKILL.md`, and `.agents/skills/house-style/SKILL.md`.
+**Spec:** The user's VTuber Focus request in this conversation and repository rules in `AGENTS.md`, `docs/OPERATING-NOTES.md`, `skills/resolve-video-enrichment/SKILL.md`, and `skills/house-style/SKILL.md`.
 
 ## Global Constraints
 

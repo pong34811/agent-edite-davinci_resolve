@@ -29,7 +29,7 @@ ignored scratch folders such as `docs/_scratch/`.
 - [Contributing and Project Layout](contributing.md) — contribution workflow,
   platform support, security notes, and repository structure.
 - [Release Process](process/release-process.md) — maintainer release checklist.
-- [Changelog](../CHANGELOG.md) — historical release notes.
+- [Changelog](../RELEASE-NOTES.md) — historical release notes.
 
 ## Kernel Support Maps
 
@@ -47,7 +47,7 @@ ignored scratch folders such as `docs/_scratch/`.
 
 ## Portable Agent Skills
 
-Per-domain skills in `.agents/skills/` route craft ↔ live tools ↔ offline
+Per-domain skills in `skills/` route craft ↔ live tools ↔ offline
 advanced tools automatically when an agent works in that domain. This is the
 canonical, client-neutral source. Codex discovers it directly; Claude Code loads
 `.claude/skills/` copies that are CONTENT-COMPLETE and byte-identical to the

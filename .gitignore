@@ -51,3 +51,5 @@ work/highlight/**/*.log
 # Subtitle audit jobs: extracted audio, renders, .drp backups and receipts stay on disk only
 work/subtitle-audit/
 scripts/highlight/.venv/
+# local junction to skills/ (scripts/link_agent_skills.py)
+/.agents/skills

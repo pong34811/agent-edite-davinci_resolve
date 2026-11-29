@@ -2,7 +2,7 @@
 
 MCP-GAP: davinci-resolve MCP mutators auto-archive a timeline copy on every call (clutters the project) and cannot do
 the per-item source-frame append + AudioVolume + before/after signature audit used here -> scripting API through
-scripts/resolve_common.py (see .agents/skills/resolve-video-enrichment/references/asset-library-and-cues.md).
+scripts/resolve_common.py (see skills/resolve-video-enrichment/references/asset-library-and-cues.md).
 
 Usage: python -m scripts.apply_enrichment_d22 --plan plan.json [--apply]   (default: dry run, validates files only)
 """

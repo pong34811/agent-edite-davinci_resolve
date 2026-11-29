@@ -19,7 +19,7 @@ EXPECTED_ARCHIVE_SKILLS = 13
 # sample packages for unrelated skills. These are not local dependencies of
 # this bundle; keep the narrow, source-specific allowlist visible in reports.
 DOCUMENTED_EXAMPLE_LINKS = {
-    '.agents/skills/superpowers-writing-skills/anthropic-best-practices.md': {
+    'skills/superpowers-writing-skills/anthropic-best-practices.md': {
         'DOCX-JS.md', 'EXAMPLES.md', 'FORMS.md', 'OOXML.md', 'REDLINING.md',
         'REFERENCE.md', 'advanced.md', 'details.md', 'examples.md', 'reference.md',
         'reference/finance.md', 'reference/marketing.md',
@@ -69,7 +69,7 @@ def git_ignored(root, relatives):
 def validate():
     manifest = json.loads((ROOT / 'docs/skills-manifest.json').read_text(encoding='utf-8'))
     errors = []
-    active = sorted((ROOT / '.agents/skills').glob('*/SKILL.md'))
+    active = sorted((ROOT / 'skills').glob('*/SKILL.md'))
     declared = [s for s in manifest['skills'] if s['tier'] in ('editing', 'supporting')]
     core = [s for s in declared if s['tier'] == 'editing']
     supporting = [s for s in declared if s['tier'] == 'supporting']
@@ -129,7 +129,7 @@ def validate():
         if not isinstance(fm, dict) or fm.get('name') != expected_name or not fm.get('description'):
             errors.append(f'Archive name/frontmatter mismatch: {path}')
     # Validate every static local Markdown/quoted document reference from core skills.
-    for path in sorted((ROOT / '.agents/skills').rglob('*.md')):
+    for path in sorted((ROOT / 'skills').rglob('*.md')):
         text = path.read_text(encoding='utf-8')
         refs = set(re.findall(r'\]\(([^)]+)\)', text))
         # Code-span paths in supporting reference documents are often examples,
@@ -154,7 +154,7 @@ def validate():
             # HyperFrames skills cite a sibling skill's file as
             # "`/hyperframes-core` -> `references/x.md`", i.e. relative to that sibling.
             if ref.startswith('references/'):
-                candidates.extend(sorted((ROOT / '.agents/skills').glob(f'*/{ref}')))
+                candidates.extend(sorted((ROOT / 'skills').glob(f'*/{ref}')))
             if ref.endswith('/'):
                 found = next((c for c in candidates if c.is_dir()), None)
             else:
@@ -183,7 +183,8 @@ def validate():
 
     # The manifest is not its own checksum authority; reports are generated.
     excluded = {'docs/skills-manifest.json', 'docs/validation-report.json'}
-    walked = [path for directory in ['.agents', 'docs', 'resolve-advanced', 'scripts', 'tests']
+    walked = [path for directory in ['.agents', '.claude-plugin', '.codex-plugin', 'docs', 'hooks',
+                                     'resolve-advanced', 'scripts', 'skills', 'tests']
               for path in (ROOT / directory).rglob('*') if path.is_file() and '__pycache__' not in path.parts]
     excluded |= git_ignored(ROOT, [path.relative_to(ROOT).as_posix() for path in walked])
     for path in walked:

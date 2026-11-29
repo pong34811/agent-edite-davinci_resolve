@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION_FILE = ROOT / "VERSION"
-CHANGELOG_FILE = ROOT / "CHANGELOG.md"
+CHANGELOG_FILE = ROOT / "RELEASE-NOTES.md"
 VERSION_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
 
 
@@ -37,8 +37,8 @@ def format_changelog(version: str, title: str, notes: str, changes: str = "") ->
     return entry + ("\n" + changes.strip() + "\n" if changes.strip() else "")
 
 
-SKILLS_PREFIX = ".agents/skills/"
-BOOKKEEPING = {"VERSION", "CHANGELOG.md"}
+SKILLS_PREFIX = "skills/"
+BOOKKEEPING = {"VERSION", "RELEASE-NOTES.md"}
 MAX_FILES = 40
 STATUS_TH = {"A": "เพิ่ม", "M": "แก้ไข", "D": "ลบ", "R": "เปลี่ยนชื่อ", "C": "คัดลอก", "T": "เปลี่ยนชนิด"}
 
@@ -57,7 +57,7 @@ def summarize_changes(name_status: str) -> str:
         label = STATUS_TH.get(code, code)
         files.append(f"- {label} `{paths[0]}` → `{paths[1]}`" if len(paths) == 2 else f"- {label} `{path}`")
         for p in paths:
-            if p.startswith(SKILLS_PREFIX) and p.count("/") >= 3:
+            if p.startswith(SKILLS_PREFIX) and p.count("/") >= 2:
                 name, rel = p[len(SKILLS_PREFIX):].split("/", 1)
                 entry = skills.setdefault(name, {"files": [], "status": "แก้ไข"})
                 if rel not in entry["files"]:
@@ -107,8 +107,8 @@ def preflight(version: str, root: Path = ROOT) -> None:
         stage = "remote tag"
         if run("git", "ls-remote", "--tags", "origin", f"refs/tags/{tag}", cwd=root):
             raise RuntimeError(f"remote tag already exists: {tag}")
-        stage = "CHANGELOG"
-        changelog = (root / "CHANGELOG.md").read_text(encoding="utf-8")
+        stage = "RELEASE-NOTES"
+        changelog = (root / "RELEASE-NOTES.md").read_text(encoding="utf-8")
         if len(re.findall(r"(?m)^# Changelog\s*$", changelog)) != 1:
             raise RuntimeError("expected exactly one '# Changelog' header")
     except (OSError, subprocess.CalledProcessError, RuntimeError) as exc:
@@ -121,8 +121,8 @@ def publish(version: str, title: str, changelog_entry: str) -> str:
     VERSION_FILE.write_text(version + "\n", encoding="utf-8")
     prior = CHANGELOG_FILE.read_text(encoding="utf-8")
     CHANGELOG_FILE.write_text(prior.replace("# Changelog\n", "# Changelog\n\n" + changelog_entry, 1), encoding="utf-8")
-    run("git", "add", "--", "VERSION", "CHANGELOG.md")
-    run("git", "commit", "--only", "VERSION", "CHANGELOG.md", "-m", f"chore(release): {tag} — {title}")
+    run("git", "add", "--", "VERSION", "RELEASE-NOTES.md")
+    run("git", "commit", "--only", "VERSION", "RELEASE-NOTES.md", "-m", f"chore(release): {tag} — {title}")
     run("git", "tag", tag)
     run("git", "push", "origin", "main")
     run("git", "push", "origin", tag)

@@ -45,7 +45,7 @@ class ValidationRegressionTests(unittest.TestCase):
             return verify.validate()
 
     def test_unlisted_core_skill_file_is_rejected(self):
-        omitted = '.agents/skills/house-style/SKILL.md'
+        omitted = 'skills/house-style/SKILL.md'
         self.manifest['files'] = [r for r in self.manifest['files'] if r['path'] != omitted]
         self.manifest['counts']['manifest_files'] = len(self.manifest['files'])
         self.write_manifest()
@@ -99,7 +99,7 @@ class ValidationRegressionTests(unittest.TestCase):
         self.assertTrue(result['ok'], result['errors'])
 
     def test_text_checksum_accepts_git_newline_conversion(self):
-        relative = '.agents/skills/house-style/SKILL.md'
+        relative = 'skills/house-style/SKILL.md'
         path = self.root / relative
         record = next(r for r in self.manifest['files'] if r['path'] == relative)
         lf = path.read_bytes().replace(bytes([13, 10]), bytes([10]))
@@ -133,15 +133,15 @@ class ValidationRegressionTests(unittest.TestCase):
         self.write_manifest()
         result = self.validate()
         self.assertFalse(result['ok'])
-        self.assertIn('Unlisted bundle file: .agents/skills/house-style/SKILL.md', result['errors'])
+        self.assertIn('Unlisted bundle file: skills/house-style/SKILL.md', result['errors'])
 
     def test_changed_file_checksum_is_rejected(self):
-        path = self.root / '.agents/skills/house-style/SKILL.md'
+        path = self.root / 'skills/house-style/SKILL.md'
         with path.open('a', encoding='utf-8') as handle:
             handle.write('\nUnexpected amendment.\n')
         result = self.validate()
         self.assertFalse(result['ok'])
-        self.assertIn('Checksum mismatch: .agents/skills/house-style/SKILL.md', result['errors'])
+        self.assertIn('Checksum mismatch: skills/house-style/SKILL.md', result['errors'])
 
     def test_archive_frontmatter_identity_is_checked(self):
         relative = 'docs/related-skills/computer-use/SKILL.md'
