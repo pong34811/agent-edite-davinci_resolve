@@ -1,0 +1,71 @@
+{
+ "0": {
+  "name": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "key": "v01-01",
+  "frames_expected": 4480,
+  "frames": 4480,
+  "black_spans": [],
+  "lufs": -24.4,
+  "true_peak_db": -1.0,
+  "frame_zoom": [
+   "01_zoom.jpg",
+   12.62
+  ],
+  "frame_gif": [
+   "01_gif.jpg",
+   17.62
+  ],
+  "frame_sub": [
+   "01_sub.jpg",
+   10.94
+  ],
+  "zoom_black_rows": 0,
+  "sub_white_px": 4037
+ },
+ "1": {
+  "name": "อัญเชิญวิเทอร์-Minecraft-vdo",
+  "key": "v01-02",
+  "frames_expected": 10129,
+  "frames": 10129,
+  "black_spans": [],
+  "lufs": -15.5,
+  "true_peak_db": 0.1,
+  "frame_zoom": [
+   "02_zoom.jpg",
+   95.31
+  ],
+  "frame_gif": [
+   "02_gif.jpg",
+   82.31
+  ],
+  "frame_sub": [
+   "02_sub.jpg",
+   93.75
+  ],
+  "zoom_black_rows": 0,
+  "sub_white_px": 6349
+ },
+ "2": {
+  "name": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "key": "v01-03",
+  "frames_expected": 3860,
+  "frames": 3860,
+  "black_spans": [],
+  "lufs": -20.8,
+  "true_peak_db": 0.1,
+  "frame_zoom": [
+   "03_zoom.jpg",
+   16.19
+  ],
+  "frame_gif": [
+   "03_gif.jpg",
+   24.19
+  ],
+  "frame_sub": [
+   "03_sub.jpg",
+   14.87
+  ],
+  "zoom_black_rows": 0,
+  "sub_white_px": 1585
+ }
+}

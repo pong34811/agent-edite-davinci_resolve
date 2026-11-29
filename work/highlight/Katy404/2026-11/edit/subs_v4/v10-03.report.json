@@ -1,0 +1,45 @@
+{
+ "cues": 21,
+ "skipped_segments": [
+  {
+   "start": 0.82,
+   "end": 3.06,
+   "text": "กูหาประโยชน์จาก ‫ fruit",
+   "why": "avg_logprob -2.09"
+  },
+  {
+   "start": 3.37,
+   "end": 4.01,
+   "text": "จักรกัน ramient",
+   "why": "avg_logprob -2.09"
+  },
+  {
+   "start": 4.01,
+   "end": 21.53,
+   "text": "เฮ้ยไอ้คลุ้มที่อยู่ มึงอยากรับมาซิมึงไม่จับไง",
+   "why": "avg_logprob -2.09"
+  },
+  {
+   "start": 22.73,
+   "end": 23.59,
+   "text": "ชอท มัน",
+   "why": "avg_logprob -2.09"
+  },
+  {
+   "start": 23.59,
+   "end": 26.88,
+   "text": "ชอท ม่านไอ้เเหี้ย",
+   "why": "avg_logprob -2.09"
+  },
+  {
+   "start": 26.88,
+   "end": 29.88,
+   "text": "เเถอะ ไอ้เเหี้ย ชอท  scratches",
+   "why": "avg_logprob -2.09"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": [
+  "neighbourhood"
+ ]
+}

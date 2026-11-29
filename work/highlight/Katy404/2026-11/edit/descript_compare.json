@@ -1,0 +1,469 @@
+{
+ "clips": {
+  "error": "no words"
+ },
+ "upload_manifest": {
+  "error": "no words"
+ },
+ "v01-01": {
+  "cues": 66,
+  "sim": 0.731,
+  "best_offset": 0.0,
+  "coverage": 0.978,
+  "unsupported": []
+ },
+ "v01-02": {
+  "cues": 161,
+  "sim": 0.741,
+  "best_offset": 0.2,
+  "coverage": 0.998,
+  "unsupported": [
+   {
+    "t": 77.03,
+    "sub": "นะ",
+    "descript_heard": "้ๆนะรุมผมคร",
+    "sim": 0.31
+   }
+  ]
+ },
+ "v01-03": {
+  "cues": 53,
+  "sim": 0.783,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v01-04": {
+  "cues": 53,
+  "sim": 0.742,
+  "best_offset": 0.3,
+  "coverage": 0.996,
+  "unsupported": []
+ },
+ "v02-01": {
+  "cues": 37,
+  "sim": 0.77,
+  "best_offset": -0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v02-02": {
+  "cues": 37,
+  "sim": 0.821,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v02-03": {
+  "cues": 29,
+  "sim": 0.821,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v02-04": {
+  "cues": 20,
+  "sim": 0.786,
+  "best_offset": 0.3,
+  "coverage": 0.977,
+  "unsupported": []
+ },
+ "v03-01": {
+  "cues": 53,
+  "sim": 0.801,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v03-02": {
+  "cues": 44,
+  "sim": 0.755,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v03-03": {
+  "cues": 44,
+  "sim": 0.768,
+  "best_offset": 0.3,
+  "coverage": 0.998,
+  "unsupported": []
+ },
+ "v03-04": {
+  "cues": 82,
+  "sim": 0.768,
+  "best_offset": 0.3,
+  "coverage": 0.996,
+  "unsupported": []
+ },
+ "v04-01": {
+  "cues": 26,
+  "sim": 0.774,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v04-02": {
+  "cues": 69,
+  "sim": 0.768,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v04-03": {
+  "cues": 51,
+  "sim": 0.766,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v04-04": {
+  "cues": 103,
+  "sim": 0.747,
+  "best_offset": 0.3,
+  "coverage": 0.985,
+  "unsupported": []
+ },
+ "v05-01": {
+  "cues": 48,
+  "sim": 0.788,
+  "best_offset": 0.3,
+  "coverage": 0.903,
+  "unsupported": []
+ },
+ "v05-02": {
+  "cues": 62,
+  "sim": 0.712,
+  "best_offset": -0.1,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v05-03": {
+  "cues": 54,
+  "sim": 0.807,
+  "best_offset": 0.3,
+  "coverage": 0.977,
+  "unsupported": []
+ },
+ "v05-04": {
+  "cues": 100,
+  "sim": 0.754,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v06-01": {
+  "cues": 53,
+  "sim": 0.734,
+  "best_offset": 0.2,
+  "coverage": 0.983,
+  "unsupported": []
+ },
+ "v06-02": {
+  "cues": 58,
+  "sim": 0.747,
+  "best_offset": -0.1,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v06-03": {
+  "cues": 65,
+  "sim": 0.763,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v06-04": {
+  "cues": 81,
+  "sim": 0.731,
+  "best_offset": -0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v07-01": {
+  "cues": 49,
+  "sim": 0.738,
+  "best_offset": 0.3,
+  "coverage": 0.987,
+  "unsupported": []
+ },
+ "v07-02": {
+  "cues": 49,
+  "sim": 0.763,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v07-03": {
+  "cues": 116,
+  "sim": 0.731,
+  "best_offset": 0.0,
+  "coverage": 1.0,
+  "unsupported": [
+   {
+    "t": 55.52,
+    "sub": "อ่ะ",
+    "descript_heard": "กันปุ๊บอ่ะมันมั",
+    "sim": 0.33
+   }
+  ]
+ },
+ "v07-04": {
+  "cues": 53,
+  "sim": 0.742,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v08-01": {
+  "cues": 68,
+  "sim": 0.753,
+  "best_offset": 0.0,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v08-02": {
+  "cues": 30,
+  "sim": 0.706,
+  "best_offset": 0.2,
+  "coverage": 0.899,
+  "unsupported": []
+ },
+ "v08-03": {
+  "cues": 57,
+  "sim": 0.745,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v08-04": {
+  "cues": 56,
+  "sim": 0.745,
+  "best_offset": -0.1,
+  "coverage": 1.0,
+  "unsupported": [
+   {
+    "t": 48.49,
+    "sub": "ไง",
+    "descript_heard": "มาพอดีไงพี่",
+    "sim": 0.31
+   }
+  ]
+ },
+ "v09-01": {
+  "cues": 43,
+  "sim": 0.756,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v09-02": {
+  "cues": 32,
+  "sim": 0.778,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v09-03": {
+  "cues": 47,
+  "sim": 0.742,
+  "best_offset": 0.0,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v09-04": {
+  "cues": 83,
+  "sim": 0.745,
+  "best_offset": 0.1,
+  "coverage": 1.0,
+  "unsupported": [
+   {
+    "t": 123.73,
+    "sub": "ไลฟ์",
+    "descript_heard": "มปิดไลฟ์เพียงเท่านี้",
+    "sim": 0.33
+   }
+  ]
+ },
+ "v10-01": {
+  "cues": 65,
+  "sim": 0.743,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v10-02": {
+  "cues": 59,
+  "sim": 0.765,
+  "best_offset": 0.3,
+  "coverage": 0.948,
+  "unsupported": []
+ },
+ "v10-03": {
+  "cues": 49,
+  "sim": 0.745,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": [
+   {
+    "t": 45.67,
+    "sub": "เออ",
+    "descript_heard": "ยเออเอ้ยเดี๋ยวๆเดิ",
+    "sim": 0.29
+   }
+  ]
+ },
+ "v10-04": {
+  "cues": 47,
+  "sim": 0.784,
+  "best_offset": 0.3,
+  "coverage": 0.979,
+  "unsupported": []
+ },
+ "v11-01": {
+  "cues": 60,
+  "sim": 0.772,
+  "best_offset": 0.3,
+  "coverage": 0.975,
+  "unsupported": [
+   {
+    "t": 4.87,
+    "sub": "มั้ง",
+    "descript_heard": "ยมั้งน่าจะไม่ต้องตี",
+    "sim": 0.35
+   }
+  ]
+ },
+ "v11-02": {
+  "cues": 32,
+  "sim": 0.824,
+  "best_offset": 0.3,
+  "coverage": 0.981,
+  "unsupported": []
+ },
+ "v11-03": {
+  "cues": 60,
+  "sim": 0.745,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v11-04": {
+  "cues": 104,
+  "sim": 0.737,
+  "best_offset": 0.1,
+  "coverage": 0.992,
+  "unsupported": []
+ },
+ "v12-01": {
+  "cues": 85,
+  "sim": 0.743,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v12-02": {
+  "cues": 97,
+  "sim": 0.7,
+  "best_offset": 0.0,
+  "coverage": 1.0,
+  "unsupported": [
+   {
+    "t": 28.43,
+    "sub": "กำลัง",
+    "descript_heard": "เดี๋ยวผมกำลังเก็บเกี่ยวอย",
+    "sim": 0.33
+   },
+   {
+    "t": 32.33,
+    "sub": "เลย",
+    "descript_heard": "ดีมาหมดเลยแต่แค่",
+    "sim": 0.32
+   }
+  ]
+ },
+ "v12-03": {
+  "cues": 52,
+  "sim": 0.792,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v12-04": {
+  "cues": 52,
+  "sim": 0.725,
+  "best_offset": 0.0,
+  "coverage": 0.997,
+  "unsupported": [
+   {
+    "t": 2.15,
+    "sub": "ดู",
+    "descript_heard": "ดูมีดูเป็นผู้เป",
+    "sim": 0.24
+   }
+  ]
+ },
+ "v13-01": {
+  "cues": 54,
+  "sim": 0.761,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v13-02": {
+  "cues": 48,
+  "sim": 0.753,
+  "best_offset": 0.1,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v13-03": {
+  "cues": 47,
+  "sim": 0.793,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v13-04": {
+  "cues": 33,
+  "sim": 0.803,
+  "best_offset": 0.3,
+  "coverage": 0.988,
+  "unsupported": []
+ },
+ "v14-01": {
+  "cues": 56,
+  "sim": 0.723,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v14-02": {
+  "cues": 53,
+  "sim": 0.749,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v14-03": {
+  "cues": 46,
+  "sim": 0.742,
+  "best_offset": 0.2,
+  "coverage": 1.0,
+  "unsupported": []
+ },
+ "v14-04": {
+  "cues": 55,
+  "sim": 0.744,
+  "best_offset": 0.3,
+  "coverage": 1.0,
+  "unsupported": [
+   {
+    "t": 58.05,
+    "sub": "เกม",
+    "descript_heard": "ยเกมเกมไม่เอาขอ",
+    "sim": 0.33
+   }
+  ]
+ }
+}

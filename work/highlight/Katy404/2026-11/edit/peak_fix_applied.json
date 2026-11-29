@@ -1,0 +1,3633 @@
+{
+  "v01-01": {
+    "candidate": "v01-01",
+    "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-02 【🔴 LIVE】Minecraft - 004 ｜ 02⧸11⧸2569 ｜ #katy404live [3016Dnc9Njc].mp4",
+        "before": -0.4,
+        "target": -0.6,
+        "readback": -0.6,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v01-02": {
+    "candidate": "v01-02",
+    "timeline": "อัญเชิญวิเทอร์-Minecraft-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-02 【🔴 LIVE】Minecraft - 004 ｜ 02⧸11⧸2569 ｜ #katy404live [3016Dnc9Njc].mp4",
+        "before": 1.3,
+        "target": -0.5,
+        "readback": -0.5,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "before": -21.0,
+        "target": -22.8,
+        "readback": -22.8,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v01-03": {
+    "candidate": "v01-03",
+    "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-02 【🔴 LIVE】Minecraft - 004 ｜ 02⧸11⧸2569 ｜ #katy404live [3016Dnc9Njc].mp4",
+        "before": -1.1,
+        "target": -2.9,
+        "readback": -2.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "before": -21.0,
+        "target": -22.8,
+        "readback": -22.8,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v01-04": {
+    "candidate": "v01-04",
+    "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+    "changed": false,
+    "a1": [
+      {
+        "name": "2026-11-02 【🔴 LIVE】Minecraft - 004 ｜ 02⧸11⧸2569 ｜ #katy404live [3016Dnc9Njc].mp4",
+        "volume": 4.4,
+        "readback": 4.4
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "volume": -10.0,
+        "readback": -10.0
+      },
+      {
+        "name": "bubble poping.mp3",
+        "volume": -10.0,
+        "readback": -10.0
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "volume": -10.0,
+        "readback": -10.0
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "volume": -10.0,
+        "readback": -10.0
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "volume": -21.0,
+        "readback": -21.0
+      }
+    ],
+    "errors": []
+  },
+  "v02-01": {
+    "candidate": "v02-01",
+    "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-05 【🔴 LIVE】Garena RoV Thailand - 010｜ 4⧸11⧸2026 ｜ #katy404live [t52THEXSSik].mp4",
+        "before": 4.0,
+        "target": 2.6,
+        "readback": 2.6,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -22.4,
+        "readback": -22.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v02-02": {
+    "candidate": "v02-02",
+    "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-05 【🔴 LIVE】Garena RoV Thailand - 010｜ 4⧸11⧸2026 ｜ #katy404live [t52THEXSSik].mp4",
+        "before": -1.2,
+        "target": -2.8,
+        "readback": -2.8,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "Bruh meme.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -22.6,
+        "readback": -22.6,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v02-03": {
+    "candidate": "v02-03",
+    "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-05 【🔴 LIVE】Garena RoV Thailand - 010｜ 4⧸11⧸2026 ｜ #katy404live [t52THEXSSik].mp4",
+        "before": 7.5,
+        "target": 7.3,
+        "readback": 7.3,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v02-04": {
+    "candidate": "v02-04",
+    "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-05 【🔴 LIVE】Garena RoV Thailand - 010｜ 4⧸11⧸2026 ｜ #katy404live [t52THEXSSik].mp4",
+        "before": 7.2,
+        "target": 6.9,
+        "readback": 6.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Bruh meme.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v03-01": {
+    "candidate": "v03-01",
+    "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Garena RoV Thailand - 011 ｜ 5⧸11⧸2026 ｜ #katy404live [U8pjwgujPdg].mp4",
+        "before": -1.1,
+        "target": -2.3,
+        "readback": -2.3,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      },
+      {
+        "name": "Cat laughing at you.mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      },
+      {
+        "name": "Cat laughing at you.mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      },
+      {
+        "name": "Crowd Laughter (short).mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.2,
+        "readback": -11.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -22.2,
+        "readback": -22.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v03-02": {
+    "candidate": "v03-02",
+    "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Garena RoV Thailand - 011 ｜ 5⧸11⧸2026 ｜ #katy404live [U8pjwgujPdg].mp4",
+        "before": 0.3,
+        "target": 0.2,
+        "readback": 0.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.1,
+        "readback": -21.1,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v03-03": {
+    "candidate": "v03-03",
+    "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Garena RoV Thailand - 011 ｜ 5⧸11⧸2026 ｜ #katy404live [U8pjwgujPdg].mp4",
+        "before": -1.0,
+        "target": -2.4,
+        "readback": -2.4,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -22.4,
+        "readback": -22.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v03-04": {
+    "candidate": "v03-04",
+    "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Garena RoV Thailand - 011 ｜ 5⧸11⧸2026 ｜ #katy404live [U8pjwgujPdg].mp4",
+        "before": 1.7,
+        "target": 1.4,
+        "readback": 1.4,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v04-01": {
+    "candidate": "v04-01",
+    "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Monster Hunter： World - 007 ｜ 06⧸11⧸2569 ｜ #katy404live [j4bGrhUKq-w].mp4",
+        "before": 6.9,
+        "target": 6.6,
+        "readback": 6.6,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_acoustic_guitar.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v04-02": {
+    "candidate": "v04-02",
+    "timeline": "มังกรสายฟ้าโคตรสวย-Monster Hunter World-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Monster Hunter： World - 007 ｜ 06⧸11⧸2569 ｜ #katy404live [j4bGrhUKq-w].mp4",
+        "before": 0.5,
+        "target": 0.3,
+        "readback": 0.3,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Anime Wow.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_acoustic_guitar.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v04-03": {
+    "candidate": "v04-03",
+    "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Monster Hunter： World - 007 ｜ 06⧸11⧸2569 ｜ #katy404live [j4bGrhUKq-w].mp4",
+        "before": -0.3,
+        "target": -1.1,
+        "readback": -1.1,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_acoustic_guitar.wav",
+        "before": -21.0,
+        "target": -21.8,
+        "readback": -21.8,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v04-04": {
+    "candidate": "v04-04",
+    "timeline": "จบเนื้อเรื่องแล้ว ราคาเต็ม 1,600-Monster Hunter World-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-06 【🔴 LIVE】Monster Hunter： World - 007 ｜ 06⧸11⧸2569 ｜ #katy404live [j4bGrhUKq-w].mp4",
+        "before": 2.8,
+        "target": 2.6,
+        "readback": 2.6,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_acoustic_guitar.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v05-01": {
+    "candidate": "v05-01",
+    "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-07 【🔴 LIVE】Ever Planet Thailand - 004 ｜ 7⧸11⧸2569 ｜ #katy404live [G2KdHJLO92c].mp4",
+        "before": 1.3,
+        "target": 1.1,
+        "readback": 1.1,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v05-02": {
+    "candidate": "v05-02",
+    "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-07 【🔴 LIVE】Ever Planet Thailand - 004 ｜ 7⧸11⧸2569 ｜ #katy404live [G2KdHJLO92c].mp4",
+        "before": 0.1,
+        "target": -0.2,
+        "readback": -0.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v05-03": {
+    "candidate": "v05-03",
+    "timeline": "บอสเกิด ฉันดูแต่เลือด-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-07 【🔴 LIVE】Ever Planet Thailand - 004 ｜ 7⧸11⧸2569 ｜ #katy404live [G2KdHJLO92c].mp4",
+        "before": -1.0,
+        "target": -2.4,
+        "readback": -2.4,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -22.4,
+        "readback": -22.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v05-04": {
+    "candidate": "v05-04",
+    "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-07 【🔴 LIVE】Ever Planet Thailand - 004 ｜ 7⧸11⧸2569 ｜ #katy404live [G2KdHJLO92c].mp4",
+        "before": 0.2,
+        "target": -0.1,
+        "readback": -0.1,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v06-01": {
+    "candidate": "v06-01",
+    "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-08 【🔴 LIVE】castle crashers - 001 ｜ 08⧸11⧸2026 ｜ @LaffeyNilvalen @LaffeyNilvalen @kaelvtuber [ZIAueUKWO18].mp4",
+        "before": -1.2,
+        "target": -2.9,
+        "readback": -2.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -22.7,
+        "readback": -22.7,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v06-02": {
+    "candidate": "v06-02",
+    "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-08 【🔴 LIVE】castle crashers - 001 ｜ 08⧸11⧸2026 ｜ @LaffeyNilvalen @LaffeyNilvalen @kaelvtuber [ZIAueUKWO18].mp4",
+        "before": -1.3,
+        "target": -3.2,
+        "readback": -3.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Bruh meme.mp3",
+        "before": -10.0,
+        "target": -11.9,
+        "readback": -11.9,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.9,
+        "readback": -11.9,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.9,
+        "readback": -11.9,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.9,
+        "readback": -11.9,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.9,
+        "readback": -11.9,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -22.9,
+        "readback": -22.9,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v06-03": {
+    "candidate": "v06-03",
+    "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-08 【🔴 LIVE】castle crashers - 001 ｜ 08⧸11⧸2026 ｜ @LaffeyNilvalen @LaffeyNilvalen @kaelvtuber [ZIAueUKWO18].mp4",
+        "before": -1.1,
+        "target": -2.5,
+        "readback": -2.5,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Bruh meme.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -22.4,
+        "readback": -22.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v06-04": {
+    "candidate": "v06-04",
+    "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-08 【🔴 LIVE】castle crashers - 001 ｜ 08⧸11⧸2026 ｜ @LaffeyNilvalen @LaffeyNilvalen @kaelvtuber [ZIAueUKWO18].mp4",
+        "before": -1.1,
+        "target": -2.5,
+        "readback": -2.5,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -22.4,
+        "readback": -22.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v07-01": {
+    "candidate": "v07-01",
+    "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-09 【🔴 LIVE 】League of Legends - 005 ｜ 09⧸11⧸2026 ｜ [BajxuN68N7E].mp4",
+        "before": 1.0,
+        "target": 0.8,
+        "readback": 0.8,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Bruh meme.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v07-02": {
+    "candidate": "v07-02",
+    "timeline": "แฟตสวยเพื่อน-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-09 【🔴 LIVE 】League of Legends - 005 ｜ 09⧸11⧸2026 ｜ [BajxuN68N7E].mp4",
+        "before": -1.1,
+        "target": -2.2,
+        "readback": -2.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Anime Wow.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -22.1,
+        "readback": -22.1,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v07-03": {
+    "candidate": "v07-03",
+    "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-09 【🔴 LIVE 】League of Legends - 005 ｜ 09⧸11⧸2026 ｜ [BajxuN68N7E].mp4",
+        "before": -1.0,
+        "target": -1.4,
+        "readback": -1.4,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "BOING . MP3.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Bruh meme.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.4,
+        "readback": -21.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v07-04": {
+    "candidate": "v07-04",
+    "timeline": "ยิงกูไม่ได้เหรอ ไอ้กระจอก-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-09 【🔴 LIVE 】League of Legends - 005 ｜ 09⧸11⧸2026 ｜ [BajxuN68N7E].mp4",
+        "before": -1.1,
+        "target": -2.5,
+        "readback": -2.5,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "BOING . MP3.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -22.4,
+        "readback": -22.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v08-01": {
+    "candidate": "v08-01",
+    "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-10 【🔴 LIVE 】League of Legends - 006 ｜ 10⧸11⧸2026 ｜ [kQOKxeuR7F0].mp4",
+        "before": 5.4,
+        "target": 3.3,
+        "readback": 3.3,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -12.1,
+        "readback": -12.1,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -12.1,
+        "readback": -12.1,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -12.1,
+        "readback": -12.1,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -12.1,
+        "readback": -12.1,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -12.1,
+        "readback": -12.1,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -23.1,
+        "readback": -23.1,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v08-02": {
+    "candidate": "v08-02",
+    "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-10 【🔴 LIVE 】League of Legends - 006 ｜ 10⧸11⧸2026 ｜ [kQOKxeuR7F0].mp4",
+        "volume": -4.5,
+        "readback": -4.5
+      }
+    ],
+    "a2": [
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "volume": -11.4,
+        "readback": -11.4
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "volume": -11.4,
+        "readback": -11.4
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "volume": -11.4,
+        "readback": -11.4
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "volume": -11.4,
+        "readback": -11.4
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "volume": -22.4,
+        "readback": -22.4
+      }
+    ],
+    "errors": [],
+    "pilot_verified": true
+  },
+  "v08-03": {
+    "candidate": "v08-03",
+    "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-10 【🔴 LIVE 】League of Legends - 006 ｜ 10⧸11⧸2026 ｜ [kQOKxeuR7F0].mp4",
+        "before": 0.4,
+        "target": -1.8,
+        "readback": -1.8,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -12.2,
+        "readback": -12.2,
+        "ok": true
+      },
+      {
+        "name": "Anime Wow.mp3",
+        "before": -10.0,
+        "target": -12.2,
+        "readback": -12.2,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -12.2,
+        "readback": -12.2,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -12.2,
+        "readback": -12.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -12.2,
+        "readback": -12.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -23.2,
+        "readback": -23.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v08-04": {
+    "candidate": "v08-04",
+    "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-10 【🔴 LIVE 】League of Legends - 006 ｜ 10⧸11⧸2026 ｜ [kQOKxeuR7F0].mp4",
+        "before": 3.1,
+        "target": 2.9,
+        "readback": 2.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v09-01": {
+    "candidate": "v09-01",
+    "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-12 【🔴 LIVE 】League of Legends - 007 ｜ 10⧸11⧸2026 ｜ [dfeGO7kwxo0].mp4",
+        "before": 6.5,
+        "target": 6.2,
+        "readback": 6.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v09-02": {
+    "candidate": "v09-02",
+    "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-12 【🔴 LIVE 】League of Legends - 007 ｜ 10⧸11⧸2026 ｜ [dfeGO7kwxo0].mp4",
+        "before": 0.7,
+        "target": 0.4,
+        "readback": 0.4,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v09-03": {
+    "candidate": "v09-03",
+    "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-12 【🔴 LIVE 】League of Legends - 007 ｜ 10⧸11⧸2026 ｜ [dfeGO7kwxo0].mp4",
+        "before": 7.6,
+        "target": 7.2,
+        "readback": 7.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.4,
+        "readback": -21.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v09-04": {
+    "candidate": "v09-04",
+    "timeline": "แพ้ติดจนต้องไปนอน-League of Legends-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-12 【🔴 LIVE 】League of Legends - 007 ｜ 10⧸11⧸2026 ｜ [dfeGO7kwxo0].mp4",
+        "before": 5.8,
+        "target": 5.6,
+        "readback": 5.6,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Anime Wow.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_chill_lounge_mocktale.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v10-01": {
+    "candidate": "v10-01",
+    "timeline": "สตันหนึ่งวิที่ติดมาหนึ่งนาที-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-15 【🔴 LIVE】Ever Planet Thailand - 005 ｜ 14⧸11⧸2569 ｜ #katy404live [kZ31MQx17jo].mp4",
+        "before": 0.2,
+        "target": -0.4,
+        "readback": -0.4,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.6,
+        "readback": -21.6,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v10-02": {
+    "candidate": "v10-02",
+    "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-15 【🔴 LIVE】Ever Planet Thailand - 005 ｜ 14⧸11⧸2569 ｜ #katy404live [kZ31MQx17jo].mp4",
+        "before": -0.6,
+        "target": -1.3,
+        "readback": -1.3,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.7,
+        "readback": -10.7,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.7,
+        "readback": -10.7,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.7,
+        "readback": -10.7,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.7,
+        "readback": -10.7,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.7,
+        "readback": -10.7,
+        "ok": true
+      },
+      {
+        "name": "Anime Wow.mp3",
+        "before": -10.0,
+        "target": -10.7,
+        "readback": -10.7,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.7,
+        "readback": -21.7,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v10-03": {
+    "candidate": "v10-03",
+    "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-15 【🔴 LIVE】Ever Planet Thailand - 005 ｜ 14⧸11⧸2569 ｜ #katy404live [kZ31MQx17jo].mp4",
+        "before": -1.2,
+        "target": -2.9,
+        "readback": -2.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -22.7,
+        "readback": -22.7,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v10-04": {
+    "candidate": "v10-04",
+    "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-15 【🔴 LIVE】Ever Planet Thailand - 005 ｜ 14⧸11⧸2569 ｜ #katy404live [kZ31MQx17jo].mp4",
+        "before": -0.7,
+        "target": -0.9,
+        "readback": -0.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v11-01": {
+    "candidate": "v11-01",
+    "timeline": "ตัวกินหัว ระวังไอ้กลมๆ-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-16 【🔴 LIVE】castle crashers - 002 ｜ 15⧸11⧸2026 ｜ @LaffeyNilvalen @kaelvtuber @aomimamagd47 [mFpdFfDhlek].mp4",
+        "before": 0.5,
+        "target": 0.3,
+        "readback": 0.3,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.2,
+        "readback": -10.2,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -21.2,
+        "readback": -21.2,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v11-02": {
+    "candidate": "v11-02",
+    "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-16 【🔴 LIVE】castle crashers - 002 ｜ 15⧸11⧸2026 ｜ @LaffeyNilvalen @kaelvtuber @aomimamagd47 [mFpdFfDhlek].mp4",
+        "before": -1.2,
+        "target": -2.8,
+        "readback": -2.8,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -22.6,
+        "readback": -22.6,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v11-03": {
+    "candidate": "v11-03",
+    "timeline": "ร้านล่าง 11 บาท มึงซื้อ 18-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-16 【🔴 LIVE】castle crashers - 002 ｜ 15⧸11⧸2026 ｜ @LaffeyNilvalen @kaelvtuber @aomimamagd47 [mFpdFfDhlek].mp4",
+        "before": -1.1,
+        "target": -1.9,
+        "readback": -1.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.8,
+        "readback": -10.8,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -21.8,
+        "readback": -21.8,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v11-04": {
+    "candidate": "v11-04",
+    "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-16 【🔴 LIVE】castle crashers - 002 ｜ 15⧸11⧸2026 ｜ @LaffeyNilvalen @kaelvtuber @aomimamagd47 [mFpdFfDhlek].mp4",
+        "before": -1.3,
+        "target": -3.0,
+        "readback": -3.0,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -11.7,
+        "readback": -11.7,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_8bit_retro_game_press_start.wav",
+        "before": -21.0,
+        "target": -22.7,
+        "readback": -22.7,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v12-01": {
+    "candidate": "v12-01",
+    "timeline": "พิลเลเจอร์ที่กระจอกที่สุด-Minecraft-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-17 【🔴 LIVE】Minecraft - 006  ｜ 16⧸11⧸2569 ｜ #katy404live [fhuewj8JBPI].mp4",
+        "before": -1.1,
+        "target": -2.5,
+        "readback": -2.5,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "BOING . MP3.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      },
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -11.4,
+        "readback": -11.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "before": -21.0,
+        "target": -22.4,
+        "readback": -22.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v12-02": {
+    "candidate": "v12-02",
+    "timeline": "คนเริ่มต้องเป็นคนจบเอง-Minecraft-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-17 【🔴 LIVE】Minecraft - 006  ｜ 16⧸11⧸2569 ｜ #katy404live [fhuewj8JBPI].mp4",
+        "before": 0.5,
+        "target": 0.1,
+        "readback": 0.1,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "before": -21.0,
+        "target": -21.4,
+        "readback": -21.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v12-03": {
+    "candidate": "v12-03",
+    "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-17 【🔴 LIVE】Minecraft - 006  ｜ 16⧸11⧸2569 ｜ #katy404live [fhuewj8JBPI].mp4",
+        "before": -1.3,
+        "target": -2.9,
+        "readback": -2.9,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.6,
+        "readback": -11.6,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "before": -21.0,
+        "target": -22.6,
+        "readback": -22.6,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v12-04": {
+    "candidate": "v12-04",
+    "timeline": "บ้านคือ supply chain-Minecraft-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-17 【🔴 LIVE】Minecraft - 006  ｜ 16⧸11⧸2569 ｜ #katy404live [fhuewj8JBPI].mp4",
+        "before": -1.1,
+        "target": -1.7,
+        "readback": -1.7,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_adventure_melody_island.wav",
+        "before": -21.0,
+        "target": -21.6,
+        "readback": -21.6,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v13-01": {
+    "candidate": "v13-01",
+    "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-21 【🔴 LIVE】Ever Planet Thailand - 006 ｜ 21⧸11⧸2569 ｜ #katy404live [MVxIdSHJsos].mp4",
+        "before": 2.2,
+        "target": 1.6,
+        "readback": 1.6,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "Anime Wow.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.6,
+        "readback": -21.6,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v13-02": {
+    "candidate": "v13-02",
+    "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-21 【🔴 LIVE】Ever Planet Thailand - 006 ｜ 21⧸11⧸2569 ｜ #katy404live [MVxIdSHJsos].mp4",
+        "before": 2.5,
+        "target": 2.4,
+        "readback": 2.4,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      },
+      {
+        "name": "bonk doge.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.1,
+        "readback": -10.1,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.1,
+        "readback": -21.1,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v13-03": {
+    "candidate": "v13-03",
+    "timeline": "มอนไม่สนความสูง-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-21 【🔴 LIVE】Ever Planet Thailand - 006 ｜ 21⧸11⧸2569 ｜ #katy404live [MVxIdSHJsos].mp4",
+        "before": 4.4,
+        "target": 4.1,
+        "readback": 4.1,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.3,
+        "readback": -10.3,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.3,
+        "readback": -21.3,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v13-04": {
+    "candidate": "v13-04",
+    "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-21 【🔴 LIVE】Ever Planet Thailand - 006 ｜ 21⧸11⧸2569 ｜ #katy404live [MVxIdSHJsos].mp4",
+        "before": 0.9,
+        "target": 0.5,
+        "readback": 0.5,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "asian meme huh_.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_cheerful_blossom_day.wav",
+        "before": -21.0,
+        "target": -21.4,
+        "readback": -21.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v14-01": {
+    "candidate": "v14-01",
+    "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-23 【🔴 LIVE】arpiel online - 003 ｜ 22⧸11⧸2569 ｜ #katy404live [jBoEw1kS9z0].mp4",
+        "before": 2.5,
+        "target": 2.1,
+        "readback": 2.1,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.4,
+        "readback": -10.4,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_sparkling_marble_soda.wav",
+        "before": -21.0,
+        "target": -21.4,
+        "readback": -21.4,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v14-02": {
+    "candidate": "v14-02",
+    "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-23 【🔴 LIVE】arpiel online - 003 ｜ 22⧸11⧸2569 ｜ #katy404live [jBoEw1kS9z0].mp4",
+        "before": 2.2,
+        "target": 1.6,
+        "readback": 1.6,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -10.6,
+        "readback": -10.6,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_sparkling_marble_soda.wav",
+        "before": -21.0,
+        "target": -21.6,
+        "readback": -21.6,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v14-03": {
+    "candidate": "v14-03",
+    "timeline": "ลักกี้ออก กูรวยแล้ว-Arpiel Online-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-23 【🔴 LIVE】arpiel online - 003 ｜ 22⧸11⧸2569 ｜ #katy404live [jBoEw1kS9z0].mp4",
+        "before": -1.1,
+        "target": -2.2,
+        "readback": -2.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "_RUN_ vine effect sound.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "correct (ding).mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.1,
+        "readback": -11.1,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_sparkling_marble_soda.wav",
+        "before": -21.0,
+        "target": -22.1,
+        "readback": -22.1,
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "v14-04": {
+    "candidate": "v14-04",
+    "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+    "changed": true,
+    "a1": [
+      {
+        "name": "2026-11-23 【🔴 LIVE】arpiel online - 003 ｜ 22⧸11⧸2569 ｜ #katy404live [jBoEw1kS9z0].mp4",
+        "before": -1.4,
+        "target": -3.2,
+        "readback": -3.2,
+        "ok": true
+      }
+    ],
+    "a2": [
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "Balloon pop.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "confetti pop sound.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      },
+      {
+        "name": "bubble poping.mp3",
+        "before": -10.0,
+        "target": -11.8,
+        "readback": -11.8,
+        "ok": true
+      }
+    ],
+    "a3": [
+      {
+        "name": "bgm_cute_sparkling_marble_soda.wav",
+        "before": -21.0,
+        "target": -22.8,
+        "readback": -22.8,
+        "ok": true
+      }
+    ],
+    "errors": []
+  }
+}

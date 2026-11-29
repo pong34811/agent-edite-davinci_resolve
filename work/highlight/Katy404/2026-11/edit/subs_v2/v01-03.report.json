@@ -1,0 +1,25 @@
+{
+ "cues": 38,
+ "skipped_segments": [
+  {
+   "start": 21.76,
+   "end": 24.06,
+   "text": "ฮ่า ฮ่า ฮ่า ฮ่า",
+   "why": "repetition"
+  },
+  {
+   "start": 56.46,
+   "end": 61.29,
+   "text": "เอ่อ เอ่อ เอ่อ เอ่อ",
+   "why": "repetition"
+  },
+  {
+   "start": 61.95,
+   "end": 63.99,
+   "text": "ชี้ ชี้ ชี้ ชี้ติดอยู่ในกรุงไก่",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

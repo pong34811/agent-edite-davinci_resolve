@@ -1,0 +1,13 @@
+{
+ "cues": 48,
+ "skipped_segments": [
+  {
+   "start": 45.21,
+   "end": 48.11,
+   "text": "ไอเหรอ ของมาเถ爾ยยยยยยยยยยยยยยยย",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

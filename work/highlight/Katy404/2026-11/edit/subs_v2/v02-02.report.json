@@ -1,0 +1,85 @@
+{
+ "cues": 21,
+ "skipped_segments": [
+  {
+   "start": 0.28,
+   "end": 1.78,
+   "text": "ตัวนี้มันได้อะไรวะ",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 5.81,
+   "end": 9.58,
+   "text": "โห๊ ฝ่ามืออยู่ไหน",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 9.58,
+   "end": 11.49,
+   "text": "เฮ้ยیย เรียบกลัวตาย cach",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 12.76,
+   "end": 14.02,
+   "text": "โหหนุ่กวิธีซัพพอร์ต",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 14.32,
+   "end": 15.24,
+   "text": "อยู่ยากนี่นับวัน",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 15.24,
+   "end": 17.38,
+   "text": "ตกฝ่า",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 17.38,
+   "end": 18.52,
+   "text": "ตายซะ ที่ไหน",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 18.82,
+   "end": 19.54,
+   "text": "เอ้า ไม่โทน",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 23.78,
+   "end": 25.12,
+   "text": "เจ rocket หาช่องคุณillos",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 26.03,
+   "end": 26.63,
+   "text": "มันต้องรีบ",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 27.29,
+   "end": 29.07,
+   "text": "จบตานี่นายไม่รอดแน่",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 29.37,
+   "end": 30.35,
+   "text": "เอ��운ี่นี่'s",
+   "why": "avg_logprob -1.52"
+  },
+  {
+   "start": 33.39,
+   "end": 34.03,
+   "text": "เจอแล้ว",
+   "why": "avg_logprob -1.52"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

@@ -1,0 +1,13 @@
+{
+ "cues": 60,
+ "skipped_segments": [
+  {
+   "start": 47.77,
+   "end": 54.61,
+   "text": "- ยา ทีมีห้าอันเหรอ โอเคยา ไปไปไปไป ยาได้สูงสุดห้าอัน",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

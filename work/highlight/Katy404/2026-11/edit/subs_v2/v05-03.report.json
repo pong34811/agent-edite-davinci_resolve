@@ -1,0 +1,43 @@
+{
+ "cues": 36,
+ "skipped_segments": [
+  {
+   "start": 5.58,
+   "end": 6.86,
+   "text": "กระเด็นเลย",
+   "why": "avg_logprob -2.10"
+  },
+  {
+   "start": 9.92,
+   "end": 12.12,
+   "text": "เฮ้ย msg",
+   "why": "avg_logprob -2.10"
+  },
+  {
+   "start": 12.82,
+   "end": 13.26,
+   "text": " 수가",
+   "why": "avg_logprob -2.10"
+  },
+  {
+   "start": 20.27,
+   "end": 34.19,
+   "text": "เข้ามาแล้วนะไม่ไหวไม่ไหว",
+   "why": "avg_logprob -2.10"
+  },
+  {
+   "start": 34.19,
+   "end": 43.57,
+   "text": "ไปโรงหน่อย systematically",
+   "why": "avg_logprob -2.10"
+  },
+  {
+   "start": 46.32,
+   "end": 47.26,
+   "text": " reconstitute",
+   "why": "avg_logprob -2.10"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

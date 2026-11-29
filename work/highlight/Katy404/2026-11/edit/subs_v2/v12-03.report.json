@@ -1,0 +1,49 @@
+{
+ "cues": 31,
+ "skipped_segments": [
+  {
+   "start": 30.72,
+   "end": 36.21,
+   "text": "อืม  elect เนื้อฝาดาลเนี๊ยมภูมิพ่อนใหญ่ หายด้วยเทแยกไฟฝาด loading",
+   "why": "avg_logprob -1.63"
+  },
+  {
+   "start": 36.21,
+   "end": 41.49,
+   "text": "พนหน้า พนใหญ่พนเล็กไอเหรอ เดี๋ยวchemical",
+   "why": "avg_logprob -1.63"
+  },
+  {
+   "start": 42.46,
+   "end": 46.82,
+   "text": "ée ที่สิกล่าวว่าว่าทำไมเล่นกัน สองต่อสองและอีกคนหนึ่งก็แต่งเป็น",
+   "why": "avg_logprob -1.63"
+  },
+  {
+   "start": 46.82,
+   "end": 49.28,
+   "text": "frame boy อีกคนหนึ่งก็ติดเป็น settingsaguire",
+   "why": "avg_logprob -1.63"
+  },
+  {
+   "start": 49.28,
+   "end": 51.54,
+   "text": "เออใช่พี่ผมเป็น对 ง nope",
+   "why": "avg_logprob -1.63"
+  },
+  {
+   "start": 52.34,
+   "end": 54.88,
+   "text": "รับโท battlefield",
+   "why": "avg_logprob -1.63"
+  },
+  {
+   "start": 56.4,
+   "end": 61.34,
+   "text": "เนี้ยเขาบอกว่าว่าว่าว่าทําไมเล่นกันแค่สองคนอีกคนหนึ่ง",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

@@ -1,0 +1,73 @@
+{
+ "cues": 27,
+ "skipped_segments": [
+  {
+   "start": 0.0,
+   "end": 3.14,
+   "text": "ระยะเลนส์ของไก่ ที่มันจะไปจีบคนได้อะ",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 3.14,
+   "end": 5.16,
+   "text": "มันคือทั้งแมพที่พなるほどเลยочкуเทưởngไม่ต้องเดินไป",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 5.16,
+   "end": 9.68,
+   "text": "แย่ตัวเดรากุ้ล่ายครึ่งชั่วโมง",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 9.68,
+   "end": 10.34,
+   "text": "บาฮะ Tangled his normal limits",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 10.34,
+   "end": 11.92,
+   "text": "ไล่เซ็นหรอปะไอ้เชี่ย",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 11.92,
+   "end": 13.04,
+   "text": "ไล่เซ็นต้องได้ม least die",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 13.84,
+   "end": 15.34,
+   "text": "ม้นท์หลังๆ เสิร์จมากเลย",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 15.34,
+   "end": 15.78,
+   "text": "เอออ๋อจ๊ะ",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 17.08,
+   "end": 21.38,
+   "text": "เดินเค้าไปเหมือนถูะด้วยหน้านั้ง",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 21.38,
+   "end": 22.22,
+   "text": "555",
+   "why": "avg_logprob -1.56"
+  },
+  {
+   "start": 24.54,
+   "end": 26.42,
+   "text": "คนเดียเค้าแยกรากได้",
+   "why": "avg_logprob -1.56"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

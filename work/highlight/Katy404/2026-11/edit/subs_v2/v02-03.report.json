@@ -1,0 +1,13 @@
+{
+ "cues": 32,
+ "skipped_segments": [
+  {
+   "start": 47.39,
+   "end": 51.99,
+   "text": "ฮ่าฮ่าฮ่าฮ่า จริงจังนะเนี่ยคนดู นี่แบบว่า",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

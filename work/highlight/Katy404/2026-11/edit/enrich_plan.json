@@ -1,0 +1,4387 @@
+{
+ "v01-01": {
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 74.66,
+  "zooms": [
+   {
+    "start": 10.12,
+    "end": 15.12,
+    "why": "beat"
+   },
+   {
+    "start": 31.12,
+    "end": 36.12,
+    "why": "beat"
+   },
+   {
+    "start": 51.12,
+    "end": 56.12,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 7.62,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 11.62,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 16.62,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 26.62,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 32.62,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 52.62,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 16.62,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v01-02": {
+  "timeline": "อัญเชิญวิเทอร์-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 168.81,
+  "zooms": [
+   {
+    "start": 92.81,
+    "end": 97.81,
+    "why": "fail"
+   },
+   {
+    "start": 104.81,
+    "end": 109.81,
+    "why": "beat"
+   },
+   {
+    "start": 113.81,
+    "end": 118.81,
+    "why": "beat"
+   },
+   {
+    "start": 131.81,
+    "end": 136.81,
+    "why": "beat"
+   },
+   {
+    "start": 143.81,
+    "end": 148.81,
+    "why": "beat"
+   },
+   {
+    "start": 154.81,
+    "end": 159.81,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 94.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 106.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 115.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 127.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 133.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 145.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 152.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 156.31,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 81.31,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 91.31,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - No Head Shake.gif",
+    "why": "fail"
+   },
+   {
+    "t": 127.31,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   },
+   {
+    "t": 152.31,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v01-03": {
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 64.33,
+  "zooms": [
+   {
+    "start": 13.69,
+    "end": 18.69,
+    "why": "shock"
+   },
+   {
+    "start": 26.69,
+    "end": 31.69,
+    "why": "shock"
+   },
+   {
+    "start": 42.69,
+    "end": 47.69,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 15.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 23.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 28.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 44.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 61.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 23.19,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 61.19,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v01-04": {
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 55.24,
+  "zooms": [
+   {
+    "start": 6.01,
+    "end": 11.01,
+    "why": "beat"
+   },
+   {
+    "start": 14.01,
+    "end": 19.01,
+    "why": "beat"
+   },
+   {
+    "start": 40.01,
+    "end": 45.01,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 7.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 12.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 19.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 41.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v02-01": {
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 39.21,
+  "zooms": [
+   {
+    "start": 4.92,
+    "end": 9.92,
+    "why": "beat"
+   },
+   {
+    "start": 11.92,
+    "end": 16.92,
+    "why": "beat"
+   },
+   {
+    "start": 21.92,
+    "end": 26.92,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 6.42,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 10.42,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 18.42,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 23.42,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v02-02": {
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 62.25,
+  "zooms": [
+   {
+    "start": 8.83,
+    "end": 13.83,
+    "why": "shock"
+   },
+   {
+    "start": 43.83,
+    "end": 48.83,
+    "why": "fail"
+   },
+   {
+    "start": 54.83,
+    "end": 59.83,
+    "why": "win"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.33,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 10.33,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 24.33,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 45.33,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Bruh meme.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 56.33,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 1.33,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Surprised Cat Face.gif",
+    "why": "shock"
+   },
+   {
+    "t": 42.33,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Crying Anime Boy.gif",
+    "why": "fail"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v02-03": {
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 57.1,
+  "zooms": [
+   {
+    "start": 7.37,
+    "end": 12.37,
+    "why": "shock"
+   },
+   {
+    "start": 41.37,
+    "end": 46.37,
+    "why": "shock"
+   },
+   {
+    "start": 51.37,
+    "end": 56.37,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 8.87,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 22.87,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 42.87,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 52.87,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v02-04": {
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 49.36,
+  "zooms": [
+   {
+    "start": 2.43,
+    "end": 7.43,
+    "why": "beat"
+   },
+   {
+    "start": 24.43,
+    "end": 29.43,
+    "why": "fail"
+   },
+   {
+    "start": 36.43,
+    "end": 41.43,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 3.93,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 25.93,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 30.93,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Bruh meme.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.93,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 30.93,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Crying Anime Boy.gif",
+    "why": "fail"
+   },
+   {
+    "t": 46.93,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v03-01": {
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 101.0,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.5,
+    "why": "shock"
+   },
+   {
+    "start": 13.5,
+    "end": 18.5,
+    "why": "laugh"
+   },
+   {
+    "start": 23.5,
+    "end": 28.5,
+    "why": "laugh"
+   },
+   {
+    "start": 31.5,
+    "end": 36.5,
+    "why": "laugh"
+   },
+   {
+    "start": 90.5,
+    "end": 95.5,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 15.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Cat laughing at you.mp3",
+    "why": "laugh",
+    "gain_db": -10.0
+   },
+   {
+    "t": 25.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Cat laughing at you.mp3",
+    "why": "laugh",
+    "gain_db": -10.0
+   },
+   {
+    "t": 33.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Crowd Laughter (short).mp3",
+    "why": "laugh",
+    "gain_db": -10.0
+   },
+   {
+    "t": 41.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 92.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 97.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 9.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 30.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 41.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v03-02": {
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 49.8,
+  "zooms": [
+   {
+    "start": 11.01,
+    "end": 16.01,
+    "why": "beat"
+   },
+   {
+    "start": 19.01,
+    "end": 24.01,
+    "why": "beat"
+   },
+   {
+    "start": 36.01,
+    "end": 41.01,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 7.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 12.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 18.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.51,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v03-03": {
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 101.24,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 4.5,
+    "why": "win"
+   },
+   {
+    "start": 47.5,
+    "end": 52.5,
+    "why": "shock"
+   },
+   {
+    "start": 55.5,
+    "end": 60.5,
+    "why": "beat"
+   },
+   {
+    "start": 74.5,
+    "end": 79.5,
+    "why": "beat"
+   },
+   {
+    "start": 88.5,
+    "end": 93.5,
+    "why": "win"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 39.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 49.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 57.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 64.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 76.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 82.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 90.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 64.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   },
+   {
+    "t": 73.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 82.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v03-04": {
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+  "game": "Arena of Valor (RoV)",
+  "dur_s": 105.67,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.65,
+    "why": "win"
+   },
+   {
+    "start": 29.65,
+    "end": 34.65,
+    "why": "beat"
+   },
+   {
+    "start": 50.65,
+    "end": 55.65,
+    "why": "beat"
+   },
+   {
+    "start": 75.65,
+    "end": 80.65,
+    "why": "beat"
+   },
+   {
+    "start": 92.65,
+    "end": 97.65,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 31.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 52.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 58.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 77.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 94.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v04-01": {
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "game": "Monster Hunter World",
+  "dur_s": 48.13,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.51,
+    "why": "beat"
+   },
+   {
+    "start": 9.51,
+    "end": 14.51,
+    "why": "beat"
+   },
+   {
+    "start": 44.51,
+    "end": 47.63,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.01,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 11.01,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 26.01,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 46.01,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 17.01,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 26.01,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_acoustic_guitar.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v04-02": {
+  "timeline": "มังกรสายฟ้าโคตรสวย-Monster Hunter World-vdo",
+  "game": "Monster Hunter World",
+  "dur_s": 75.03,
+  "zooms": [
+   {
+    "start": 9.5,
+    "end": 14.5,
+    "why": "win"
+   },
+   {
+    "start": 20.5,
+    "end": 25.5,
+    "why": "shock"
+   },
+   {
+    "start": 27.5,
+    "end": 32.5,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 6.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 11.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Anime Wow.mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 22.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 29.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 35.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 67.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 7.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 19.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_acoustic_guitar.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v04-03": {
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "game": "Monster Hunter World",
+  "dur_s": 75.8,
+  "zooms": [
+   {
+    "start": 6.71,
+    "end": 11.71,
+    "why": "beat"
+   },
+   {
+    "start": 32.71,
+    "end": 37.71,
+    "why": "shock"
+   },
+   {
+    "start": 51.71,
+    "end": 56.71,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 8.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 34.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 42.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 53.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 60.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 42.21,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 60.21,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_acoustic_guitar.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v04-04": {
+  "timeline": "จบเนื้อเรื่องแล้ว ราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "game": "Monster Hunter World",
+  "dur_s": 138.12,
+  "zooms": [
+   {
+    "start": 1.62,
+    "end": 6.62,
+    "why": "beat"
+   },
+   {
+    "start": 55.62,
+    "end": 60.62,
+    "why": "beat"
+   },
+   {
+    "start": 62.62,
+    "end": 67.62,
+    "why": "beat"
+   },
+   {
+    "start": 73.62,
+    "end": 78.62,
+    "why": "beat"
+   },
+   {
+    "start": 80.62,
+    "end": 85.62,
+    "why": "beat"
+   },
+   {
+    "start": 91.62,
+    "end": 96.62,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 3.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 57.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 64.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 75.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 82.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 88.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 93.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 126.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 88.12,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 126.12,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_acoustic_guitar.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v05-01": {
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 80.27,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 4.54,
+    "why": "shock"
+   },
+   {
+    "start": 14.54,
+    "end": 19.54,
+    "why": "win"
+   },
+   {
+    "start": 27.54,
+    "end": 32.54,
+    "why": "beat"
+   },
+   {
+    "start": 52.54,
+    "end": 57.54,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.04,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 16.04,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 21.04,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 29.04,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.04,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 54.04,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 21.04,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   },
+   {
+    "t": 38.04,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v05-02": {
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 52.76,
+  "zooms": [
+   {
+    "start": 18.42,
+    "end": 23.42,
+    "why": "beat"
+   },
+   {
+    "start": 39.42,
+    "end": 44.42,
+    "why": "shock"
+   },
+   {
+    "start": 48.42,
+    "end": 52.26,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 19.92,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 31.92,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 40.92,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 46.92,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 36.92,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 46.92,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v05-03": {
+  "timeline": "บอสเกิด ฉันดูแต่เลือด-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 104.98,
+  "zooms": [
+   {
+    "start": 9.44,
+    "end": 14.44,
+    "why": "beat"
+   },
+   {
+    "start": 17.44,
+    "end": 22.44,
+    "why": "beat"
+   },
+   {
+    "start": 36.44,
+    "end": 41.44,
+    "why": "beat"
+   },
+   {
+    "start": 56.44,
+    "end": 61.44,
+    "why": "shock"
+   },
+   {
+    "start": 97.44,
+    "end": 102.44,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 4.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 10.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 18.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 24.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 57.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 71.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 98.94,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 4.94,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 24.94,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 54.94,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Spit Take Shock.gif",
+    "why": "shock"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v05-04": {
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 101.34,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.5,
+    "why": "beat"
+   },
+   {
+    "start": 15.5,
+    "end": 20.5,
+    "why": "beat"
+   },
+   {
+    "start": 56.5,
+    "end": 61.5,
+    "why": "beat"
+   },
+   {
+    "start": 67.5,
+    "end": 72.5,
+    "why": "beat"
+   },
+   {
+    "start": 91.5,
+    "end": 96.5,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 12.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 17.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 40.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 58.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 69.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 82.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 93.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 12.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 40.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 82.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v06-01": {
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 55.33,
+  "zooms": [
+   {
+    "start": 12.5,
+    "end": 17.5,
+    "why": "beat"
+   },
+   {
+    "start": 22.5,
+    "end": 27.5,
+    "why": "beat"
+   },
+   {
+    "start": 42.5,
+    "end": 47.5,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 14.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 24.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 44.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 38.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 52.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v06-02": {
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 69.05,
+  "zooms": [
+   {
+    "start": 4.55,
+    "end": 9.55,
+    "why": "fail"
+   },
+   {
+    "start": 14.55,
+    "end": 19.55,
+    "why": "shock"
+   },
+   {
+    "start": 56.55,
+    "end": 61.55,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 6.05,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Bruh meme.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 16.05,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.05,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 58.05,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 63.05,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 37.05,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 63.05,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v06-03": {
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 99.0,
+  "zooms": [
+   {
+    "start": 10.5,
+    "end": 15.5,
+    "why": "fail"
+   },
+   {
+    "start": 23.5,
+    "end": 28.5,
+    "why": "fail"
+   },
+   {
+    "start": 67.5,
+    "end": 72.5,
+    "why": "beat"
+   },
+   {
+    "start": 94.5,
+    "end": 98.5,
+    "why": "win"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 12.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 18.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 25.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Bruh meme.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 52.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 69.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 78.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 96.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 22.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Crying Anime Boy.gif",
+    "why": "fail"
+   },
+   {
+    "t": 52.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 78.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v06-04": {
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 80.31,
+  "zooms": [
+   {
+    "start": 3.62,
+    "end": 8.62,
+    "why": "shock"
+   },
+   {
+    "start": 17.62,
+    "end": 22.62,
+    "why": "beat"
+   },
+   {
+    "start": 26.62,
+    "end": 31.62,
+    "why": "shock"
+   },
+   {
+    "start": 56.62,
+    "end": 61.62,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 5.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 11.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 19.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 28.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 58.12,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 11.12,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 37.12,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v07-01": {
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 63.16,
+  "zooms": [
+   {
+    "start": 7.69,
+    "end": 12.69,
+    "why": "fail"
+   },
+   {
+    "start": 22.69,
+    "end": 27.69,
+    "why": "shock"
+   },
+   {
+    "start": 54.69,
+    "end": 59.69,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 9.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Bruh meme.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 14.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 24.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 33.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 56.19,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 21.19,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v07-02": {
+  "timeline": "แฟตสวยเพื่อน-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 60.17,
+  "zooms": [
+   {
+    "start": 13.02,
+    "end": 18.02,
+    "why": "win"
+   },
+   {
+    "start": 40.02,
+    "end": 45.02,
+    "why": "win"
+   },
+   {
+    "start": 52.02,
+    "end": 57.02,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 14.52,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Anime Wow.mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 21.52,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 41.52,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 46.52,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 53.52,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v07-03": {
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 108.62,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.45,
+    "why": "fail"
+   },
+   {
+    "start": 11.45,
+    "end": 16.45,
+    "why": "angry"
+   },
+   {
+    "start": 26.45,
+    "end": 31.45,
+    "why": "fail"
+   },
+   {
+    "start": 75.45,
+    "end": 80.45,
+    "why": "beat"
+   },
+   {
+    "start": 99.45,
+    "end": 104.45,
+    "why": "fail"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 12.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\BOING . MP3.mp3",
+    "why": "angry",
+    "gain_db": -10.0
+   },
+   {
+    "t": 27.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 45.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 76.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 84.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 91.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 100.95,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Bruh meme.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 9.95,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Angry Penguin.gif",
+    "why": "angry"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v07-04": {
+  "timeline": "ยิงกูไม่ได้เหรอ ไอ้กระจอก-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 58.55,
+  "zooms": [
+   {
+    "start": 7.65,
+    "end": 12.65,
+    "why": "angry"
+   },
+   {
+    "start": 25.65,
+    "end": 30.65,
+    "why": "beat"
+   },
+   {
+    "start": 45.65,
+    "end": 50.65,
+    "why": "fail"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 3.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\BOING . MP3.mp3",
+    "why": "angry",
+    "gain_db": -10.0
+   },
+   {
+    "t": 27.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 47.15,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 3.15,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 22.15,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v08-01": {
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 67.9,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.66,
+    "why": "shock"
+   },
+   {
+    "start": 35.66,
+    "end": 40.66,
+    "why": "shock"
+   },
+   {
+    "start": 57.66,
+    "end": 62.66,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.16,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.16,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 14.16,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.16,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 59.16,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 9.16,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 65.16,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v08-02": {
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 49.44,
+  "zooms": [
+   {
+    "start": 4.94,
+    "end": 9.94,
+    "why": "shock"
+   },
+   {
+    "start": 11.94,
+    "end": 16.94,
+    "why": "shock"
+   },
+   {
+    "start": 27.94,
+    "end": 32.94,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.44,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 6.44,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 12.44,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 29.44,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 1.44,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   },
+   {
+    "t": 35.44,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Thumbs Up Yeah.gif",
+    "why": "win"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v08-03": {
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 65.23,
+  "zooms": [
+   {
+    "start": 3.73,
+    "end": 8.73,
+    "why": "shock"
+   },
+   {
+    "start": 23.73,
+    "end": 28.73,
+    "why": "shock"
+   },
+   {
+    "start": 31.73,
+    "end": 36.73,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 5.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 10.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Anime Wow.mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 25.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 33.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 10.23,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Thumbs Up.gif",
+    "why": "win"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v08-04": {
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 56.29,
+  "zooms": [
+   {
+    "start": 7.86,
+    "end": 12.86,
+    "why": "beat"
+   },
+   {
+    "start": 42.86,
+    "end": 47.86,
+    "why": "beat"
+   },
+   {
+    "start": 50.86,
+    "end": 55.79,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 4.36,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.36,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 44.36,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 52.36,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v09-01": {
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 56.92,
+  "zooms": [
+   {
+    "start": 2.64,
+    "end": 7.64,
+    "why": "shock"
+   },
+   {
+    "start": 14.64,
+    "end": 19.64,
+    "why": "shock"
+   },
+   {
+    "start": 45.64,
+    "end": 50.64,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 4.14,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 16.14,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.14,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 47.14,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 13.14,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   },
+   {
+    "t": 37.14,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v09-02": {
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 59.65,
+  "zooms": [
+   {
+    "start": 6.5,
+    "end": 11.5,
+    "why": "shock"
+   },
+   {
+    "start": 30.5,
+    "end": 35.5,
+    "why": "shock"
+   },
+   {
+    "start": 54.5,
+    "end": 59.15,
+    "why": "win"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 8.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 19.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 32.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 56.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 19.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 37.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v09-03": {
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 109.28,
+  "zooms": [
+   {
+    "start": 6.78,
+    "end": 11.78,
+    "why": "beat"
+   },
+   {
+    "start": 22.78,
+    "end": 27.78,
+    "why": "beat"
+   },
+   {
+    "start": 72.78,
+    "end": 77.78,
+    "why": "beat"
+   },
+   {
+    "start": 80.78,
+    "end": 85.78,
+    "why": "beat"
+   },
+   {
+    "start": 90.78,
+    "end": 95.78,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 8.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 12.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 24.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 28.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 74.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 82.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 92.28,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 1.28,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 29.28,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   },
+   {
+    "t": 89.28,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v09-04": {
+  "timeline": "แพ้ติดจนต้องไปนอน-League of Legends-vdo",
+  "game": "League of Legends",
+  "dur_s": 134.76,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.75,
+    "why": "fail"
+   },
+   {
+    "start": 7.75,
+    "end": 12.75,
+    "why": "beat"
+   },
+   {
+    "start": 25.75,
+    "end": 30.75,
+    "why": "win"
+   },
+   {
+    "start": 36.75,
+    "end": 41.75,
+    "why": "shock"
+   },
+   {
+    "start": 44.75,
+    "end": 49.75,
+    "why": "shock"
+   },
+   {
+    "start": 76.75,
+    "end": 81.75,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 27.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Anime Wow.mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 32.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 46.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 53.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 78.25,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 24.25,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Thumbs Up Yeah.gif",
+    "why": "win"
+   },
+   {
+    "t": 43.25,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   },
+   {
+    "t": 53.25,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_chill_lounge_mocktale.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v10-01": {
+  "timeline": "สตันหนึ่งวิที่ติดมาหนึ่งนาที-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 67.2,
+  "zooms": [
+   {
+    "start": 20.39,
+    "end": 25.39,
+    "why": "shock"
+   },
+   {
+    "start": 41.39,
+    "end": 46.39,
+    "why": "beat"
+   },
+   {
+    "start": 52.39,
+    "end": 57.39,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 16.89,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 21.89,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 33.89,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 42.89,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 53.89,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 16.89,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 33.89,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v10-02": {
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 75.99,
+  "zooms": [
+   {
+    "start": 21.73,
+    "end": 26.73,
+    "why": "beat"
+   },
+   {
+    "start": 41.73,
+    "end": 46.73,
+    "why": "shock"
+   },
+   {
+    "start": 64.73,
+    "end": 69.73,
+    "why": "win"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 6.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 14.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 23.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 43.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 55.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 66.23,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Anime Wow.mp3",
+    "why": "win",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 14.23,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 63.23,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Thumbs Up.gif",
+    "why": "win"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v10-03": {
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 56.64,
+  "zooms": [
+   {
+    "start": 26.68,
+    "end": 31.68,
+    "why": "beat"
+   },
+   {
+    "start": 45.68,
+    "end": 50.68,
+    "why": "beat"
+   },
+   {
+    "start": 52.68,
+    "end": 56.14,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 21.18,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 28.18,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 47.18,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 54.18,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 21.18,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 44.18,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v10-04": {
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 97.72,
+  "zooms": [
+   {
+    "start": 21.84,
+    "end": 26.84,
+    "why": "beat"
+   },
+   {
+    "start": 29.84,
+    "end": 34.84,
+    "why": "beat"
+   },
+   {
+    "start": 36.84,
+    "end": 41.84,
+    "why": "beat"
+   },
+   {
+    "start": 80.84,
+    "end": 85.84,
+    "why": "fail"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 23.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 27.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 32.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 68.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 82.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 88.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 92.34,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v11-01": {
+  "timeline": "ตัวกินหัว ระวังไอ้กลมๆ-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 70.96,
+  "zooms": [
+   {
+    "start": 8.46,
+    "end": 13.46,
+    "why": "shock"
+   },
+   {
+    "start": 28.46,
+    "end": 33.46,
+    "why": "shock"
+   },
+   {
+    "start": 41.46,
+    "end": 46.46,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 9.96,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 13.96,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 29.96,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 42.96,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 47.96,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 23.96,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 47.96,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v11-02": {
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 68.05,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 4.5,
+    "why": "shock"
+   },
+   {
+    "start": 7.5,
+    "end": 12.5,
+    "why": "beat"
+   },
+   {
+    "start": 36.5,
+    "end": 41.5,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 1.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 33.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 61.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 33.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 61.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Surprised Cat Face.gif",
+    "why": "shock"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v11-03": {
+  "timeline": "ร้านล่าง 11 บาท มึงซื้อ 18-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 64.98,
+  "zooms": [
+   {
+    "start": 5.7,
+    "end": 10.7,
+    "why": "fail"
+   },
+   {
+    "start": 46.7,
+    "end": 51.7,
+    "why": "shock"
+   },
+   {
+    "start": 56.7,
+    "end": 61.7,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 3.2,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 7.2,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 17.2,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 48.2,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 58.2,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 4.2,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 17.2,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Shocked Reaction.gif",
+    "why": "shock"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v11-04": {
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "game": "Castle Crashers",
+  "dur_s": 136.1,
+  "zooms": [
+   {
+    "start": 3.18,
+    "end": 8.18,
+    "why": "beat"
+   },
+   {
+    "start": 38.18,
+    "end": 43.18,
+    "why": "beat"
+   },
+   {
+    "start": 67.18,
+    "end": 72.18,
+    "why": "beat"
+   },
+   {
+    "start": 75.18,
+    "end": 80.18,
+    "why": "beat"
+   },
+   {
+    "start": 115.18,
+    "end": 120.18,
+    "why": "beat"
+   },
+   {
+    "start": 128.18,
+    "end": 133.18,
+    "why": "fail"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 4.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 9.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 34.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 39.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 68.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 76.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 116.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 129.68,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 9.68,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 34.68,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   },
+   {
+    "t": 109.68,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 126.68,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Crying Anime Boy.gif",
+    "why": "fail"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_8bit_retro_game_press_start.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v12-01": {
+  "timeline": "พิลเลเจอร์ที่กระจอกที่สุด-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 100.93,
+  "zooms": [
+   {
+    "start": 7.11,
+    "end": 12.11,
+    "why": "beat"
+   },
+   {
+    "start": 18.11,
+    "end": 23.11,
+    "why": "beat"
+   },
+   {
+    "start": 25.11,
+    "end": 30.11,
+    "why": "beat"
+   },
+   {
+    "start": 43.11,
+    "end": 48.11,
+    "why": "angry"
+   },
+   {
+    "start": 96.11,
+    "end": 100.43,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 8.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 19.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 26.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 44.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\BOING . MP3.mp3",
+    "why": "angry",
+    "gain_db": -10.0
+   },
+   {
+    "t": 58.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 84.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 92.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 97.61,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 58.61,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Cute - Happy Cat.gif",
+    "why": "beat"
+   },
+   {
+    "t": 84.61,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 92.61,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v12-02": {
+  "timeline": "คนเริ่มต้องเป็นคนจบเอง-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 102.03,
+  "zooms": [
+   {
+    "start": 21.71,
+    "end": 26.71,
+    "why": "shock"
+   },
+   {
+    "start": 55.71,
+    "end": 60.71,
+    "why": "beat"
+   },
+   {
+    "start": 71.71,
+    "end": 76.71,
+    "why": "beat"
+   },
+   {
+    "start": 87.71,
+    "end": 92.71,
+    "why": "beat"
+   },
+   {
+    "start": 94.71,
+    "end": 99.71,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 23.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 27.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 57.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 73.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 82.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 89.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 93.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 97.21,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 82.21,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v12-03": {
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 70.67,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.57,
+    "why": "shock"
+   },
+   {
+    "start": 53.57,
+    "end": 58.57,
+    "why": "beat"
+   },
+   {
+    "start": 64.57,
+    "end": 69.57,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.07,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 50.07,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 55.07,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 59.07,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 66.07,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 50.07,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v12-04": {
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo",
+  "game": "Minecraft",
+  "dur_s": 48.48,
+  "zooms": [
+   {
+    "start": 7.8,
+    "end": 12.8,
+    "why": "beat"
+   },
+   {
+    "start": 19.8,
+    "end": 24.8,
+    "why": "beat"
+   },
+   {
+    "start": 32.8,
+    "end": 37.8,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 9.3,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 13.3,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 21.3,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 34.3,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v13-01": {
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 77.35,
+  "zooms": [
+   {
+    "start": 6.91,
+    "end": 11.91,
+    "why": "fail"
+   },
+   {
+    "start": 15.91,
+    "end": 20.91,
+    "why": "beat"
+   },
+   {
+    "start": 63.91,
+    "end": 68.91,
+    "why": "win"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 4.41,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 8.41,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 13.41,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 17.41,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 65.41,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Anime Wow.mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 70.41,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 5.41,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - No Head Shake.gif",
+    "why": "fail"
+   },
+   {
+    "t": 70.41,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Anime - Thumbs Up.gif",
+    "why": "win"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v13-02": {
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 61.99,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.06,
+    "why": "beat"
+   },
+   {
+    "start": 7.06,
+    "end": 12.06,
+    "why": "fail"
+   },
+   {
+    "start": 55.06,
+    "end": 60.06,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 4.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 8.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bonk doge.mp3",
+    "why": "fail",
+    "gain_db": -10.0
+   },
+   {
+    "t": 13.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 28.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 56.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v13-03": {
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 63.41,
+  "zooms": [
+   {
+    "start": 9.06,
+    "end": 14.06,
+    "why": "beat"
+   },
+   {
+    "start": 16.06,
+    "end": 21.06,
+    "why": "beat"
+   },
+   {
+    "start": 25.06,
+    "end": 30.06,
+    "why": "shock"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 10.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 17.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 26.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 32.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 44.56,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v13-04": {
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+  "game": "Ever Planet",
+  "dur_s": 52.49,
+  "zooms": [
+   {
+    "start": 2.2,
+    "end": 7.2,
+    "why": "shock"
+   },
+   {
+    "start": 9.2,
+    "end": 14.2,
+    "why": "beat"
+   },
+   {
+    "start": 16.2,
+    "end": 21.2,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 3.7,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\asian meme huh_.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 8.7,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 13.7,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 17.7,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_cheerful_blossom_day.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v14-01": {
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+  "game": "Arpiel Online",
+  "dur_s": 47.48,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 6.0,
+    "why": "win"
+   },
+   {
+    "start": 19.0,
+    "end": 24.0,
+    "why": "beat"
+   },
+   {
+    "start": 28.0,
+    "end": 33.0,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.5,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 11.5,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 24.5,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 29.5,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_sparkling_marble_soda.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v14-02": {
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "game": "Arpiel Online",
+  "dur_s": 56.94,
+  "zooms": [
+   {
+    "start": 1.0,
+    "end": 5.5,
+    "why": "shock"
+   },
+   {
+    "start": 15.5,
+    "end": 20.5,
+    "why": "beat"
+   },
+   {
+    "start": 51.5,
+    "end": 56.44,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 11.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 17.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 53.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 14.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   },
+   {
+    "t": 24.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_sparkling_marble_soda.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v14-03": {
+  "timeline": "ลักกี้ออก กูรวยแล้ว-Arpiel Online-vdo",
+  "game": "Arpiel Online",
+  "dur_s": 63.63,
+  "zooms": [
+   {
+    "start": 3.13,
+    "end": 8.13,
+    "why": "shock"
+   },
+   {
+    "start": 37.13,
+    "end": 42.13,
+    "why": "win"
+   },
+   {
+    "start": 44.13,
+    "end": 49.13,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 4.63,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\_RUN_ vine effect sound.mp3",
+    "why": "shock",
+    "gain_db": -10.0
+   },
+   {
+    "t": 15.63,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 38.63,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\correct (ding).mp3",
+    "why": "win",
+    "gain_db": -10.0
+   },
+   {
+    "t": 45.63,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 53.63,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 15.63,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 53.63,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_sparkling_marble_soda.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ },
+ "v14-04": {
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "game": "Arpiel Online",
+  "dur_s": 61.43,
+  "zooms": [
+   {
+    "start": 4.5,
+    "end": 9.5,
+    "why": "beat"
+   },
+   {
+    "start": 11.5,
+    "end": 16.5,
+    "why": "beat"
+   },
+   {
+    "start": 35.5,
+    "end": 40.5,
+    "why": "beat"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 6.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 13.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\Balloon pop.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 37.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 43.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\confetti pop sound.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   },
+   {
+    "t": 57.0,
+    "path": "G:\\My Drive\\Projects\\2.1_sfx\\bubble poping.mp3",
+    "why": "beat",
+    "gain_db": -10.0
+   }
+  ],
+  "gif": [
+   {
+    "t": 34.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Suspicious Tea Sip.gif",
+    "why": "beat"
+   },
+   {
+    "t": 43.0,
+    "dur": 2.0,
+    "path": "G:\\My Drive\\Projects\\3.gif\\Reaction - Curious Peek.gif",
+    "why": "beat"
+   }
+  ],
+  "bgm": {
+   "path": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_sparkling_marble_soda.wav",
+   "gain_db": -21.0,
+   "fade_in_f": 12,
+   "fade_out_f": 48
+  }
+ }
+}

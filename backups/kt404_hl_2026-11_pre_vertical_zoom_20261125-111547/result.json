@@ -1,0 +1,32 @@
+{
+ "apply": true,
+ "timelines": 6,
+ "timelines_ok": 6,
+ "clips_changed": 18,
+ "bad": [],
+ "backup_dir": "D:\\agent-edite-davinci_resolve\\backups\\kt404_hl_2026-11_pre_vertical_zoom_20261125-111547",
+ "sample_transform": [
+  [
+   2.0,
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.0
+   ]
+  ],
+  [
+   2.0,
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.0
+   ]
+  ]
+ ]
+}

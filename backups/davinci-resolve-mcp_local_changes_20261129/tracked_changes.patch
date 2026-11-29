@@ -1,0 +1,109 @@
+diff --git a/.agents/skills/resolve-audio/SKILL.md b/.agents/skills/resolve-audio/SKILL.md
+index 3b3b36a7..0f097d51 100644
+--- a/.agents/skills/resolve-audio/SKILL.md
++++ b/.agents/skills/resolve-audio/SKILL.md
+@@ -42,6 +42,8 @@ existing `preset_reference` to avoid live capture. Caption text/timing correctio
+ can use live UI; direct DB maintenance remains offline. See
+ `docs/guides/title-library-automation.md` and
+ `docs/guides/subtitle-track-editing.md`.
++Subtitle *verification against audio* (two-engine text cross-check, audio-signal
++timing measurement, safe fix rules) lives in the `subtitle-audio-sync` skill.
+ 
+ ## Two servers — plan/measure offline, apply live
+ 
+diff --git a/.agents/skills/resolve-delivery/SKILL.md b/.agents/skills/resolve-delivery/SKILL.md
+index 4cc074c6..fb4f2ea4 100644
+--- a/.agents/skills/resolve-delivery/SKILL.md
++++ b/.agents/skills/resolve-delivery/SKILL.md
+@@ -85,9 +85,22 @@ Use the lower-level path below when you need something no target covers.
+   before offering them, and note `AddFrameHandles` is also ignored when full
+   extents is enabled, so it can do nothing for two different reasons.
+ 
++## Cross-checking another pass's output (read-only QC)
++
++Never relay a render pass's numbers without re-measuring a sample yourself.
++
++- Re-run the loudness meter on the finished file (`ffmpeg -af ebur128=peak=true -f null -`) and compare integrated LUFS **and** true peak to the producer's JSON within **0.2 dB**. A wider gap means the file is not the one that was measured (wrong timeline, a re-render after the measurement, or a measurement taken before an edit).
++- Check duration against the plan in **frames**: `(end_frame - start_frame) / timeline_fps` vs measured seconds, tolerance **1 frame**. A sub-frame mismatch is a wrong in/out point, not rounding. `end_frame` is exclusive in the plan, so the difference is the clip length itself.
++- Verify a `.drp` backup by **reading** it, never by importing: it is a zip — `project.xml` carries `<ProjectName>`, and the count of `SeqContainer/*.xml` entries is the timeline count. Use it to prove a pre-batch backup matches the live project before a destructive batch.
++- For a pass that takes ~an hour, run a detached watcher that polls for the measurement file and then re-measures and writes the report, instead of holding the turn open with sleeps.
++- **Check the whole set, not the sample.** Before trusting a pass, enumerate every expected output: each file exists, is non-empty, and its duration matches the plan within 1 frame. A spot-check of a handful passes the loudness test and still misses a truncated or absent file elsewhere in the batch.
++- **Cross-check the applied values against the plan for every item, not a sample** — applied-gain map (keyed by timeline id) vs the planned gain, tolerance ~0.05 dB, plus the duration check above. A clean readback on 6 timelines says nothing about the other 50, and a pass whose gain map disagrees with its own plan is not verified even if the measured loudness matches.
++
++Recipe and parsing details: `references/render-pass-qc.md`.
++
+ ## Offline deliverable QC (`deliverable` actions)
+ 
+-Report-only, **`gate: review` — never auto-pass-clear.** Run these on the finished
++Report-only, **`gate: review` — never auto-pass-clear.** Run these on the finished file, not the timeline:
+ file, not the timeline:
+ 
+ - `deliverable_qc` — ffprobe a render vs its spec → pass/fail **per field**.
+diff --git a/.agents/skills/resolve-edit/SKILL.md b/.agents/skills/resolve-edit/SKILL.md
+index c1ab5509..0398f863 100644
+--- a/.agents/skills/resolve-edit/SKILL.md
++++ b/.agents/skills/resolve-edit/SKILL.md
+@@ -22,6 +22,15 @@ re-derive it here.
+ | Restructure a **running** timeline | `davinci-resolve` (Python, live) | `timeline` (edit kernel), `timeline_item`, `edit_engine`, `timeline_markers` |
+ | Author/diff a `.drt` **file**, or parse/compare editorial interchange with **no Resolve open** | `davinci-resolve-advanced` (Node) | `drt`, `editorial` |
+ 
++## Comparison edits: verify source coverage before choosing cuts
++
++Before proposing a before/after, transformation, or other comparison cut:
++
++1. Inventory the authorized timeline/source items and duration; check for an existing subtitle track or transcript.
++2. Sample representative frames across the full source, then sample more densely around any likely transition. Match each requested state to an actual source-time range.
++3. If a state or transition is absent, do not invent cut points, a hook, or a visual comparison. Report which side is missing and ask for that footage or explicit approval to inspect/reuse a named alternate source. Treat uninspected alternates as candidates, not evidence.
++4. Only after both states are verified, prepare selects and timecodes for the editor.
++
+ ## What this build cannot do (check before you offer it)
+ 
+ The scripting API changes per **patch** release, so "Resolve 21" is not a usable
+@@ -146,6 +155,24 @@ Use these to answer "what changed between v3 and v4" or to hand a conform an
+ accurate change list **without** opening either timeline in Resolve. For carrying
+ a *conform* across a re-edit, see the `resolve-conform` skill.
+ 
++## Subtitle track audit (offline)
++
++To answer "do the subtitles in the timeline match the reference SRT / the audio?", export
++the timeline to `.drt` and read `SubtitleTrackVec` cues directly — see
++`references/subtitle-track-audit.md`. It covers the colon-tag parse trap, frame-vs-second
++cue times, scoring cue text against ASR tokens without trusting a same-family ASR bias, and
++the delete-and-reimport repair path that preserves all other item settings.
++
++## Subtitle track style presets (orientation)
++
++Font/weight/position are a **track style**, and the correct preset depends on
++the timeline raster: a portrait timeline must carry the portrait preset, not
++the landscape one a duplicate/import brings with it. No Resolve API loads
++these presets — the write is a closed-project `Project.db` patch — and the
++result must be verified at the byte level, not from the runner's own success
++message. Procedure, helpers and the verification recipe:
++`references/subtitle-track-styles.md`.
++
+ ## Source-media safety (AGENTS.md)
+ 
+ Edit operations reference existing Media Pool items — they never transcode,
+diff --git a/.agents/skills/resolve-session/SKILL.md b/.agents/skills/resolve-session/SKILL.md
+index ea386e0d..0c4800f2 100644
+--- a/.agents/skills/resolve-session/SKILL.md
++++ b/.agents/skills/resolve-session/SKILL.md
+@@ -81,5 +81,18 @@ start editing off the back of this.
+ 
+ - If Resolve is not running, the MCP tools will launch it; the first call can
+   take up to 60 seconds. Say so rather than appearing to hang.
++- **MCP tools not attached to this session?** Fall back to the repo's Python
++  scripting API: `sys.path.insert(0, '<repo>/scripts')` then
++  `from resolve_common import connect_resolve`; `connect_resolve()` returns the
++  same `Resolve` object the MCP wraps (`GetProjectManager()`,
++  `GetCurrentProject()`, `GetTimelineByIndex(i)`). Open the script with an
++  `MCP-GAP:` line naming the tool the MCP lacked, the way the repo's own scripts
++  do. Read-only calls are safe while another agent holds the write turn; a second
++  script that writes queues behind `SaveProject` and races `SetCurrentTimeline`.
++- **A wrong or empty project can be transient.** While another agent holds the
++  write turn (closing/reopening the project, recovering from a hang),
++  `GetCurrentProject` can briefly report an unrelated empty project (0
++  timelines) and `connect_resolve()` can return None. Retry after a few seconds
++  before concluding the project is gone; never create or open a replacement.
+ - Do not open, create, or switch projects without being asked. Reporting state
+   is the whole job here.

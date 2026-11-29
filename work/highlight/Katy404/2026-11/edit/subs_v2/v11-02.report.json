@@ -1,0 +1,13 @@
+{
+ "cues": 44,
+ "skipped_segments": [
+  {
+   "start": 63.26,
+   "end": 65.78,
+   "text": "ฟรี ฟรี ฟรี ฟรี",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

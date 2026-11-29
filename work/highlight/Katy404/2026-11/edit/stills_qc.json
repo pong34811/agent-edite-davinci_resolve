@@ -1,0 +1,3828 @@
+{
+ "v01-01": {
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 61.5,
+    "black_frac": 0.2167,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 12.62,
+    "tc": "00:12:37"
+   },
+   "sub": {
+    "mean": 42.9,
+    "black_frac": 0.1791,
+    "bands": [
+     18,
+     0,
+     1,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 2.717,
+    "tc": "00:02:43",
+    "white_px": 4218,
+    "bbox": [
+     630,
+     937,
+     1717,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.305,
+    "missing": false
+   },
+   "gif": {
+    "mean": 54.1,
+    "black_frac": 0.1015,
+    "bands": [
+     31,
+     0,
+     1,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 17.62,
+    "tc": "00:17:37",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v01-02": {
+  "timeline": "อัญเชิญวิเทอร์-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 46.8,
+    "black_frac": 0.3053,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 95.31,
+    "tc": "01:35:19"
+   },
+   "sub": {
+    "mean": 21.6,
+    "black_frac": 0.8293,
+    "bands": [
+     13,
+     0,
+     40,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 127.467,
+    "tc": "02:07:28",
+    "white_px": 5010,
+    "bbox": [
+     748,
+     937,
+     1737,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.305,
+    "missing": false
+   },
+   "gif": {
+    "mean": 24.8,
+    "black_frac": 0.5743,
+    "bands": [
+     32,
+     0,
+     1,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 82.31,
+    "tc": "01:22:19",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v01-03": {
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 89.6,
+    "black_frac": 0.0507,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 16.19,
+    "tc": "00:16:11"
+   },
+   "sub": {
+    "mean": 77.4,
+    "black_frac": 0.0954,
+    "bands": [
+     33,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 9.467,
+    "tc": "00:09:28",
+    "white_px": 4926,
+    "bbox": [
+     868,
+     940,
+     1739,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.306,
+    "missing": false
+   },
+   "gif": {
+    "mean": 78.9,
+    "black_frac": 0.134,
+    "bands": [
+     31,
+     0,
+     1,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 24.19,
+    "tc": "00:24:11",
+    "kind": "gif",
+    "score": 0.983,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v01-04": {
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 79.9,
+    "black_frac": 0.0917,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 8.51,
+    "tc": "00:08:31"
+   },
+   "sub": {
+    "mean": 66.5,
+    "black_frac": 0.1071,
+    "bands": [
+     30,
+     0,
+     1,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 19.867,
+    "tc": "00:19:52",
+    "white_px": 3193,
+    "bbox": [
+     1580,
+     936,
+     1716,
+     1076
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.26,
+    "missing": false
+   },
+   "gif": {
+    "mean": 79.9,
+    "black_frac": 0.0903,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 16.51,
+    "tc": "00:16:31",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v02-01": {
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 128.3,
+    "black_frac": 0.0264,
+    "bands": [
+     0,
+     0,
+     0,
+     47
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 7.42,
+    "tc": "00:07:25"
+   },
+   "sub": {
+    "mean": 104.0,
+    "black_frac": 0.2155,
+    "bands": [
+     108,
+     0,
+     21,
+     41
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 31.267,
+    "tc": "00:31:16",
+    "white_px": 2752,
+    "bbox": [
+     836,
+     930,
+     1726,
+     1076
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.268,
+    "missing": false
+   },
+   "gif": {
+    "mean": 128.3,
+    "black_frac": 0.027,
+    "bands": [
+     0,
+     0,
+     0,
+     47
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 14.42,
+    "tc": "00:14:25",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v02-02": {
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 100.5,
+    "black_frac": 0.035,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 11.33,
+    "tc": "00:11:20"
+   },
+   "sub": {
+    "mean": 68.3,
+    "black_frac": 0.1877,
+    "bands": [
+     108,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 36.8,
+    "tc": "00:36:48",
+    "white_px": 3248,
+    "bbox": [
+     1570,
+     947,
+     1712,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.264,
+    "missing": false
+   },
+   "gif": {
+    "mean": 70.7,
+    "black_frac": 0.1839,
+    "bands": [
+     40,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 2.33,
+    "tc": "00:02:20",
+    "kind": "gif",
+    "score": 0.927,
+    "bbox": [
+     39,
+     41,
+     208,
+     341
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v02-03": {
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 128.6,
+    "black_frac": 0.0267,
+    "bands": [
+     0,
+     0,
+     0,
+     47
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 9.87,
+    "tc": "00:09:52"
+   },
+   "sub": {
+    "mean": 101.9,
+    "black_frac": 0.2168,
+    "bands": [
+     108,
+     0,
+     21,
+     41
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 4.683,
+    "tc": "00:04:41",
+    "white_px": 3435,
+    "bbox": [
+     805,
+     930,
+     1736,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.242,
+    "missing": false
+   },
+   "gif": {
+    "mean": 127.5,
+    "black_frac": 0.0263,
+    "bands": [
+     0,
+     0,
+     0,
+     47
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 43.87,
+    "tc": "00:43:52",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v02-04": {
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 99.9,
+    "black_frac": 0.0044,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 4.93,
+    "tc": "00:04:56"
+   },
+   "sub": {
+    "mean": 60.6,
+    "black_frac": 0.1856,
+    "bands": [
+     108,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 11.217,
+    "tc": "00:11:13",
+    "white_px": 3181,
+    "bbox": [
+     1566,
+     936,
+     1700,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.249,
+    "missing": false
+   },
+   "gif": {
+    "mean": 47.9,
+    "black_frac": 0.175,
+    "bands": [
+     40,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 31.93,
+    "tc": "00:31:56",
+    "kind": "gif",
+    "score": 0.977,
+    "bbox": [
+     40,
+     40,
+     460,
+     276
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v03-01": {
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 98.4,
+    "black_frac": 0.0003,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.25,
+    "tc": "00:03:15"
+   },
+   "sub": {
+    "mean": 95.6,
+    "black_frac": 0.0003,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 1.75,
+    "tc": "00:01:45",
+    "white_px": 23574,
+    "bbox": [
+     890,
+     930,
+     1450,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.003,
+    "missing": false
+   },
+   "gif": {
+    "mean": 65.5,
+    "black_frac": 0.1909,
+    "bands": [
+     40,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 10.0,
+    "tc": "00:10:00",
+    "kind": "gif",
+    "score": 0.982,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v03-02": {
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 132.0,
+    "black_frac": 0.0589,
+    "bands": [
+     0,
+     0,
+     0,
+     111
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 13.51,
+    "tc": "00:13:31"
+   },
+   "sub": {
+    "mean": 61.6,
+    "black_frac": 0.2199,
+    "bands": [
+     108,
+     0,
+     21,
+     41
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 2.633,
+    "tc": "00:02:38",
+    "white_px": 5205,
+    "bbox": [
+     1547,
+     930,
+     1736,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.174,
+    "missing": false
+   },
+   "gif": {
+    "mean": 132.6,
+    "black_frac": 0.0598,
+    "bands": [
+     0,
+     0,
+     0,
+     111
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 21.51,
+    "tc": "00:21:31",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v03-03": {
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 102.9,
+    "black_frac": 0.0005,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 2.75,
+    "tc": "00:02:45"
+   },
+   "sub": {
+    "mean": 56.2,
+    "black_frac": 0.1832,
+    "bands": [
+     40,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 64.067,
+    "tc": "01:04:04",
+    "white_px": 3887,
+    "bbox": [
+     1556,
+     930,
+     1742,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.209,
+    "missing": false
+   },
+   "gif": {
+    "mean": 56.6,
+    "black_frac": 0.1837,
+    "bands": [
+     40,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 65.0,
+    "tc": "01:05:00",
+    "kind": "gif",
+    "score": 0.896,
+    "bbox": [
+     33,
+     40,
+     225,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v03-04": {
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 143.4,
+    "black_frac": 0.0027,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.325,
+    "tc": "00:03:20"
+   },
+   "sub": {
+    "mean": 153.8,
+    "black_frac": 0.0026,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 32.383,
+    "tc": "00:32:23",
+    "white_px": 33863,
+    "bbox": [
+     830,
+     930,
+     1269,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.0,
+    "missing": false
+   },
+   "gif": {
+    "mean": 142.1,
+    "black_frac": 0.0026,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 32.15,
+    "tc": "00:32:09",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v04-01": {
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 89.8,
+    "black_frac": 0.0166,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.255,
+    "tc": "00:03:15"
+   },
+   "sub": {
+    "mean": 90.1,
+    "black_frac": 0.0431,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 13.833,
+    "tc": "00:13:50",
+    "white_px": 11706,
+    "bbox": [
+     1177,
+     930,
+     1461,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.059,
+    "missing": false
+   },
+   "gif": {
+    "mean": 51.9,
+    "black_frac": 0.0661,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 18.01,
+    "tc": "00:18:01",
+    "kind": "gif",
+    "score": 0.98,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v04-02": {
+  "timeline": "มังกรสายฟ้าโคตรสวย-Monster Hunter World-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 57.0,
+    "black_frac": 0.128,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 12.0,
+    "tc": "00:12:00"
+   },
+   "sub": {
+    "mean": 39.6,
+    "black_frac": 0.129,
+    "bands": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 32.633,
+    "tc": "00:32:38",
+    "white_px": 4948,
+    "bbox": [
+     1540,
+     943,
+     1763,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.188,
+    "missing": false
+   },
+   "gif": {
+    "mean": 45.8,
+    "black_frac": 0.0882,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 8.0,
+    "tc": "00:08:00",
+    "kind": "gif",
+    "score": 0.98,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v04-03": {
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 59.8,
+    "black_frac": 0.1133,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.21,
+    "tc": "00:09:13"
+   },
+   "sub": {
+    "mean": 61.3,
+    "black_frac": 0.041,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 6.933,
+    "tc": "00:06:56",
+    "white_px": 14457,
+    "bbox": [
+     1238,
+     930,
+     1502,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.023,
+    "missing": false
+   },
+   "gif": {
+    "mean": 40.5,
+    "black_frac": 0.2598,
+    "bands": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 43.21,
+    "tc": "00:43:13",
+    "kind": "gif",
+    "score": 0.979,
+    "bbox": [
+     40,
+     40,
+     373,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v04-04": {
+  "timeline": "จบเนื้อเรื่องแล้ว ราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 137.7,
+    "black_frac": 0.0084,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 4.12,
+    "tc": "00:04:07"
+   },
+   "sub": {
+    "mean": 137.4,
+    "black_frac": 0.0084,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.65,
+    "tc": "00:03:39",
+    "white_px": 9274,
+    "bbox": [
+     1112,
+     930,
+     1502,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.062,
+    "missing": false
+   },
+   "gif": {
+    "mean": 201.1,
+    "black_frac": 0.0123,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 89.12,
+    "tc": "01:29:07",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v05-01": {
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 143.4,
+    "black_frac": 0.0102,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 2.77,
+    "tc": "00:02:46"
+   },
+   "sub": {
+    "mean": 140.4,
+    "black_frac": 0.0085,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 31.267,
+    "tc": "00:31:16",
+    "white_px": 10504,
+    "bbox": [
+     634,
+     930,
+     1587,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.048,
+    "missing": false
+   },
+   "gif": {
+    "mean": 133.8,
+    "black_frac": 0.0151,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 22.04,
+    "tc": "00:22:02",
+    "kind": "gif",
+    "score": 0.979,
+    "bbox": [
+     40,
+     41,
+     340,
+     341
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v05-02": {
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 150.5,
+    "black_frac": 0.0089,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 20.92,
+    "tc": "00:20:55"
+   },
+   "sub": {
+    "mean": 144.7,
+    "black_frac": 0.0166,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 6.917,
+    "tc": "00:06:55",
+    "white_px": 6768,
+    "bbox": [
+     518,
+     930,
+     1769,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.14,
+    "missing": false
+   },
+   "gif": {
+    "mean": 138.6,
+    "black_frac": 0.0153,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 37.92,
+    "tc": "00:37:55",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v05-03": {
+  "timeline": "บอสเกิด ฉันดูแต่เลือด-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 155.6,
+    "black_frac": 0.008,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 11.94,
+    "tc": "00:11:56"
+   },
+   "sub": {
+    "mean": 142.9,
+    "black_frac": 0.0295,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 55.117,
+    "tc": "00:55:07",
+    "white_px": 4544,
+    "bbox": [
+     528,
+     934,
+     1747,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.203,
+    "missing": false
+   },
+   "gif": {
+    "mean": 155.5,
+    "black_frac": 0.015,
+    "bands": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 5.94,
+    "tc": "00:05:56",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v05-04": {
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 194.2,
+    "black_frac": 0.0077,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.25,
+    "tc": "00:03:15"
+   },
+   "sub": {
+    "mean": 174.1,
+    "black_frac": 0.0156,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 12.383,
+    "tc": "00:12:23",
+    "white_px": 5684,
+    "bbox": [
+     520,
+     930,
+     1839,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.152,
+    "missing": false
+   },
+   "gif": {
+    "mean": 174.4,
+    "black_frac": 0.0158,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 13.0,
+    "tc": "00:13:00",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v06-01": {
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 123.8,
+    "black_frac": 0.0235,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 15.0,
+    "tc": "00:15:00"
+   },
+   "sub": {
+    "mean": 126.0,
+    "black_frac": 0.0143,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 17.167,
+    "tc": "00:17:10",
+    "white_px": 15409,
+    "bbox": [
+     1026,
+     930,
+     1408,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.061,
+    "missing": false
+   },
+   "gif": {
+    "mean": 104.8,
+    "black_frac": 0.1908,
+    "bands": [
+     32,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 39.0,
+    "tc": "00:39:00",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v06-02": {
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 133.7,
+    "black_frac": 0.0298,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 7.05,
+    "tc": "00:07:03"
+   },
+   "sub": {
+    "mean": 102.5,
+    "black_frac": 0.0468,
+    "bands": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 35.3,
+    "tc": "00:35:18",
+    "white_px": 5674,
+    "bbox": [
+     1361,
+     930,
+     1717,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.175,
+    "missing": false
+   },
+   "gif": {
+    "mean": 103.4,
+    "black_frac": 0.0482,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 38.05,
+    "tc": "00:38:03",
+    "kind": "gif",
+    "score": 0.982,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v06-03": {
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 103.4,
+    "black_frac": 0.0661,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 13.0,
+    "tc": "00:13:00"
+   },
+   "sub": {
+    "mean": 112.5,
+    "black_frac": 0.0647,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 15.083,
+    "tc": "00:15:05",
+    "white_px": 14542,
+    "bbox": [
+     1075,
+     930,
+     1378,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.025,
+    "missing": false
+   },
+   "gif": {
+    "mean": 74.1,
+    "black_frac": 0.1845,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 23.0,
+    "tc": "00:23:00",
+    "kind": "gif",
+    "score": 0.977,
+    "bbox": [
+     40,
+     40,
+     460,
+     276
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v06-04": {
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 89.6,
+    "black_frac": 0.0192,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 6.12,
+    "tc": "00:06:07"
+   },
+   "sub": {
+    "mean": 94.1,
+    "black_frac": 0.0161,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 8.167,
+    "tc": "00:08:10",
+    "white_px": 10553,
+    "bbox": [
+     1032,
+     930,
+     1432,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.083,
+    "missing": false
+   },
+   "gif": {
+    "mean": 78.8,
+    "black_frac": 0.0211,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 12.12,
+    "tc": "00:12:07",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v07-01": {
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 51.2,
+    "black_frac": 0.2534,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 10.19,
+    "tc": "00:10:11"
+   },
+   "sub": {
+    "mean": 35.8,
+    "black_frac": 0.2658,
+    "bands": [
+     6,
+     8,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 4.767,
+    "tc": "00:04:46",
+    "white_px": 3848,
+    "bbox": [
+     1506,
+     930,
+     1708,
+     1063
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.264,
+    "missing": false
+   },
+   "gif": {
+    "mean": 51.7,
+    "black_frac": 0.1438,
+    "bands": [
+     6,
+     8,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 22.19,
+    "tc": "00:22:11",
+    "kind": "gif",
+    "score": 0.978,
+    "bbox": [
+     40,
+     41,
+     340,
+     341
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v07-02": {
+  "timeline": "แฟตสวยเพื่อน-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 33.8,
+    "black_frac": 0.7455,
+    "bands": [
+     91,
+     4,
+     1032,
+     85
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 15.52,
+    "tc": "00:15:31"
+   },
+   "sub": {
+    "mean": 9.5,
+    "black_frac": 0.9312,
+    "bands": [
+     556,
+     13,
+     1466,
+     67
+    ],
+    "dark": true,
+    "black_border": true,
+    "time_s": 6.35,
+    "tc": "00:06:21",
+    "white_px": 3716,
+    "bbox": [
+     1550,
+     930,
+     1745,
+     1066
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.259,
+    "missing": false
+   },
+   "gif": {
+    "mean": 33.9,
+    "black_frac": 0.7505,
+    "bands": [
+     101,
+     4,
+     1021,
+     95
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 42.52,
+    "tc": "00:42:31",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [
+   "sub: very dark frame (9.5); compare with source before calling it a defect"
+  ],
+  "status": "REVIEW"
+ },
+ "v07-03": {
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 54.5,
+    "black_frac": 0.5006,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.225,
+    "tc": "00:03:14"
+   },
+   "sub": {
+    "mean": 57.2,
+    "black_frac": 0.4212,
+    "bands": [
+     0,
+     3,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 12.05,
+    "tc": "00:12:03",
+    "white_px": 8559,
+    "bbox": [
+     1187,
+     930,
+     1479,
+     1074
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.069,
+    "missing": false
+   },
+   "gif": {
+    "mean": 41.9,
+    "black_frac": 0.5354,
+    "bands": [
+     6,
+     8,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 10.95,
+    "tc": "00:10:57",
+    "kind": "gif",
+    "score": 0.998,
+    "bbox": [
+     40,
+     40,
+     340,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v07-04": {
+  "timeline": "ยิงกูไม่ได้เหรอ ไอ้กระจอก-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 77.1,
+    "black_frac": 0.0593,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 10.15,
+    "tc": "00:10:09"
+   },
+   "sub": {
+    "mean": 65.0,
+    "black_frac": 0.0313,
+    "bands": [
+     4,
+     5,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 6.75,
+    "tc": "00:06:45",
+    "white_px": 5486,
+    "bbox": [
+     500,
+     930,
+     1893,
+     1069
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.351,
+    "missing": false
+   },
+   "gif": {
+    "mean": 64.0,
+    "black_frac": 0.0331,
+    "bands": [
+     4,
+     5,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 4.15,
+    "tc": "00:04:09",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v08-01": {
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 52.5,
+    "black_frac": 0.1847,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.33,
+    "tc": "00:03:20"
+   },
+   "sub": {
+    "mean": 52.0,
+    "black_frac": 0.2238,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 1.0,
+    "tc": "00:01:00",
+    "white_px": 9048,
+    "bbox": [
+     1172,
+     930,
+     1475,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.077,
+    "missing": false
+   },
+   "gif": {
+    "mean": 38.1,
+    "black_frac": 0.232,
+    "bands": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 10.16,
+    "tc": "00:10:10",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v08-02": {
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 81.6,
+    "black_frac": 0.0404,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 7.44,
+    "tc": "00:07:26"
+   },
+   "sub": {
+    "mean": 85.3,
+    "black_frac": 0.0439,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 30.317,
+    "tc": "00:30:19",
+    "white_px": 11455,
+    "bbox": [
+     718,
+     930,
+     1828,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.098,
+    "missing": false
+   },
+   "gif": {
+    "mean": 65.7,
+    "black_frac": 0.0346,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 2.44,
+    "tc": "00:02:26",
+    "kind": "gif",
+    "score": 0.978,
+    "bbox": [
+     40,
+     41,
+     340,
+     341
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v08-03": {
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 53.1,
+    "black_frac": 0.2709,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 6.23,
+    "tc": "00:06:14"
+   },
+   "sub": {
+    "mean": 32.5,
+    "black_frac": 0.6857,
+    "bands": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 19.583,
+    "tc": "00:19:35",
+    "white_px": 5385,
+    "bbox": [
+     1532,
+     931,
+     1726,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.228,
+    "missing": false
+   },
+   "gif": {
+    "mean": 32.5,
+    "black_frac": 0.6835,
+    "bands": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 11.23,
+    "tc": "00:11:14",
+    "kind": "gif",
+    "score": 0.136,
+    "bbox": [
+     106,
+     47,
+     475,
+     347
+    ],
+    "found": false,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [
+   "gif: overlay not confirmed by template matching at 00:11:14 (score 0.136)"
+  ],
+  "status": "REVIEW"
+ },
+ "v08-04": {
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 52.5,
+    "black_frac": 0.2064,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 10.36,
+    "tc": "00:10:22"
+   },
+   "sub": {
+    "mean": 53.8,
+    "black_frac": 0.2235,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 12.067,
+    "tc": "00:12:04",
+    "white_px": 10280,
+    "bbox": [
+     1049,
+     930,
+     1324,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.058,
+    "missing": false
+   },
+   "gif": {
+    "mean": 52.8,
+    "black_frac": 0.4913,
+    "bands": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 45.36,
+    "tc": "00:45:22",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v09-01": {
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 65.8,
+    "black_frac": 0.0646,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 5.14,
+    "tc": "00:05:08"
+   },
+   "sub": {
+    "mean": 48.9,
+    "black_frac": 0.1234,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 7.817,
+    "tc": "00:07:49",
+    "white_px": 6413,
+    "bbox": [
+     558,
+     931,
+     1886,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.332,
+    "missing": false
+   },
+   "gif": {
+    "mean": 41.4,
+    "black_frac": 0.1057,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 14.14,
+    "tc": "00:14:08",
+    "kind": "gif",
+    "score": 0.977,
+    "bbox": [
+     40,
+     41,
+     340,
+     341
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v09-02": {
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 79.3,
+    "black_frac": 0.0414,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.0,
+    "tc": "00:09:00"
+   },
+   "sub": {
+    "mean": 64.0,
+    "black_frac": 0.0268,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 4.583,
+    "tc": "00:04:35",
+    "white_px": 6801,
+    "bbox": [
+     504,
+     930,
+     1867,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.277,
+    "missing": false
+   },
+   "gif": {
+    "mean": 54.9,
+    "black_frac": 0.0295,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 20.0,
+    "tc": "00:20:00",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v09-03": {
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 42.6,
+    "black_frac": 0.7029,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.28,
+    "tc": "00:09:17"
+   },
+   "sub": {
+    "mean": 63.1,
+    "black_frac": 0.1668,
+    "bands": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 32.7,
+    "tc": "00:32:42",
+    "white_px": 4379,
+    "bbox": [
+     1459,
+     930,
+     1665,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.268,
+    "missing": false
+   },
+   "gif": {
+    "mean": 66.0,
+    "black_frac": 0.1685,
+    "bands": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 2.28,
+    "tc": "00:02:17",
+    "kind": "gif",
+    "score": 0.982,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v09-04": {
+  "timeline": "แพ้ติดจนต้องไปนอน-League of Legends-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 52.7,
+    "black_frac": 0.2009,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.375,
+    "tc": "00:03:22"
+   },
+   "sub": {
+    "mean": 52.8,
+    "black_frac": 0.2018,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 8.867,
+    "tc": "00:08:52",
+    "white_px": 5068,
+    "bbox": [
+     1166,
+     930,
+     1481,
+     1075
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.074,
+    "missing": false
+   },
+   "gif": {
+    "mean": 36.0,
+    "black_frac": 0.2495,
+    "bands": [
+     6,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 25.25,
+    "tc": "00:25:15",
+    "kind": "gif",
+    "score": 0.158,
+    "bbox": [
+     0,
+     146,
+     420,
+     382
+    ],
+    "found": false,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [
+   "gif: overlay not confirmed by template matching at 00:25:15 (score 0.158)"
+  ],
+  "status": "REVIEW"
+ },
+ "v10-01": {
+  "timeline": "สตันหนึ่งวิที่ติดมาหนึ่งนาที-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 134.0,
+    "black_frac": 0.0091,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 22.89,
+    "tc": "00:22:53"
+   },
+   "sub": {
+    "mean": 136.4,
+    "black_frac": 0.0141,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.117,
+    "tc": "00:09:07",
+    "white_px": 4977,
+    "bbox": [
+     526,
+     930,
+     1909,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.128,
+    "missing": false
+   },
+   "gif": {
+    "mean": 137.4,
+    "black_frac": 0.022,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 17.89,
+    "tc": "00:17:53",
+    "kind": "gif",
+    "score": 0.982,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v10-02": {
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 164.2,
+    "black_frac": 0.0096,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 24.23,
+    "tc": "00:24:14"
+   },
+   "sub": {
+    "mean": 166.9,
+    "black_frac": 0.0225,
+    "bands": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 15.783,
+    "tc": "00:15:47",
+    "white_px": 6463,
+    "bbox": [
+     520,
+     930,
+     1909,
+     1077
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.13,
+    "missing": false
+   },
+   "gif": {
+    "mean": 167.9,
+    "black_frac": 0.0226,
+    "bands": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 15.23,
+    "tc": "00:15:14",
+    "kind": "gif",
+    "score": 0.982,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v10-03": {
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 153.7,
+    "black_frac": 0.0087,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 29.18,
+    "tc": "00:29:11"
+   },
+   "sub": {
+    "mean": 152.2,
+    "black_frac": 0.0139,
+    "bands": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 7.3,
+    "tc": "00:07:18",
+    "white_px": 6523,
+    "bbox": [
+     504,
+     940,
+     1691,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.162,
+    "missing": false
+   },
+   "gif": {
+    "mean": 154.1,
+    "black_frac": 0.0223,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 22.18,
+    "tc": "00:22:11",
+    "kind": "gif",
+    "score": 0.982,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v10-04": {
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 146.8,
+    "black_frac": 0.0074,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 24.34,
+    "tc": "00:24:20"
+   },
+   "sub": {
+    "mean": 136.8,
+    "black_frac": 0.0125,
+    "bands": [
+     4,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 4.117,
+    "tc": "00:04:07",
+    "white_px": 5903,
+    "bbox": [
+     519,
+     930,
+     1655,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.152,
+    "missing": false
+   },
+   "gif": {
+    "mean": 146.8,
+    "black_frac": 0.0081,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 32.34,
+    "tc": "00:32:20",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v11-01": {
+  "timeline": "ตัวกินหัว ระวังไอ้กลมๆ-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 158.7,
+    "black_frac": 0.0138,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 10.96,
+    "tc": "00:10:58"
+   },
+   "sub": {
+    "mean": 158.9,
+    "black_frac": 0.0128,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 11.683,
+    "tc": "00:11:41",
+    "white_px": 13326,
+    "bbox": [
+     1026,
+     930,
+     1438,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.082,
+    "missing": false
+   },
+   "gif": {
+    "mean": 159.2,
+    "black_frac": 0.0182,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 24.96,
+    "tc": "00:24:58",
+    "kind": "gif",
+    "score": 0.984,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v11-02": {
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 99.6,
+    "black_frac": 0.0167,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 2.75,
+    "tc": "00:02:45"
+   },
+   "sub": {
+    "mean": 93.9,
+    "black_frac": 0.0153,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 2.35,
+    "tc": "00:02:21",
+    "white_px": 12954,
+    "bbox": [
+     794,
+     930,
+     1445,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.094,
+    "missing": false
+   },
+   "gif": {
+    "mean": 104.5,
+    "black_frac": 0.0088,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 34.0,
+    "tc": "00:34:00",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v11-03": {
+  "timeline": "ร้านล่าง 11 บาท มึงซื้อ 18-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 125.6,
+    "black_frac": 0.0044,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 8.2,
+    "tc": "00:08:12"
+   },
+   "sub": {
+    "mean": 118.4,
+    "black_frac": 0.0057,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 0.75,
+    "tc": "00:00:45",
+    "white_px": 4827,
+    "bbox": [
+     1121,
+     931,
+     1657,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.262,
+    "missing": false
+   },
+   "gif": {
+    "mean": 123.5,
+    "black_frac": 0.0156,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 5.2,
+    "tc": "00:05:12",
+    "kind": "gif",
+    "score": 0.984,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v11-04": {
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 72.0,
+    "black_frac": 0.1405,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 5.68,
+    "tc": "00:05:41"
+   },
+   "sub": {
+    "mean": 62.7,
+    "black_frac": 0.1793,
+    "bands": [
+     33,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 2.833,
+    "tc": "00:02:50",
+    "white_px": 5858,
+    "bbox": [
+     1291,
+     930,
+     1678,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.247,
+    "missing": false
+   },
+   "gif": {
+    "mean": 82.1,
+    "black_frac": 0.0263,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 10.68,
+    "tc": "00:10:41",
+    "kind": "gif",
+    "score": 0.984,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v12-01": {
+  "timeline": "พิลเลเจอร์ที่กระจอกที่สุด-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 104.1,
+    "black_frac": 0.0109,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.61,
+    "tc": "00:09:37"
+   },
+   "sub": {
+    "mean": 46.2,
+    "black_frac": 0.3858,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 38.517,
+    "tc": "00:38:31",
+    "white_px": 5408,
+    "bbox": [
+     942,
+     933,
+     1666,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.284,
+    "missing": false
+   },
+   "gif": {
+    "mean": 44.4,
+    "black_frac": 0.1034,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 59.61,
+    "tc": "00:59:37",
+    "kind": "gif",
+    "score": 0.885,
+    "bbox": [
+     33,
+     40,
+     225,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v12-02": {
+  "timeline": "คนเริ่มต้องเป็นคนจบเอง-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 80.3,
+    "black_frac": 0.0061,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 24.21,
+    "tc": "00:24:13"
+   },
+   "sub": {
+    "mean": 86.5,
+    "black_frac": 0.0038,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 2.283,
+    "tc": "00:02:17",
+    "white_px": 5743,
+    "bbox": [
+     775,
+     931,
+     1705,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.234,
+    "missing": false
+   },
+   "gif": {
+    "mean": 118.3,
+    "black_frac": 0.0128,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 83.21,
+    "tc": "01:23:13",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v12-03": {
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 119.6,
+    "black_frac": 0.0045,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.285,
+    "tc": "00:03:17"
+   },
+   "sub": {
+    "mean": 115.8,
+    "black_frac": 0.0038,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.317,
+    "tc": "00:09:19",
+    "white_px": 5208,
+    "bbox": [
+     692,
+     931,
+     1673,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.213,
+    "missing": false
+   },
+   "gif": {
+    "mean": 143.1,
+    "black_frac": 0.0049,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 51.07,
+    "tc": "00:51:04",
+    "kind": "gif",
+    "score": 0.994,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v12-04": {
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 123.7,
+    "black_frac": 0.0063,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 10.3,
+    "tc": "00:10:18"
+   },
+   "sub": {
+    "mean": 75.4,
+    "black_frac": 0.0465,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 23.633,
+    "tc": "00:23:38",
+    "white_px": 14211,
+    "bbox": [
+     1144,
+     930,
+     1469,
+     1078
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.039,
+    "missing": false
+   },
+   "gif": {
+    "mean": 74.2,
+    "black_frac": 0.007,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 22.3,
+    "tc": "00:22:18",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v13-01": {
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 152.9,
+    "black_frac": 0.0038,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.41,
+    "tc": "00:09:25"
+   },
+   "sub": {
+    "mean": 151.6,
+    "black_frac": 0.0049,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 63.983,
+    "tc": "01:03:59",
+    "white_px": 5573,
+    "bbox": [
+     572,
+     930,
+     1660,
+     1077
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.049,
+    "missing": false
+   },
+   "gif": {
+    "mean": 145.2,
+    "black_frac": 0.0045,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 6.41,
+    "tc": "00:06:25",
+    "kind": "gif",
+    "score": 0.15,
+    "bbox": [
+     74,
+     40,
+     494,
+     274
+    ],
+    "found": false,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [
+   "gif: overlay not confirmed by template matching at 00:06:25 (score 0.15)"
+  ],
+  "status": "REVIEW"
+ },
+ "v13-02": {
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 148.8,
+    "black_frac": 0.0045,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.03,
+    "tc": "00:03:02"
+   },
+   "sub": {
+    "mean": 147.3,
+    "black_frac": 0.0042,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 32.2,
+    "tc": "00:32:12",
+    "white_px": 6709,
+    "bbox": [
+     504,
+     930,
+     1867,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.155,
+    "missing": false
+   },
+   "gif": {
+    "mean": 153.1,
+    "black_frac": 0.0045,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 9.56,
+    "tc": "00:09:34",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v13-03": {
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 140.4,
+    "black_frac": 0.0042,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 11.56,
+    "tc": "00:11:34"
+   },
+   "sub": {
+    "mean": 151.5,
+    "black_frac": 0.0042,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 1.383,
+    "tc": "00:01:23",
+    "white_px": 5648,
+    "bbox": [
+     518,
+     931,
+     1748,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.155,
+    "missing": false
+   },
+   "gif": {
+    "mean": 140.4,
+    "black_frac": 0.004,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 18.56,
+    "tc": "00:18:34",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v13-04": {
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 152.7,
+    "black_frac": 0.0039,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 4.7,
+    "tc": "00:04:42"
+   },
+   "sub": {
+    "mean": 146.6,
+    "black_frac": 0.0044,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 7.55,
+    "tc": "00:07:33",
+    "white_px": 5997,
+    "bbox": [
+     518,
+     934,
+     1748,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.153,
+    "missing": false
+   },
+   "gif": {
+    "mean": 150.3,
+    "black_frac": 0.0049,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 11.7,
+    "tc": "00:11:42",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v14-01": {
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 35.9,
+    "black_frac": 0.7605,
+    "bands": [
+     139,
+     0,
+     992,
+     137
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 3.5,
+    "tc": "00:03:30"
+   },
+   "sub": {
+    "mean": 10.5,
+    "black_frac": 0.9231,
+    "bands": [
+     634,
+     0,
+     2,
+     70
+    ],
+    "dark": true,
+    "black_border": true,
+    "time_s": 15.683,
+    "tc": "00:15:41",
+    "white_px": 4567,
+    "bbox": [
+     1581,
+     937,
+     1760,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.24,
+    "missing": false
+   },
+   "gif": {
+    "mean": 36.2,
+    "black_frac": 0.7565,
+    "bands": [
+     133,
+     0,
+     955,
+     155
+    ],
+    "dark": false,
+    "black_border": true,
+    "time_s": 21.5,
+    "tc": "00:21:30",
+    "kind": "fallback-second-zoom",
+    "found": null
+   }
+  },
+  "issues": [],
+  "review": [
+   "sub: very dark frame (10.5); compare with source before calling it a defect"
+  ],
+  "status": "REVIEW"
+ },
+ "v14-02": {
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 108.4,
+    "black_frac": 0.0043,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 3.25,
+    "tc": "00:03:15"
+   },
+   "sub": {
+    "mean": 99.5,
+    "black_frac": 0.012,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 24.783,
+    "tc": "00:24:47",
+    "white_px": 4750,
+    "bbox": [
+     504,
+     931,
+     1892,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.185,
+    "missing": false
+   },
+   "gif": {
+    "mean": 97.1,
+    "black_frac": 0.0022,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 15.0,
+    "tc": "00:15:00",
+    "kind": "gif",
+    "score": 0.996,
+    "bbox": [
+     40,
+     40,
+     265,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v14-03": {
+  "timeline": "ลักกี้ออก กูรวยแล้ว-Arpiel Online-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 109.9,
+    "black_frac": 0.0055,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 5.63,
+    "tc": "00:05:38"
+   },
+   "sub": {
+    "mean": 129.2,
+    "black_frac": 0.0022,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 11.433,
+    "tc": "00:11:26",
+    "white_px": 5512,
+    "bbox": [
+     552,
+     930,
+     1892,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.16,
+    "missing": false
+   },
+   "gif": {
+    "mean": 126.8,
+    "black_frac": 0.0121,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 16.63,
+    "tc": "00:16:38",
+    "kind": "gif",
+    "score": 0.983,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ },
+ "v14-04": {
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "checks": {
+   "zoom": {
+    "mean": 120.4,
+    "black_frac": 0.004,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 7.0,
+    "tc": "00:07:00"
+   },
+   "sub": {
+    "mean": 126.6,
+    "black_frac": 0.0045,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 0.85,
+    "tc": "00:00:51",
+    "white_px": 5111,
+    "bbox": [
+     552,
+     930,
+     1892,
+     1079
+    ],
+    "edge_clip": false,
+    "outline_frac": 0.152,
+    "missing": false
+   },
+   "gif": {
+    "mean": 128.6,
+    "black_frac": 0.0265,
+    "bands": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "dark": false,
+    "black_border": false,
+    "time_s": 35.0,
+    "tc": "00:35:00",
+    "kind": "gif",
+    "score": 0.983,
+    "bbox": [
+     39,
+     40,
+     372,
+     340
+    ],
+    "found": true,
+    "on_face": false
+   }
+  },
+  "issues": [],
+  "review": [],
+  "status": "PASS"
+ }
+}

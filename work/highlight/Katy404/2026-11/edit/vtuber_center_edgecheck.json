@@ -1,0 +1,635 @@
+{
+ "v01-01": {
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "frame": 2017,
+  "edge_mean": {
+   "top": 99.6,
+   "bottom": 61.8,
+   "left": 49.6,
+   "right": 44.7
+  },
+  "dark_edges": []
+ },
+ "v01-02": {
+  "timeline": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo",
+  "frame": 8059,
+  "edge_mean": {
+   "top": 36.6,
+   "bottom": 53.4,
+   "left": 4.4,
+   "right": 3.5
+  },
+  "dark_edges": [
+   "left",
+   "right"
+  ]
+ },
+ "v01-03": {
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "frame": 1751,
+  "edge_mean": {
+   "top": 94.6,
+   "bottom": 75.5,
+   "left": 62.5,
+   "right": 38.2
+  },
+  "dark_edges": []
+ },
+ "v01-04": {
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+  "frame": 991,
+  "edge_mean": {
+   "top": 118.4,
+   "bottom": 66.2,
+   "left": 88.4,
+   "right": 22.8
+  },
+  "dark_edges": []
+ },
+ "v02-01": {
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+  "frame": 865,
+  "edge_mean": {
+   "top": 110.8,
+   "bottom": 122.6,
+   "left": 87.8,
+   "right": 79.8
+  },
+  "dark_edges": []
+ },
+ "v02-02": {
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "frame": 2780,
+  "edge_mean": {
+   "top": 112.7,
+   "bottom": 112.1,
+   "left": 87.2,
+   "right": 120.9
+  },
+  "dark_edges": []
+ },
+ "v02-03": {
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+  "frame": 2632,
+  "edge_mean": {
+   "top": 96.2,
+   "bottom": 175.4,
+   "left": 87.4,
+   "right": 80.4
+  },
+  "dark_edges": []
+ },
+ "v02-04": {
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "frame": 1616,
+  "edge_mean": {
+   "top": 72.7,
+   "bottom": 62.8,
+   "left": 67.7,
+   "right": 66.8
+  },
+  "dark_edges": []
+ },
+ "v03-01": {
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "frame": 1560,
+  "edge_mean": {
+   "top": 59.2,
+   "bottom": 132.5,
+   "left": 51.7,
+   "right": 95.6
+  },
+  "dark_edges": []
+ },
+ "v03-02": {
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+  "frame": 1291,
+  "edge_mean": {
+   "top": 105.4,
+   "bottom": 162.6,
+   "left": 87.4,
+   "right": 106.9
+  },
+  "dark_edges": []
+ },
+ "v03-03": {
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "frame": 3480,
+  "edge_mean": {
+   "top": 82.6,
+   "bottom": 160.4,
+   "left": 87.3,
+   "right": 62.6
+  },
+  "dark_edges": []
+ },
+ "v03-04": {
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+  "frame": 3189,
+  "edge_mean": {
+   "top": 50.2,
+   "bottom": 143.2,
+   "left": 82.3,
+   "right": 54.4
+  },
+  "dark_edges": []
+ },
+ "v04-01": {
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "frame": 721,
+  "edge_mean": {
+   "top": 147.6,
+   "bottom": 68.2,
+   "left": 75.3,
+   "right": 33.1
+  },
+  "dark_edges": []
+ },
+ "v04-02": {
+  "timeline": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo",
+  "frame": 1380,
+  "edge_mean": {
+   "top": 120.6,
+   "bottom": 50.0,
+   "left": 46.0,
+   "right": 52.4
+  },
+  "dark_edges": []
+ },
+ "v04-03": {
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "frame": 2113,
+  "edge_mean": {
+   "top": 114.8,
+   "bottom": 63.0,
+   "left": 31.4,
+   "right": 29.8
+  },
+  "dark_edges": []
+ },
+ "v04-04": {
+  "timeline": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "frame": 4567,
+  "edge_mean": {
+   "top": 178.3,
+   "bottom": 104.8,
+   "left": 145.6,
+   "right": 210.9
+  },
+  "dark_edges": []
+ },
+ "v05-01": {
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "frame": 1802,
+  "edge_mean": {
+   "top": 182.9,
+   "bottom": 123.8,
+   "left": 152.3,
+   "right": 82.2
+  },
+  "dark_edges": []
+ },
+ "v05-02": {
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "frame": 2515,
+  "edge_mean": {
+   "top": 195.7,
+   "bottom": 139.8,
+   "left": 155.6,
+   "right": 162.7
+  },
+  "dark_edges": []
+ },
+ "v05-03": {
+  "timeline": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo",
+  "frame": 2336,
+  "edge_mean": {
+   "top": 203.8,
+   "bottom": 201.2,
+   "left": 218.3,
+   "right": 195.6
+  },
+  "dark_edges": []
+ },
+ "v05-04": {
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "frame": 3540,
+  "edge_mean": {
+   "top": 212.9,
+   "bottom": 202.1,
+   "left": 219.7,
+   "right": 147.7
+  },
+  "dark_edges": []
+ },
+ "v06-01": {
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "frame": 1500,
+  "edge_mean": {
+   "top": 154.4,
+   "bottom": 91.7,
+   "left": 97.2,
+   "right": 91.0
+  },
+  "dark_edges": []
+ },
+ "v06-02": {
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "frame": 1023,
+  "edge_mean": {
+   "top": 138.9,
+   "bottom": 72.5,
+   "left": 94.4,
+   "right": 123.4
+  },
+  "dark_edges": []
+ },
+ "v06-03": {
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "frame": 4200,
+  "edge_mean": {
+   "top": 150.9,
+   "bottom": 94.5,
+   "left": 86.1,
+   "right": 47.9
+  },
+  "dark_edges": []
+ },
+ "v06-04": {
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "frame": 1747,
+  "edge_mean": {
+   "top": 107.2,
+   "bottom": 78.5,
+   "left": 70.7,
+   "right": 51.7
+  },
+  "dark_edges": []
+ },
+ "v07-01": {
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "frame": 1511,
+  "edge_mean": {
+   "top": 104.1,
+   "bottom": 52.6,
+   "left": 10.7,
+   "right": 6.2
+  },
+  "dark_edges": [
+   "left",
+   "right"
+  ]
+ },
+ "v07-02": {
+  "timeline": "ไฟต์สวยเพื่อน-League of Legends-vdo",
+  "frame": 2551,
+  "edge_mean": {
+   "top": 89.2,
+   "bottom": 50.6,
+   "left": 0.0,
+   "right": 3.3
+  },
+  "dark_edges": [
+   "left",
+   "right"
+  ]
+ },
+ "v07-03": {
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "frame": 1737,
+  "edge_mean": {
+   "top": 115.9,
+   "bottom": 53.1,
+   "left": 12.1,
+   "right": 27.0
+  },
+  "dark_edges": []
+ },
+ "v07-04": {
+  "timeline": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo",
+  "frame": 1689,
+  "edge_mean": {
+   "top": 115.8,
+   "bottom": 62.6,
+   "left": 44.6,
+   "right": 69.8
+  },
+  "dark_edges": []
+ },
+ "v08-01": {
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "frame": 2290,
+  "edge_mean": {
+   "top": 85.6,
+   "bottom": 87.6,
+   "left": 26.8,
+   "right": 14.0
+  },
+  "dark_edges": []
+ },
+ "v08-02": {
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "frame": 866,
+  "edge_mean": {
+   "top": 113.4,
+   "bottom": 76.9,
+   "left": 51.3,
+   "right": 58.4
+  },
+  "dark_edges": []
+ },
+ "v08-03": {
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "frame": 1574,
+  "edge_mean": {
+   "top": 73.7,
+   "bottom": 60.0,
+   "left": 9.2,
+   "right": 8.0
+  },
+  "dark_edges": [
+   "left",
+   "right"
+  ]
+ },
+ "v08-04": {
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+  "frame": 2722,
+  "edge_mean": {
+   "top": 85.2,
+   "bottom": 52.2,
+   "left": 36.8,
+   "right": 3.3
+  },
+  "dark_edges": [
+   "right"
+  ]
+ },
+ "v09-01": {
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "frame": 1028,
+  "edge_mean": {
+   "top": 108.5,
+   "bottom": 76.8,
+   "left": 53.0,
+   "right": 68.3
+  },
+  "dark_edges": []
+ },
+ "v09-02": {
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "frame": 1980,
+  "edge_mean": {
+   "top": 99.0,
+   "bottom": 77.4,
+   "left": 26.4,
+   "right": 53.6
+  },
+  "dark_edges": []
+ },
+ "v09-03": {
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "frame": 4517,
+  "edge_mean": {
+   "top": 108.4,
+   "bottom": 44.5,
+   "left": 74.6,
+   "right": 16.2
+  },
+  "dark_edges": []
+ },
+ "v09-04": {
+  "timeline": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo",
+  "frame": 2355,
+  "edge_mean": {
+   "top": 104.5,
+   "bottom": 63.5,
+   "left": 23.2,
+   "right": 13.7
+  },
+  "dark_edges": []
+ },
+ "v10-01": {
+  "timeline": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo",
+  "frame": 2633,
+  "edge_mean": {
+   "top": 148.4,
+   "bottom": 90.8,
+   "left": 114.8,
+   "right": 184.1
+  },
+  "dark_edges": []
+ },
+ "v10-02": {
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "frame": 2654,
+  "edge_mean": {
+   "top": 211.2,
+   "bottom": 157.9,
+   "left": 224.6,
+   "right": 207.8
+  },
+  "dark_edges": []
+ },
+ "v10-03": {
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "frame": 2891,
+  "edge_mean": {
+   "top": 219.0,
+   "bottom": 138.2,
+   "left": 221.5,
+   "right": 175.5
+  },
+  "dark_edges": []
+ },
+ "v10-04": {
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+  "frame": 2360,
+  "edge_mean": {
+   "top": 187.4,
+   "bottom": 118.8,
+   "left": 174.9,
+   "right": 178.2
+  },
+  "dark_edges": []
+ },
+ "v11-01": {
+  "timeline": "ระวังตัวกินหัว-Castle Crashers-vdo",
+  "frame": 1858,
+  "edge_mean": {
+   "top": 160.3,
+   "bottom": 140.8,
+   "left": 206.6,
+   "right": 175.1
+  },
+  "dark_edges": []
+ },
+ "v11-02": {
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+  "frame": 600,
+  "edge_mean": {
+   "top": 79.6,
+   "bottom": 66.7,
+   "left": 73.2,
+   "right": 72.2
+  },
+  "dark_edges": []
+ },
+ "v11-03": {
+  "timeline": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo",
+  "frame": 2952,
+  "edge_mean": {
+   "top": 139.9,
+   "bottom": 125.2,
+   "left": 122.9,
+   "right": 134.0
+  },
+  "dark_edges": []
+ },
+ "v11-04": {
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "frame": 4661,
+  "edge_mean": {
+   "top": 60.6,
+   "bottom": 87.1,
+   "left": 64.2,
+   "right": 73.1
+  },
+  "dark_edges": []
+ },
+ "v12-01": {
+  "timeline": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo",
+  "frame": 1657,
+  "edge_mean": {
+   "top": 92.7,
+   "bottom": 70.5,
+   "left": 41.6,
+   "right": 61.0
+  },
+  "dark_edges": []
+ },
+ "v12-02": {
+  "timeline": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo",
+  "frame": 4453,
+  "edge_mean": {
+   "top": 230.5,
+   "bottom": 100.4,
+   "left": 111.2,
+   "right": 137.3
+  },
+  "dark_edges": []
+ },
+ "v12-03": {
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "frame": 3364,
+  "edge_mean": {
+   "top": 24.1,
+   "bottom": 40.9,
+   "left": 18.8,
+   "right": 21.8
+  },
+  "dark_edges": []
+ },
+ "v12-04": {
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo",
+  "frame": 1338,
+  "edge_mean": {
+   "top": 86.3,
+   "bottom": 74.9,
+   "left": 43.6,
+   "right": 44.0
+  },
+  "dark_edges": []
+ },
+ "v13-01": {
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "frame": 1105,
+  "edge_mean": {
+   "top": 197.4,
+   "bottom": 118.0,
+   "left": 186.8,
+   "right": 107.3
+  },
+  "dark_edges": []
+ },
+ "v13-02": {
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+  "frame": 574,
+  "edge_mean": {
+   "top": 184.8,
+   "bottom": 124.7,
+   "left": 183.3,
+   "right": 85.2
+  },
+  "dark_edges": []
+ },
+ "v13-03": {
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo",
+  "frame": 1114,
+  "edge_mean": {
+   "top": 177.4,
+   "bottom": 138.0,
+   "left": 135.2,
+   "right": 164.8
+  },
+  "dark_edges": []
+ },
+ "v13-04": {
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+  "frame": 702,
+  "edge_mean": {
+   "top": 195.5,
+   "bottom": 109.6,
+   "left": 167.3,
+   "right": 155.6
+  },
+  "dark_edges": []
+ },
+ "v14-01": {
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+  "frame": 1290,
+  "edge_mean": {
+   "top": 74.0,
+   "bottom": 62.3,
+   "left": 0.0,
+   "right": 1.2
+  },
+  "dark_edges": [
+   "left",
+   "right"
+  ]
+ },
+ "v14-02": {
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "frame": 1080,
+  "edge_mean": {
+   "top": 122.9,
+   "bottom": 82.1,
+   "left": 97.5,
+   "right": 95.8
+  },
+  "dark_edges": []
+ },
+ "v14-03": {
+  "timeline": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo",
+  "frame": 2378,
+  "edge_mean": {
+   "top": 101.6,
+   "bottom": 85.0,
+   "left": 54.6,
+   "right": 65.8
+  },
+  "dark_edges": []
+ },
+ "v14-04": {
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "frame": 840,
+  "edge_mean": {
+   "top": 176.1,
+   "bottom": 118.8,
+   "left": 147.1,
+   "right": 127.5
+  },
+  "dark_edges": []
+ }
+}

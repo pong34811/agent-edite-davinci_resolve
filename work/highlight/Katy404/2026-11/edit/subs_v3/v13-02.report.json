@@ -1,0 +1,37 @@
+{
+ "cues": 16,
+ "skipped_segments": [
+  {
+   "start": 0.0,
+   "end": 3.1,
+   "text": "เหยี่ยเยี่ยมๆเจนเย็นๆ หยุดๆนี่ๆๆไม่เข้ามา",
+   "why": "avg_logprob -1.83"
+  },
+  {
+   "start": 3.1,
+   "end": 3.44,
+   "text": " consciousness",
+   "why": "avg_logprob -1.83"
+  },
+  {
+   "start": 4.479999999999998,
+   "end": 10.86,
+   "text": "ไม่กลัวตายเลยดูดิ",
+   "why": "avg_logprob -1.83"
+  },
+  {
+   "start": 11.959999999999996,
+   "end": 15.18,
+   "text": "เสร็จที่สมมุติของแฟadas",
+   "why": "avg_logprob -1.83"
+  },
+  {
+   "start": 15.18,
+   "end": 29.98,
+   "text": "คือที่บริษัท",
+   "why": "avg_logprob -1.83"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

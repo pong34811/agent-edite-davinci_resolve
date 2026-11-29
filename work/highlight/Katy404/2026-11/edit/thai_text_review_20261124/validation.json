@@ -1,0 +1,394 @@
+[
+  {
+    "clip": "v01-01",
+    "cues": 66,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "b8cb9ae5cafc617a22dc157da53e995eb142518f172b184e7d20066cb2cb8a5b"
+  },
+  {
+    "clip": "v01-02",
+    "cues": 163,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "cb76e5275da798c955b4fadf34119e700f733e00072bd8c8c6d5aad5dd1f2cc8"
+  },
+  {
+    "clip": "v01-03",
+    "cues": 53,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "bfd0f2384a00d113494276073622c79fab5b8efc81de46ac02fdc64b71fd99b0"
+  },
+  {
+    "clip": "v01-04",
+    "cues": 53,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "d364258a227220c540461d4c1562fc44afbff042199f45e3302e3d7cf21a54a1"
+  },
+  {
+    "clip": "v02-01",
+    "cues": 37,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "e74245f035afbab13b6f0fae382c862db5b21ae70a1f4956c3bfaaf748c8a51b"
+  },
+  {
+    "clip": "v02-02",
+    "cues": 37,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "5bb776f413b03380f68dcbc4f527ed3349776cfa420744bbf498b7c10cc80000"
+  },
+  {
+    "clip": "v02-03",
+    "cues": 29,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "3d767c68418aa3bae1a596dc08a8df21cfb5a99608371a298c3d489557da354a"
+  },
+  {
+    "clip": "v02-04",
+    "cues": 21,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "d1a002540c25810464838644ff848631a21602661e868b232cc9afbc6337ca7b"
+  },
+  {
+    "clip": "v03-01",
+    "cues": 53,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "e650d3e2d514595591dbafe3b5d358d4909eedc37d52ea312cb35a7d8b4e99e4"
+  },
+  {
+    "clip": "v03-02",
+    "cues": 44,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "4c292648b546291fec58b42bed004577de5abc99594f32c3b7ed7aedc231ee0c"
+  },
+  {
+    "clip": "v03-03",
+    "cues": 45,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "c5c0988a9546570d8953c0e89ceddc8ea5c16f822aefd24ea6aa6577e723a520"
+  },
+  {
+    "clip": "v03-04",
+    "cues": 82,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "93b415a3ff615981d6f501d9aa7a400a7c396e8afa8f68b6ba1d4181b014cba9"
+  },
+  {
+    "clip": "v04-01",
+    "cues": 26,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "94e5130c7e313c284c17247b6445ff0ccbbcf78ce241128278ee1ce7c0a0abae"
+  },
+  {
+    "clip": "v04-02",
+    "cues": 69,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "51be48aafbbe32d49c44b41f4a08775caaede456cc2a152bfca5dbd29e85f7b7"
+  },
+  {
+    "clip": "v04-03",
+    "cues": 51,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "94d5ba1d07ce1c0602199cfd187b027faf5fadcf48d95cf88f33444eab1cafec"
+  },
+  {
+    "clip": "v04-04",
+    "cues": 104,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "949a3e425ca8eb2d627dd4cf478f41070dc7a1c6caafc95b6b642c553c1e616d"
+  },
+  {
+    "clip": "v05-01",
+    "cues": 50,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "c425a7cfd27967ffdad1b737d23550200be41d192cf16739907069d2cc87d955"
+  },
+  {
+    "clip": "v05-02",
+    "cues": 62,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "37d5762fb6f064ba165b83c21f1d3269401f69c673f9ec2998a03be5cde1f20c"
+  },
+  {
+    "clip": "v05-03",
+    "cues": 54,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "ede54e6a858960b50c2c3bf0e3e6bd03594bc6e35bdf146e26831ef26b245589"
+  },
+  {
+    "clip": "v05-04",
+    "cues": 100,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "54f1581868b03fbeba4cb42bb56c08ae54fe58316cbb24138c6b3e008c175390"
+  },
+  {
+    "clip": "v06-01",
+    "cues": 53,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "e233c8b04dcabcf63241306c8e470c91f57ed50143d266b2cb334f101ed74597"
+  },
+  {
+    "clip": "v06-02",
+    "cues": 58,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "d398661f4c34be0d16d65a74a528d6ca6b0b3bf065d25c8b397ab4d16c2441d5"
+  },
+  {
+    "clip": "v06-03",
+    "cues": 65,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "52e0b0aedd5a934faf1342e8b9afe29b6efed9fae2bf3c273c7f3767314d975c"
+  },
+  {
+    "clip": "v06-04",
+    "cues": 81,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "bfac504f83b6727c0e7e76f67c9a08fd641c8b1e00f7f2091f2158ffdf01c5b6"
+  },
+  {
+    "clip": "v07-01",
+    "cues": 49,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "d12059ce5968b9bdbaffa9817f033f13f6cf128b204e1a6f6c97301bec42abe2"
+  },
+  {
+    "clip": "v07-02",
+    "cues": 49,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "14655a74b46a39e0cfda3795656e25389c88228888229f71a11f5648814c4269"
+  },
+  {
+    "clip": "v07-03",
+    "cues": 116,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "b4ddbd592bf882a00835d810acab7f9fa2937f079ff42b545f1d39dcc098a84d"
+  },
+  {
+    "clip": "v07-04",
+    "cues": 53,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "1e47f4a070de2ee8f1aade8320e7207c49c03db596997f6cfc392c57881e859d"
+  },
+  {
+    "clip": "v08-01",
+    "cues": 68,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "8feafb966dd6e52e765feb0fb4b00e8fbdfc9fbfcd4af055fc2021973908204a"
+  },
+  {
+    "clip": "v08-02",
+    "cues": 31,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "ebb870a40e456b93892e46bb84fc4084312a9dea4798d0027827e9098a2db2a4"
+  },
+  {
+    "clip": "v08-03",
+    "cues": 57,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "a0541dd44fb8ef0ce105e003b4ef8aae4b7373fd8ab05bf92f843cb7b95b07f6"
+  },
+  {
+    "clip": "v08-04",
+    "cues": 56,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "6325d81ba36d27ec7ab0083fa2071723f2861bf2dc81f74a904c637e3ffd93f9"
+  },
+  {
+    "clip": "v09-01",
+    "cues": 43,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "554399dce9903e9e900204ab517eab9984f1a79aa8fcaa2ffe008474bf811c79"
+  },
+  {
+    "clip": "v09-02",
+    "cues": 32,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "cea1abaf1f5fa9cf3c9cd654219a523add1f1969a2d6daac59abce76b943c436"
+  },
+  {
+    "clip": "v09-03",
+    "cues": 47,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "2828ce971bc8d073ac6f60b4277480e86110a03ac5d29b9e32a76e35a21b94ab"
+  },
+  {
+    "clip": "v09-04",
+    "cues": 83,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "d595d5030052f2d0d28ec3908a6535ef27973ef9b271ee7b8bbb26437eb843b8"
+  },
+  {
+    "clip": "v10-01",
+    "cues": 65,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "5369ec305264f24aec43022d1039ef1a2881cc1cfd9cb3eb803c5375029982dd"
+  },
+  {
+    "clip": "v10-02",
+    "cues": 62,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "a47a61f88b814d849124ea5cabb7fcbc86d9be43ccaaf5d8fe1367eee3640523"
+  },
+  {
+    "clip": "v10-03",
+    "cues": 49,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "13610b2d76badffb7214296f34e427c6bc48a191dca42d7cdf476bc837b1d31a"
+  },
+  {
+    "clip": "v10-04",
+    "cues": 47,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "5fd2a59c5bd8a0e2ccbcd4fcbdce662e2e31e083225196a1191c5bd3353dcd32"
+  },
+  {
+    "clip": "v11-01",
+    "cues": 60,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "8370513d353d4abde3142d3fb5f704c9d700fabc6092866b760ad1ff5ea88460"
+  },
+  {
+    "clip": "v11-02",
+    "cues": 32,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "3854646eceb696081ffe1930d256f9509540ed65c95987ebdfddc9c36cfe4839"
+  },
+  {
+    "clip": "v11-03",
+    "cues": 60,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "a3f11038a0c921c05431673f461372c5e5eccccfeb26a43356a7efef7dacd384"
+  },
+  {
+    "clip": "v11-04",
+    "cues": 104,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "9379b768e25ffa8eb3008c446d8ace15523af35addcf7bd316fbc8c5f4e77370"
+  },
+  {
+    "clip": "v12-01",
+    "cues": 85,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "f0a41c95e1b5f4b81d6bb0ec769ae6867f9e81b18f623737013037444684f369"
+  },
+  {
+    "clip": "v12-02",
+    "cues": 97,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "edce0bf0d55658ef74b429274969c62f5f0f542c7434065b21244dda2e27ef4a"
+  },
+  {
+    "clip": "v12-03",
+    "cues": 52,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "b62840409120135e0f193a47b8945df25398959a5dacece55b487c9e194ec837"
+  },
+  {
+    "clip": "v12-04",
+    "cues": 52,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "2ae16e640eefda7f17b180421ca27835602a5edf5d3b9ad9c43cc5854ddef15f"
+  },
+  {
+    "clip": "v13-01",
+    "cues": 55,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "3c65f467e0d4ef2db66741be288e51fb58e7bf9d132dba7b84a8d6cbdd375b22"
+  },
+  {
+    "clip": "v13-02",
+    "cues": 48,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "c2096d2bf36f7d92138f629f87dbb34b0c90b9ba34fe3b69e522d195cc00c272"
+  },
+  {
+    "clip": "v13-03",
+    "cues": 47,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "f80d63eb3ef807e037b5a4aab650a7d58f380c838316cd287a53918c1b1b0ba9"
+  },
+  {
+    "clip": "v13-04",
+    "cues": 33,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "76f0a00d677048d803b88b42ed6dbe55f6e0b47fc6779d48fad1fff1d1890b2a"
+  },
+  {
+    "clip": "v14-01",
+    "cues": 56,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "141d1660def6b302df0348ab569c51f5d4de727090006e00222de70393bda177"
+  },
+  {
+    "clip": "v14-02",
+    "cues": 53,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "8bdd64ec73d1e8c006f2138b737237efdc6caa6d0dcbb0230bdba2998cbd36ae"
+  },
+  {
+    "clip": "v14-03",
+    "cues": 46,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "9702fbec79bd2ccc511ebfb2c1226566cce510fb605c3f118f1f9fd9fd9a387b"
+  },
+  {
+    "clip": "v14-04",
+    "cues": 55,
+    "lint_problems": 0,
+    "text_preserved_ignoring_whitespace": true,
+    "sha256": "15ef4f8276fd6bd851894049f551719c4a9607a799fc0841495cebfbd4ff0654"
+  }
+]

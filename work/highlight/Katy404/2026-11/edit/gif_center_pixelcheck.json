@@ -1,0 +1,71 @@
+{
+ "v03-01": {
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 598,
+  "bbox": [
+   707,
+   280,
+   1213,
+   735
+  ],
+  "centre_px": [
+   960,
+   507
+  ],
+  "size_px": [
+   506,
+   455
+  ],
+  "frame_centre": [
+   960,
+   540
+  ]
+ },
+ "v05-02": {
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 2273,
+  "bbox": [
+   789,
+   280,
+   1131,
+   735
+  ],
+  "centre_px": [
+   960,
+   507
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "frame_centre": [
+   960,
+   540
+  ]
+ },
+ "v06-01": {
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 2338,
+  "bbox": [
+   789,
+   280,
+   1131,
+   735
+  ],
+  "centre_px": [
+   960,
+   507
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "frame_centre": [
+   960,
+   540
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "cues": 23,
+ "skipped_segments": [
+  {
+   "start": 1.11,
+   "end": 2.01,
+   "text": "-เอ้ยอย่ tourism- อย่องมองไม่เห็นไหม แป๊ปนึง",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 2.25,
+   "end": 3.2,
+   "text": " eurecxs",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 3.2,
+   "end": 3.54,
+   "text": "มองยาก",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 3.54,
+   "end": 6.22,
+   "text": "มองจะตายหรอ",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 6.22,
+   "end": 9.1,
+   "text": "มองจะตายแล้ว",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 9.1,
+   "end": 9.58,
+   "text": " дол feeding",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 9.58,
+   "end": 17.97,
+   "text": "โหมันมี มีไอ้ กองเชียร์บาบั้งจองด้วย",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 18.51,
+   "end": 19.45,
+   "text": "เฮ้ยมันไม่ตายได้ ด้วยยังไงวะ",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 22.69,
+   "end": 22.85,
+   "text": "anted",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 24.88,
+   "end": 26.38,
+   "text": "แล้วก็โดตังก่อน ค่อย αื่มชุบพี่เค้ามา",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 28.39,
+   "end": 28.71,
+   "text": "ajsa",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 30.82,
+   "end": 31.38,
+   "text": "แạnดีกว่า",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 31.38,
+   "end": 31.76,
+   "text": "แอ้สุดจริง",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 32.18,
+   "end": 33.35,
+   "text": "แอ้สติคว่างcioall",
+   "why": "avg_logprob -1.65"
+  },
+  {
+   "start": 55.66,
+   "end": 59.02,
+   "text": "เฮ้ยยยยยยยยยยิยยยโหขาดเลย",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

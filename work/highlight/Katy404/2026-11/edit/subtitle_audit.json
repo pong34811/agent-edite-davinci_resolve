@@ -1,0 +1,1122 @@
+{
+ "v01-01": {
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "embedded": 38,
+  "reference": 38,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v01-02": {
+  "timeline": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo",
+  "embedded": 36,
+  "reference": 36,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v01-03": {
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "embedded": 38,
+  "reference": 38,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v01-04": {
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+  "embedded": 47,
+  "reference": 47,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v02-01": {
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+  "embedded": 34,
+  "reference": 34,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v02-02": {
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "embedded": 21,
+  "reference": 21,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v02-03": {
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+  "embedded": 32,
+  "reference": 32,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v02-04": {
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "embedded": 22,
+  "reference": 22,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v03-01": {
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "embedded": 39,
+  "reference": 39,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v03-02": {
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+  "embedded": 48,
+  "reference": 48,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v03-03": {
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "embedded": 39,
+  "reference": 39,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v03-04": {
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+  "embedded": 45,
+  "reference": 45,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v04-01": {
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "embedded": 19,
+  "reference": 19,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v04-02": {
+  "timeline": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo",
+  "embedded": 56,
+  "reference": 56,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v04-03": {
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "embedded": 44,
+  "reference": 44,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v04-04": {
+  "timeline": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "embedded": 33,
+  "reference": 33,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v05-01": {
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "embedded": 44,
+  "reference": 44,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v05-02": {
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "embedded": 55,
+  "reference": 55,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v05-03": {
+  "timeline": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo",
+  "embedded": 36,
+  "reference": 36,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v05-04": {
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "embedded": 86,
+  "reference": 86,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v06-01": {
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "embedded": 37,
+  "reference": 37,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v06-02": {
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "embedded": 23,
+  "reference": 23,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v06-03": {
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "embedded": 44,
+  "reference": 44,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v06-04": {
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "embedded": 60,
+  "reference": 60,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v07-01": {
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "embedded": 38,
+  "reference": 38,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   -0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v07-02": {
+  "timeline": "ไฟต์สวยเพื่อน-League of Legends-vdo",
+  "embedded": 52,
+  "reference": 52,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v07-03": {
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "embedded": 82,
+  "reference": 82,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v07-04": {
+  "timeline": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo",
+  "embedded": 57,
+  "reference": 57,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v08-01": {
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "embedded": 58,
+  "reference": 58,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v08-02": {
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "embedded": 25,
+  "reference": 25,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v08-03": {
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "embedded": 58,
+  "reference": 58,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v08-04": {
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+  "embedded": 44,
+  "reference": 44,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   -0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v09-01": {
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "embedded": 22,
+  "reference": 22,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v09-02": {
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "embedded": 20,
+  "reference": 20,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v09-03": {
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "embedded": 45,
+  "reference": 45,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v09-04": {
+  "timeline": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo",
+  "embedded": 73,
+  "reference": 73,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v10-01": {
+  "timeline": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo",
+  "embedded": 33,
+  "reference": 33,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v10-02": {
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "embedded": 49,
+  "reference": 49,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v10-03": {
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "embedded": 21,
+  "reference": 21,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v10-04": {
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+  "embedded": 41,
+  "reference": 41,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v11-01": {
+  "timeline": "ระวังตัวกินหัว-Castle Crashers-vdo",
+  "embedded": 30,
+  "reference": 30,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v11-02": {
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+  "embedded": 44,
+  "reference": 44,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v11-03": {
+  "timeline": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo",
+  "embedded": 9,
+  "reference": 9,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v11-04": {
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "embedded": 29,
+  "reference": 29,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v12-01": {
+  "timeline": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo",
+  "embedded": 57,
+  "reference": 57,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v12-02": {
+  "timeline": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo",
+  "embedded": 44,
+  "reference": 44,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v12-03": {
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "embedded": 31,
+  "reference": 31,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v12-04": {
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo",
+  "embedded": 44,
+  "reference": 44,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v13-01": {
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "embedded": 26,
+  "reference": 26,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v13-02": {
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+  "embedded": 32,
+  "reference": 32,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v13-03": {
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo",
+  "embedded": 45,
+  "reference": 45,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   0.0,
+   0.0,
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v13-04": {
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+  "embedded": 8,
+  "reference": 8,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v14-01": {
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+  "embedded": 38,
+  "reference": 38,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v14-02": {
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "embedded": 56,
+  "reference": 56,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_last": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v14-03": {
+  "timeline": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo",
+  "embedded": 48,
+  "reference": 48,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_last": [
+   -0.0,
+   0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ },
+ "v14-04": {
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "embedded": 40,
+  "reference": 40,
+  "count_match": true,
+  "text_diff_idx": [],
+  "drift_first": [
+   -0.0,
+   -0.0,
+   0.0,
+   -0.0,
+   0.0
+  ],
+  "drift_last": [
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "drift_spread": 0.0
+ }
+}

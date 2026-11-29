@@ -1,0 +1,841 @@
+{
+ "v01-01": {
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "before": {
+   "lufs": -24.4,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -24.6,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v01-02": {
+  "timeline": "อัญเชิญวิเทอร์-Minecraft-vdo",
+  "before": {
+   "lufs": -15.4,
+   "tp": 0.6
+  },
+  "a1_delta_db": -1.8,
+  "sfx_gain_db": -11.8,
+  "bgm_gain_db": -22.8,
+  "after": {
+   "lufs": -17.2,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v01-03": {
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "before": {
+   "lufs": -20.8,
+   "tp": 0.6
+  },
+  "a1_delta_db": -1.8,
+  "sfx_gain_db": -11.8,
+  "bgm_gain_db": -22.8,
+  "after": {
+   "lufs": -22.6,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v01-04": {
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+  "before": {
+   "lufs": -21.7,
+   "tp": -1.3
+  },
+  "a1_delta_db": 0.0,
+  "sfx_gain_db": -10.0,
+  "after": {
+   "lufs": -21.7,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v02-01": {
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -21.7,
+   "tp": 0.2
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -23.1,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v02-02": {
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -20.9,
+   "tp": 0.3
+  },
+  "a1_delta_db": -1.6,
+  "sfx_gain_db": -11.6,
+  "bgm_gain_db": -22.6,
+  "after": {
+   "lufs": -22.5,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v02-03": {
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -17.8,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -18.0,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v02-04": {
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -20.7,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -21.0,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v03-01": {
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -23.2,
+   "tp": 0.0
+  },
+  "a1_delta_db": -1.2,
+  "sfx_gain_db": -11.2,
+  "bgm_gain_db": -22.2,
+  "after": {
+   "lufs": -24.4,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v03-02": {
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -23.9,
+   "tp": -1.1
+  },
+  "a1_delta_db": -0.1,
+  "sfx_gain_db": -10.1,
+  "bgm_gain_db": -21.1,
+  "after": {
+   "lufs": -24.0,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v03-03": {
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -21.4,
+   "tp": 0.2
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -22.8,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v03-04": {
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+  "before": {
+   "lufs": -21.8,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -22.1,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v04-01": {
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "before": {
+   "lufs": -21.2,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -21.5,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v04-02": {
+  "timeline": "มังกรสายฟ้าโคตรสวย-Monster Hunter World-vdo",
+  "before": {
+   "lufs": -20.2,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -20.4,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v04-03": {
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "before": {
+   "lufs": -20.4,
+   "tp": -0.5
+  },
+  "a1_delta_db": -0.8,
+  "sfx_gain_db": -10.8,
+  "bgm_gain_db": -21.8,
+  "after": {
+   "lufs": -21.2,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v04-04": {
+  "timeline": "จบเนื้อเรื่องแล้ว ราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "before": {
+   "lufs": -23.0,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -23.2,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v05-01": {
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "before": {
+   "lufs": -19.8,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -20.0,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v05-02": {
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "before": {
+   "lufs": -19.9,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -20.2,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v05-03": {
+  "timeline": "บอสเกิด ฉันดูแต่เลือด-Ever Planet-vdo",
+  "before": {
+   "lufs": -21.2,
+   "tp": 0.2
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -22.6,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v05-04": {
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "before": {
+   "lufs": -20.3,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -20.6,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v06-01": {
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "before": {
+   "lufs": -20.2,
+   "tp": 0.4
+  },
+  "a1_delta_db": -1.7,
+  "sfx_gain_db": -11.7,
+  "bgm_gain_db": -22.7,
+  "after": {
+   "lufs": -21.9,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v06-02": {
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "before": {
+   "lufs": -16.4,
+   "tp": 0.7
+  },
+  "a1_delta_db": -1.9,
+  "sfx_gain_db": -11.9,
+  "bgm_gain_db": -22.9,
+  "after": {
+   "lufs": -18.3,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v06-03": {
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "before": {
+   "lufs": -17.1,
+   "tp": 0.1
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -18.5,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v06-04": {
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "before": {
+   "lufs": -18.3,
+   "tp": 0.2
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -19.7,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v07-01": {
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "before": {
+   "lufs": -21.4,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -21.6,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v07-02": {
+  "timeline": "แฟตสวยเพื่อน-League of Legends-vdo",
+  "before": {
+   "lufs": -18.2,
+   "tp": -0.1
+  },
+  "a1_delta_db": -1.1,
+  "sfx_gain_db": -11.1,
+  "bgm_gain_db": -22.1,
+  "after": {
+   "lufs": -19.3,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v07-03": {
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "before": {
+   "lufs": -21.5,
+   "tp": -0.8
+  },
+  "a1_delta_db": -0.4,
+  "sfx_gain_db": -10.4,
+  "bgm_gain_db": -21.4,
+  "after": {
+   "lufs": -21.9,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v07-04": {
+  "timeline": "ยิงกูไม่ได้เหรอ ไอ้กระจอก-League of Legends-vdo",
+  "before": {
+   "lufs": -19.2,
+   "tp": 0.1
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -20.6,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v08-01": {
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "before": {
+   "lufs": -19.2,
+   "tp": 0.9
+  },
+  "a1_delta_db": -2.1,
+  "sfx_gain_db": -12.1,
+  "bgm_gain_db": -23.1,
+  "after": {
+   "lufs": -21.3,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v08-02": {
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "before": {
+   "lufs": -18.0,
+   "tp": 0.1
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -19.4,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v08-03": {
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "before": {
+   "lufs": -19.8,
+   "tp": 1.0
+  },
+  "a1_delta_db": -2.2,
+  "sfx_gain_db": -12.2,
+  "bgm_gain_db": -23.2,
+  "after": {
+   "lufs": -22.0,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v08-04": {
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+  "before": {
+   "lufs": -21.5,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -21.7,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v09-01": {
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "before": {
+   "lufs": -19.3,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -19.6,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v09-02": {
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "before": {
+   "lufs": -23.4,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -23.7,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v09-03": {
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "before": {
+   "lufs": -19.4,
+   "tp": -0.8
+  },
+  "a1_delta_db": -0.4,
+  "sfx_gain_db": -10.4,
+  "bgm_gain_db": -21.4,
+  "after": {
+   "lufs": -19.8,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v09-04": {
+  "timeline": "แพ้ติดจนต้องไปนอน-League of Legends-vdo",
+  "before": {
+   "lufs": -21.3,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -21.5,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v10-01": {
+  "timeline": "สตันหนึ่งวิที่ติดมาหนึ่งนาที-Ever Planet-vdo",
+  "before": {
+   "lufs": -21.9,
+   "tp": -0.7
+  },
+  "a1_delta_db": -0.6,
+  "sfx_gain_db": -10.6,
+  "bgm_gain_db": -21.6,
+  "after": {
+   "lufs": -22.5,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v10-02": {
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "before": {
+   "lufs": -20.5,
+   "tp": -0.6
+  },
+  "a1_delta_db": -0.7,
+  "sfx_gain_db": -10.7,
+  "bgm_gain_db": -21.7,
+  "after": {
+   "lufs": -21.2,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v10-03": {
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "before": {
+   "lufs": -18.4,
+   "tp": 0.4
+  },
+  "a1_delta_db": -1.7,
+  "sfx_gain_db": -11.7,
+  "bgm_gain_db": -22.7,
+  "after": {
+   "lufs": -20.1,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v10-04": {
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+  "before": {
+   "lufs": -28.4,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -28.6,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v11-01": {
+  "timeline": "ตัวกินหัว ระวังไอ้กลมๆ-Castle Crashers-vdo",
+  "before": {
+   "lufs": -20.2,
+   "tp": -1.0
+  },
+  "a1_delta_db": -0.2,
+  "sfx_gain_db": -10.2,
+  "bgm_gain_db": -21.2,
+  "after": {
+   "lufs": -20.4,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v11-02": {
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+  "before": {
+   "lufs": -19.4,
+   "tp": 0.3
+  },
+  "a1_delta_db": -1.6,
+  "sfx_gain_db": -11.6,
+  "bgm_gain_db": -22.6,
+  "after": {
+   "lufs": -21.0,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v11-03": {
+  "timeline": "ร้านล่าง 11 บาท มึงซื้อ 18-Castle Crashers-vdo",
+  "before": {
+   "lufs": -16.7,
+   "tp": -0.5
+  },
+  "a1_delta_db": -0.8,
+  "sfx_gain_db": -10.8,
+  "bgm_gain_db": -21.8,
+  "after": {
+   "lufs": -17.5,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v11-04": {
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "before": {
+   "lufs": -17.4,
+   "tp": 0.4
+  },
+  "a1_delta_db": -1.7,
+  "sfx_gain_db": -11.7,
+  "bgm_gain_db": -22.7,
+  "after": {
+   "lufs": -19.1,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v12-01": {
+  "timeline": "พิลเลเจอร์ที่กระจอกที่สุด-Minecraft-vdo",
+  "before": {
+   "lufs": -19.8,
+   "tp": 0.2
+  },
+  "a1_delta_db": -1.4,
+  "sfx_gain_db": -11.4,
+  "bgm_gain_db": -22.4,
+  "after": {
+   "lufs": -21.2,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v12-02": {
+  "timeline": "คนเริ่มต้องเป็นคนจบเอง-Minecraft-vdo",
+  "before": {
+   "lufs": -19.8,
+   "tp": -0.8
+  },
+  "a1_delta_db": -0.4,
+  "sfx_gain_db": -10.4,
+  "bgm_gain_db": -21.4,
+  "after": {
+   "lufs": -20.2,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v12-03": {
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "before": {
+   "lufs": -18.4,
+   "tp": 0.3
+  },
+  "a1_delta_db": -1.6,
+  "sfx_gain_db": -11.6,
+  "bgm_gain_db": -22.6,
+  "after": {
+   "lufs": -20.0,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v12-04": {
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo",
+  "before": {
+   "lufs": -22.2,
+   "tp": -0.7
+  },
+  "a1_delta_db": -0.6,
+  "sfx_gain_db": -10.6,
+  "bgm_gain_db": -21.6,
+  "after": {
+   "lufs": -22.8,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v13-01": {
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "before": {
+   "lufs": -22.6,
+   "tp": -0.7
+  },
+  "a1_delta_db": -0.6,
+  "sfx_gain_db": -10.6,
+  "bgm_gain_db": -21.6,
+  "after": {
+   "lufs": -23.2,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v13-02": {
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+  "before": {
+   "lufs": -20.3,
+   "tp": -1.1
+  },
+  "a1_delta_db": -0.1,
+  "sfx_gain_db": -10.1,
+  "bgm_gain_db": -21.1,
+  "after": {
+   "lufs": -20.4,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v13-03": {
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo",
+  "before": {
+   "lufs": -23.0,
+   "tp": -0.9
+  },
+  "a1_delta_db": -0.3,
+  "sfx_gain_db": -10.3,
+  "bgm_gain_db": -21.3,
+  "after": {
+   "lufs": -23.3,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v13-04": {
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+  "before": {
+   "lufs": -21.1,
+   "tp": -0.8
+  },
+  "a1_delta_db": -0.4,
+  "sfx_gain_db": -10.4,
+  "bgm_gain_db": -21.4,
+  "after": {
+   "lufs": -21.5,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v14-01": {
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+  "before": {
+   "lufs": -19.4,
+   "tp": -0.8
+  },
+  "a1_delta_db": -0.4,
+  "sfx_gain_db": -10.4,
+  "bgm_gain_db": -21.4,
+  "after": {
+   "lufs": -19.8,
+   "tp": -1.2
+  },
+  "ok": true
+ },
+ "v14-02": {
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "before": {
+   "lufs": -19.0,
+   "tp": -0.7
+  },
+  "a1_delta_db": -0.6,
+  "sfx_gain_db": -10.6,
+  "bgm_gain_db": -21.6,
+  "after": {
+   "lufs": -19.6,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v14-03": {
+  "timeline": "ลักกี้ออก กูรวยแล้ว-Arpiel Online-vdo",
+  "before": {
+   "lufs": -17.0,
+   "tp": -0.2
+  },
+  "a1_delta_db": -1.1,
+  "sfx_gain_db": -11.1,
+  "bgm_gain_db": -22.1,
+  "after": {
+   "lufs": -18.1,
+   "tp": -1.3
+  },
+  "ok": true
+ },
+ "v14-04": {
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "before": {
+   "lufs": -18.5,
+   "tp": 0.6
+  },
+  "a1_delta_db": -1.8,
+  "sfx_gain_db": -11.8,
+  "bgm_gain_db": -22.8,
+  "after": {
+   "lufs": -20.3,
+   "tp": -1.2
+  },
+  "ok": true
+ }
+}

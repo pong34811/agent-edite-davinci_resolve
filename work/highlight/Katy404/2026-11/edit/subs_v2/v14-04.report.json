@@ -1,0 +1,103 @@
+{
+ "cues": 16,
+ "skipped_segments": [
+  {
+   "start": 14.55,
+   "end": 15.73,
+   "text": "ไอ้เข้าอี inward ไอ้แม่ง",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 15.73,
+   "end": 15.93,
+   "text": "เอ้ย",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 15.93,
+   "end": 17.27,
+   "text": "นี่ umasไก่กี่ชั่วโมงแล้ววววว",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 17.89,
+   "end": 18.51,
+   "text": "ไปอีกassocisz",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 18.51,
+   "end": 18.91,
+   "text": "กายอย่าดิจิตัว",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 18.91,
+   "end": 19.43,
+   "text": "จาอีกอันชั่วโมง Six hours and a half",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 21.05,
+   "end": 26.34,
+   "text": "มันเล่าแต่",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 26.34,
+   "end": 26.9,
+   "text": "มันต่าง ๆ มันต่ำลงมือ",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 26.9,
+   "end": 27.04,
+   "text": "มันหลุดมากจังดันการเมื่อกี้",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 27.04,
+   "end": 27.66,
+   "text": "จริง ๆ นะ เรื่องของ en",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 27.66,
+   "end": 27.78,
+   "text": "อืม",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 27.98,
+   "end": 34.54,
+   "text": "ใน เมื่อไม่ชอบ เอิ่งไปเพลง",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 34.54,
+   "end": 37.08,
+   "text": "ได้ก็ไม่ตactus",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 53.95,
+   "end": 54.35,
+   "text": "หู่ง",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 54.81,
+   "end": 55.01,
+   "text": "ดี",
+   "why": "avg_logprob -2.08"
+  },
+  {
+   "start": 55.01,
+   "end": 57.87,
+   "text": "มันควรหว่ำ",
+   "why": "avg_logprob -2.08"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

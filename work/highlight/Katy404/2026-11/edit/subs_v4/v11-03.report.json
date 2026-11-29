@@ -1,0 +1,35 @@
+{
+ "cues": 9,
+ "skipped_segments": [
+  {
+   "start": 0.0,
+   "end": 2.52,
+   "text": "โอ้щеเอ орไปทำเเบลetes remind เเบลท์อะไรกอได้ที่ไปฆ่ากันเองอ่ะไอ้เหี้ีย",
+   "why": "avg_logprob -3.13"
+  },
+  {
+   "start": 2.52,
+   "end": 38.07,
+   "text": "ด่านนี้เเบลเเบลเยอะReal resistไม่ขาดเว้ calambar马หลังข้ามสต๊าดเวลเเบลที่ stalastrusปกよแลกŞ ก้าควร  Apart from killing humans right now this round gesehen Working on more than killing monsters",
+   "why": "avg_logprob -3.13"
+  },
+  {
+   "start": 38.07,
+   "end": 47.89,
+   "text": "เเบลเเจ้งไych  ไใทนซักทีเเหี้ย proyect เเห הסTraступ зах",
+   "why": "avg_logprob -3.13"
+  },
+  {
+   "start": 51.13,
+   "end": 53.45,
+   "text": "เจ走ลงๆๆ  behavior ...........",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": [
+  "énd",
+  "Prab",
+  "Ark"
+ ]
+}

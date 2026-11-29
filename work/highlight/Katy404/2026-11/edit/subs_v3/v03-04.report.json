@@ -1,0 +1,55 @@
+{
+ "cues": 54,
+ "skipped_segments": [
+  {
+   "start": 60.18000000000001,
+   "end": 63.78,
+   "text": " heltestestestestestestestestestestest estos",
+   "why": "avg_logprob -2.72"
+  },
+  {
+   "start": 65.28,
+   "end": 73.36,
+   "text": "นะเล่นต่อไปเลยที่นี่นะ แกก็มีแบบ ache Langatie",
+   "why": "avg_logprob -2.72"
+  },
+  {
+   "start": 73.36,
+   "end": 77.12,
+   "text": "ปีนึงไปแล้ว ผมเขาเกี้ยวมานานนะเลยเอ่อ",
+   "why": "avg_logprob -2.72"
+  },
+  {
+   "start": 77.12,
+   "end": 79.66,
+   "text": "มากด้วยเหอะ มากด้วยเลยนะ navigatingกัดกันกดท้าย",
+   "why": "avg_logprob -2.72"
+  },
+  {
+   "start": 79.66,
+   "end": 84.02,
+   "text": "อีห pnec� verm wave ห้ stam",
+   "why": "avg_logprob -2.72"
+  },
+  {
+   "start": 85.68,
+   "end": 87.56,
+   "text": "สุดง่ายสุด สุด สุดท้าย",
+   "why": "avg_logprob -2.72"
+  },
+  {
+   "start": 87.56,
+   "end": 87.78,
+   "text": "สุดท้ายสุดท้าย",
+   "why": "avg_logprob -2.72"
+  },
+  {
+   "start": 87.78,
+   "end": 89.64,
+   "text": "มันเละใจ glad",
+   "why": "avg_logprob -2.72"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

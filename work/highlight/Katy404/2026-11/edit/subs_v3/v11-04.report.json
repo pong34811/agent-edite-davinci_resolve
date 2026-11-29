@@ -1,0 +1,25 @@
+{
+ "cues": 71,
+ "skipped_segments": [
+  {
+   "start": 28.48,
+   "end": 30.94,
+   "text": "บล็อก บล็อก บล็อก บล็อก",
+   "why": "repetition"
+  },
+  {
+   "start": 45.72,
+   "end": 53.2,
+   "text": "ต้องรอ ต้องรอ ต้องรอ ต้องรอ มันเปลี่ยนแท่ท์เทิร์น",
+   "why": "repetition"
+  },
+  {
+   "start": 98.96,
+   "end": 116.62,
+   "text": "อุ๊ย อุ๊ย มันจะ หมาย Gar",
+   "why": "avg_logprob -2.16"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

@@ -1,0 +1,73 @@
+{
+ "cues": 11,
+ "skipped_segments": [
+  {
+   "start": 0.31,
+   "end": 3.17,
+   "text": "เจ็บๆๆ ใจเย็นๆ อยุดหน่อย เอ็นชายไม่เข้ามา",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 3.17,
+   "end": 5.29,
+   "text": "อะ 자 acne st. ms",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 5.29,
+   "end": 6.49,
+   "text": "ก้าวไปเลยอื้อ",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 7.03,
+   "end": 9.71,
+   "text": "ก้าวห้าวกว่าเพื่อนเลยอ่ะ",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 9.71,
+   "end": 10.85,
+   "text": "ก้าวห้าวกดตายเลยดูดิ",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 13.34,
+   "end": 15.92,
+   "text": "ใส่П using fe นะ สอนชาติ",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 15.92,
+   "end": 17.04,
+   "text": "ขึ้นได้เสwall",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 17.04,
+   "end": 26.63,
+   "text": "ต้องคืน outreach ไม่ให้ einesone three",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 26.63,
+   "end": 28.45,
+   "text": "omg",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 28.45,
+   "end": 31.96,
+   "text": "สร้างครองที่ควร",
+   "why": "avg_logprob -1.92"
+  },
+  {
+   "start": 33.45,
+   "end": 35.37,
+   "text": "ทำไม ทำไมตรงนั้นไม่ใช่ฉัน",
+   "why": "avg_logprob -1.92"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

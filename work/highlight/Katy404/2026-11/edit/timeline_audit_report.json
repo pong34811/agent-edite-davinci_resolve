@@ -1,0 +1,2025 @@
+{
+  "timestamp": "2026-11-24T11:01:02.924375",
+  "elapsed_seconds": 4.46,
+  "total_timelines": 56,
+  "pass_count": 56,
+  "fail_count": 0,
+  "details": {
+    "v01-01": {
+      "candidate": "v01-01",
+      "timeline_name": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 1,
+          "v3_expected": 1,
+          "a1_dialogue": 1,
+          "a2_sfx": 6,
+          "a2_expected": 6,
+          "a3_bgm": 1,
+          "subtitle_cues": 32,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v01-02": {
+      "candidate": "v01-02",
+      "timeline_name": "อัญเชิญวิเทอร์-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 6,
+          "v2_expected": 6,
+          "v3_gif": 4,
+          "v3_expected": 4,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 68,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v01-03": {
+      "candidate": "v01-03",
+      "timeline_name": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 38,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v01-04": {
+      "candidate": "v01-04",
+      "timeline_name": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 47,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v02-01": {
+      "candidate": "v02-01",
+      "timeline_name": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 34,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v02-02": {
+      "candidate": "v02-02",
+      "timeline_name": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 21,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v02-03": {
+      "candidate": "v02-03",
+      "timeline_name": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 32,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v02-04": {
+      "candidate": "v02-04",
+      "timeline_name": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 22,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v03-01": {
+      "candidate": "v03-01",
+      "timeline_name": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 39,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v03-02": {
+      "candidate": "v03-02",
+      "timeline_name": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 48,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v03-03": {
+      "candidate": "v03-03",
+      "timeline_name": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 39,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v03-04": {
+      "candidate": "v03-04",
+      "timeline_name": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 62,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v04-01": {
+      "candidate": "v04-01",
+      "timeline_name": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 19,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v04-02": {
+      "candidate": "v04-02",
+      "timeline_name": "มังกรสายฟ้าโคตรสวย-Monster Hunter World-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 6,
+          "a2_expected": 6,
+          "a3_bgm": 1,
+          "subtitle_cues": 56,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v04-03": {
+      "candidate": "v04-03",
+      "timeline_name": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 6,
+          "a2_expected": 6,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v04-04": {
+      "candidate": "v04-04",
+      "timeline_name": "จบเนื้อเรื่องแล้ว ราคาเต็ม 1,600-Monster Hunter World-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 6,
+          "v2_expected": 6,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 88,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v05-01": {
+      "candidate": "v05-01",
+      "timeline_name": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 4,
+          "v2_expected": 4,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 6,
+          "a2_expected": 6,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v05-02": {
+      "candidate": "v05-02",
+      "timeline_name": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 55,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v05-03": {
+      "candidate": "v05-03",
+      "timeline_name": "บอสเกิด ฉันดูแต่เลือด-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 36,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v05-04": {
+      "candidate": "v05-04",
+      "timeline_name": "ไปจับใบดำใบแดง-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 86,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v06-01": {
+      "candidate": "v06-01",
+      "timeline_name": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 37,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v06-02": {
+      "candidate": "v06-02",
+      "timeline_name": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 23,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v06-03": {
+      "candidate": "v06-03",
+      "timeline_name": "วิ่งหนีจนรอด-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 4,
+          "v2_expected": 4,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v06-04": {
+      "candidate": "v06-04",
+      "timeline_name": "ขนมปังแปลงร่าง-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 4,
+          "v2_expected": 4,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 6,
+          "a2_expected": 6,
+          "a3_bgm": 1,
+          "subtitle_cues": 60,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v07-01": {
+      "candidate": "v07-01",
+      "timeline_name": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 1,
+          "v3_expected": 1,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 38,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v07-02": {
+      "candidate": "v07-02",
+      "timeline_name": "แฟตสวยเพื่อน-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 52,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v07-03": {
+      "candidate": "v07-03",
+      "timeline_name": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 1,
+          "v3_expected": 1,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 82,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v07-04": {
+      "candidate": "v07-04",
+      "timeline_name": "ยิงกูไม่ได้เหรอ ไอ้กระจอก-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 57,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v08-01": {
+      "candidate": "v08-01",
+      "timeline_name": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 58,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v08-02": {
+      "candidate": "v08-02",
+      "timeline_name": "บทจะตึงก็ตึง-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 25,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v08-03": {
+      "candidate": "v08-03",
+      "timeline_name": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 1,
+          "v3_expected": 1,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 58,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v08-04": {
+      "candidate": "v08-04",
+      "timeline_name": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v09-01": {
+      "candidate": "v09-01",
+      "timeline_name": "หัวก้อยชิบหาย-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 22,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v09-02": {
+      "candidate": "v09-02",
+      "timeline_name": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 20,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v09-03": {
+      "candidate": "v09-03",
+      "timeline_name": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 45,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v09-04": {
+      "candidate": "v09-04",
+      "timeline_name": "แพ้ติดจนต้องไปนอน-League of Legends-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 6,
+          "v2_expected": 6,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 73,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v10-01": {
+      "candidate": "v10-01",
+      "timeline_name": "สตันหนึ่งวิที่ติดมาหนึ่งนาที-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 33,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v10-02": {
+      "candidate": "v10-02",
+      "timeline_name": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 6,
+          "a2_expected": 6,
+          "a3_bgm": 1,
+          "subtitle_cues": 49,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v10-03": {
+      "candidate": "v10-03",
+      "timeline_name": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 41,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v10-04": {
+      "candidate": "v10-04",
+      "timeline_name": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 4,
+          "v2_expected": 4,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 41,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v11-01": {
+      "candidate": "v11-01",
+      "timeline_name": "ตัวกินหัว ระวังไอ้กลมๆ-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 52,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v11-02": {
+      "candidate": "v11-02",
+      "timeline_name": "ลืมซื้อยา-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v11-03": {
+      "candidate": "v11-03",
+      "timeline_name": "ร้านล่าง 11 บาท มึงซื้อ 18-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v11-04": {
+      "candidate": "v11-04",
+      "timeline_name": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 6,
+          "v2_expected": 6,
+          "v3_gif": 4,
+          "v3_expected": 4,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 55,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v12-01": {
+      "candidate": "v12-01",
+      "timeline_name": "พิลเลเจอร์ที่กระจอกที่สุด-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 3,
+          "v3_expected": 3,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 57,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v12-02": {
+      "candidate": "v12-02",
+      "timeline_name": "คนเริ่มต้องเป็นคนจบเอง-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 5,
+          "v2_expected": 5,
+          "v3_gif": 1,
+          "v3_expected": 1,
+          "a1_dialogue": 1,
+          "a2_sfx": 8,
+          "a2_expected": 8,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v12-03": {
+      "candidate": "v12-03",
+      "timeline_name": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 1,
+          "v3_expected": 1,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 31,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v12-04": {
+      "candidate": "v12-04",
+      "timeline_name": "บ้านคือ supply chain-Minecraft-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 44,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v13-01": {
+      "candidate": "v13-01",
+      "timeline_name": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 6,
+          "a2_expected": 6,
+          "a3_bgm": 1,
+          "subtitle_cues": 47,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v13-02": {
+      "candidate": "v13-02",
+      "timeline_name": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 39,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v13-03": {
+      "candidate": "v13-03",
+      "timeline_name": "มอนไม่สนความสูง-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 45,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v13-04": {
+      "candidate": "v13-04",
+      "timeline_name": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 32,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v14-01": {
+      "candidate": "v14-01",
+      "timeline_name": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 0,
+          "v3_expected": 0,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 38,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v14-02": {
+      "candidate": "v14-02",
+      "timeline_name": "เมื่อวานซึมมาก-Arpiel Online-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 4,
+          "a2_expected": 4,
+          "a3_bgm": 1,
+          "subtitle_cues": 56,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v14-03": {
+      "candidate": "v14-03",
+      "timeline_name": "ลักกี้ออก กูรวยแล้ว-Arpiel Online-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 48,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    },
+    "v14-04": {
+      "candidate": "v14-04",
+      "timeline_name": "ลักกี้คือลักขโมย-Arpiel Online-vdo_edit",
+      "exists": true,
+      "checks": {
+        "track_counts": {
+          "video": 3,
+          "audio": 3,
+          "subtitle": 1,
+          "pass": true
+        },
+        "item_counts": {
+          "v1_base": 1,
+          "v2_zoom": 3,
+          "v2_expected": 3,
+          "v3_gif": 2,
+          "v3_expected": 2,
+          "a1_dialogue": 1,
+          "a2_sfx": 5,
+          "a2_expected": 5,
+          "a3_bgm": 1,
+          "subtitle_cues": 39,
+          "pass": true
+        },
+        "bgm": {
+          "volume_db": -21.0,
+          "expected_db": -21.0,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 48.0
+          },
+          "pass": true
+        }
+      },
+      "status": "PASS"
+    }
+  }
+}

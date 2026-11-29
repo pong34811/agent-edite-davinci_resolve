@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "clip": "v13-02",
+      "status": "adopted",
+      "cues": 11
+    },
+    {
+      "clip": "v13-04",
+      "status": "swapped",
+      "cues": 8
+    },
+    {
+      "clip": "v14-04",
+      "status": "swapped",
+      "cues": 16
+    },
+    {
+      "clip": "v01-01",
+      "status": "swapped",
+      "cues": 1
+    }
+  ],
+  "finished_at": "2026-11-24T18:51:02.396394"
+}

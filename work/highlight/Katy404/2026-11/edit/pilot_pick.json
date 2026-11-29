@@ -1,0 +1,564 @@
+{
+ "ranking": [
+  {
+   "candidate": "v08-02",
+   "game": "League of Legends",
+   "dur_s": 49.44,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 3,
+   "react_per_min": 3.64
+  },
+  {
+   "candidate": "v08-03",
+   "game": "League of Legends",
+   "dur_s": 65.23,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 1,
+   "reactions": 3,
+   "react_per_min": 2.76
+  },
+  {
+   "candidate": "v08-01",
+   "game": "League of Legends",
+   "dur_s": 67.9,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 3,
+   "react_per_min": 2.65
+  },
+  {
+   "candidate": "v11-01",
+   "game": "Castle Crashers",
+   "dur_s": 70.96,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 3,
+   "react_per_min": 2.54
+  },
+  {
+   "candidate": "v03-01",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 101.0,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 4,
+   "react_per_min": 2.38
+  },
+  {
+   "candidate": "v09-01",
+   "game": "League of Legends",
+   "dur_s": 56.92,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 2,
+   "react_per_min": 2.11
+  },
+  {
+   "candidate": "v02-03",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 57.1,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 2,
+   "react_per_min": 2.1
+  },
+  {
+   "candidate": "v09-02",
+   "game": "League of Legends",
+   "dur_s": 59.65,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 2,
+   "react_per_min": 2.01
+  },
+  {
+   "candidate": "v01-03",
+   "game": "Minecraft",
+   "dur_s": 64.33,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 2,
+   "react_per_min": 1.87
+  },
+  {
+   "candidate": "v11-03",
+   "game": "Castle Crashers",
+   "dur_s": 64.98,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 2,
+   "react_per_min": 1.85
+  },
+  {
+   "candidate": "v06-02",
+   "game": "Castle Crashers",
+   "dur_s": 69.05,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 2,
+   "react_per_min": 1.74
+  },
+  {
+   "candidate": "v04-03",
+   "game": "Monster Hunter World",
+   "dur_s": 75.8,
+   "zooms": 3,
+   "sfx": 6,
+   "gif": 2,
+   "reactions": 2,
+   "react_per_min": 1.58
+  },
+  {
+   "candidate": "v06-04",
+   "game": "Castle Crashers",
+   "dur_s": 80.31,
+   "zooms": 4,
+   "sfx": 6,
+   "gif": 2,
+   "reactions": 2,
+   "react_per_min": 1.49
+  },
+  {
+   "candidate": "v04-01",
+   "game": "Monster Hunter World",
+   "dur_s": 48.13,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 1.25
+  },
+  {
+   "candidate": "v05-02",
+   "game": "Ever Planet",
+   "dur_s": 52.76,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 1.14
+  },
+  {
+   "candidate": "v13-04",
+   "game": "Ever Planet",
+   "dur_s": 52.49,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 1,
+   "react_per_min": 1.14
+  },
+  {
+   "candidate": "v14-02",
+   "game": "Arpiel Online",
+   "dur_s": 56.94,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 1.05
+  },
+  {
+   "candidate": "v02-02",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 62.25,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 0.96
+  },
+  {
+   "candidate": "v07-01",
+   "game": "League of Legends",
+   "dur_s": 63.16,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 1,
+   "reactions": 1,
+   "react_per_min": 0.95
+  },
+  {
+   "candidate": "v13-03",
+   "game": "Ever Planet",
+   "dur_s": 63.41,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 0,
+   "reactions": 1,
+   "react_per_min": 0.95
+  },
+  {
+   "candidate": "v14-03",
+   "game": "Arpiel Online",
+   "dur_s": 63.63,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 0.94
+  },
+  {
+   "candidate": "v09-04",
+   "game": "League of Legends",
+   "dur_s": 134.76,
+   "zooms": 6,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 2,
+   "react_per_min": 0.89
+  },
+  {
+   "candidate": "v10-01",
+   "game": "Ever Planet",
+   "dur_s": 67.2,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 0.89
+  },
+  {
+   "candidate": "v11-02",
+   "game": "Castle Crashers",
+   "dur_s": 68.05,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 0.88
+  },
+  {
+   "candidate": "v12-03",
+   "game": "Minecraft",
+   "dur_s": 70.67,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 1,
+   "reactions": 1,
+   "react_per_min": 0.85
+  },
+  {
+   "candidate": "v04-02",
+   "game": "Monster Hunter World",
+   "dur_s": 75.03,
+   "zooms": 3,
+   "sfx": 6,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 0.8
+  },
+  {
+   "candidate": "v10-02",
+   "game": "Ever Planet",
+   "dur_s": 75.99,
+   "zooms": 3,
+   "sfx": 6,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 0.79
+  },
+  {
+   "candidate": "v05-01",
+   "game": "Ever Planet",
+   "dur_s": 80.27,
+   "zooms": 4,
+   "sfx": 6,
+   "gif": 2,
+   "reactions": 1,
+   "react_per_min": 0.75
+  },
+  {
+   "candidate": "v03-03",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 101.24,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 1,
+   "react_per_min": 0.59
+  },
+  {
+   "candidate": "v12-01",
+   "game": "Minecraft",
+   "dur_s": 100.93,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 1,
+   "react_per_min": 0.59
+  },
+  {
+   "candidate": "v12-02",
+   "game": "Minecraft",
+   "dur_s": 102.03,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 1,
+   "reactions": 1,
+   "react_per_min": 0.59
+  },
+  {
+   "candidate": "v05-03",
+   "game": "Ever Planet",
+   "dur_s": 104.98,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 1,
+   "react_per_min": 0.57
+  },
+  {
+   "candidate": "v01-02",
+   "game": "Minecraft",
+   "dur_s": 168.81,
+   "zooms": 6,
+   "sfx": 8,
+   "gif": 4,
+   "reactions": 1,
+   "react_per_min": 0.36
+  },
+  {
+   "candidate": "v01-01",
+   "game": "Minecraft",
+   "dur_s": 74.66,
+   "zooms": 3,
+   "sfx": 6,
+   "gif": 1,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v01-04",
+   "game": "Minecraft",
+   "dur_s": 55.24,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v02-01",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 39.21,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v02-04",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 49.36,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v03-02",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 49.8,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v03-04",
+   "game": "Arena of Valor (RoV)",
+   "dur_s": 105.67,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v04-04",
+   "game": "Monster Hunter World",
+   "dur_s": 138.12,
+   "zooms": 6,
+   "sfx": 8,
+   "gif": 2,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v05-04",
+   "game": "Ever Planet",
+   "dur_s": 101.34,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v06-01",
+   "game": "Castle Crashers",
+   "dur_s": 55.33,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v06-03",
+   "game": "Castle Crashers",
+   "dur_s": 99.0,
+   "zooms": 4,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v07-02",
+   "game": "League of Legends",
+   "dur_s": 60.17,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v07-03",
+   "game": "League of Legends",
+   "dur_s": 108.62,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 1,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v07-04",
+   "game": "League of Legends",
+   "dur_s": 58.55,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v08-04",
+   "game": "League of Legends",
+   "dur_s": 56.29,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v09-03",
+   "game": "League of Legends",
+   "dur_s": 109.28,
+   "zooms": 5,
+   "sfx": 8,
+   "gif": 3,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v10-03",
+   "game": "Ever Planet",
+   "dur_s": 56.64,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 2,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v10-04",
+   "game": "Ever Planet",
+   "dur_s": 97.72,
+   "zooms": 4,
+   "sfx": 8,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v11-04",
+   "game": "Castle Crashers",
+   "dur_s": 136.1,
+   "zooms": 6,
+   "sfx": 8,
+   "gif": 4,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v12-04",
+   "game": "Minecraft",
+   "dur_s": 48.48,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v13-01",
+   "game": "Ever Planet",
+   "dur_s": 77.35,
+   "zooms": 3,
+   "sfx": 6,
+   "gif": 2,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v13-02",
+   "game": "Ever Planet",
+   "dur_s": 61.99,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v14-01",
+   "game": "Arpiel Online",
+   "dur_s": 47.48,
+   "zooms": 3,
+   "sfx": 4,
+   "gif": 0,
+   "reactions": 0,
+   "react_per_min": 0.0
+  },
+  {
+   "candidate": "v14-04",
+   "game": "Arpiel Online",
+   "dur_s": 61.43,
+   "zooms": 3,
+   "sfx": 5,
+   "gif": 2,
+   "reactions": 0,
+   "react_per_min": 0.0
+  }
+ ]
+}

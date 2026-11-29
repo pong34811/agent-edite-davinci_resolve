@@ -1,0 +1,987 @@
+{
+ "v01-01": {
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 1055,
+  "track": 3,
+  "bbox": [
+   790,
+   313,
+   1130,
+   767
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   340,
+   454
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v01-02": {
+  "timeline": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 4937,
+  "track": 3,
+  "bbox": [
+   789,
+   312,
+   1131,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v01-03": {
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 1449,
+  "track": 3,
+  "bbox": [
+   708,
+   313,
+   1212,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   504,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v01-04": {
+  "error": "no gif"
+ },
+ "v02-01": {
+  "error": "no gif"
+ },
+ "v02-02": {
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "gif": "Reaction - Surprised Cat Face.gif",
+  "frame": 139,
+  "track": 3,
+  "bbox": [
+   831,
+   312,
+   1088,
+   767
+  ],
+  "centre_px": [
+   959,
+   539
+  ],
+  "size_px": [
+   257,
+   455
+  ],
+  "dx_from_centre": -1,
+  "dy_from_centre": -1
+ },
+ "v02-03": {
+  "error": "no gif"
+ },
+ "v02-04": {
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "gif": "Reaction - Crying Anime Boy.gif",
+  "frame": 1914,
+  "track": 3,
+  "bbox": [
+   556,
+   312,
+   1365,
+   767
+  ],
+  "centre_px": [
+   960,
+   539
+  ],
+  "size_px": [
+   809,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": -1
+ },
+ "v03-01": {
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 598,
+  "track": 3,
+  "bbox": [
+   707,
+   312,
+   1212,
+   768
+  ],
+  "centre_px": [
+   959,
+   540
+  ],
+  "size_px": [
+   505,
+   456
+  ],
+  "dx_from_centre": -1,
+  "dy_from_centre": 0
+ },
+ "v03-02": {
+  "error": "no gif"
+ },
+ "v03-03": {
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "gif": "Cute - Happy Cat.gif",
+  "frame": 3898,
+  "track": 3,
+  "bbox": [
+   814,
+   312,
+   1106,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   292,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v03-04": {
+  "error": "no gif"
+ },
+ "v04-01": {
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 1079,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1212,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   504,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v04-02": {
+  "timeline": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 478,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1212,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   504,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v04-03": {
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 2591,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1212,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   504,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v04-04": {
+  "timeline": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 5345,
+  "track": 3,
+  "bbox": [
+   789,
+   313,
+   1131,
+   767
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   454
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v05-01": {
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "gif": "Anime - Shocked Reaction.gif",
+  "frame": 1321,
+  "track": 3,
+  "bbox": [
+   733,
+   312,
+   1188,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   455,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v05-02": {
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 2273,
+  "track": 3,
+  "bbox": [
+   789,
+   312,
+   1131,
+   767
+  ],
+  "centre_px": [
+   960,
+   539
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": -1
+ },
+ "v05-03": {
+  "timeline": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 354,
+  "track": 3,
+  "bbox": [
+   789,
+   312,
+   1131,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v05-04": {
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 778,
+  "track": 3,
+  "bbox": [
+   789,
+   312,
+   1131,
+   767
+  ],
+  "centre_px": [
+   960,
+   539
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": -1
+ },
+ "v06-01": {
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 2338,
+  "track": 3,
+  "bbox": [
+   789,
+   313,
+   1131,
+   769
+  ],
+  "centre_px": [
+   960,
+   541
+  ],
+  "size_px": [
+   342,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 1
+ },
+ "v06-02": {
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 2281,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1212,
+   767
+  ],
+  "centre_px": [
+   960,
+   539
+  ],
+  "size_px": [
+   504,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": -1
+ },
+ "v06-03": {
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "gif": "Reaction - Crying Anime Boy.gif",
+  "frame": 1378,
+  "track": 3,
+  "bbox": [
+   555,
+   312,
+   1364,
+   769
+  ],
+  "centre_px": [
+   959,
+   540
+  ],
+  "size_px": [
+   809,
+   457
+  ],
+  "dx_from_centre": -1,
+  "dy_from_centre": 0
+ },
+ "v06-04": {
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 725,
+  "track": 3,
+  "bbox": [
+   789,
+   312,
+   1131,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v07-01": {
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "gif": "Anime - Shocked Reaction.gif",
+  "frame": 1330,
+  "track": 3,
+  "bbox": [
+   732,
+   312,
+   1188,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   456,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v07-02": {
+  "error": "no gif"
+ },
+ "v07-03": {
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "gif": "Reaction - Angry Penguin.gif",
+  "frame": 636,
+  "track": 3,
+  "bbox": [
+   732,
+   313,
+   1188,
+   767
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   456,
+   454
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v07-04": {
+  "timeline": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 247,
+  "track": 3,
+  "bbox": [
+   789,
+   313,
+   1131,
+   767
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   454
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v08-01": {
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 608,
+  "track": 3,
+  "bbox": [
+   789,
+   313,
+   1131,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v08-02": {
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "gif": "Anime - Shocked Reaction.gif",
+  "frame": 145,
+  "track": 3,
+  "bbox": [
+   733,
+   313,
+   1188,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   455,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v08-03": {
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "gif": "Anime - Thumbs Up.gif",
+  "frame": 641,
+  "track": 3,
+  "bbox": [
+   680,
+   313,
+   1241,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   561,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v08-04": {
+  "error": "no gif"
+ },
+ "v09-01": {
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "gif": "Anime - Shocked Reaction.gif",
+  "frame": 847,
+  "track": 3,
+  "bbox": [
+   733,
+   312,
+   1188,
+   767
+  ],
+  "centre_px": [
+   960,
+   539
+  ],
+  "size_px": [
+   455,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": -1
+ },
+ "v09-02": {
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 1198,
+  "track": 3,
+  "bbox": [
+   789,
+   313,
+   1131,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v09-03": {
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 135,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1212,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   504,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v09-04": {
+  "timeline": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo",
+  "gif": "Reaction - Thumbs Up Yeah.gif",
+  "frame": 1483,
+  "track": 3,
+  "bbox": [
+   556,
+   313,
+   1364,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   808,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v10-01": {
+  "timeline": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 1071,
+  "track": 3,
+  "bbox": [
+   707,
+   312,
+   1213,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   506,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v10-02": {
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 912,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1213,
+   767
+  ],
+  "centre_px": [
+   960,
+   539
+  ],
+  "size_px": [
+   505,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": -1
+ },
+ "v10-03": {
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 1329,
+  "track": 3,
+  "bbox": [
+   707,
+   312,
+   1213,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   506,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v10-04": {
+  "error": "no gif"
+ },
+ "v11-01": {
+  "timeline": "ระวังตัวกินหัว-Castle Crashers-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 1496,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1213,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   505,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v11-02": {
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 2038,
+  "track": 3,
+  "bbox": [
+   789,
+   313,
+   1131,
+   767
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   454
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v11-03": {
+  "timeline": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 310,
+  "track": 3,
+  "bbox": [
+   707,
+   312,
+   1213,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   506,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v11-04": {
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 639,
+  "track": 3,
+  "bbox": [
+   708,
+   312,
+   1213,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   505,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v12-01": {
+  "timeline": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo",
+  "gif": "Cute - Happy Cat.gif",
+  "frame": 3575,
+  "track": 3,
+  "bbox": [
+   814,
+   313,
+   1106,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   292,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v12-02": {
+  "timeline": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 4991,
+  "track": 3,
+  "bbox": [
+   789,
+   313,
+   1131,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v12-03": {
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 3062,
+  "track": 3,
+  "bbox": [
+   789,
+   312,
+   1131,
+   767
+  ],
+  "centre_px": [
+   960,
+   539
+  ],
+  "size_px": [
+   342,
+   455
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": -1
+ },
+ "v12-04": {
+  "error": "no gif"
+ },
+ "v13-01": {
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "gif": "Reaction - No Head Shake.gif",
+  "frame": 329,
+  "track": 3,
+  "bbox": [
+   556,
+   313,
+   1364,
+   767
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   808,
+   454
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v13-02": {
+  "error": "no gif"
+ },
+ "v13-03": {
+  "error": "no gif"
+ },
+ "v13-04": {
+  "error": "no gif"
+ },
+ "v14-01": {
+  "error": "no gif"
+ },
+ "v14-02": {
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "gif": "Reaction - Curious Peek.gif",
+  "frame": 898,
+  "track": 3,
+  "bbox": [
+   789,
+   312,
+   1131,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   342,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v14-03": {
+  "timeline": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 996,
+  "track": 3,
+  "bbox": [
+   707,
+   312,
+   1213,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   506,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ },
+ "v14-04": {
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "gif": "Reaction - Suspicious Tea Sip.gif",
+  "frame": 2098,
+  "track": 3,
+  "bbox": [
+   707,
+   312,
+   1213,
+   768
+  ],
+  "centre_px": [
+   960,
+   540
+  ],
+  "size_px": [
+   506,
+   456
+  ],
+  "dx_from_centre": 0,
+  "dy_from_centre": 0
+ }
+}

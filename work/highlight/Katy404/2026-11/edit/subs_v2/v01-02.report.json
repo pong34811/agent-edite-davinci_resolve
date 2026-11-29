@@ -1,0 +1,121 @@
+{
+ "cues": 28,
+ "skipped_segments": [
+  {
+   "start": 38.72,
+   "end": 39.58,
+   "text": "แป๊บๆๆ",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 39.58,
+   "end": 44.15,
+   "text": "โอ้ย ชิบอล...ไม่มี unterschied场essoี่ beginning",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 44.15,
+   "end": 45.35,
+   "text": " τηภูมิเจ้าใหญ่มง",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 45.35,
+   "end": 52.07,
+   "text": "เคสสันทรاسมีของเพ sedan ถึงมีทร τιด conspiracy",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 52.07,
+   "end": 57.26,
+   "text": "ถ้ามีดังที่เห็นกันอะไรเนี่ย",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 57.26,
+   "end": 58.76,
+   "text": "ทุบกระจก",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 59.26,
+   "end": 61.51,
+   "text": "นี่ตามจานหลุมเป็นพอเท็บ Animation",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 61.51,
+   "end": 64.34,
+   "text": "ถ้าไม่ถือเขาทำงานให้โครงอายุ",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 64.34,
+   "end": 64.78,
+   "text": "ครอบครัว",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 64.78,
+   "end": 70.19,
+   "text": "เขาถึงเสีย แต่สมไปก่อน",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 70.19,
+   "end": 75.24,
+   "text": "ที่วิคเทอร์มันธาตุ ถึงUSICZ",
+   "why": "avg_logprob -2.68"
+  },
+  {
+   "start": 110.54,
+   "end": 110.86,
+   "text": "Jao ต้องยิงตรงนึง",
+   "why": "avg_logprob -1.72"
+  },
+  {
+   "start": 111.24,
+   "end": 115.11,
+   "text": "ยิงๆๆๆๆ ü่ง",
+   "why": "avg_logprob -1.72"
+  },
+  {
+   "start": 115.11,
+   "end": 115.95,
+   "text": "ไอเหี้ยใครโดน โหว halt",
+   "why": "avg_logprob -1.72"
+  },
+  {
+   "start": 116.54,
+   "end": 118.78,
+   "text": "ยิงไม่เข้าๆ 어렵 compose",
+   "why": "avg_logprob -1.72"
+  },
+  {
+   "start": 119.56,
+   "end": 120.46,
+   "text": "โว้ยไม่เข้า",
+   "why": "avg_logprob -1.72"
+  },
+  {
+   "start": 120.46,
+   "end": 120.64,
+   "text": " syst",
+   "why": "avg_logprob -1.72"
+  },
+  {
+   "start": 121.07,
+   "end": 127.08,
+   "text": "เห้ยเห้ยเห้ยเห้ย เห้ยเห้ยเห้ยเห้ยเห้ยเห้ยเห้ยเห้ย fog",
+   "why": "avg_logprob -1.72"
+  },
+  {
+   "start": 127.08,
+   "end": 152.37,
+   "text": "พกไฟพกไฟ Daeo พกไฟก่อน",
+   "why": "avg_logprob -1.72"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

@@ -1,0 +1,506 @@
+{
+ "v01-01": {
+  "name": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "emb": 66,
+  "ref": 66,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v01-02": {
+  "name": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo",
+  "emb": 163,
+  "ref": 163,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v01-03": {
+  "name": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "emb": 53,
+  "ref": 53,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v01-04": {
+  "name": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+  "emb": 52,
+  "ref": 52,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v02-01": {
+  "name": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+  "emb": 37,
+  "ref": 37,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v02-02": {
+  "name": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "emb": 37,
+  "ref": 37,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v02-03": {
+  "name": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+  "emb": 29,
+  "ref": 29,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v02-04": {
+  "name": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "emb": 21,
+  "ref": 21,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v03-01": {
+  "name": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "emb": 52,
+  "ref": 52,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v03-02": {
+  "name": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+  "emb": 44,
+  "ref": 44,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v03-03": {
+  "name": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "emb": 45,
+  "ref": 45,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v03-04": {
+  "name": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+  "emb": 82,
+  "ref": 82,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v04-01": {
+  "name": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "emb": 26,
+  "ref": 26,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v04-02": {
+  "name": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo",
+  "emb": 69,
+  "ref": 69,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v04-03": {
+  "name": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "emb": 51,
+  "ref": 51,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v04-04": {
+  "name": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "emb": 105,
+  "ref": 105,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v05-01": {
+  "name": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "emb": 50,
+  "ref": 50,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v05-02": {
+  "name": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "emb": 62,
+  "ref": 62,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v05-03": {
+  "name": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo",
+  "emb": 54,
+  "ref": 54,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v05-04": {
+  "name": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "emb": 100,
+  "ref": 100,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v06-01": {
+  "name": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "emb": 53,
+  "ref": 53,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v06-02": {
+  "name": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "emb": 57,
+  "ref": 57,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v06-03": {
+  "name": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "emb": 65,
+  "ref": 65,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v06-04": {
+  "name": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "emb": 81,
+  "ref": 81,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v07-01": {
+  "name": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "emb": 48,
+  "ref": 48,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v07-02": {
+  "name": "ไฟต์สวยเพื่อน-League of Legends-vdo",
+  "emb": 49,
+  "ref": 49,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v07-03": {
+  "name": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "emb": 116,
+  "ref": 116,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v07-04": {
+  "name": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo",
+  "emb": 53,
+  "ref": 53,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v08-01": {
+  "name": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "emb": 68,
+  "ref": 68,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v08-02": {
+  "name": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "emb": 31,
+  "ref": 31,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v08-03": {
+  "name": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "emb": 56,
+  "ref": 56,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v08-04": {
+  "name": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+  "emb": 56,
+  "ref": 56,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v09-01": {
+  "name": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "emb": 43,
+  "ref": 43,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v09-02": {
+  "name": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "emb": 32,
+  "ref": 32,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v09-03": {
+  "name": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "emb": 47,
+  "ref": 47,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v09-04": {
+  "name": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo",
+  "emb": 83,
+  "ref": 83,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v10-01": {
+  "name": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo",
+  "emb": 65,
+  "ref": 65,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v10-02": {
+  "name": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "emb": 62,
+  "ref": 62,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v10-03": {
+  "name": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "emb": 49,
+  "ref": 49,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v10-04": {
+  "name": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+  "emb": 47,
+  "ref": 47,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v11-01": {
+  "name": "ระวังตัวกินหัว-Castle Crashers-vdo",
+  "emb": 60,
+  "ref": 60,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v11-02": {
+  "name": "ลืมซื้อยา-Castle Crashers-vdo",
+  "emb": 32,
+  "ref": 32,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v11-03": {
+  "name": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo",
+  "emb": 60,
+  "ref": 60,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v11-04": {
+  "name": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "emb": 104,
+  "ref": 104,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v12-01": {
+  "name": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo",
+  "emb": 85,
+  "ref": 85,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v12-02": {
+  "name": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo",
+  "emb": 97,
+  "ref": 97,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v12-03": {
+  "name": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "emb": 52,
+  "ref": 52,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v12-04": {
+  "name": "บ้านคือ supply chain-Minecraft-vdo",
+  "emb": 52,
+  "ref": 52,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v13-01": {
+  "name": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "emb": 55,
+  "ref": 55,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v13-02": {
+  "name": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+  "emb": 48,
+  "ref": 48,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v13-03": {
+  "name": "มอนไม่สนความสูง-Ever Planet-vdo",
+  "emb": 47,
+  "ref": 47,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v13-04": {
+  "name": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+  "emb": 33,
+  "ref": 33,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v14-01": {
+  "name": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+  "emb": 56,
+  "ref": 56,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v14-02": {
+  "name": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "emb": 53,
+  "ref": 53,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v14-03": {
+  "name": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo",
+  "emb": 46,
+  "ref": 46,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ },
+ "v14-04": {
+  "name": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "emb": 55,
+  "ref": 55,
+  "txt_bad": 0,
+  "time_bad": 0,
+  "txt_idx": [],
+  "time_idx": []
+ }
+}

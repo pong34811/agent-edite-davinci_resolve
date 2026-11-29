@@ -1,0 +1,19 @@
+{
+ "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+ "candidate": "v02-02",
+ "hook": "หนีไม่รอด",
+ "secondary": "เก่งเกินต้านว่ะ",
+ "evidence": "subs_final/v02-02.srt cues 33-37: สุดท้ายหนีไม่รอด / ไม่รู้เรามันเก่งเกินต้านว่ะ",
+ "model": "katy404_avatar_wide-eyes-open-mouth_question-mark-front_048.png",
+ "bg_source": "2026-11-06 RoV - 011 [U8pjwgujPdg].mp4 @ clip 00:30 (source frame 21580+1800), crop game area",
+ "sizes": {
+  "land": [
+   1920,
+   1080
+  ],
+  "short": [
+   1080,
+   1920
+  ]
+ }
+}

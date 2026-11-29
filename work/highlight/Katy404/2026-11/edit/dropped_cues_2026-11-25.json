@@ -1,0 +1,78 @@
+{
+ "v01-02": [
+  {
+   "start": 111.87,
+   "text": "ตายตัวนึงตัว",
+   "why": "not in the transcript (sim 0.08, heard 'คโอเคโอเคโอเคย')"
+  },
+  {
+   "start": 112.37,
+   "text": "นึง",
+   "why": "not in the transcript (sim 0.12, heard 'เคโอเคยิงอยู่')"
+  }
+ ],
+ "v02-04": [
+  {
+   "start": 9.75,
+   "text": "TheoyêuPhụngđi",
+   "why": "foreign language invented by the transcriber"
+  }
+ ],
+ "v03-03": [
+  {
+   "start": 59.67,
+   "text": "ช่วยด้วยเฮ้ย",
+   "why": "not in the transcript (sim 0.22, heard 'เฮ้ยจุ๊มเหม่งจุ๊มเหม่งโอ')"
+  }
+ ],
+ "v04-04": [
+  {
+   "start": 6.7,
+   "text": "แล้ว",
+   "why": "not in the transcript (sim 0.17, heard 'Icebornแ')"
+  }
+ ],
+ "v05-01": [
+  {
+   "start": 56.15,
+   "text": "อ่าของพี่ของ",
+   "why": "not in the transcript (sim 0.17, heard 'อ๋อจำได้แล้ว')"
+  },
+  {
+   "start": 57.65,
+   "text": "พี่",
+   "why": "not in the transcript (sim 0.2, heard 'แล้วอ่า')"
+  }
+ ],
+ "v08-02": [
+  {
+   "start": 8.65,
+   "text": "เกินคาดเลย",
+   "why": "not in the transcript (sim 0.25, heard 'ี้ยไอ้เหี้ยเกิ')"
+  }
+ ],
+ "v10-02": [
+  {
+   "start": 18.04,
+   "text": "Nãoéumaondadema",
+   "why": "foreign language invented by the transcriber"
+  },
+  {
+   "start": 18.6,
+   "text": "r,claro",
+   "why": "rest of a phrase the transcriber invented in another language"
+  },
+  {
+   "start": 58.41,
+   "text": "คนดู",
+   "why": "not in the transcript (sim 0.0, heard 'ิบเปอร์เซ็')"
+  }
+ ],
+ "v13-01": [
+  {
+   "start": 5.24,
+   "text": "อ่ะ",
+   "why": "not in the transcript (sim 0.16, heard 'ะผมบอกว่าที่ผมเคเดินไปฮาบูได้น')"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "cues": 8,
+ "skipped_segments": [
+  {
+   "start": 1.14,
+   "end": 15.44,
+   "text": "วิ่งเลยวิ่งеня amthalo อ่ะกริป scandala บัตรเดี๋ยวมือแล้วคง traumat ไม่ได้ตัวไปผ่านอ่ะ",
+   "why": "avg_logprob -1.57"
+  },
+  {
+   "start": 15.44,
+   "end": 39.72,
+   "text": "มึงเห็นสายสะบายสีบริ้งพุงพิเศษเป็นอันนี้มีชุด ไทยอ่ะมีชุด ไทยกับง Cancer it",
+   "why": "avg_logprob -1.57"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

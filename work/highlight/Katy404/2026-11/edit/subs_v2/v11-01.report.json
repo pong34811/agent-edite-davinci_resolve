@@ -1,0 +1,19 @@
+{
+ "cues": 30,
+ "skipped_segments": [
+  {
+   "start": 10.37,
+   "end": 12.13,
+   "text": "โอ้ย โดนแล้ว โอ้ย โอ้ย โอ้ย โอ้ย โอ้ย",
+   "why": "repetition"
+  },
+  {
+   "start": 13.32,
+   "end": 36.0,
+   "text": "โอ้ย โอ้ย โอ้ย โอ้ย โอ้ย",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

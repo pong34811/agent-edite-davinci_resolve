@@ -1,0 +1,450 @@
+[
+ {
+  "clip": "v01-01",
+  "base": 0.0,
+  "best": 0.016,
+  "shift": 60.0,
+  "gain": 0.016,
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo"
+ },
+ {
+  "clip": "v01-02",
+  "base": 0.076,
+  "best": 0.093,
+  "shift": 29.5,
+  "gain": 0.017,
+  "timeline": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo"
+ },
+ {
+  "clip": "v01-03",
+  "base": 0.767,
+  "best": 0.767,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo"
+ },
+ {
+  "clip": "v01-04",
+  "base": 0.683,
+  "best": 0.683,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo"
+ },
+ {
+  "clip": "v02-01",
+  "base": 0.803,
+  "best": 0.803,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v02-02",
+  "base": 0.697,
+  "best": 0.697,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v02-03",
+  "base": 0.681,
+  "best": 0.681,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v02-04",
+  "base": 0.706,
+  "best": 0.706,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v03-01",
+  "base": 0.663,
+  "best": 0.663,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v03-02",
+  "base": 0.672,
+  "best": 0.672,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v03-03",
+  "base": 0.727,
+  "best": 0.727,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v03-04",
+  "base": 0.248,
+  "best": 0.248,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo"
+ },
+ {
+  "clip": "v04-01",
+  "base": 0.67,
+  "best": 0.67,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo"
+ },
+ {
+  "clip": "v04-02",
+  "base": 0.726,
+  "best": 0.726,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo"
+ },
+ {
+  "clip": "v04-03",
+  "base": 0.704,
+  "best": 0.704,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo"
+ },
+ {
+  "clip": "v05-01",
+  "base": 0.743,
+  "best": 0.743,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo"
+ },
+ {
+  "clip": "v05-02",
+  "base": 0.691,
+  "best": 0.691,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo"
+ },
+ {
+  "clip": "v05-03",
+  "base": 0.73,
+  "best": 0.73,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo"
+ },
+ {
+  "clip": "v05-04",
+  "base": 0.698,
+  "best": 0.698,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo"
+ },
+ {
+  "clip": "v06-01",
+  "base": 0.728,
+  "best": 0.728,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v06-02",
+  "base": 0.685,
+  "best": 0.685,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v06-03",
+  "base": 0.719,
+  "best": 0.719,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v06-04",
+  "base": 0.696,
+  "best": 0.696,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v07-01",
+  "base": 0.729,
+  "best": 0.729,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo"
+ },
+ {
+  "clip": "v07-02",
+  "base": 0.712,
+  "best": 0.712,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ไฟต์สวยเพื่อน-League of Legends-vdo"
+ },
+ {
+  "clip": "v07-03",
+  "base": 0.717,
+  "best": 0.717,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo"
+ },
+ {
+  "clip": "v07-04",
+  "base": 0.736,
+  "best": 0.736,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo"
+ },
+ {
+  "clip": "v08-01",
+  "base": 0.734,
+  "best": 0.734,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo"
+ },
+ {
+  "clip": "v08-02",
+  "base": 0.712,
+  "best": 0.712,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo"
+ },
+ {
+  "clip": "v08-03",
+  "base": 0.739,
+  "best": 0.739,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo"
+ },
+ {
+  "clip": "v08-04",
+  "base": 0.733,
+  "best": 0.733,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo"
+ },
+ {
+  "clip": "v09-01",
+  "base": 0.682,
+  "best": 0.682,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo"
+ },
+ {
+  "clip": "v09-02",
+  "base": 0.673,
+  "best": 0.673,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo"
+ },
+ {
+  "clip": "v09-03",
+  "base": 0.686,
+  "best": 0.686,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo"
+ },
+ {
+  "clip": "v09-04",
+  "base": 0.672,
+  "best": 0.672,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo"
+ },
+ {
+  "clip": "v10-01",
+  "base": 0.7,
+  "best": 0.7,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo"
+ },
+ {
+  "clip": "v10-02",
+  "base": 0.731,
+  "best": 0.731,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo"
+ },
+ {
+  "clip": "v10-03",
+  "base": 0.244,
+  "best": 0.244,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo"
+ },
+ {
+  "clip": "v10-04",
+  "base": 0.696,
+  "best": 0.696,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo"
+ },
+ {
+  "clip": "v11-02",
+  "base": 0.67,
+  "best": 0.67,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v12-01",
+  "base": 0.672,
+  "best": 0.672,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo"
+ },
+ {
+  "clip": "v12-02",
+  "base": 0.692,
+  "best": 0.692,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo"
+ },
+ {
+  "clip": "v12-03",
+  "base": 0.655,
+  "best": 0.655,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo"
+ },
+ {
+  "clip": "v12-04",
+  "base": 0.691,
+  "best": 0.691,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo"
+ },
+ {
+  "clip": "v13-01",
+  "base": 0.391,
+  "best": 0.391,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo"
+ },
+ {
+  "clip": "v13-03",
+  "base": 0.732,
+  "best": 0.732,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo"
+ },
+ {
+  "clip": "v14-01",
+  "base": 0.667,
+  "best": 0.667,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo"
+ },
+ {
+  "clip": "v14-02",
+  "base": 0.725,
+  "best": 0.725,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo"
+ },
+ {
+  "clip": "v14-03",
+  "base": 0.643,
+  "best": 0.643,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo"
+ },
+ {
+  "clip": "v04-04",
+  "base": 0.24,
+  "best": 0.24,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo"
+ },
+ {
+  "clip": "v11-01",
+  "base": 0.436,
+  "best": 0.436,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ระวังตัวกินหัว-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v11-03",
+  "base": 0.072,
+  "best": 0.113,
+  "shift": 34.0,
+  "gain": 0.041,
+  "timeline": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v11-04",
+  "base": 0.052,
+  "best": 0.091,
+  "shift": 30.5,
+  "gain": 0.039,
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo"
+ },
+ {
+  "clip": "v13-02",
+  "base": 0.246,
+  "best": 0.246,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo"
+ },
+ {
+  "clip": "v13-04",
+  "base": 0.28,
+  "best": 0.28,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo"
+ },
+ {
+  "clip": "v14-04",
+  "base": 0.411,
+  "best": 0.411,
+  "shift": 0.0,
+  "gain": 0.0,
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo"
+ }
+]

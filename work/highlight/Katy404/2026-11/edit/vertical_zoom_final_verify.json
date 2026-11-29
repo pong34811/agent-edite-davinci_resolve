@@ -1,0 +1,576 @@
+{
+ "summary": {
+  "vertical": 56,
+  "v3_enabled_and_named": 56,
+  "all_clips_zoom_ok": 56,
+  "total_v3_clips": 202,
+  "total_good_clips": 202,
+  "v2_zoom_groups": {
+   "3.282051": 40,
+   "2.942529": 16
+  },
+  "bad": []
+ },
+ "timelines": [
+  {
+   "name": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 66,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 53,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 161,
+   "v3_clips": 6,
+   "v3_good": 6
+  },
+  {
+   "name": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 53,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 53,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 37,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 37,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 29,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 20,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 44,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 44,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 82,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 26,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 69,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 51,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 103,
+   "v3_clips": 6,
+   "v3_good": 6
+  },
+  {
+   "name": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 48,
+   "v3_clips": 4,
+   "v3_good": 4
+  },
+  {
+   "name": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 62,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 54,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "ไปจับใบดำใบแดง-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 100,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 53,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 58,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "วิ่งหนีจนรอด-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 65,
+   "v3_clips": 4,
+   "v3_good": 4
+  },
+  {
+   "name": "ขนมปังแปลงร่าง-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 81,
+   "v3_clips": 4,
+   "v3_good": 4
+  },
+  {
+   "name": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 49,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ไฟต์สวยเพื่อน-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 49,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 116,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 53,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 68,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "บทจะตึงก็ตึง-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 30,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 57,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 56,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "หัวก้อยชิบหาย-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 43,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 32,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 47,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 83,
+   "v3_clips": 6,
+   "v3_good": 6
+  },
+  {
+   "name": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 65,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 59,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 49,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 2.942529,
+   "cues": 47,
+   "v3_clips": 4,
+   "v3_good": 4
+  },
+  {
+   "name": "ระวังตัวกินหัว-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 60,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ลืมซื้อยา-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 32,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 60,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 104,
+   "v3_clips": 6,
+   "v3_good": 6
+  },
+  {
+   "name": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 85,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 97,
+   "v3_clips": 5,
+   "v3_good": 5
+  },
+  {
+   "name": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 52,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "บ้านคือ supply chain-Minecraft-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 52,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 54,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 48,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "มอนไม่สนความสูง-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 47,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 33,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 56,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "เมื่อวานซึมมาก-Arpiel Online-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 53,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 46,
+   "v3_clips": 3,
+   "v3_good": 3
+  },
+  {
+   "name": "ลักกี้คือลักขโมย-Arpiel Online-vdo_9x16",
+   "res": "1080x1920",
+   "v3_name": "VTuber Zoom",
+   "v3_enabled": true,
+   "v2_zoom": 3.282051,
+   "cues": 55,
+   "v3_clips": 3,
+   "v3_good": 3
+  }
+ ]
+}

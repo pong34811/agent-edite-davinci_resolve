@@ -1,0 +1,584 @@
+{
+  "timeline_count": 112,
+  "archived_timelines": [],
+  "checked": 56,
+  "groups": {
+    "A": 40,
+    "B": 16
+  },
+  "total_v3_clips": 202,
+  "disabled_cands": [],
+  "failures": [],
+  "db": {
+    "track_flags": {
+      "Game Top:0": 56,
+      "VTuber Zoom:0": 56,
+      "REACTIONS:0": 56,
+      "VTuber Bottom:0": 56
+    },
+    "mitr_short_001_9x16": 0,
+    "mitr_font_16x9": 0
+  },
+  "items": [
+    {
+      "cand": "v01-01",
+      "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": true,
+      "v3_clips": 3,
+      "v4_reactions": 1,
+      "sub_clips": 66,
+      "errors": []
+    },
+    {
+      "cand": "v01-02",
+      "timeline": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 6,
+      "v4_reactions": 4,
+      "sub_clips": 161,
+      "errors": []
+    },
+    {
+      "cand": "v01-03",
+      "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 53,
+      "errors": []
+    },
+    {
+      "cand": "v01-04",
+      "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 53,
+      "errors": []
+    },
+    {
+      "cand": "v02-01",
+      "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": true,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 37,
+      "errors": []
+    },
+    {
+      "cand": "v02-02",
+      "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 37,
+      "errors": []
+    },
+    {
+      "cand": "v02-03",
+      "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 29,
+      "errors": []
+    },
+    {
+      "cand": "v02-04",
+      "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 20,
+      "errors": []
+    },
+    {
+      "cand": "v03-01",
+      "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 3,
+      "sub_clips": 53,
+      "errors": []
+    },
+    {
+      "cand": "v03-02",
+      "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 44,
+      "errors": []
+    },
+    {
+      "cand": "v03-03",
+      "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 3,
+      "sub_clips": 44,
+      "errors": []
+    },
+    {
+      "cand": "v03-04",
+      "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 0,
+      "sub_clips": 82,
+      "errors": []
+    },
+    {
+      "cand": "v04-01",
+      "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 26,
+      "errors": []
+    },
+    {
+      "cand": "v04-02",
+      "timeline": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 69,
+      "errors": []
+    },
+    {
+      "cand": "v04-03",
+      "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 51,
+      "errors": []
+    },
+    {
+      "cand": "v04-04",
+      "timeline": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 6,
+      "v4_reactions": 2,
+      "sub_clips": 103,
+      "errors": []
+    },
+    {
+      "cand": "v05-01",
+      "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": true,
+      "v3_clips": 4,
+      "v4_reactions": 2,
+      "sub_clips": 48,
+      "errors": []
+    },
+    {
+      "cand": "v05-02",
+      "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 62,
+      "errors": []
+    },
+    {
+      "cand": "v05-03",
+      "timeline": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 3,
+      "sub_clips": 54,
+      "errors": []
+    },
+    {
+      "cand": "v05-04",
+      "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 3,
+      "sub_clips": 100,
+      "errors": []
+    },
+    {
+      "cand": "v06-01",
+      "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": true,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 53,
+      "errors": []
+    },
+    {
+      "cand": "v06-02",
+      "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 58,
+      "errors": []
+    },
+    {
+      "cand": "v06-03",
+      "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 4,
+      "v4_reactions": 3,
+      "sub_clips": 65,
+      "errors": []
+    },
+    {
+      "cand": "v06-04",
+      "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 4,
+      "v4_reactions": 2,
+      "sub_clips": 81,
+      "errors": []
+    },
+    {
+      "cand": "v07-01",
+      "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": true,
+      "v3_clips": 3,
+      "v4_reactions": 1,
+      "sub_clips": 49,
+      "errors": []
+    },
+    {
+      "cand": "v07-02",
+      "timeline": "ไฟต์สวยเพื่อน-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 49,
+      "errors": []
+    },
+    {
+      "cand": "v07-03",
+      "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 1,
+      "sub_clips": 116,
+      "errors": []
+    },
+    {
+      "cand": "v07-04",
+      "timeline": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 53,
+      "errors": []
+    },
+    {
+      "cand": "v08-01",
+      "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 68,
+      "errors": []
+    },
+    {
+      "cand": "v08-02",
+      "timeline": "บทจะตึงก็ตึง-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 30,
+      "errors": []
+    },
+    {
+      "cand": "v08-03",
+      "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 1,
+      "sub_clips": 57,
+      "errors": []
+    },
+    {
+      "cand": "v08-04",
+      "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 56,
+      "errors": []
+    },
+    {
+      "cand": "v09-01",
+      "timeline": "หัวก้อยชิบหาย-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 43,
+      "errors": []
+    },
+    {
+      "cand": "v09-02",
+      "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 32,
+      "errors": []
+    },
+    {
+      "cand": "v09-03",
+      "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 3,
+      "sub_clips": 47,
+      "errors": []
+    },
+    {
+      "cand": "v09-04",
+      "timeline": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 6,
+      "v4_reactions": 3,
+      "sub_clips": 83,
+      "errors": []
+    },
+    {
+      "cand": "v10-01",
+      "timeline": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 65,
+      "errors": []
+    },
+    {
+      "cand": "v10-02",
+      "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 59,
+      "errors": []
+    },
+    {
+      "cand": "v10-03",
+      "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 49,
+      "errors": []
+    },
+    {
+      "cand": "v10-04",
+      "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo_9x16",
+      "group": "B",
+      "v3_enabled": null,
+      "v3_clips": 4,
+      "v4_reactions": 0,
+      "sub_clips": 47,
+      "errors": []
+    },
+    {
+      "cand": "v11-01",
+      "timeline": "ระวังตัวกินหัว-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 60,
+      "errors": []
+    },
+    {
+      "cand": "v11-02",
+      "timeline": "ลืมซื้อยา-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 32,
+      "errors": []
+    },
+    {
+      "cand": "v11-03",
+      "timeline": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 60,
+      "errors": []
+    },
+    {
+      "cand": "v11-04",
+      "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 6,
+      "v4_reactions": 4,
+      "sub_clips": 104,
+      "errors": []
+    },
+    {
+      "cand": "v12-01",
+      "timeline": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 3,
+      "sub_clips": 85,
+      "errors": []
+    },
+    {
+      "cand": "v12-02",
+      "timeline": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 5,
+      "v4_reactions": 1,
+      "sub_clips": 97,
+      "errors": []
+    },
+    {
+      "cand": "v12-03",
+      "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 1,
+      "sub_clips": 52,
+      "errors": []
+    },
+    {
+      "cand": "v12-04",
+      "timeline": "บ้านคือ supply chain-Minecraft-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 52,
+      "errors": []
+    },
+    {
+      "cand": "v13-01",
+      "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 54,
+      "errors": []
+    },
+    {
+      "cand": "v13-02",
+      "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 48,
+      "errors": []
+    },
+    {
+      "cand": "v13-03",
+      "timeline": "มอนไม่สนความสูง-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 47,
+      "errors": []
+    },
+    {
+      "cand": "v13-04",
+      "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 33,
+      "errors": []
+    },
+    {
+      "cand": "v14-01",
+      "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo_9x16",
+      "group": "A",
+      "v3_enabled": true,
+      "v3_clips": 3,
+      "v4_reactions": 0,
+      "sub_clips": 56,
+      "errors": []
+    },
+    {
+      "cand": "v14-02",
+      "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 53,
+      "errors": []
+    },
+    {
+      "cand": "v14-03",
+      "timeline": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 46,
+      "errors": []
+    },
+    {
+      "cand": "v14-04",
+      "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo_9x16",
+      "group": "A",
+      "v3_enabled": null,
+      "v3_clips": 3,
+      "v4_reactions": 2,
+      "sub_clips": 55,
+      "errors": []
+    }
+  ]
+}

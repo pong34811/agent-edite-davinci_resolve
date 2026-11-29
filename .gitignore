@@ -53,3 +53,9 @@ work/subtitle-audit/
 scripts/highlight/.venv/
 # local junction to skills/ (scripts/link_agent_skills.py)
 /.agents/skills
+
+# KT404 2026-11 job: images and presigned upload URLs stay on disk only
+work/highlight/Katy404/2026-11/**/*.jpg
+work/highlight/Katy404/2026-11/**/*.png
+work/highlight/Katy404/2026-11/**/*.ttf
+work/highlight/**/descript/upload_urls.tsv

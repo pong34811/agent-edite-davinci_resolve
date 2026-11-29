@@ -1,0 +1,169 @@
+{
+ "cues": 25,
+ "skipped_segments": [
+  {
+   "start": 0.8199999999999998,
+   "end": 4.4,
+   "text": "ห้า..กรูหาประโยชน์จากสระเล Krank ตะกายมันเลยพี่กระจู",
+   "why": "avg_logprob -1.94"
+  },
+  {
+   "start": 4.4,
+   "end": 14.08,
+   "text": "หน้วก้งเห่ยมึงบ๊ายซ่ะเฮ้ย",
+   "why": "avg_logprob -1.94"
+  },
+  {
+   "start": 38.18,
+   "end": 39.04,
+   "text": "โห้โยโโย",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 39.04,
+   "end": 39.84,
+   "text": "โห้โ้โย้",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 40.84,
+   "end": 41.96,
+   "text": "นะ Xiao",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 41.96,
+   "end": 44.1,
+   "text": "หล่ะ",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 44.1,
+   "end": 45.24,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 45.24,
+   "end": 45.32,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 45.32,
+   "end": 45.66,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 45.66,
+   "end": 46.24,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 46.24,
+   "end": 46.44,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 46.44,
+   "end": 46.76,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 46.76,
+   "end": 47.16,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 47.16,
+   "end": 47.18,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 47.18,
+   "end": 47.26,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 48.76,
+   "end": 49.44,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 49.44,
+   "end": 49.5,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 49.5,
+   "end": 49.86,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 49.86,
+   "end": 50.1,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 50.1,
+   "end": 50.14,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 51.14,
+   "end": 51.82,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 51.82,
+   "end": 51.84,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 51.84,
+   "end": 52.26,
+   "text": "s",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 53.08,
+   "end": 53.76,
+   "text": "cin",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 53.76,
+   "end": 54.3,
+   "text": "d",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 54.3,
+   "end": 54.36,
+   "text": "c",
+   "why": "avg_logprob -1.99"
+  },
+  {
+   "start": 54.36,
+   "end": 54.52,
+   "text": "c",
+   "why": "avg_logprob -1.99"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

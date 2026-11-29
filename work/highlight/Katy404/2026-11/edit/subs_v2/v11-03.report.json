@@ -1,0 +1,43 @@
+{
+ "cues": 0,
+ "skipped_segments": [
+  {
+   "start": 0.0,
+   "end": 2.52,
+   "text": "โอ้щеเอ орไปทำเเบลetes remind เเบลท์อะไรกอได้ที่ไปฆ่ากันเองอ่ะไอ้เหี้ีย",
+   "why": "avg_logprob -3.13"
+  },
+  {
+   "start": 2.52,
+   "end": 38.07,
+   "text": "ด่านนี้เเบลเเบลเยอะReal resistไม่ขาดเว้ calambar马หลังข้ามสต๊าดเวลเเบลที่ stalastrusปกよแลกŞ ก้าควร  Apart from killing humans right now this round gesehen Working on more than killing monsters",
+   "why": "avg_logprob -3.13"
+  },
+  {
+   "start": 38.07,
+   "end": 47.89,
+   "text": "เเบลเเจ้งไych  ไใทนซักทีเเหี้ย proyect เเห הסTraступ зах",
+   "why": "avg_logprob -3.13"
+  },
+  {
+   "start": 47.89,
+   "end": 49.91,
+   "text": "โอ๋ไอเหี้ยด้านล่างมั้งถูกกว่าเยอะเลยแปลฟี่",
+   "why": "avg_logprob -2.27"
+  },
+  {
+   "start": 51.13,
+   "end": 53.45,
+   "text": "เจ走ลงๆๆ  behavior ...........",
+   "why": "avg_logprob -2.27"
+  },
+  {
+   "start": 53.91,
+   "end": 64.79,
+   "text": "ห้า ไอเหี้ยเม่งค่ะénd้องตน ไม้ต้องหาคง Prab Ark",
+   "why": "avg_logprob -2.27"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": []
+}

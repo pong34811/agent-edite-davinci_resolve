@@ -1,0 +1,3814 @@
+[
+ {
+  "cand": "v01-01",
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 607,
+    "end": 907,
+    "src_start": 89730,
+    "src_end": 90030,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1867,
+    "end": 2167,
+    "src_start": 90990,
+    "src_end": 91290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3067,
+    "end": 3367,
+    "src_start": 92190,
+    "src_end": 92490,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v01-02",
+  "timeline": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 5569,
+    "end": 5869,
+    "src_start": 124170,
+    "src_end": 124470,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 6289,
+    "end": 6589,
+    "src_start": 124890,
+    "src_end": 125190,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 6829,
+    "end": 7129,
+    "src_start": 125430,
+    "src_end": 125730,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 7909,
+    "end": 8209,
+    "src_start": 126510,
+    "src_end": 126810,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 8629,
+    "end": 8929,
+    "src_start": 127230,
+    "src_end": 127530,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 9289,
+    "end": 9589,
+    "src_start": 127890,
+    "src_end": 128190,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v01-03",
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 821,
+    "end": 1121,
+    "src_start": 328170,
+    "src_end": 328470,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1601,
+    "end": 1901,
+    "src_start": 328950,
+    "src_end": 329250,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2561,
+    "end": 2861,
+    "src_start": 329910,
+    "src_end": 330210,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v01-04",
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 361,
+    "end": 661,
+    "src_start": 624510,
+    "src_end": 624810,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 841,
+    "end": 1141,
+    "src_start": 624990,
+    "src_end": 625290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2401,
+    "end": 2701,
+    "src_start": 626550,
+    "src_end": 626850,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v02-01",
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 295,
+    "end": 595,
+    "src_start": 4590,
+    "src_end": 4890,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 715,
+    "end": 1015,
+    "src_start": 5010,
+    "src_end": 5310,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1315,
+    "end": 1615,
+    "src_start": 5610,
+    "src_end": 5910,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v02-02",
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 530,
+    "end": 830,
+    "src_start": 22110,
+    "src_end": 22410,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2630,
+    "end": 2930,
+    "src_start": 24210,
+    "src_end": 24510,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3290,
+    "end": 3590,
+    "src_start": 24870,
+    "src_end": 25170,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v02-03",
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 442,
+    "end": 742,
+    "src_start": 67230,
+    "src_end": 67530,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2482,
+    "end": 2782,
+    "src_start": 69270,
+    "src_end": 69570,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3082,
+    "end": 3382,
+    "src_start": 69870,
+    "src_end": 70170,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v02-04",
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 146,
+    "end": 446,
+    "src_start": 156930,
+    "src_end": 157230,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1466,
+    "end": 1766,
+    "src_start": 158250,
+    "src_end": 158550,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2186,
+    "end": 2486,
+    "src_start": 158970,
+    "src_end": 159270,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v03-01",
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 330,
+    "src_start": 128940,
+    "src_end": 129210,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 810,
+    "end": 1110,
+    "src_start": 129690,
+    "src_end": 129990,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1410,
+    "end": 1710,
+    "src_start": 130290,
+    "src_end": 130590,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1890,
+    "end": 2190,
+    "src_start": 130770,
+    "src_end": 131070,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5430,
+    "end": 5730,
+    "src_start": 134310,
+    "src_end": 134610,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v03-02",
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 661,
+    "end": 961,
+    "src_start": 170970,
+    "src_end": 171270,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1141,
+    "end": 1441,
+    "src_start": 171450,
+    "src_end": 171750,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2161,
+    "end": 2461,
+    "src_start": 172470,
+    "src_end": 172770,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v03-03",
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 270,
+    "src_start": 213120,
+    "src_end": 213330,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2850,
+    "end": 3150,
+    "src_start": 215910,
+    "src_end": 216210,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3330,
+    "end": 3630,
+    "src_start": 216390,
+    "src_end": 216690,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4470,
+    "end": 4770,
+    "src_start": 217530,
+    "src_end": 217830,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5310,
+    "end": 5610,
+    "src_start": 218370,
+    "src_end": 218670,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v03-04",
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 339,
+    "src_start": 272511,
+    "src_end": 272790,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1779,
+    "end": 2079,
+    "src_start": 274230,
+    "src_end": 274530,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3039,
+    "end": 3339,
+    "src_start": 275490,
+    "src_end": 275790,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4539,
+    "end": 4839,
+    "src_start": 276990,
+    "src_end": 277290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5559,
+    "end": 5859,
+    "src_start": 278010,
+    "src_end": 278310,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v04-01",
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 331,
+    "src_start": 20819,
+    "src_end": 21090,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 571,
+    "end": 871,
+    "src_start": 21330,
+    "src_end": 21630,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2671,
+    "end": 2858,
+    "src_start": 23430,
+    "src_end": 23617,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v04-02",
+  "timeline": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 570,
+    "end": 870,
+    "src_start": 36270,
+    "src_end": 36570,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1230,
+    "end": 1530,
+    "src_start": 36930,
+    "src_end": 37230,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1650,
+    "end": 1950,
+    "src_start": 37350,
+    "src_end": 37650,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v04-03",
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 403,
+    "end": 703,
+    "src_start": 69390,
+    "src_end": 69690,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1963,
+    "end": 2263,
+    "src_start": 70950,
+    "src_end": 71250,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3103,
+    "end": 3403,
+    "src_start": 72090,
+    "src_end": 72390,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v04-04",
+  "timeline": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 97,
+    "end": 397,
+    "src_start": 518670,
+    "src_end": 518970,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3337,
+    "end": 3637,
+    "src_start": 521910,
+    "src_end": 522210,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3757,
+    "end": 4057,
+    "src_start": 522330,
+    "src_end": 522630,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4417,
+    "end": 4717,
+    "src_start": 522990,
+    "src_end": 523290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4837,
+    "end": 5137,
+    "src_start": 523410,
+    "src_end": 523710,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5497,
+    "end": 5797,
+    "src_start": 524070,
+    "src_end": 524370,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v05-01",
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo_9x16",
+  "status": "already_done",
+  "group": "A",
+  "ranges": [
+   [
+    60,
+    272
+   ],
+   [
+    872,
+    1172
+   ],
+   [
+    1652,
+    1952
+   ],
+   [
+    3152,
+    3452
+   ]
+  ]
+ },
+ {
+  "cand": "v05-02",
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 1105,
+    "end": 1405,
+    "src_start": 149670,
+    "src_end": 149970,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2365,
+    "end": 2665,
+    "src_start": 150930,
+    "src_end": 151230,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2905,
+    "end": 3136,
+    "src_start": 151470,
+    "src_end": 151701,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v05-03",
+  "timeline": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 566,
+    "end": 866,
+    "src_start": 359430,
+    "src_end": 359730,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1046,
+    "end": 1346,
+    "src_start": 359910,
+    "src_end": 360210,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2186,
+    "end": 2486,
+    "src_start": 361050,
+    "src_end": 361350,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3386,
+    "end": 3686,
+    "src_start": 362250,
+    "src_end": 362550,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5846,
+    "end": 6146,
+    "src_start": 364710,
+    "src_end": 365010,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v05-04",
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 330,
+    "src_start": 397920,
+    "src_end": 398190,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 930,
+    "end": 1230,
+    "src_start": 398790,
+    "src_end": 399090,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3390,
+    "end": 3690,
+    "src_start": 401250,
+    "src_end": 401550,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4050,
+    "end": 4350,
+    "src_start": 401910,
+    "src_end": 402210,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5490,
+    "end": 5790,
+    "src_start": 403350,
+    "src_end": 403650,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v06-01",
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 750,
+    "end": 1050,
+    "src_start": 39210,
+    "src_end": 39510,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1350,
+    "end": 1650,
+    "src_start": 39810,
+    "src_end": 40110,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2550,
+    "end": 2850,
+    "src_start": 41010,
+    "src_end": 41310,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v06-02",
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 273,
+    "end": 573,
+    "src_start": 78390,
+    "src_end": 78690,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 873,
+    "end": 1173,
+    "src_start": 78990,
+    "src_end": 79290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3393,
+    "end": 3693,
+    "src_start": 81510,
+    "src_end": 81810,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v06-03",
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 630,
+    "end": 930,
+    "src_start": 120570,
+    "src_end": 120870,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1410,
+    "end": 1710,
+    "src_start": 121350,
+    "src_end": 121650,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4050,
+    "end": 4350,
+    "src_start": 123990,
+    "src_end": 124290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5670,
+    "end": 5910,
+    "src_start": 125610,
+    "src_end": 125850,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v06-04",
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 217,
+    "end": 517,
+    "src_start": 325650,
+    "src_end": 325950,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1057,
+    "end": 1357,
+    "src_start": 326490,
+    "src_end": 326790,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1597,
+    "end": 1897,
+    "src_start": 327030,
+    "src_end": 327330,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3397,
+    "end": 3697,
+    "src_start": 328830,
+    "src_end": 329130,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v07-01",
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo_9x16",
+  "status": "already_done",
+  "group": "B",
+  "ranges": [
+   [
+    461,
+    761
+   ],
+   [
+    1361,
+    1661
+   ],
+   [
+    3281,
+    3581
+   ]
+  ]
+ },
+ {
+  "cand": "v07-02",
+  "timeline": "ไฟต์สวยเพื่อน-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 781,
+    "end": 1081,
+    "src_start": 227070,
+    "src_end": 227370,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2401,
+    "end": 2701,
+    "src_start": 228690,
+    "src_end": 228990,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3121,
+    "end": 3421,
+    "src_start": 229410,
+    "src_end": 229710,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v07-03",
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 327,
+    "src_start": 335163,
+    "src_end": 335430,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 687,
+    "end": 987,
+    "src_start": 335790,
+    "src_end": 336090,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1587,
+    "end": 1887,
+    "src_start": 336690,
+    "src_end": 336990,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4527,
+    "end": 4827,
+    "src_start": 339630,
+    "src_end": 339930,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5967,
+    "end": 6267,
+    "src_start": 341070,
+    "src_end": 341370,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v07-04",
+  "timeline": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 459,
+    "end": 759,
+    "src_start": 435630,
+    "src_end": 435930,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1539,
+    "end": 1839,
+    "src_start": 436710,
+    "src_end": 437010,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2739,
+    "end": 3039,
+    "src_start": 437910,
+    "src_end": 438210,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v08-01",
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 340,
+    "src_start": 177050,
+    "src_end": 177330,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2140,
+    "end": 2440,
+    "src_start": 179130,
+    "src_end": 179430,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3460,
+    "end": 3760,
+    "src_start": 180450,
+    "src_end": 180750,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v08-02",
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 296,
+    "end": 596,
+    "src_start": 251130,
+    "src_end": 251430,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 716,
+    "end": 1016,
+    "src_start": 251550,
+    "src_end": 251850,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1676,
+    "end": 1976,
+    "src_start": 252510,
+    "src_end": 252810,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v08-03",
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 224,
+    "end": 524,
+    "src_start": 358710,
+    "src_end": 359010,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1424,
+    "end": 1724,
+    "src_start": 359910,
+    "src_end": 360210,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1904,
+    "end": 2204,
+    "src_start": 360390,
+    "src_end": 360690,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v08-04",
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 472,
+    "end": 772,
+    "src_start": 515070,
+    "src_end": 515370,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2572,
+    "end": 2872,
+    "src_start": 517170,
+    "src_end": 517470,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3052,
+    "end": 3347,
+    "src_start": 517650,
+    "src_end": 517944,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v09-01",
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 158,
+    "end": 458,
+    "src_start": 15570,
+    "src_end": 15870,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 878,
+    "end": 1178,
+    "src_start": 16290,
+    "src_end": 16590,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2738,
+    "end": 3038,
+    "src_start": 18150,
+    "src_end": 18450,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v09-02",
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 390,
+    "end": 690,
+    "src_start": 47310,
+    "src_end": 47610,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1830,
+    "end": 2130,
+    "src_start": 48750,
+    "src_end": 49050,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3270,
+    "end": 3549,
+    "src_start": 50190,
+    "src_end": 50469,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v09-03",
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 407,
+    "end": 707,
+    "src_start": 223650,
+    "src_end": 223950,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1367,
+    "end": 1667,
+    "src_start": 224610,
+    "src_end": 224910,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4367,
+    "end": 4667,
+    "src_start": 227610,
+    "src_end": 227910,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4847,
+    "end": 5147,
+    "src_start": 228090,
+    "src_end": 228390,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5447,
+    "end": 5747,
+    "src_start": 228690,
+    "src_end": 228990,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v09-04",
+  "timeline": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 345,
+    "src_start": 389265,
+    "src_end": 389550,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 465,
+    "end": 765,
+    "src_start": 389670,
+    "src_end": 389970,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1545,
+    "end": 1845,
+    "src_start": 390750,
+    "src_end": 391050,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2205,
+    "end": 2505,
+    "src_start": 391410,
+    "src_end": 391710,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2685,
+    "end": 2985,
+    "src_start": 391890,
+    "src_end": 392190,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4605,
+    "end": 4905,
+    "src_start": 393810,
+    "src_end": 394110,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v10-01",
+  "timeline": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 1223,
+    "end": 1523,
+    "src_start": 32250,
+    "src_end": 32550,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2483,
+    "end": 2783,
+    "src_start": 33510,
+    "src_end": 33810,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3143,
+    "end": 3443,
+    "src_start": 34170,
+    "src_end": 34470,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v10-02",
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 1304,
+    "end": 1604,
+    "src_start": 63210,
+    "src_end": 63510,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2504,
+    "end": 2804,
+    "src_start": 64410,
+    "src_end": 64710,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3884,
+    "end": 4184,
+    "src_start": 65790,
+    "src_end": 66090,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v10-03",
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 1601,
+    "end": 1901,
+    "src_start": 125850,
+    "src_end": 126150,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2741,
+    "end": 3041,
+    "src_start": 126990,
+    "src_end": 127290,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3161,
+    "end": 3368,
+    "src_start": 127410,
+    "src_end": 127616,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v10-04",
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "B",
+  "k_full": 2.15,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 1310,
+    "end": 1610,
+    "src_start": 280830,
+    "src_end": 281130,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1790,
+    "end": 2090,
+    "src_start": 281310,
+    "src_end": 281610,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2210,
+    "end": 2510,
+    "src_start": 281730,
+    "src_end": 282030,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4850,
+    "end": 5150,
+    "src_start": 284370,
+    "src_end": 284670,
+    "props": {
+     "ZoomX": 3.822222,
+     "ZoomY": 3.822222,
+     "Pan": -1419.0,
+     "Tilt": 635.259259,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v11-01",
+  "timeline": "ระวังตัวกินหัว-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 508,
+    "end": 808,
+    "src_start": 12030,
+    "src_end": 12330,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1708,
+    "end": 2008,
+    "src_start": 13230,
+    "src_end": 13530,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2488,
+    "end": 2788,
+    "src_start": 14010,
+    "src_end": 14310,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v11-02",
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 270,
+    "src_start": 186120,
+    "src_end": 186330,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 450,
+    "end": 750,
+    "src_start": 186510,
+    "src_end": 186810,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2190,
+    "end": 2490,
+    "src_start": 188250,
+    "src_end": 188550,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v11-03",
+  "timeline": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 342,
+    "end": 642,
+    "src_start": 268890,
+    "src_end": 269190,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2802,
+    "end": 3102,
+    "src_start": 271350,
+    "src_end": 271650,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3402,
+    "end": 3702,
+    "src_start": 271950,
+    "src_end": 272250,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v11-04",
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 191,
+    "end": 491,
+    "src_start": 299490,
+    "src_end": 299790,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2291,
+    "end": 2591,
+    "src_start": 301590,
+    "src_end": 301890,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4031,
+    "end": 4331,
+    "src_start": 303330,
+    "src_end": 303630,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4511,
+    "end": 4811,
+    "src_start": 303810,
+    "src_end": 304110,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 6911,
+    "end": 7211,
+    "src_start": 306210,
+    "src_end": 306510,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 7691,
+    "end": 7991,
+    "src_start": 306990,
+    "src_end": 307290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v12-01",
+  "timeline": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 427,
+    "end": 727,
+    "src_start": 84990,
+    "src_end": 85290,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1087,
+    "end": 1387,
+    "src_start": 85650,
+    "src_end": 85950,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1507,
+    "end": 1807,
+    "src_start": 86070,
+    "src_end": 86370,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2587,
+    "end": 2887,
+    "src_start": 87150,
+    "src_end": 87450,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5767,
+    "end": 6026,
+    "src_start": 90330,
+    "src_end": 90589,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v12-02",
+  "timeline": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 1303,
+    "end": 1603,
+    "src_start": 118890,
+    "src_end": 119190,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3343,
+    "end": 3643,
+    "src_start": 120930,
+    "src_end": 121230,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 4303,
+    "end": 4603,
+    "src_start": 121890,
+    "src_end": 122190,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5263,
+    "end": 5563,
+    "src_start": 122850,
+    "src_end": 123150,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 5683,
+    "end": 5983,
+    "src_start": 123270,
+    "src_end": 123570,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v12-03",
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 334,
+    "src_start": 224756,
+    "src_end": 225030,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3214,
+    "end": 3514,
+    "src_start": 227910,
+    "src_end": 228210,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3874,
+    "end": 4174,
+    "src_start": 228570,
+    "src_end": 228870,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v12-04",
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 468,
+    "end": 768,
+    "src_start": 363030,
+    "src_end": 363330,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1188,
+    "end": 1488,
+    "src_start": 363750,
+    "src_end": 364050,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1968,
+    "end": 2268,
+    "src_start": 364530,
+    "src_end": 364830,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v13-01",
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 415,
+    "end": 715,
+    "src_start": 57630,
+    "src_end": 57930,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 955,
+    "end": 1255,
+    "src_start": 58170,
+    "src_end": 58470,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3835,
+    "end": 4135,
+    "src_start": 61050,
+    "src_end": 61350,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v13-02",
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 304,
+    "src_start": 102506,
+    "src_end": 102750,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 424,
+    "end": 724,
+    "src_start": 102870,
+    "src_end": 103170,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3304,
+    "end": 3604,
+    "src_start": 105750,
+    "src_end": 106050,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v13-03",
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 544,
+    "end": 844,
+    "src_start": 135450,
+    "src_end": 135750,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 964,
+    "end": 1264,
+    "src_start": 135870,
+    "src_end": 136170,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1504,
+    "end": 1804,
+    "src_start": 136410,
+    "src_end": 136710,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v13-04",
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 132,
+    "end": 432,
+    "src_start": 285390,
+    "src_end": 285690,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 552,
+    "end": 852,
+    "src_start": 285810,
+    "src_end": 286110,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 972,
+    "end": 1272,
+    "src_start": 286230,
+    "src_end": 286530,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v14-01",
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 360,
+    "src_start": 6210,
+    "src_end": 6510,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1140,
+    "end": 1440,
+    "src_start": 7290,
+    "src_end": 7590,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 1680,
+    "end": 1980,
+    "src_start": 7830,
+    "src_end": 8130,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v14-02",
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 60,
+    "end": 330,
+    "src_start": 67500,
+    "src_end": 67770,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 930,
+    "end": 1230,
+    "src_start": 68370,
+    "src_end": 68670,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 3090,
+    "end": 3386,
+    "src_start": 70530,
+    "src_end": 70826,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v14-03",
+  "timeline": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 188,
+    "end": 488,
+    "src_start": 165330,
+    "src_end": 165630,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2228,
+    "end": 2528,
+    "src_start": 167370,
+    "src_end": 167670,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2648,
+    "end": 2948,
+    "src_start": 167790,
+    "src_end": 168090,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ },
+ {
+  "cand": "v14-04",
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo_9x16",
+  "status": "applied",
+  "group": "A",
+  "k_full": 2.5,
+  "v3_enabled": true,
+  "v3_name": "VTuber Zoom",
+  "clips": [
+   {
+    "start": 270,
+    "end": 570,
+    "src_start": 308610,
+    "src_end": 308910,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 690,
+    "end": 990,
+    "src_start": 309030,
+    "src_end": 309330,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   },
+   {
+    "start": 2130,
+    "end": 2430,
+    "src_start": 310470,
+    "src_end": 310770,
+    "props": {
+     "ZoomX": 4.444444,
+     "ZoomY": 4.444444,
+     "Pan": -1650.0,
+     "Tilt": 1232.592593,
+     "CropTop": 0.0,
+     "CropBottom": 0.0,
+     "CropLeft": 0.0,
+     "CropRight": 0.0
+    }
+   }
+  ],
+  "protected_equal": true
+ }
+]

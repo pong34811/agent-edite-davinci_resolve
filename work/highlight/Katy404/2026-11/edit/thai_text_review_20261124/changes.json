@@ -1,0 +1,288 @@
+[
+  {
+    "clip": "v01-01",
+    "old_cues": [
+      54,
+      55
+    ],
+    "start": 58.016,
+    "end": 59.841,
+    "before": [
+      "YamadaYamada-c",
+      "han"
+    ],
+    "after": [
+      "Yamada",
+      "Yamada-chan"
+    ]
+  },
+  {
+    "clip": "v01-04",
+    "old_cues": [
+      48,
+      49
+    ],
+    "start": 50.073,
+    "end": 51.894,
+    "before": [
+      "ThankyouThanky",
+      "ouงั้นแสดงว่า"
+    ],
+    "after": [
+      "Thank you",
+      "Thank you",
+      "งั้นแสดงว่า"
+    ]
+  },
+  {
+    "clip": "v03-01",
+    "old_cues": [
+      44,
+      46
+    ],
+    "start": 82.368,
+    "end": 86.435,
+    "before": [
+      "Icouldhavemade",
+      "hisbodyastunni",
+      "ngworkofart"
+    ],
+    "after": [
+      "I could have",
+      "made his body",
+      "a stunning",
+      "work of art"
+    ]
+  },
+  {
+    "clip": "v03-01",
+    "old_cues": [
+      41,
+      43
+    ],
+    "start": 78.775,
+    "end": 81.511,
+    "before": [
+      "Myfather",
+      "'sdemisestills",
+      "addensme."
+    ],
+    "after": [
+      "My father's",
+      "demise still",
+      "saddens me."
+    ]
+  },
+  {
+    "clip": "v03-01",
+    "old_cues": [
+      39,
+      40
+    ],
+    "start": 68.13,
+    "end": 70.211,
+    "before": [
+      "Anenemyhasbeen",
+      "defeated"
+    ],
+    "after": [
+      "An enemy has",
+      "been defeated"
+    ]
+  },
+  {
+    "clip": "v03-01",
+    "old_cues": [
+      37,
+      38
+    ],
+    "start": 64.897,
+    "end": 67.712,
+    "before": [
+      "andmealone",
+      ",aneyeforbeauty"
+    ],
+    "after": [
+      "and me alone,",
+      "an eye for beauty"
+    ]
+  },
+  {
+    "clip": "v03-01",
+    "old_cues": [
+      33,
+      36
+    ],
+    "start": 60.696,
+    "end": 64.864,
+    "before": [
+      "Iseetheworlddi",
+      "fferentlybecau",
+      "sethecreatorga",
+      "veme,"
+    ],
+    "after": [
+      "I see the world",
+      "differently",
+      "because the",
+      "creator gave me,"
+    ]
+  },
+  {
+    "clip": "v04-04",
+    "old_cues": [
+      8,
+      9
+    ],
+    "start": 13.007,
+    "end": 15.007,
+    "before": [
+      "Congratulation",
+      "s"
+    ],
+    "after": [
+      "Congratulations"
+    ]
+  },
+  {
+    "clip": "v05-01",
+    "old_cues": [
+      33,
+      34
+    ],
+    "start": 51.933,
+    "end": 54.618,
+    "before": [
+      "อ่อDon",
+      "'tStayin27อ๋อ"
+    ],
+    "after": [
+      "อ่อDon't",
+      "Stay in 27 อ๋อ"
+    ]
+  },
+  {
+    "clip": "v05-01",
+    "old_cues": [
+      13,
+      14
+    ],
+    "start": 20.302,
+    "end": 22.264,
+    "before": [
+      "KOFKingofFight",
+      "erKingof"
+    ],
+    "after": [
+      "KOF King of",
+      "Fighter King of"
+    ]
+  },
+  {
+    "clip": "v06-01",
+    "old_cues": [
+      31,
+      32
+    ],
+    "start": 29.893,
+    "end": 32.491,
+    "before": [
+      "AirComboAirCom",
+      "boเออๆ"
+    ],
+    "after": [
+      "Air Combo",
+      "Air Combo เออๆ"
+    ]
+  },
+  {
+    "clip": "v06-02",
+    "old_cues": [
+      43,
+      44
+    ],
+    "start": 51.459,
+    "end": 54.316,
+    "before": [
+      "เอ้าเอ้าเอ้าเอ",
+      "้าโอเคเสร็จไป"
+    ],
+    "after": [
+      "เอ้าเอ้า",
+      "เอ้าเอ้า",
+      "โอเคเสร็จไป"
+    ]
+  },
+  {
+    "clip": "v07-01",
+    "old_cues": [
+      21,
+      23
+    ],
+    "start": 24.402,
+    "end": 28.273,
+    "before": [
+      "SupportFirstPe",
+      "akBigBankAirli",
+      "neเคบอกเลย"
+    ],
+    "after": [
+      "Support First",
+      "Peak Big Bank",
+      "Airline",
+      "เคบอกเลย"
+    ]
+  },
+  {
+    "clip": "v07-03",
+    "old_cues": [
+      82,
+      83
+    ],
+    "start": 70.953,
+    "end": 72.153,
+    "before": [
+      "SylasSylasSyla",
+      "s"
+    ],
+    "after": [
+      "Sylas Sylas",
+      "Sylas"
+    ]
+  },
+  {
+    "clip": "v08-03",
+    "old_cues": [
+      13,
+      14
+    ],
+    "start": 17.335,
+    "end": 19.697,
+    "before": [
+      "RankPatchRankR",
+      "ankPatchใช่ไหม"
+    ],
+    "after": [
+      "Rank Patch",
+      "Rank Rank Patch",
+      "ใช่ไหม"
+    ]
+  },
+  {
+    "clip": "v10-04",
+    "old_cues": [
+      46,
+      47
+    ],
+    "start": 95.542,
+    "end": 97.069,
+    "before": [
+      "สละชีพเพื่อชาต",
+      "ิ"
+    ],
+    "after": [
+      "สละชีพ",
+      "เพื่อชาติ"
+    ]
+  }
+]

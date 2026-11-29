@@ -1,0 +1,394 @@
+{
+ "v01-01": {
+  "segments": 26,
+  "cues": 66,
+  "lint": [
+   "66 cue(s), 0 problem(s)"
+  ]
+ },
+ "v01-02": {
+  "segments": 52,
+  "cues": 163,
+  "lint": [
+   "163 cue(s), 0 problem(s)"
+  ]
+ },
+ "v01-03": {
+  "segments": 21,
+  "cues": 53,
+  "lint": [
+   "53 cue(s), 0 problem(s)"
+  ]
+ },
+ "v01-04": {
+  "segments": 19,
+  "cues": 52,
+  "lint": [
+   "52 cue(s), 0 problem(s)"
+  ]
+ },
+ "v02-01": {
+  "segments": 11,
+  "cues": 37,
+  "lint": [
+   "37 cue(s), 0 problem(s)"
+  ]
+ },
+ "v02-02": {
+  "segments": 13,
+  "cues": 37,
+  "lint": [
+   "37 cue(s), 0 problem(s)"
+  ]
+ },
+ "v02-03": {
+  "segments": 12,
+  "cues": 29,
+  "lint": [
+   "29 cue(s), 0 problem(s)"
+  ]
+ },
+ "v02-04": {
+  "segments": 7,
+  "cues": 21,
+  "lint": [
+   "21 cue(s), 0 problem(s)"
+  ]
+ },
+ "v03-01": {
+  "segments": 17,
+  "cues": 52,
+  "lint": [
+   "52 cue(s), 0 problem(s)"
+  ]
+ },
+ "v03-02": {
+  "segments": 9,
+  "cues": 44,
+  "lint": [
+   "44 cue(s), 0 problem(s)"
+  ]
+ },
+ "v03-03": {
+  "segments": 15,
+  "cues": 45,
+  "lint": [
+   "45 cue(s), 0 problem(s)"
+  ]
+ },
+ "v03-04": {
+  "segments": 19,
+  "cues": 82,
+  "lint": [
+   "82 cue(s), 0 problem(s)"
+  ]
+ },
+ "v04-01": {
+  "segments": 7,
+  "cues": 26,
+  "lint": [
+   "26 cue(s), 0 problem(s)"
+  ]
+ },
+ "v04-02": {
+  "segments": 17,
+  "cues": 69,
+  "lint": [
+   "69 cue(s), 0 problem(s)"
+  ]
+ },
+ "v04-03": {
+  "segments": 14,
+  "cues": 51,
+  "lint": [
+   "51 cue(s), 0 problem(s)"
+  ]
+ },
+ "v04-04": {
+  "segments": 30,
+  "cues": 105,
+  "lint": [
+   "105 cue(s), 0 problem(s)"
+  ]
+ },
+ "v05-01": {
+  "segments": 17,
+  "cues": 50,
+  "lint": [
+   "50 cue(s), 0 problem(s)"
+  ]
+ },
+ "v05-02": {
+  "segments": 15,
+  "cues": 62,
+  "lint": [
+   "62 cue(s), 0 problem(s)"
+  ]
+ },
+ "v05-03": {
+  "segments": 17,
+  "cues": 54,
+  "lint": [
+   "54 cue(s), 0 problem(s)"
+  ]
+ },
+ "v05-04": {
+  "segments": 21,
+  "cues": 100,
+  "lint": [
+   "100 cue(s), 0 problem(s)"
+  ]
+ },
+ "v06-01": {
+  "segments": 13,
+  "cues": 53,
+  "lint": [
+   "53 cue(s), 0 problem(s)"
+  ]
+ },
+ "v06-02": {
+  "segments": 20,
+  "cues": 57,
+  "lint": [
+   "57 cue(s), 0 problem(s)"
+  ]
+ },
+ "v06-03": {
+  "segments": 25,
+  "cues": 65,
+  "lint": [
+   "65 cue(s), 0 problem(s)"
+  ]
+ },
+ "v06-04": {
+  "segments": 24,
+  "cues": 81,
+  "lint": [
+   "81 cue(s), 0 problem(s)"
+  ]
+ },
+ "v07-01": {
+  "segments": 12,
+  "cues": 48,
+  "lint": [
+   "48 cue(s), 0 problem(s)"
+  ]
+ },
+ "v07-02": {
+  "segments": 10,
+  "cues": 49,
+  "lint": [
+   "49 cue(s), 0 problem(s)"
+  ]
+ },
+ "v07-03": {
+  "segments": 20,
+  "cues": 116,
+  "lint": [
+   "116 cue(s), 0 problem(s)"
+  ]
+ },
+ "v07-04": {
+  "segments": 14,
+  "cues": 53,
+  "lint": [
+   "53 cue(s), 0 problem(s)"
+  ]
+ },
+ "v08-01": {
+  "segments": 13,
+  "cues": 68,
+  "lint": [
+   "68 cue(s), 0 problem(s)"
+  ]
+ },
+ "v08-02": {
+  "segments": 8,
+  "cues": 31,
+  "lint": [
+   "31 cue(s), 0 problem(s)"
+  ]
+ },
+ "v08-03": {
+  "segments": 11,
+  "cues": 56,
+  "lint": [
+   "56 cue(s), 0 problem(s)"
+  ]
+ },
+ "v08-04": {
+  "segments": 9,
+  "cues": 56,
+  "lint": [
+   "56 cue(s), 0 problem(s)"
+  ]
+ },
+ "v09-01": {
+  "segments": 9,
+  "cues": 43,
+  "lint": [
+   "43 cue(s), 0 problem(s)"
+  ]
+ },
+ "v09-02": {
+  "segments": 10,
+  "cues": 32,
+  "lint": [
+   "32 cue(s), 0 problem(s)"
+  ]
+ },
+ "v09-03": {
+  "segments": 8,
+  "cues": 47,
+  "lint": [
+   "47 cue(s), 0 problem(s)"
+  ]
+ },
+ "v09-04": {
+  "segments": 16,
+  "cues": 83,
+  "lint": [
+   "83 cue(s), 0 problem(s)"
+  ]
+ },
+ "v10-01": {
+  "segments": 13,
+  "cues": 65,
+  "lint": [
+   "65 cue(s), 0 problem(s)"
+  ]
+ },
+ "v10-02": {
+  "segments": 16,
+  "cues": 62,
+  "lint": [
+   "62 cue(s), 0 problem(s)"
+  ]
+ },
+ "v10-03": {
+  "segments": 16,
+  "cues": 49,
+  "lint": [
+   "49 cue(s), 0 problem(s)"
+  ]
+ },
+ "v10-04": {
+  "segments": 15,
+  "cues": 47,
+  "lint": [
+   "47 cue(s), 0 problem(s)"
+  ]
+ },
+ "v11-01": {
+  "segments": 18,
+  "cues": 60,
+  "lint": [
+   "60 cue(s), 0 problem(s)"
+  ]
+ },
+ "v11-02": {
+  "segments": 12,
+  "cues": 32,
+  "lint": [
+   "32 cue(s), 0 problem(s)"
+  ]
+ },
+ "v11-03": {
+  "segments": 19,
+  "cues": 60,
+  "lint": [
+   "60 cue(s), 0 problem(s)"
+  ]
+ },
+ "v11-04": {
+  "segments": 40,
+  "cues": 104,
+  "lint": [
+   "104 cue(s), 0 problem(s)"
+  ]
+ },
+ "v12-01": {
+  "segments": 20,
+  "cues": 85,
+  "lint": [
+   "85 cue(s), 0 problem(s)"
+  ]
+ },
+ "v12-02": {
+  "segments": 21,
+  "cues": 97,
+  "lint": [
+   "97 cue(s), 0 problem(s)"
+  ]
+ },
+ "v12-03": {
+  "segments": 17,
+  "cues": 52,
+  "lint": [
+   "52 cue(s), 0 problem(s)"
+  ]
+ },
+ "v12-04": {
+  "segments": 12,
+  "cues": 52,
+  "lint": [
+   "52 cue(s), 0 problem(s)"
+  ]
+ },
+ "v13-01": {
+  "segments": 18,
+  "cues": 55,
+  "lint": [
+   "55 cue(s), 0 problem(s)"
+  ]
+ },
+ "v13-02": {
+  "segments": 15,
+  "cues": 48,
+  "lint": [
+   "48 cue(s), 0 problem(s)"
+  ]
+ },
+ "v13-03": {
+  "segments": 17,
+  "cues": 47,
+  "lint": [
+   "47 cue(s), 0 problem(s)"
+  ]
+ },
+ "v13-04": {
+  "segments": 11,
+  "cues": 33,
+  "lint": [
+   "33 cue(s), 0 problem(s)"
+  ]
+ },
+ "v14-01": {
+  "segments": 11,
+  "cues": 56,
+  "lint": [
+   "56 cue(s), 0 problem(s)"
+  ]
+ },
+ "v14-02": {
+  "segments": 9,
+  "cues": 53,
+  "lint": [
+   "53 cue(s), 0 problem(s)"
+  ]
+ },
+ "v14-03": {
+  "segments": 8,
+  "cues": 46,
+  "lint": [
+   "46 cue(s), 0 problem(s)"
+  ]
+ },
+ "v14-04": {
+  "segments": 14,
+  "cues": 55,
+  "lint": [
+   "55 cue(s), 0 problem(s)"
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "cues": 29,
+ "skipped_segments": [
+  {
+   "start": 67.32,
+   "end": 67.7,
+   "text": "ไฟน��ระบาย",
+   "why": "avg_logprob -2.83"
+  },
+  {
+   "start": 68.12,
+   "end": 70.35,
+   "text": "เฮ้ยๆๆๆๆๆ ตก Brothers",
+   "why": "avg_logprob -2.83"
+  },
+  {
+   "start": 86.36,
+   "end": 117.28,
+   "text": "อ๋อ ต้องกำลังซื้อ",
+   "why": "avg_logprob -2.83"
+  },
+  {
+   "start": 117.28,
+   "end": 117.4,
+   "text": "θ",
+   "why": "avg_logprob -2.83"
+  },
+  {
+   "start": 131.87,
+   "end": 135.15,
+   "text": "นาย ฮิฮิฮิฮิ ฮึ โอเค",
+   "why": "repetition"
+  }
+ ],
+ "over_chars": [],
+ "dropped_latin": [
+  "Pattton",
+  "kungk",
+  "uses",
+  "quis"
+ ]
+}

@@ -1,0 +1,1975 @@
+[
+ {
+  "clip": "v01-01",
+  "timeline": "เข้าแถวก่อนกลับบ้าน-Minecraft-vdo",
+  "items": 32,
+  "cues": 32,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v01-02",
+  "timeline": "อัญเชิญบอสวิเทอร์ 3 ตัว ไม่ไหวแล้ว-Minecraft-vdo",
+  "items": 68,
+  "cues": 68,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v01-03",
+  "timeline": "ตื่นสาย เสียงเหมือนเอสเปรสโซ 10 ช็อต-Minecraft-vdo",
+  "items": 38,
+  "cues": 38,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v01-04",
+  "timeline": "เล่นวาโลจนชิน กด B เปิดของ-Minecraft-vdo",
+  "items": 47,
+  "cues": 47,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v02-01",
+  "timeline": "ลืมเปิดไมค์ เทคสอง-Arena of Valor (RoV)-vdo",
+  "items": 34,
+  "cues": 34,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v02-02",
+  "timeline": "ไล่ล่าจนหนีไม่รอด-Arena of Valor (RoV)-vdo",
+  "items": 21,
+  "cues": 21,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v02-03",
+  "timeline": "กดปุ๊บแคนเซิลเลย-Arena of Valor (RoV)-vdo",
+  "items": 32,
+  "cues": 32,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v02-04",
+  "timeline": "จุดจบของคนหิว-Arena of Valor (RoV)-vdo",
+  "items": 22,
+  "cues": 22,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v03-01",
+  "timeline": "เฟิร์สบลัด เกิร์ตบูม-Arena of Valor (RoV)-vdo",
+  "items": 39,
+  "cues": 39,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v03-02",
+  "timeline": "สกอร์ 12.2 ไม่ได้ MVP-Arena of Valor (RoV)-vdo",
+  "items": 48,
+  "cues": 48,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v03-03",
+  "timeline": "ตามทางแม่ สวย ช่วยด้วย-Arena of Valor (RoV)-vdo",
+  "items": 39,
+  "cues": 39,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v03-04",
+  "timeline": "จะลั่นวงการเกม-Arena of Valor (RoV)-vdo",
+  "items": 62,
+  "cues": 62,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v04-01",
+  "timeline": "ซื้อคอมใหม่หมดไปสี่หมื่น-Monster Hunter World-vdo",
+  "items": 19,
+  "cues": 19,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v04-02",
+  "timeline": "มังกรฟ้าผ่าสีแดง สวยมาก-Monster Hunter World-vdo",
+  "items": 56,
+  "cues": 56,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v04-03",
+  "timeline": "โดนมอนข้างทางตอนรีโหลด-Monster Hunter World-vdo",
+  "items": 44,
+  "cues": 44,
+  "bad_count": 0,
+  "bad_first": []
+ },
+ {
+  "clip": "v04-04",
+  "timeline": "จำชื่อท่า KOF ไม่ได้-Ever Planet-vdo",
+  "items": 44,
+  "cues": 88,
+  "bad_count": 45,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 44,
+    "cues": 88
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 9 vs 34",
+     "end 99 vs 89",
+     "text 'เธอยังคงสงสัย' vs 'คือขึ้นเครดิต'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 113 vs 91",
+     "end 201 vs 111",
+     "text 'ตัวอะไรใน K' vs 'แล้ว'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 203 vs 113",
+     "end 234 vs 161",
+     "text '.O.F ว่ะ' vs 'ยินดีด้วยคุณเค'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 236 vs 174",
+     "end 290 vs 264",
+     "text 'ฉันว่าฉันก็ตาม' vs 'จบไอ้บอลแล้ว'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v05-01",
+  "timeline": "ฉันไม่ใช่อาร์เชอร์ ฉันคือโจร-Ever Planet-vdo",
+  "items": 55,
+  "cues": 44,
+  "bad_count": 45,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 55,
+    "cues": 44
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 61 vs 9",
+     "end 102 vs 99",
+     "text 'สภาพชั้นไม่' vs 'เธอยังคงสงสัย'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 104 vs 113",
+     "end 139 vs 201",
+     "text 'เหมือน Assure' vs 'ตัวอะไรใน K'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 143 vs 203",
+     "end 208 vs 234",
+     "text 'เหมือนโจนแล้ว' vs '.O.F ว่ะ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 210 vs 236",
+     "end 236 vs 290",
+     "text 'ไอ้เหี้ย' vs 'ฉันว่าฉันก็ตาม'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v05-02",
+  "timeline": "บอสเกิดแล้ว ทำไมเลือดลดทุกชั้น-Ever Planet-vdo",
+  "items": 36,
+  "cues": 55,
+  "bad_count": 37,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 36,
+    "cues": 55
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 2894 vs 61",
+     "end 2941 vs 102",
+     "text 'ทำไมเลือดมันลด' vs 'สภาพชั้นไม่'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 2952 vs 104",
+     "end 3022 vs 139",
+     "text 'ทำไมตัดพีคมัน' vs 'เหมือน Assure'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 3024 vs 143",
+     "end 3112 vs 208",
+     "text 'ลดลงทุกชั้น' vs 'เหมือนโจนแล้ว'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 3115 vs 210",
+     "end 3145 vs 236",
+     "text 'ปังเหรอ' vs 'ไอ้เหี้ย'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v05-03",
+  "timeline": "ไปจับใบดำใบแดง-Ever Planet-vdo",
+  "items": 86,
+  "cues": 36,
+  "bad_count": 37,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 86,
+    "cues": 36
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 9 vs 2894",
+     "end 49 vs 2941",
+     "text 'เดี๋ยวโดนเรียก' vs 'ทำไมเลือดมันลด'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 51 vs 2952",
+     "end 99 vs 3022",
+     "text 'ไงเดี๋ยวเค้า' vs 'ทำไมตัดพีคมัน'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 101 vs 3024",
+     "end 191 vs 3112",
+     "text 'ส่งจดหมาย' vs 'ลดลงทุกชั้น'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 227 vs 3115",
+     "end 258 vs 3145",
+     "text 'มาแล้วเดี๋ยว' vs 'ปังเหรอ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v05-04",
+  "timeline": "เล่นหลายคนหาตัวเองไม่เจอ-Castle Crashers-vdo",
+  "items": 37,
+  "cues": 86,
+  "bad_count": 38,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 37,
+    "cues": 86
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 15 vs 9",
+     "end 45 vs 49",
+     "text 'แล้วคนไม่ได้' vs 'เดี๋ยวโดนเรียก'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 47 vs 51",
+     "end 83 vs 99",
+     "text 'มองตัวเองเลย' vs 'ไงเดี๋ยวเค้า'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 347 vs 101",
+     "end 415 vs 191",
+     "text 'เวลาเล่นหลายคน' vs 'ส่งจดหมาย'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 425 vs 227",
+     "end 435 vs 258",
+     "text 'สิ่งที่' vs 'มาแล้วเดี๋ยว'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v06-01",
+  "timeline": "บอสไม่ยอมตาย กองเชียร์บังจอ-Castle Crashers-vdo",
+  "items": 23,
+  "cues": 37,
+  "bad_count": 24,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 23,
+    "cues": 37
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 2001 vs 15",
+     "end 2058 vs 45",
+     "text 'แฟนครบกูนี่ห' vs 'แล้วคนไม่ได้'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 2060 vs 47",
+     "end 2071 vs 83",
+     "text 'น่ะ' vs 'มองตัวเองเลย'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 2073 vs 347",
+     "end 2163 vs 415",
+     "text 'ใครอยากเป็น' vs 'เวลาเล่นหลายคน'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 2200 vs 425",
+     "end 2237 vs 435",
+     "text 'นิสมภาภาร์มรุ' vs 'สิ่งที่'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v06-02",
+  "timeline": "วิ่งหนีจนรอด-Castle Crashers-vdo",
+  "items": 44,
+  "cues": 23,
+  "bad_count": 24,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 44,
+    "cues": 23
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 34 vs 2001",
+     "end 98 vs 2058",
+     "text 'โอเคด่านอารมณ์' vs 'แฟนครบกูนี่ห'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 100 vs 2060",
+     "end 130 vs 2071",
+     "text 'ลง' vs 'น่ะ'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 135 vs 2073",
+     "end 165 vs 2163",
+     "text 'ใช่' vs 'ใครอยากเป็น'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 317 vs 2200",
+     "end 382 vs 2237",
+     "text 'ใช่มันคับวิ่ง' vs 'นิสมภาภาร์มรุ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v06-03",
+  "timeline": "ขนมปังแปลงร่าง-Castle Crashers-vdo",
+  "items": 60,
+  "cues": 44,
+  "bad_count": 45,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 60,
+    "cues": 44
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 0 vs 34",
+     "end 66 vs 98",
+     "text 'อันนี้อะ' vs 'โอเคด่านอารมณ์'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 117 vs 100",
+     "end 169 vs 130",
+     "text 'เดี๋ยวนะเราก็' vs 'ลง'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 171 vs 135",
+     "end 205 vs 165",
+     "text 'มานี้' vs 'ใช่'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 275 vs 317",
+     "end 314 vs 382",
+     "text 'ไม่แน่ใจว่า' vs 'ใช่มันคับวิ่ง'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v06-04",
+  "timeline": "พูดชื่อปุ๊บโดนแย่งปั๊บ-League of Legends-vdo",
+  "items": 38,
+  "cues": 60,
+  "bad_count": 39,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 38,
+    "cues": 60
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 17 vs 0",
+     "text 'มันไม่นับสิพี่' vs 'อันนี้อะ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 73 vs 117",
+     "end 93 vs 169",
+     "text 'ตอนนี้ผม' vs 'เดี๋ยวนะเราก็'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 95 vs 171",
+     "end 144 vs 205",
+     "text 'บริสุทธิ์แล้ว' vs 'มานี้'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 146 vs 275",
+     "end 176 vs 314",
+     "text 'นะพี่' vs 'ไม่แน่ใจว่า'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v07-01",
+  "timeline": "ไฟต์สวยเพื่อน-League of Legends-vdo",
+  "items": 52,
+  "cues": 38,
+  "bad_count": 39,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 52,
+    "cues": 38
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 13 vs 17",
+     "end 55 vs 67",
+     "text 'งั้นกูอัพคิว' vs 'มันไม่นับสิพี่'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 57 vs 73",
+     "end 98 vs 93",
+     "text 'ก่อนแล้วกูเปิด' vs 'ตอนนี้ผม'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 100 vs 95",
+     "end 140 vs 144",
+     "text 'สกิลก่อนเลย' vs 'บริสุทธิ์แล้ว'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 238 vs 146",
+     "end 281 vs 176",
+     "text 'เอาของสัมมานา' vs 'นะพี่'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v07-02",
+  "timeline": "ตายฟรีเพราะป่า แค้นมาก-League of Legends-vdo",
+  "items": 82,
+  "cues": 52,
+  "bad_count": 53,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 82,
+    "cues": 52
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 1 vs 13",
+     "end 42 vs 55",
+     "text 'ไอ้เหี้ยมัน' vs 'งั้นกูอัพคิว'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 44 vs 57",
+     "end 90 vs 98",
+     "text 'เดินมางู้งู้' vs 'ก่อนแล้วกูเปิด'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 94 vs 100",
+     "end 122 vs 140",
+     "text 'แล้วแบบพี่' vs 'สกิลก่อนเลย'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 124 vs 238",
+     "end 179 vs 281",
+     "text 'หน่อยแบบว่าพอ' vs 'เอาของสัมมานา'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v07-03",
+  "timeline": "ยิงไม่โดนเหรอ หลบต้นไม้-League of Legends-vdo",
+  "items": 57,
+  "cues": 82,
+  "bad_count": 58,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 57,
+    "cues": 82
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 114 vs 1",
+     "end 201 vs 42",
+     "text 'นี่..มึงยิงกูไม่' vs 'ไอ้เหี้ยมัน'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 203 vs 44",
+     "end 237 vs 90",
+     "text 'ได้หรอเพราะกู' vs 'เดินมางู้งู้'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 239 vs 94",
+     "end 280 vs 122",
+     "text 'มีต้นไม้' vs 'แล้วแบบพี่'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 360 vs 124",
+     "end 450 vs 179",
+     "text 'ไอ้ขระ' vs 'หน่อยแบบว่าพอ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v07-04",
+  "timeline": "ใช้แอปอะไรเป็น VTuber-League of Legends-vdo",
+  "items": 58,
+  "cues": 57,
+  "bad_count": 58,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 58,
+    "cues": 57
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 15 vs 114",
+     "end 105 vs 201",
+     "text 'ใช้แอปอะไรทํา' vs 'นี่..มึงยิงกูไม่'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 110 vs 203",
+     "end 159 vs 237",
+     "text 'แบบที่ได้ครับ' vs 'ได้หรอเพราะกู'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 170 vs 239",
+     "end 260 vs 280",
+     "text 'เอ่อ Model หรอ' vs 'มีต้นไม้'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 285 vs 360",
+     "end 375 vs 450",
+     "text 'Model V 2' vs 'ไอ้ขระ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v08-01",
+  "timeline": "บทจะตึงก็ตึง-League of Legends-vdo",
+  "items": 25,
+  "cues": 58,
+  "bad_count": 26,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 25,
+    "cues": 58
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 62 vs 15",
+     "end 92 vs 105",
+     "text 'อุ๊ยอะ!' vs 'ใช้แอปอะไรทํา'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 360 vs 110",
+     "end 402 vs 159",
+     "text 'ถอยเถอะไอเหี้ย' vs 'แบบที่ได้ครับ'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 404 vs 170",
+     "end 449 vs 260",
+     "text 'ถอยเถอะ' vs 'เอ่อ Model หรอ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 451 vs 285",
+     "end 541 vs 375",
+     "text 'ถ้าเป็น' vs 'Model V 2'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v08-02",
+  "timeline": "เราทำบาปทำกรรมอะไรไว้-League of Legends-vdo",
+  "items": 58,
+  "cues": 25,
+  "bad_count": 26,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 58,
+    "cues": 25
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 34 vs 62",
+     "end 122 vs 92",
+     "text 'ก็...ไหนรู้สิ' vs 'อุ๊ยอะ!'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 142 vs 360",
+     "end 177 vs 402",
+     "text 'ไซออนเนี่ยจะ' vs 'ถอยเถอะไอเหี้ย'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 179 vs 404",
+     "end 209 vs 449",
+     "text 'ตึง' vs 'ถอยเถอะ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 275 vs 451",
+     "end 328 vs 541",
+     "text 'ใช่...อูหูไดมอน' vs 'ถ้าเป็น'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v08-03",
+  "timeline": "ไลฟ์แบบโจร ไม่มีตาราง-League of Legends-vdo",
+  "items": 44,
+  "cues": 58,
+  "bad_count": 45,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 44,
+    "cues": 58
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 15 vs 34",
+     "end 65 vs 122",
+     "text 'สุดยอดนี่' vs 'ก็...ไหนรู้สิ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 67 vs 142",
+     "end 96 vs 177",
+     "text 'น่าจะเป็นไลค์' vs 'ไซออนเนี่ยจะ'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 98 vs 179",
+     "end 128 vs 209",
+     "text 'แรกที่เล่นสาม' vs 'ตึง'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 130 vs 275",
+     "end 206 vs 328",
+     "text 'ชั่วโมงคนดูอีก' vs 'ใช่...อูหูไดมอน'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v08-04",
+  "timeline": "หัวก้อยชิบหาย-League of Legends-vdo",
+  "items": 22,
+  "cues": 44,
+  "bad_count": 23,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 22,
+    "cues": 44
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 20 vs 15",
+     "end 58 vs 65",
+     "text 'ไอเนียลเฟคนิ้ว' vs 'สุดยอดนี่'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 60 vs 67",
+     "end 100 vs 96",
+     "text 'จัดเลยยังไม่' vs 'น่าจะเป็นไลค์'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 115 vs 98",
+     "end 205 vs 128",
+     "text 'เนรย์' vs 'แรกที่เล่นสาม'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 225 vs 130",
+     "end 260 vs 206",
+     "text 'แห่งหัวก้อย' vs 'ชั่วโมงคนดูอีก'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v09-01",
+  "timeline": "ทีมเราทำอะไรไม่ได้-League of Legends-vdo",
+  "items": 20,
+  "cues": 22,
+  "bad_count": 21,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 20,
+    "cues": 22
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 32 vs 20",
+     "end 78 vs 58",
+     "text 'โอเคไม่โดนจบ' vs 'ไอเนียลเฟคนิ้ว'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 84 vs 60",
+     "end 114 vs 100",
+     "text 'carry' vs 'จัดเลยยังไม่'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 230 vs 115",
+     "end 320 vs 205",
+     "text 'แฟล์เอ้ย' vs 'เนรย์'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 461 vs 225",
+     "end 534 vs 260",
+     "text 'เอาตั้งแมพไอ้' vs 'แห่งหัวก้อย'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v09-02",
+  "timeline": "เจอคนไทยแต่เปลี่ยนภาษาไม่ได้-League of Legends-vdo",
+  "items": 45,
+  "cues": 20,
+  "bad_count": 21,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 45,
+    "cues": 20
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 94 vs 32",
+     "end 138 vs 78",
+     "text 'อยากลองบิวต์' vs 'โอเคไม่โดนจบ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 147 vs 84",
+     "end 189 vs 114",
+     "text 'เดี๋ยวเดี๋ยว' vs 'carry'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 191 vs 230",
+     "end 210 vs 320",
+     "text 'เดี๋ยวจะลอง' vs 'แฟล์เอ้ย'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 212 vs 461",
+     "end 240 vs 534",
+     "text 'เล่นบิวต์หนึ่ง' vs 'เอาตั้งแมพไอ้'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v09-03",
+  "timeline": "แพ้ห้าตาติด ขอไปนอน-League of Legends-vdo",
+  "items": 73,
+  "cues": 45,
+  "bad_count": 46,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 73,
+    "cues": 45
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 0 vs 94",
+     "end 44 vs 138",
+     "text 'ทําอะไรได้อ่ะ' vs 'อยากลองบิวต์'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 105 vs 147",
+     "end 183 vs 189",
+     "text 'มันมันก็มันมัน' vs 'เดี๋ยวเดี๋ยว'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 185 vs 191",
+     "end 219 vs 210",
+     "text 'ก็เหมือนมันก็' vs 'เดี๋ยวจะลอง'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 221 vs 212",
+     "end 250 vs 240",
+     "text 'เหมือนเกมที่' vs 'เล่นบิวต์หนึ่ง'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v09-04",
+  "timeline": "สตัน 1 วิ ติดนาน 1 นาที-Ever Planet-vdo",
+  "items": 33,
+  "cues": 73,
+  "bad_count": 34,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 33,
+    "cues": 73
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 152 vs 0",
+     "end 186 vs 44",
+     "text 'เจอมอนต์' vs 'ทําอะไรได้อ่ะ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 188 vs 105",
+     "end 220 vs 183",
+     "text 'ทําสตั๊กเกอร์' vs 'มันมันก็มันมัน'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 222 vs 185",
+     "end 304 vs 219",
+     "text 'ครับช่วยด้วยอะ' vs 'ก็เหมือนมันก็'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 356 vs 221",
+     "end 386 vs 250",
+     "text 'ฮะเดี๋ยวผม' vs 'เหมือนเกมที่'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v10-01",
+  "timeline": "เดินไม่ได้แล้วชีวิต-Ever Planet-vdo",
+  "items": 49,
+  "cues": 33,
+  "bad_count": 34,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 49,
+    "cues": 33
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 15 vs 152",
+     "end 63 vs 186",
+     "text 'นี่แหละบอสใหญ่' vs 'เจอมอนต์'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 65 vs 188",
+     "end 152 vs 220",
+     "text 'เอาล่ะ' vs 'ทําสตั๊กเกอร์'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 164 vs 222",
+     "end 192 vs 304",
+     "text 'ฆ่าเกี่ยวตัว' vs 'ครับช่วยด้วยอะ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 194 vs 356",
+     "end 211 vs 386",
+     "text 'นี้ได้' vs 'ฮะเดี๋ยวผม'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v10-02",
+  "timeline": "ชอบมันลูก ฟ้าแสนโวลต์-Ever Planet-vdo",
+  "items": 41,
+  "cues": 49,
+  "bad_count": 42,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 41,
+    "cues": 49
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 57 vs 15",
+     "end 88 vs 63",
+     "text 'ห้ากูหา' vs 'นี่แหละบอสใหญ่'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 91 vs 65",
+     "end 108 vs 152",
+     "text 'ประโยชน์จะ' vs 'เอาล่ะ'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 110 vs 164",
+     "end 139 vs 192",
+     "text 'เสร็จละ' vs 'ฆ่าเกี่ยวตัว'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 141 vs 194",
+     "end 225 vs 211",
+     "text 'จากกาย' vs 'นี้ได้'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v10-03",
+  "timeline": "สละชีพได้แต่อย่าตาย-Ever Planet-vdo",
+  "items": 41,
+  "cues": 41,
+  "bad_count": 41,
+  "bad_first": [
+   {
+    "cue": 1,
+    "reasons": [
+     "start 136 vs 57",
+     "end 162 vs 88",
+     "text 'ประเด็นคือ' vs 'ห้ากูหา'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 164 vs 91",
+     "end 196 vs 108",
+     "text 'เลือก Boss Lee' vs 'ประโยชน์จะ'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 202 vs 110",
+     "end 292 vs 139",
+     "text 'ด้วยนั้นค่ะ' vs 'เสร็จละ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 482 vs 141",
+     "end 563 vs 225",
+     "text 'มาผม..มสละชีฟผมม' vs 'จากกาย'"
+    ]
+   },
+   {
+    "cue": 5,
+    "reasons": [
+     "start 565 vs 230",
+     "end 595 vs 270",
+     "text 'สละชีฟ' vs 'มันเลยพี่กาจู'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v10-04",
+  "timeline": "ลืมซื้อยา-Castle Crashers-vdo",
+  "items": 44,
+  "cues": 41,
+  "bad_count": 42,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 44,
+    "cues": 41
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 0 vs 136",
+     "end 40 vs 162",
+     "text 'เฮ้ยอุปัติ' vs 'ประเด็นคือ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 42 vs 164",
+     "end 72 vs 196",
+     "text 'ศาสตร์มา' vs 'เลือก Boss Lee'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 96 vs 202",
+     "end 186 vs 292",
+     "text 'อุปัติศาสตร์' vs 'ด้วยนั้นค่ะ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 235 vs 482",
+     "end 325 vs 563",
+     "text 'สร้าง' vs 'มาผม..มสละชีฟผมม'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v11-01",
+  "timeline": "มอนที่เลวที่สุด ไม่ตีผม-Minecraft-vdo",
+  "items": 57,
+  "cues": 52,
+  "bad_count": 53,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 57,
+    "cues": 52
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 1906 vs 43",
+     "end 1935 vs 73",
+     "text 'ปลอกปิดถ้าปลอก' vs 'นต้องเป็นการ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 1937 vs 75",
+     "end 1964 vs 99",
+     "text 'ปิดไม่ให้มัน' vs 'การบาดอ่ะ'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 1966 vs 105",
+     "end 2021 vs 131",
+     "text 'ออกไปแป๊บจะได้' vs 'รองเท้า'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 2023 vs 134",
+     "end 2059 vs 185",
+     "text 'ไม่ต้องตีเรท' vs 'รองเท้าคือ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v11-02",
+  "timeline": "คนเริ่มต้นต้องเป็นคนจบเอง-Minecraft-vdo",
+  "items": 44,
+  "cues": 44,
+  "bad_count": 44,
+  "bad_first": [
+   {
+    "cue": 1,
+    "reasons": [
+     "start 7 vs 0",
+     "end 54 vs 40",
+     "text 'ได้ยายอันนั้น' vs 'เฮ้ยอุปัติ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 56 vs 42",
+     "end 90 vs 72",
+     "text 'ไม่เฉยอะแล้ว' vs 'ศาสตร์มา'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 92 vs 96",
+     "end 182 vs 186",
+     "text 'พี่ก็และ' vs 'อุปัติศาสตร์'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 982 vs 235",
+     "end 1072 vs 325",
+     "text 'ดก' vs 'สร้าง'"
+    ]
+   },
+   {
+    "cue": 5,
+    "reasons": [
+     "start 2867 vs 427",
+     "end 2909 vs 458",
+     "text 'ไปเม่ง' vs 'คืนใหญ่นะ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v11-03",
+  "timeline": "คนดูหาว่าเป็นแฟนบอย-Minecraft-vdo",
+  "items": 31,
+  "cues": 44,
+  "bad_count": 32,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 31,
+    "cues": 44
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 5 vs 0",
+     "end 59 vs 90",
+     "text 'สงสัยอะไรเหรอ...' vs 'อ่ะ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 62 vs 414",
+     "end 99 vs 452",
+     "text 'คุณ...พร' vs 'แม่ง'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 135 vs 460",
+     "end 159 vs 503",
+     "text 'ขอบคุณมาก' vs 'ไม่ตายสักที'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 161 vs 505",
+     "end 218 vs 520",
+     "text 'คนนึงเขาพร,คน' vs 'เหี้ย'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v11-04",
+  "timeline": "บ้านคือ supply chain-Minecraft-vdo",
+  "items": 44,
+  "cues": 55,
+  "bad_count": 45,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 44,
+    "cues": 55
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 9 vs 31",
+     "end 57 vs 66",
+     "text 'จะมาอัพเกรด' vs 'เนี่ย'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 59 vs 72",
+     "end 141 vs 96",
+     "text 'บ้านให้มันดูมี' vs 'ไอ้อุ่นที่'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 151 vs 98",
+     "end 161 vs 122",
+     "text 'ดู' vs 'คุ้นเคย'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 163 vs 125",
+     "end 200 vs 215",
+     "text 'เป็นผู้เป็นคน' vs 'พี่มันปามีดอ่ะ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v12-01",
+  "timeline": "ไก่ตัวเดียวล่าเป็นชั่วโมง-Ever Planet-vdo",
+  "items": 47,
+  "cues": 57,
+  "bad_count": 48,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 47,
+    "cues": 57
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 0 vs 1906",
+     "end 49 vs 1935",
+     "text 'ระยะ' vs 'ปลอกปิดถ้าปลอก'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 51 vs 1937",
+     "end 105 vs 1964",
+     "text 'ระยะเล้นของไก่' vs 'ปิดไม่ให้มัน'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 107 vs 1966",
+     "end 162 vs 2021",
+     "text 'ที่มันจะเป็นจิ' vs 'ออกไปแป๊บจะได้'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 164 vs 2023",
+     "end 204 vs 2059",
+     "text 'ดค้นได้อ่ะ' vs 'ไม่ต้องตีเรท'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v12-02",
+  "timeline": "มอนไม่สนความสูง-Ever Planet-vdo",
+  "items": 45,
+  "cues": 44,
+  "bad_count": 45,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 45,
+    "cues": 44
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 38 vs 7",
+     "end 128 vs 54",
+     "text 'มันจบแล้วเอ่อ' vs 'ได้ยายอันนั้น'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 158 vs 56",
+     "end 244 vs 90",
+     "text 'เอ่อถ้ามันโง่' vs 'ไม่เฉยอะแล้ว'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 265 vs 92",
+     "end 307 vs 182",
+     "text 'ข้าอยู่ที่สูง' vs 'พี่ก็และ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 309 vs 982",
+     "end 345 vs 1072",
+     "text 'กว่า' vs 'ดก'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v12-03",
+  "timeline": "หาเรื่องมาโม้ จอดำ-Arpiel Online-vdo",
+  "items": 38,
+  "cues": 31,
+  "bad_count": 32,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 38,
+    "cues": 31
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 19 vs 5",
+     "end 89 vs 59",
+     "text 'โหงขอโทษทุกคน' vs 'สงสัยอะไรเหรอ...'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 91 vs 62",
+     "end 148 vs 99",
+     "text 'ครับขอขออภัย' vs 'คุณ...พร'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 155 vs 135",
+     "end 185 vs 159",
+     "text 'ที่ไร้ช้านะ' vs 'ขอบคุณมาก'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 187 vs 161",
+     "end 224 vs 218",
+     "text 'ครับวันเนี้ยผม' vs 'คนนึงเขาพร,คน'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v12-04",
+  "timeline": "เมื่อวานซึมมาก-Arpiel Online-vdo",
+  "items": 56,
+  "cues": 44,
+  "bad_count": 45,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 56,
+    "cues": 44
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 4 vs 9",
+     "end 39 vs 57",
+     "text 'เคหวังว่า' vs 'จะมาอัพเกรด'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 41 vs 59",
+     "end 78 vs 141",
+     "text 'กิจกรรมสตรีม' vs 'บ้านให้มันดูมี'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 80 vs 151",
+     "end 115 vs 161",
+     "text 'เมื่อยังอยู่นะ' vs 'ดู'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 126 vs 163",
+     "end 166 vs 200",
+     "text 'สัญญาตั้งใจ' vs 'เป็นผู้เป็นคน'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v13-01",
+  "timeline": "ลักกี้ออก รวยแล้ว!-Arpiel Online-vdo",
+  "items": 48,
+  "cues": 47,
+  "bad_count": 48,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 48,
+    "cues": 47
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 100 vs 0",
+     "end 170 vs 49",
+     "text 'พี่บอกเลยเอ๊ย' vs 'ระยะ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 172 vs 51",
+     "end 207 vs 105",
+     "text 'แต่ว่าดับแรก' vs 'ระยะเล้นของไก่'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 209 vs 107",
+     "end 240 vs 162",
+     "text 'อ่ะให้เล่นคุก' vs 'ที่มันจะเป็นจิ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 246 vs 164",
+     "end 305 vs 204",
+     "text 'รัยรอบเดียว' vs 'ดค้นได้อ่ะ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v13-02",
+  "timeline": "จบเนื้อเรื่อง ซื้อราคาเต็ม 1,600-Monster Hunter World-vdo",
+  "items": 88,
+  "cues": 39,
+  "bad_count": 40,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 88,
+    "cues": 39
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 34 vs 0",
+     "end 89 vs 83",
+     "text 'คือขึ้นเครดิต' vs '๋ยวๆใจยังอยู่'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 91 vs 85",
+     "end 111 vs 116",
+     "text 'แล้ว' vs 'เดี๋ยวนี้'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 113 vs 121",
+     "end 161 vs 141",
+     "text 'ยินดีด้วยคุณเค' vs 'อยู่เดี๋ยวนี้'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 174 vs 143",
+     "end 264 vs 170",
+     "text 'จบไอ้บอลแล้ว' vs 'อันจายยังไม'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v13-03",
+  "timeline": "ระวังตัวกินหัว-Castle Crashers-vdo",
+  "items": 52,
+  "cues": 45,
+  "bad_count": 46,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 52,
+    "cues": 45
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 43 vs 38",
+     "end 73 vs 128",
+     "text 'นต้องเป็นการ' vs 'มันจบแล้วเอ่อ'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 75 vs 158",
+     "end 99 vs 244",
+     "text 'การบาดอ่ะ' vs 'เอ่อถ้ามันโง่'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 105 vs 265",
+     "end 131 vs 307",
+     "text 'รองเท้า' vs 'ข้าอยู่ที่สูง'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 134 vs 309",
+     "end 185 vs 345",
+     "text 'รองเท้าคือ' vs 'กว่า'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v13-04",
+  "timeline": "ร้านล่าง 11 บาท ซื้อ 18 ทำไม-Castle Crashers-vdo",
+  "items": 44,
+  "cues": 32,
+  "bad_count": 33,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 44,
+    "cues": 32
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 0 vs 91",
+     "end 90 vs 115",
+     "text 'อ่ะ' vs 'ิงวิง'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 414 vs 235",
+     "end 452 vs 312",
+     "text 'แม่ง' vs 'ในแฮมทาโลอ้าว'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 460 vs 314",
+     "end 503 vs 404",
+     "text 'ไม่ตายสักที' vs 'ชิบหายแล้วบัต'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 505 vs 408",
+     "end 520 vs 498",
+     "text 'เหี้ย' vs 'กูหมดอ่ะแฮมทา'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v14-01",
+  "timeline": "เทอร์มิเนเตอร์ T-800-Castle Crashers-vdo",
+  "items": 55,
+  "cues": 38,
+  "bad_count": 39,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 55,
+    "cues": 38
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 31 vs 19",
+     "end 66 vs 89",
+     "text 'เนี่ย' vs 'โหงขอโทษทุกคน'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 72 vs 91",
+     "end 96 vs 148",
+     "text 'ไอ้อุ่นที่' vs 'ครับขอขออภัย'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 98 vs 155",
+     "end 122 vs 185",
+     "text 'คุ้นเคย' vs 'ที่ไร้ช้านะ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 125 vs 187",
+     "end 215 vs 224",
+     "text 'พี่มันปามีดอ่ะ' vs 'ครับวันเนี้ยผม'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v14-02",
+  "timeline": "EXP ที่ฟาร์มมาหายไปหนึ่งในสาม-Ever Planet-vdo",
+  "items": 39,
+  "cues": 56,
+  "bad_count": 40,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 39,
+    "cues": 56
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 0 vs 4",
+     "end 83 vs 39",
+     "text '๋ยวๆใจยังอยู่' vs 'เคหวังว่า'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 85 vs 41",
+     "end 116 vs 78",
+     "text 'เดี๋ยวนี้' vs 'กิจกรรมสตรีม'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 121 vs 80",
+     "end 141 vs 115",
+     "text 'อยู่เดี๋ยวนี้' vs 'เมื่อยังอยู่นะ'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 143 vs 126",
+     "end 170 vs 166",
+     "text 'อันจายยังไม' vs 'สัญญาตั้งใจ'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v14-03",
+  "timeline": "บัตรหมด เจอชุดไทยลอยกระทง-Ever Planet-vdo",
+  "items": 32,
+  "cues": 48,
+  "bad_count": 33,
+  "bad_first": [
+   {
+    "kind": "count",
+    "items": 32,
+    "cues": 48
+   },
+   {
+    "cue": 1,
+    "reasons": [
+     "start 91 vs 100",
+     "end 115 vs 170",
+     "text 'ิงวิง' vs 'พี่บอกเลยเอ๊ย'"
+    ]
+   },
+   {
+    "cue": 2,
+    "reasons": [
+     "start 235 vs 172",
+     "end 312 vs 207",
+     "text 'ในแฮมทาโลอ้าว' vs 'แต่ว่าดับแรก'"
+    ]
+   },
+   {
+    "cue": 3,
+    "reasons": [
+     "start 314 vs 209",
+     "end 404 vs 240",
+     "text 'ชิบหายแล้วบัต' vs 'อ่ะให้เล่นคุก'"
+    ]
+   },
+   {
+    "cue": 4,
+    "reasons": [
+     "start 408 vs 246",
+     "end 498 vs 305",
+     "text 'กูหมดอ่ะแฮมทา' vs 'รัยรอบเดียว'"
+    ]
+   }
+  ]
+ },
+ {
+  "clip": "v14-04",
+  "timeline": "ลักกี้คือลักขโมย-Arpiel Online-vdo",
+  "items": 39,
+  "cues": 39,
+  "bad_count": 0,
+  "bad_first": []
+ }
+]

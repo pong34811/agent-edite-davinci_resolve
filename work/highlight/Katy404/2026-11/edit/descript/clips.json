@@ -1,0 +1,338 @@
+[
+ {
+  "candidate": "v01-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v01-01.wav",
+  "size": 2389412,
+  "dur": 74.667
+ },
+ {
+  "candidate": "v01-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v01-02.wav",
+  "size": 5402212,
+  "dur": 168.817
+ },
+ {
+  "candidate": "v01-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v01-03.wav",
+  "size": 2058744,
+  "dur": 64.333
+ },
+ {
+  "candidate": "v01-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v01-04.wav",
+  "size": 1767544,
+  "dur": 55.233
+ },
+ {
+  "candidate": "v02-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v02-01.wav",
+  "size": 1255012,
+  "dur": 39.217
+ },
+ {
+  "candidate": "v02-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v02-02.wav",
+  "size": 1992078,
+  "dur": 62.25
+ },
+ {
+  "candidate": "v02-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v02-03.wav",
+  "size": 1827278,
+  "dur": 57.1
+ },
+ {
+  "candidate": "v02-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v02-04.wav",
+  "size": 1579812,
+  "dur": 49.367
+ },
+ {
+  "candidate": "v03-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v03-01.wav",
+  "size": 3232078,
+  "dur": 101.0
+ },
+ {
+  "candidate": "v03-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v03-02.wav",
+  "size": 1593678,
+  "dur": 49.8
+ },
+ {
+  "candidate": "v03-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v03-03.wav",
+  "size": 3239544,
+  "dur": 101.233
+ },
+ {
+  "candidate": "v03-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v03-04.wav",
+  "size": 3381412,
+  "dur": 105.667
+ },
+ {
+  "candidate": "v04-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v04-01.wav",
+  "size": 1540344,
+  "dur": 48.133
+ },
+ {
+  "candidate": "v04-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v04-02.wav",
+  "size": 2401144,
+  "dur": 75.033
+ },
+ {
+  "candidate": "v04-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v04-03.wav",
+  "size": 2425678,
+  "dur": 75.8
+ },
+ {
+  "candidate": "v04-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v04-04.wav",
+  "size": 4419812,
+  "dur": 138.117
+ },
+ {
+  "candidate": "v05-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v05-01.wav",
+  "size": 2568612,
+  "dur": 80.267
+ },
+ {
+  "candidate": "v05-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v05-02.wav",
+  "size": 1688612,
+  "dur": 52.767
+ },
+ {
+  "candidate": "v05-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v05-03.wav",
+  "size": 3359544,
+  "dur": 104.983
+ },
+ {
+  "candidate": "v05-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v05-04.wav",
+  "size": 3242744,
+  "dur": 101.333
+ },
+ {
+  "candidate": "v06-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v06-01.wav",
+  "size": 1770744,
+  "dur": 55.333
+ },
+ {
+  "candidate": "v06-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v06-02.wav",
+  "size": 2209678,
+  "dur": 69.05
+ },
+ {
+  "candidate": "v06-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v06-03.wav",
+  "size": 3168078,
+  "dur": 99.0
+ },
+ {
+  "candidate": "v06-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v06-04.wav",
+  "size": 2570212,
+  "dur": 80.317
+ },
+ {
+  "candidate": "v07-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v07-01.wav",
+  "size": 2021412,
+  "dur": 63.167
+ },
+ {
+  "candidate": "v07-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v07-02.wav",
+  "size": 1925412,
+  "dur": 60.167
+ },
+ {
+  "candidate": "v07-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v07-03.wav",
+  "size": 3475812,
+  "dur": 108.617
+ },
+ {
+  "candidate": "v07-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v07-04.wav",
+  "size": 1873678,
+  "dur": 58.55
+ },
+ {
+  "candidate": "v08-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v08-01.wav",
+  "size": 2172878,
+  "dur": 67.9
+ },
+ {
+  "candidate": "v08-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v08-02.wav",
+  "size": 1581944,
+  "dur": 49.433
+ },
+ {
+  "candidate": "v08-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v08-03.wav",
+  "size": 2087544,
+  "dur": 65.233
+ },
+ {
+  "candidate": "v08-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v08-04.wav",
+  "size": 1801144,
+  "dur": 56.283
+ },
+ {
+  "candidate": "v09-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v09-01.wav",
+  "size": 1821412,
+  "dur": 56.917
+ },
+ {
+  "candidate": "v09-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v09-02.wav",
+  "size": 1908878,
+  "dur": 59.65
+ },
+ {
+  "candidate": "v09-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v09-03.wav",
+  "size": 3497144,
+  "dur": 109.283
+ },
+ {
+  "candidate": "v09-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v09-04.wav",
+  "size": 4312612,
+  "dur": 134.767
+ },
+ {
+  "candidate": "v10-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v10-01.wav",
+  "size": 2150478,
+  "dur": 67.2
+ },
+ {
+  "candidate": "v10-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v10-02.wav",
+  "size": 2431544,
+  "dur": 75.983
+ },
+ {
+  "candidate": "v10-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v10-03.wav",
+  "size": 1812344,
+  "dur": 56.633
+ },
+ {
+  "candidate": "v10-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v10-04.wav",
+  "size": 3127012,
+  "dur": 97.717
+ },
+ {
+  "candidate": "v11-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v11-01.wav",
+  "size": 2271012,
+  "dur": 70.967
+ },
+ {
+  "candidate": "v11-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v11-02.wav",
+  "size": 2177678,
+  "dur": 68.05
+ },
+ {
+  "candidate": "v11-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v11-03.wav",
+  "size": 2079544,
+  "dur": 64.983
+ },
+ {
+  "candidate": "v11-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v11-04.wav",
+  "size": 4355278,
+  "dur": 136.1
+ },
+ {
+  "candidate": "v12-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v12-01.wav",
+  "size": 3229944,
+  "dur": 100.933
+ },
+ {
+  "candidate": "v12-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v12-02.wav",
+  "size": 3265144,
+  "dur": 102.033
+ },
+ {
+  "candidate": "v12-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v12-03.wav",
+  "size": 2261412,
+  "dur": 70.667
+ },
+ {
+  "candidate": "v12-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v12-04.wav",
+  "size": 1551544,
+  "dur": 48.483
+ },
+ {
+  "candidate": "v13-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v13-01.wav",
+  "size": 2475278,
+  "dur": 77.35
+ },
+ {
+  "candidate": "v13-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v13-02.wav",
+  "size": 1983544,
+  "dur": 61.983
+ },
+ {
+  "candidate": "v13-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v13-03.wav",
+  "size": 2029412,
+  "dur": 63.417
+ },
+ {
+  "candidate": "v13-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v13-04.wav",
+  "size": 1679544,
+  "dur": 52.483
+ },
+ {
+  "candidate": "v14-01",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v14-01.wav",
+  "size": 1519544,
+  "dur": 47.483
+ },
+ {
+  "candidate": "v14-02",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v14-02.wav",
+  "size": 1821944,
+  "dur": 56.933
+ },
+ {
+  "candidate": "v14-03",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v14-03.wav",
+  "size": 2036344,
+  "dur": 63.633
+ },
+ {
+  "candidate": "v14-04",
+  "path": "D:\\agent-edite-davinci_resolve\\work\\highlight\\Katy404\\2026-11\\audio\\resub_tmp\\v14-04.wav",
+  "size": 1965944,
+  "dur": 61.433
+ }
+]

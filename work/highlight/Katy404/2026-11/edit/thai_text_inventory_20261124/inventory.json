@@ -1,0 +1,1573 @@
+{
+  "scope": "56 local subs_final files; no live Resolve read or write; no listening",
+  "changes": [
+    {
+      "clip": "v09-03",
+      "before": "keybord เป็นแ",
+      "after": "keyboard เป็นแ",
+      "sha256_before": "5fa39180629354c9b6090b4658819426209992b316cb889cee33e5afcfca2289",
+      "sha256_after": "2163c90a852372f56b2ae443676f18ff4b398a3c621c4988cb6a3e872619ba4e"
+    }
+  ],
+  "clips": [
+    {
+      "clip": "v01-01",
+      "cues": 38,
+      "sha256": "bbb5d634f7aa0606af95da94604bf0695f81487313eb2ebd2ed91a4e41dabe5f",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "2",
+          "start_s": 3.5,
+          "end_s": 5.0,
+          "text": "พ annie",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "11",
+          "start_s": 15.1,
+          "end_s": 16.083,
+          "text": "อ iesz อยันตัว",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v01-02",
+      "cues": 36,
+      "sha256": "5e0b768f1f0ec65c705562687a9b78db278855fdd74b5e7df58ffe3786d8f933",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v01-03",
+      "cues": 38,
+      "sha256": "6a25c06f80005b319d7fe0d5b8c357fdeafaa806e7c69cddf859d9d73591f918",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "4",
+          "start_s": 2.5,
+          "end_s": 3.467,
+          "text": "เนื้ hacking จับ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "6",
+          "start_s": 4.383,
+          "end_s": 5.667,
+          "text": "โหย quarter เห็น",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "18",
+          "start_s": 24.067,
+          "end_s": 24.4,
+          "text": "CCP ไม่ได้ทำ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "24",
+          "start_s": 30.083,
+          "end_s": 31.317,
+          "text": "-เด้าของ tensor",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v01-04",
+      "cues": 47,
+      "sha256": "026babd1295e83744feb12471b72fb1edbd4cd8783e3a79ff2685f3d91257307",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "23",
+          "start_s": 23.8,
+          "end_s": 24.75,
+          "text": "กด B เปิด",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "24",
+          "start_s": 24.783,
+          "end_s": 25.733,
+          "text": "inventory อ่ะ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "27",
+          "start_s": 31.433,
+          "end_s": 31.783,
+          "text": "matrix it",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "30",
+          "start_s": 33.4,
+          "end_s": 33.85,
+          "text": "quatro ไม่ได้",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v02-01",
+      "cues": 34,
+      "sha256": "698025eb34c467b66ed994e761242c365b86aff4df80c212c12eeb09ecdceef5",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "6",
+          "start_s": 6.383,
+          "end_s": 7.45,
+          "text": "ไฟๆ take 2 take 2",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "32",
+          "start_s": 36.217,
+          "end_s": 37.483,
+          "text": "YouTube คุณภาพ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "33",
+          "start_s": 37.517,
+          "end_s": 38.3,
+          "text": "ครับขอบคุณคุณ m",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "34",
+          "start_s": 38.333,
+          "end_s": 38.833,
+          "text": "pen ครับ",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v02-02",
+      "cues": 21,
+      "sha256": "ea7523de915eeee2043f1f9d523e2072dcc89cdd06b3d4d15334a8678f0110e9",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "1",
+          "start_s": 34.533,
+          "end_s": 35.033,
+          "text": "ETG",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "4",
+          "start_s": 44.317,
+          "end_s": 45.033,
+          "text": "แหละอุ้ย woven",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "12",
+          "start_s": 52.817,
+          "end_s": 53.317,
+          "text": "grieving",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "20",
+          "start_s": 60.117,
+          "end_s": 60.65,
+          "text": "เราน Arsenhaeng",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "21",
+          "start_s": 60.683,
+          "end_s": 61.233,
+          "text": "เก่งเจอต rete",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v02-03",
+      "cues": 32,
+      "sha256": "a62b9575db0094d72adc4d8485caddc244d29e910d94108cf27a2102af87286a",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "1",
+          "start_s": 0.217,
+          "end_s": 1.117,
+          "text": "แล้วก็เปิด CD",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "2",
+          "start_s": 1.2,
+          "end_s": 1.433,
+          "text": "Boy",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "4",
+          "start_s": 3.217,
+          "end_s": 3.717,
+          "text": "Silver",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "5",
+          "start_s": 3.933,
+          "end_s": 5.433,
+          "text": "Pico",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v02-04",
+      "cues": 22,
+      "sha256": "437ccfeeeab63128715924e342cf6dbc17bab2534edf6244687e142d4303f285",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "9",
+          "start_s": 30.617,
+          "end_s": 32.117,
+          "text": "DIY ไปโดนวงสี",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "13",
+          "start_s": 35.233,
+          "end_s": 35.75,
+          "text": "b ör นะครับอย่า",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "15",
+          "start_s": 36.233,
+          "end_s": 36.817,
+          "text": "ตามนะคุณ twitch",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v03-01",
+      "cues": 39,
+      "sha256": "c2db8aa9fb739fd6d26b09ff26e7bdb9c763198780f75001f0ee7f029fc12229",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v03-02",
+      "cues": 48,
+      "sha256": "53d500229df2eacc1f6dc9a93aeb86a771f99d5eb5f2b88e806a861af08d1634",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "5",
+          "start_s": 5.0,
+          "end_s": 5.5,
+          "text": "deserve",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "22",
+          "start_s": 24.267,
+          "end_s": 24.767,
+          "text": "Social",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "44",
+          "start_s": 43.2,
+          "end_s": 43.65,
+          "text": "ในไต่ของมันชže",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "45",
+          "start_s": 43.683,
+          "end_s": 44.183,
+          "text": "Hod",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v03-03",
+      "cues": 39,
+      "sha256": "fa96f3fd1a574a7e23e09e1c0dc6d53ab942554c75f9c8ac3fe49e983895f541",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "21",
+          "start_s": 71.033,
+          "end_s": 71.3,
+          "text": "W O",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "25",
+          "start_s": 75.783,
+          "end_s": 76.817,
+          "text": "อึ vessels",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "27",
+          "start_s": 80.133,
+          "end_s": 80.467,
+          "text": "nutriade",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v03-04",
+      "cues": 45,
+      "sha256": "2597c4ab634ea461000402d78d8ce94cfcc7d3270e5a272875c400996d6cbb79",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v04-01",
+      "cues": 19,
+      "sha256": "588e754c646fbcf0607c5df64ffe35fbe460cdef3033ab76cfd37a60e46c48f2",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "15",
+          "start_s": 17.967,
+          "end_s": 18.333,
+          "text": "รอ MMA ไปสี่",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v04-02",
+      "cues": 56,
+      "sha256": "31d5da11f4589c6f00981827f4f137a4c0bd07fc8917eadb65c0dde0ba9e3305",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "3",
+          "start_s": 2.383,
+          "end_s": 2.983,
+          "text": "roommate",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "22",
+          "start_s": 21.017,
+          "end_s": 21.333,
+          "text": "บ divider",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "29",
+          "start_s": 33.95,
+          "end_s": 34.817,
+          "text": "ไม่เล็กน้ำ��เล็ก",
+          "status": "encoding_damage"
+        },
+        {
+          "cue": "35",
+          "start_s": 45.367,
+          "end_s": 46.867,
+          "text": "นี่แบบ����",
+          "status": "encoding_damage"
+        },
+        {
+          "cue": "43",
+          "start_s": 54.1,
+          "end_s": 54.683,
+          "text": "anska มันช้า",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "44",
+          "start_s": 56.667,
+          "end_s": 57.667,
+          "text": "หันหลังกด S",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "45",
+          "start_s": 57.733,
+          "end_s": 58.683,
+          "text": "แล้วก็กด S",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "51",
+          "start_s": 63.317,
+          "end_s": 63.8,
+          "text": "animation ลูก",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v04-03",
+      "cues": 44,
+      "sha256": "4512a6702939fc61381c50ecf9e193c35cf2eaadaa3f5872132819064b673b45",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "7",
+          "start_s": 8.7,
+          "end_s": 10.2,
+          "text": "เดอร์ 5 วอต shell",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "15",
+          "start_s": 17.817,
+          "end_s": 18.533,
+          "text": "deuxi ème วันนี้",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "18",
+          "start_s": 25.5,
+          "end_s": 26.5,
+          "text": "chien เละโดนม",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v04-04",
+      "cues": 33,
+      "sha256": "e697a0249e086dea23b9e2fa751b166425edbcb4fa6104dec95462b8e1fb0d51",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v05-01",
+      "cues": 44,
+      "sha256": "8d4dcd6809eda5d3e4abdd64324c81d3cd82f00ff2c10a57d1e0bc2c327fbd4b",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "2",
+          "start_s": 1.883,
+          "end_s": 3.35,
+          "text": "ตัวอะไรใน K",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "3",
+          "start_s": 3.383,
+          "end_s": 3.9,
+          "text": ".O.F ว่ะ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "5",
+          "start_s": 4.933,
+          "end_s": 5.95,
+          "text": "K .O.F ทุกภาคนะ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "10",
+          "start_s": 12.383,
+          "end_s": 13.317,
+          "text": "FATFAY โฮตานา",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "14",
+          "start_s": 19.517,
+          "end_s": 20.567,
+          "text": "เกมอะไร K .O.F",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "15",
+          "start_s": 21.417,
+          "end_s": 22.067,
+          "text": "King of Fighters",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "25",
+          "start_s": 30.517,
+          "end_s": 32.017,
+          "text": "ตัวใน K .O.F",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v05-02",
+      "cues": 55,
+      "sha256": "7f9ebd060d82278806bf49789ca76173e225ee9bb2786910f7369860c5a251fb",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "2",
+          "start_s": 1.733,
+          "end_s": 2.317,
+          "text": "เหมือน Assure",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "8",
+          "start_s": 7.917,
+          "end_s": 8.883,
+          "text": "Ranger กับโจน",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "13",
+          "start_s": 11.2,
+          "end_s": 11.7,
+          "text": "programme ,",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "17",
+          "start_s": 15.967,
+          "end_s": 16.633,
+          "text": "ก็คือ pir streak",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "18",
+          "start_s": 16.667,
+          "end_s": 17.667,
+          "text": "แบบ Ranger มันก็",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "22",
+          "start_s": 19.167,
+          "end_s": 20.167,
+          "text": "noodle เลย only",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "30",
+          "start_s": 26.433,
+          "end_s": 27.533,
+          "text": "สอบก mailing to",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "34",
+          "start_s": 29.783,
+          "end_s": 30.367,
+          "text": "หน้าที่ ranger",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "36",
+          "start_s": 31.683,
+          "end_s": 32.183,
+          "text": "improbable",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v05-03",
+      "cues": 36,
+      "sha256": "9212b9806235e0a0cc52a6af77c29d6f0016f3c7da0b575e41c039d59258df32",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "13",
+          "start_s": 69.583,
+          "end_s": 70.067,
+          "text": "surnare ก็แค่",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v05-04",
+      "cues": 86,
+      "sha256": "58a60b15ac3dd755ad736a80d3938ec33a7bba023ed0611dbcb5a7422232d558",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v06-01",
+      "cues": 37,
+      "sha256": "e17115873c99850805dfa5ec9629a06e7dd69ca638a858078e9258e6acbc770f",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "18",
+          "start_s": 24.583,
+          "end_s": 25.7,
+          "text": "Mouse ết แบบ Ash",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "19",
+          "start_s": 25.733,
+          "end_s": 26.233,
+          "text": "pien",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "21",
+          "start_s": 27.633,
+          "end_s": 28.117,
+          "text": "ใช้แชร์ seventy",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "22",
+          "start_s": 28.15,
+          "end_s": 29.45,
+          "text": "boss มันจะปกติ",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v06-02",
+      "cues": 23,
+      "sha256": "adbfeb7848db2f75fe6cc9d5f9f125b104c7b434973da4707a52c3a178b4ed38",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "6",
+          "start_s": 38.383,
+          "end_s": 38.533,
+          "text": "positivo f örsta",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "8",
+          "start_s": 39.183,
+          "end_s": 39.683,
+          "text": "จะขอเง positivo",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "9",
+          "start_s": 44.533,
+          "end_s": 46.033,
+          "text": "แล้วก็ m เลย",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "16",
+          "start_s": 55.117,
+          "end_s": 55.667,
+          "text": "DVOTG",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "18",
+          "start_s": 60.667,
+          "end_s": 61.283,
+          "text": "ดดร receiver",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "20",
+          "start_s": 61.767,
+          "end_s": 62.267,
+          "text": "crisis",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v06-03",
+      "cues": 44,
+      "sha256": "165b40994c8386d841239b2993a5f8d4fb923a918935f79b93e371dc0839d740",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "36",
+          "start_s": 77.267,
+          "end_s": 78.033,
+          "text": "เลยเลยตาม ellas",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v06-04",
+      "cues": 60,
+      "sha256": "47d75a5add93895c3f8c6fa5eae94f6799a732e5dacc9b2245ab617f903a7e50",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "15",
+          "start_s": 13.383,
+          "end_s": 13.433,
+          "text": "จะ assimnt",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "46",
+          "start_s": 61.867,
+          "end_s": 62.233,
+          "text": "ไป 3 ชั Beispiel",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "50",
+          "start_s": 67.217,
+          "end_s": 67.6,
+          "text": "เอ Regel",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "53",
+          "start_s": 68.867,
+          "end_s": 69.05,
+          "text": "ล่างเอ REAL",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "56",
+          "start_s": 71.933,
+          "end_s": 73.167,
+          "text": "แล้วก็กดตัว G",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "60",
+          "start_s": 76.967,
+          "end_s": 77.567,
+          "text": "relations",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v07-01",
+      "cues": 38,
+      "sha256": "f98119b61c1314c252c3b3ccc7239f1bee2319474cd3fedb430f6a7f54492a6b",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "36",
+          "start_s": 51.117,
+          "end_s": 51.617,
+          "text": "หื่ reef",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v07-02",
+      "cues": 52,
+      "sha256": "db36272bdd9a0fc6e3effd77a340a37a123d35fcded01a3c625c8ef0fd84e27a",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "24",
+          "start_s": 32.183,
+          "end_s": 32.9,
+          "text": "เฮี้ย Curly เอก",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v07-03",
+      "cues": 82,
+      "sha256": "94578528dfe2b9aef9459bf7a52a1edca5b805f7f9ee31e9d904b1411704cc74",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "38",
+          "start_s": 36.667,
+          "end_s": 37.1,
+          "text": "safe yellow",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "45",
+          "start_s": 42.9,
+          "end_s": 43.4,
+          "text": "แก shaving",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "48",
+          "start_s": 46.783,
+          "end_s": 48.283,
+          "text": "พี่ที่ veget แบบ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "56",
+          "start_s": 54.233,
+          "end_s": 54.883,
+          "text": "infect กับโร REY",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v07-04",
+      "cues": 57,
+      "sha256": "1723a6982c9c29ce1b600e95bed1e6492531f683ac1c8c20eef297e57db19c6d",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "6",
+          "start_s": 9.933,
+          "end_s": 10.483,
+          "text": "ilee 30 วิ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "8",
+          "start_s": 12.317,
+          "end_s": 13.017,
+          "text": "จังไอ้ไ ilee",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "15",
+          "start_s": 17.133,
+          "end_s": 17.917,
+          "text": "แล้วเค้า drau ßen",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "16",
+          "start_s": 18.0,
+          "end_s": 18.667,
+          "text": "curry มา",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "18",
+          "start_s": 19.867,
+          "end_s": 21.017,
+          "text": "ผม kuitor kai-h",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "19",
+          "start_s": 21.05,
+          "end_s": 21.55,
+          "text": "getting much",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "21",
+          "start_s": 23.883,
+          "end_s": 24.133,
+          "text": "�oupor",
+          "status": "encoding_damage"
+        },
+        {
+          "cue": "22",
+          "start_s": 24.167,
+          "end_s": 24.917,
+          "text": "มัน grounded kai-",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "25",
+          "start_s": 26.283,
+          "end_s": 26.783,
+          "text": "payments",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "40",
+          "start_s": 40.367,
+          "end_s": 40.45,
+          "text": "horrigeria ให้",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "48",
+          "start_s": 48.017,
+          "end_s": 48.433,
+          "text": "ไพสต์ Finn คุ้ม",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v08-01",
+      "cues": 58,
+      "sha256": "ac3b7f67a92a6e628865614160bcd2e62fe949b54ef4f643d3aeef204a204c05",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "3",
+          "start_s": 2.833,
+          "end_s": 4.333,
+          "text": "เอ่อ Model หรอ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "4",
+          "start_s": 4.75,
+          "end_s": 6.25,
+          "text": "Model V 2",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "5",
+          "start_s": 6.367,
+          "end_s": 7.867,
+          "text": "Avatar",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "9",
+          "start_s": 14.1,
+          "end_s": 15.05,
+          "text": "Model ที่ผมใช้",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "16",
+          "start_s": 18.283,
+          "end_s": 19.7,
+          "text": "Model ที่สามารถ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "17",
+          "start_s": 19.733,
+          "end_s": 20.283,
+          "text": "เอาไปใช้ caf é",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "18",
+          "start_s": 20.35,
+          "end_s": 20.933,
+          "text": "Till ในลักษณะ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "20",
+          "start_s": 21.283,
+          "end_s": 21.55,
+          "text": "ßteam",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "36",
+          "start_s": 40.367,
+          "end_s": 41.8,
+          "text": "ใน YouTube หรือ",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v08-02",
+      "cues": 25,
+      "sha256": "2b4041759eb79e605b9d075fedfb91c9f79150d7a60bc59dcab38eb1413a8bb7",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "10",
+          "start_s": 14.917,
+          "end_s": 15.117,
+          "text": "teri caccha",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "13",
+          "start_s": 18.033,
+          "end_s": 18.1,
+          "text": "rattling",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v08-03",
+      "cues": 58,
+      "sha256": "56db55a130a1e92759a97ee6b94365b668af12a4ce57f32f2c98bab01ace3dad",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "7",
+          "start_s": 7.367,
+          "end_s": 8.033,
+          "text": "ไดมอนน่ะส craw",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "8",
+          "start_s": 8.083,
+          "end_s": 8.583,
+          "text": "tft",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "9",
+          "start_s": 8.767,
+          "end_s": 9.333,
+          "text": "Emerald",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "20",
+          "start_s": 22.167,
+          "end_s": 22.767,
+          "text": "แรงค์ไ playable",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "37",
+          "start_s": 38.983,
+          "end_s": 39.167,
+          "text": "waren lank",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "45",
+          "start_s": 43.883,
+          "end_s": 44.4,
+          "text": "นี่ Yesterday มา",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v08-04",
+      "cues": 44,
+      "sha256": "604f3f26842c475e5e4cabe3eb0fd7fb3177616a951dcb03fb9fedd1e8fbcbb2",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v09-01",
+      "cues": 22,
+      "sha256": "5810ea2de4fdaee052e9c3f205415fbdfeb83afd17d8c877c13d870784335f68",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "6",
+          "start_s": 5.283,
+          "end_s": 6.25,
+          "text": "ไอเน selvs ตัว",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "11",
+          "start_s": 14.567,
+          "end_s": 15.15,
+          "text": "martionale แบบ",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v09-02",
+      "cues": 20,
+      "sha256": "1e412dc232f0bc8039d1c341dc3efe8365b4eca41b3a3afce8499a6d5226a5d6",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "2",
+          "start_s": 1.4,
+          "end_s": 1.9,
+          "text": "carry",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v09-03",
+      "cues": 45,
+      "sha256": "2163c90a852372f56b2ae443676f18ff4b398a3c621c4988cb6a3e872619ba4e",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "34",
+          "start_s": 89.617,
+          "end_s": 90.067,
+          "text": "keyboard เป็นแ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "37",
+          "start_s": 91.917,
+          "end_s": 92.567,
+          "text": "พิมพ์บอกมีฤ erz",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "38",
+          "start_s": 92.6,
+          "end_s": 94.1,
+          "text": "äh ์",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v09-04",
+      "cues": 73,
+      "sha256": "be67ca894a943003627ee85d5da98c8702c48c1d7f558c0c4a0977a307374600",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v10-01",
+      "cues": 33,
+      "sha256": "7dbd38502e549edae69a2d7810e978794e4ed619143c447d297199bca7ce7805",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "24",
+          "start_s": 41.933,
+          "end_s": 42.933,
+          "text": "ที่ Lauren คือพอ",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "29",
+          "start_s": 46.033,
+          "end_s": 47.533,
+          "text": "มันเอา HP ไป 50 %",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v10-02",
+      "cues": 49,
+      "sha256": "dbf452729055dc96c7dd4843c339f26b74e44eacb1a8ef6def31f0a51a207ae8",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "16",
+          "start_s": 14.367,
+          "end_s": 15.0,
+          "text": "rafi กูจะออกไง",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "23",
+          "start_s": 25.583,
+          "end_s": 26.167,
+          "text": "เลยที่ stereo",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "25",
+          "start_s": 27.55,
+          "end_s": 29.05,
+          "text": "ที่ครğini",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "42",
+          "start_s": 64.483,
+          "end_s": 65.983,
+          "text": "ไอ proto กู",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "47",
+          "start_s": 72.533,
+          "end_s": 73.333,
+          "text": "ijahabil ไปได้",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v10-03",
+      "cues": 21,
+      "sha256": "dfab6c2da6430a1664ade9a1b1cd802533098c56e7be72dfd8d6de6fbc8f8867",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v10-04",
+      "cues": 41,
+      "sha256": "3f2bed38f78d5c45b42c7904aedcbbedb8b9c186ed4173e2312eb0534ea444c8",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "2",
+          "start_s": 2.733,
+          "end_s": 3.267,
+          "text": "เลือก Boss Lee",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "13",
+          "start_s": 27.717,
+          "end_s": 28.217,
+          "text": "omics",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "25",
+          "start_s": 69.133,
+          "end_s": 70.317,
+          "text": "ช่วย uffqueen",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "27",
+          "start_s": 71.967,
+          "end_s": 72.467,
+          "text": "mechanism",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v11-01",
+      "cues": 30,
+      "sha256": "330a97ad08a378546698905f63484d9ed81aabcb85a20d53a1c9a79694c1053a",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v11-02",
+      "cues": 44,
+      "sha256": "bfd483694baa76ddb14bb044407ea822d51146e290b1f9ebf1a17fd91f5c94c7",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "11",
+          "start_s": 13.2,
+          "end_s": 13.7,
+          "text": "อา exp",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v11-03",
+      "cues": 9,
+      "sha256": "92c5a0d9aa01463f7d3768017295c5060a0657a810b4843bbd96f2e8475eaa71",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v11-04",
+      "cues": 29,
+      "sha256": "b13adb3b65ba697b077409e4b82953f95a8277ddc94a554da6684458d7c89307",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v12-01",
+      "cues": 57,
+      "sha256": "3450a0eca9875183454f45d5672c60e6dc73225184aa1480aebbaaa4ef768d83",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "36",
+          "start_s": 79.35,
+          "end_s": 80.017,
+          "text": "มิต้องบ behad",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "37",
+          "start_s": 80.133,
+          "end_s": 80.45,
+          "text": "mig",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v12-02",
+      "cues": 44,
+      "sha256": "1ec8fe01babbbaf7a1bcc4bc5da3ccafb18bea4333f08eee8e31cba367ce7001",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "28",
+          "start_s": 67.233,
+          "end_s": 67.917,
+          "text": "มีตุ๋นทว rocket",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "34",
+          "start_s": 70.75,
+          "end_s": 71.1,
+          "text": "ตุ๋นทว rocket",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v12-03",
+      "cues": 31,
+      "sha256": "fb31f9d0747e337a85383dfcb8dce6a7e35130900c86e7fde65b04e7537dd888",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v12-04",
+      "cues": 44,
+      "sha256": "eca885d190a2d6d5c1da72f5246a5d6a5a9742da18951a39d772e5c95727249b",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "14",
+          "start_s": 10.65,
+          "end_s": 11.3,
+          "text": "บ้าน Kitty ใน",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v13-01",
+      "cues": 26,
+      "sha256": "1fbda511ef500c56021bd48b309eaf02312ac4a5a28c8714fdf698425fbbfcbf",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v13-02",
+      "cues": 32,
+      "sha256": "f58de7da5588f87f273c4c7639e65454ddfef9748543937adbad76d9c658874d",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v13-03",
+      "cues": 45,
+      "sha256": "dd29d72628a86e432e0f8204d7bdd7fc027a945c3d8136179e59a23a8d85b01a",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "22",
+          "start_s": 27.967,
+          "end_s": 28.95,
+          "text": "แนวเร zupe łnie",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "38",
+          "start_s": 55.917,
+          "end_s": 56.417,
+          "text": "CROSSTALK ข้าว",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v13-04",
+      "cues": 8,
+      "sha256": "35b5efd035c8ce8c96a187cb75d89be07db069fc48d708c57215f05d80dc6100",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v14-01",
+      "cues": 38,
+      "sha256": "e7b8fcf2c2c72c598c43b1bf83e1c2fcf292ed7325d8ee860e9a569fa076e919",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "16",
+          "start_s": 12.467,
+          "end_s": 13.383,
+          "text": "สี่คนมี buffs",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v14-02",
+      "cues": 56,
+      "sha256": "fe584721a6e61568e7fa8f2ea11ab169a903ec966dd0f4c39e5cb0ed1c1cc19a",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "8",
+          "start_s": 5.0,
+          "end_s": 5.717,
+          "text": "เออ..พูดถึง teor",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "9",
+          "start_s": 5.75,
+          "end_s": 6.25,
+          "text": "knitting",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "21",
+          "start_s": 15.967,
+          "end_s": 16.083,
+          "text": "videogame นอก",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "26",
+          "start_s": 19.85,
+          "end_s": 20.35,
+          "text": "conduct",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "27",
+          "start_s": 20.533,
+          "end_s": 21.033,
+          "text": "5 มงต mesan",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "44",
+          "start_s": 38.55,
+          "end_s": 39.05,
+          "text": "YouTube",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v14-03",
+      "cues": 48,
+      "sha256": "70c1ef50b838df9121de187fde07d4d410bb740b57ab531fcceafafdef03ac10",
+      "lint": [],
+      "flags": [
+        {
+          "cue": "15",
+          "start_s": 12.983,
+          "end_s": 13.083,
+          "text": "Appeal",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "26",
+          "start_s": 38.033,
+          "end_s": 38.683,
+          "text": "เฮ้ย Lucky ออก",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "27",
+          "start_s": 38.733,
+          "end_s": 39.383,
+          "text": "Yes กูรวยแล้ว",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "28",
+          "start_s": 39.417,
+          "end_s": 39.833,
+          "text": "ooowwww",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "29",
+          "start_s": 39.867,
+          "end_s": 40.367,
+          "text": "ว folding",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "31",
+          "start_s": 42.633,
+          "end_s": 43.283,
+          "text": "ไอเห Ra เฮ้ย",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "33",
+          "start_s": 43.367,
+          "end_s": 44.133,
+          "text": "นพอ exchange เลย",
+          "status": "review_foreign_or_game_term"
+        },
+        {
+          "cue": "34",
+          "start_s": 48.117,
+          "end_s": 48.883,
+          "text": "นิราได้เมน Lucy",
+          "status": "review_foreign_or_game_term"
+        }
+      ],
+      "audio_confirmed": false
+    },
+    {
+      "clip": "v14-04",
+      "cues": 40,
+      "sha256": "70e088bc6dc1444b52d9bb6d70ce80b5f1206bcaf33846a410fe8a705ff3e20d",
+      "lint": [],
+      "flags": [],
+      "audio_confirmed": false
+    }
+  ]
+}
