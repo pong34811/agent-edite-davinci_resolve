@@ -3,7 +3,7 @@
 ชุด skills, roles, สคริปต์ และบทเรียนจากงานจริงของทีมตัดต่อคลิป VTuber ไทยใน DaVinci Resolve
 ไม่ใช่ MCP server ตัวใหม่ และไม่เก็บ source footage, SRT ของคลิป, render หรือ Project.db
 
-รุ่นของชุด: **v0.17.126** (ไฟล์ `VERSION`) — ดู [RELEASE-NOTES.md](RELEASE-NOTES.md) และ
+รุ่นของชุด: **v0.18.0** (ไฟล์ `VERSION`) — ดู [RELEASE-NOTES.md](RELEASE-NOTES.md) และ
 [GitHub Releases](https://github.com/pong34811/agent-edite-davinci_resolve/releases)
 เลขรุ่นนี้ไม่ใช่เวอร์ชัน Resolve หรือ MCP server
 
@@ -52,7 +52,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
 ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `.agents/roles/`
 
-## ชุด Skills — 90 ชุดที่เปิดใช้ + 13 ชุดอ้างอิง
+## ชุด Skills — 91 ชุดที่เปิดใช้ + 13 ชุดอ้างอิง
 
 อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json`
 
@@ -78,9 +78,9 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | `resolve-conform` | Conform/interchange ตรวจ source range และ relink |
 | `resolve-delivery` | Render และตรวจไฟล์ส่งมอบตามสเปก |
 
-### ชุดเสริม — 73 ชุด
+### ชุดเสริม — 74 ชุด
 
-- **งานไฮไลต์และแนวตั้ง:** `resolve-highlight-batch-production`, `long-video-highlight-clipping`, `livestream-highlight-clipping`, `highlight`, `vertical-video-reframing`, `talking-avatar-vertical-copy`, `resolve-clip-editing`, `resolve-smart-edit`, `resolve-trim-to-length`
+- **งานไฮไลต์และแนวตั้ง:** `resolve-highlight-batch-production`, `long-video-highlight-clipping`, `livestream-highlight-clipping`, `highlight`, `vertical-video-reframing`, `talking-avatar-vertical-copy`, `resolve-clip-editing`, `video-cut-review`, `resolve-smart-edit`, `resolve-trim-to-length`
 - **Resolve workflow:** `davinci-resolve-api`, `resolve-batch-export`, `resolve-folder-cover-batch`, `resolve-mitr-subtitle-presets`, `resolve-offline-media-repair`, `resolve-project-folder-targeting`, `resolve-project-media-storage`, `resolve-still-qc-capture`, `timeline-naming-convention`, `video-provider-smoke-qc`
 - **ช่อง/ปก/YouTube:** `katy404-minecraft-editing`, `katy404-canva-thumbnails`, `kt404-youtube-upload`, `vtuber-content-curriculum`, `vtuber-cover-batch-pipeline`, `vtuber-cover-source-video`, `vtuber-thumbnail-layout`, `vtuber-thumbnail-qc`, `youtube-content`, `youtube-downloader`
 - **ซับ / SFX / GIF:** `subtitle-analyzer`, `sfx-library-manager`, `sfx-story-analyzer`, `gif-search`

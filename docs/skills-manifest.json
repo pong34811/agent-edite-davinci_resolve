@@ -1453,7 +1453,7 @@
       "path": ".gitignore",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "bc47f016c8c7b60f633d25e7aeda631a7dc18f0d72a9b494ad05e04b96f5318a"
+      "sha256": "6a7efaac84c406d237d2f7e303fbf6a86802080694d04c201b2f6f97fcbe0e7b"
     },
     {
       "path": "AGENTS.md",
@@ -1465,7 +1465,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "9292bdf03922bae8bdec7ed40cdedcc254dae626022fea734cae72a9b4cd304e"
+      "sha256": "05855a7cf265f5880601a2ef11e934dbeca8191b88f3306e03dab30e7ee59f69"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -3651,12 +3651,6 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "bb008f2a33d918ab36fbff66b321b9080a86314a01b96e0f5dda49e83f1b3089"
-    },
-    {
-      "path": "docs/superpowers/specs/2026-11-29-agent-skills-plugin-package-design.md",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "3f04ef92384a88a1b7aa723e0a3c04bd461f342ff089303fd5d5dfc3f18c2b7a"
     },
     {
       "path": "docs/upstream-licenses/advanced-LICENSE",
@@ -10459,13 +10453,17 @@
     {
       "path": "skills/last30days/SKILL.md",
       "reason": "add last30days skill"
+    },
+    {
+      "path": "README.md",
+      "reason": "อัปเดตจำนวน skills (91/74), เพิ่ม video-cut-review, เลขรุ่น v0.18.0"
     }
   ],
   "counts": {
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1422,
+    "manifest_files": 1421,
     "supporting_skills": 74,
     "active_skills": 91
   },
