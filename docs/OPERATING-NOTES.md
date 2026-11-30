@@ -18,6 +18,8 @@ When you learn a new rule, add a row here (see `skills/project-learning/SKILL.md
 
 | Topic | This project's rule | Why |
 |---|---|---|
+| Render codec setter hang | Omit `SetCurrentRenderFormatAndCodec` after `LoadRenderPreset('H.264 Master')` (the preset already sets `mp4`/`H264`); on reconnect after a hang, check `GetRenderJobStatus` and `ffprobe` existing outputs before re-queuing completed timelines | Calling `SetCurrentRenderFormatAndCodec` hung DaVinci Resolve twice on Katy404 Day 41; after reconnecting, `16:9` was already complete and only `9:16` needed rendering (2026-11-30). |
+| Concurrent Drive delivery copy | Copy/overwrite deliverables to `G:\My Drive\...` sequentially rather than concurrently, then verify MD5 checksums of every target file in the destination folder | Simultaneous overwrite copies caused `Timeline 1_9x16.mp4` to disappear from the Katy404 Day 41 folder until re-copied and MD5-checked (2026-11-30). |
 | Tool selection | MCP catalog first; scripting-API script only after a stated `MCP-GAP:` line; shared `scripts/resolve_common.py` | Agents skipped the MCP and wrote ad-hoc scripts, each with its own copy of the connect code. |
 | MCP updater path | If `scripts/check_mcp_update.py` reports a missing install, trace `.mcp.json`'s `args[0]` to the real checkout. Verify its `origin`, `src/server.py`, venv Python and working tree; update only `command` and `args[0]`, preserve `env`, and rerun the checker. Restart and probe the active client's `resolve_control get_version`; a project config alone does not prove the server is attached. Do not clone or guess a path. | A machine-specific Desktop path pointed to a missing checkout while a clean upstream checkout existed elsewhere, so the checker stopped before comparing versions. |
 | Skill manifest refresh | Keep an existing checksum when `verify_skill_bundle.checksum_matches` accepts it, including LF/CRLF-only differences; rehash only when content truly differs | Raw rehashes on a different checkout platform rewrote 225 valid file hashes in a refresh. |
@@ -298,6 +300,8 @@ Official Hermes reference: https://hermes-agent.nousresearch.com/docs/user-guide
 
 | Topic | This project's rule | Why |
 |---|---|---|
+| Render codec setter hang | Omit `SetCurrentRenderFormatAndCodec` after `LoadRenderPreset('H.264 Master')` (the preset already sets `mp4`/`H264`); on reconnect after a hang, check `GetRenderJobStatus` and `ffprobe` existing outputs before re-queuing completed timelines | Calling `SetCurrentRenderFormatAndCodec` hung DaVinci Resolve twice on Katy404 Day 41; after reconnecting, `16:9` was already complete and only `9:16` needed rendering (2026-11-30). |
+| Concurrent Drive delivery copy | Copy/overwrite deliverables to `G:\My Drive\...` sequentially rather than concurrently, then verify MD5 checksums of every target file in the destination folder | Simultaneous overwrite copies caused `Timeline 1_9x16.mp4` to disappear from the Katy404 Day 41 folder until re-copied and MD5-checked (2026-11-30). |
 | HyperFrames core skill install | Preserve the upstream copies and run `scripts/refresh_skill_manifest.py`; report its local-reference verdict separately from Codex skill discovery. The current `npx skills add` core set is discoverable, while this repo's verifier reports 18 unresolved local reference paths in those copied skills. | A successful skills install does not imply this repo's bundle validator can resolve every upstream reference. |
 
 ## Armigon illustration pilot (2026-10-24)

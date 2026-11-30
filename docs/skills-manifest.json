@@ -1489,7 +1489,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "fa9803ce90ff49f656de6ef02eb70aacd94af0cadaf40cccb91573a813b0eece"
+      "sha256": "cdadf085d870899a5ac262d835e8a62d53167c021096c31e2d8d4201106c7eb2"
     },
     {
       "path": "docs/README.md",
@@ -1601,7 +1601,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "f922aba0a90599884c8c48ce2bcff2635df6b307f57e5b5769d94e7eb38d09ed"
+      "sha256": "503ea403ecacc2214c37e1c7aa5288d8ee29b8d507f7a6f4e755b19bd1f58b27"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -6570,7 +6570,7 @@
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "5545b88d0bdcfa2b6f1fca615f060ece9dbebca2de06348f0d7c17c22c54b9ab"
+      "sha256": "bbb1a84da602e6a51c85e66d43dc6da51c9f02b7ef5ee8f05c30cfd8e8f0697a"
     },
     {
       "path": "skills/kt404-youtube-upload/SKILL.md",

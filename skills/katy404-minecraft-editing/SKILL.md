@@ -1,7 +1,7 @@
 ---
 name: katy404-minecraft-editing
 description: ใช้เมื่อตัดต่อคลิปเกม Minecraft ช่อง KATY404 (ซีรีส์ "ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม") ทั้ง 16:9 Clean Master และ 9:16 Shorts/TikTok ใน DaVinci Resolve — ครอบคลุมการจัดโครงสร้างแทร็ก, ค่า Geometry/Scale, Preset ซับไตเติล Mitr, การวาง Focus Zoom, กลยุทธ์การตัดต่อเพิ่มยอดวิว/Retention, และการแก้ Bug/Trap ทางเทคนิค (DRT XML In-offset, Live DRT Preset patch, Loudness -13.2 LUFS)
-version: 0.5.0
+version: 0.5.1
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -328,4 +328,24 @@ user-invocable: true
 - คัดกรองคิวซับจาก Transcript ดิบ 52 คิว ตัดช่วงนับเลข 1-2-3 และช่วงตายออก เหลือ 49 คิว
 - ความยาวซับคุมไม่เกิน 14 ตัวอักษร/คิว แสดงไม่เกิน 1.5 วิ ไม่เว้นวรรคคำไทย
 - ใช้ Preset `Mitr Font` (16:9) และ `Mitr-short-001` (9:16) ซับอยู่ระดับปลอดภัย ไม่บังตา/ไม่ทับหน้าตัวละคร
+
+---
+
+## 12. Day 41 Learned Rules & Traps (Minecraft Day 41, 2026-11-30)
+
+### 12.1 ห้ามเรียก `SetCurrentRenderFormatAndCodec` เมื่อใช้พรีเซ็ต `H.264 Master`
+- **ปัญหาที่พบ**: การเรียก `SetCurrentRenderFormatAndCodec` หลัง `LoadRenderPreset("H.264 Master")` ทำให้ DaVinci Resolve ค้างถึง 2 ครั้งระหว่างเรนเดอร์ Day 41
+- **วิธีแก้**: ตัด `SetCurrentRenderFormatAndCodec` ออกเพราะพรีเซ็ต `H.264 Master` ตั้งค่า `mp4` / `H.264` ไว้อยู่แล้ว และหากเชื่อมต่อ Resolve ใหม่หลังค้าง ให้ตรวจ `GetRenderJobStatus` ร่วมกับ `ffprobe` ของไฟล์เดิมก่อนเพื่อไม่ต้องเรนเดอร์งานที่เสร็จแล้วซ้ำ (เช่น 16:9 เสร็จแล้ว ให้เรนเดอร์เฉพาะ 9:16 ต่อ)
+
+### 12.2 กฎตัวเลขในซับไตเติลจาก ASR (`10,000` vs `1,000`)
+- ระบบ ASR ใช้เพื่อดูจังหวะเวลาเท่านั้น **ห้ามใช้เป็นข้อความซับโดยตรง** โดยเฉพาะตัวเลข (เช่น ASR ถอด `"10,000"` เป็น `"1,000"`) รวมถึงเลขวัน (`"วันที่ 41"`), จำนวนเพิ่ม (`"+7 คน"`), และยอดผู้ติดตามปัจจุบัน
+- หากไม่มั่นใจตัวเลขจากการฟัง ให้เว้นคิวซับช่วงนั้นไว้และแจ้งผู้ใช้ให้ฟังยืนยันด้วยหูก่อนขึ้นซับจริง/อัปโหลด ห้ามเดาตัวเลข
+
+### 12.3 2-Pass Linear `loudnorm` (`-c:v copy`) เมื่อเสียงเรนเดอร์เบามาก
+- หากไฟล์เรนเดอร์ดิบยังเบามาก (Day 41: `-27.47 LUFS / -6.46 dBTP`) ให้ใช้ FFmpeg 2-pass linear `loudnorm` เฉพาะแทร็กเสียงโดยก๊อปปี้วิดีโอ (`-c:v copy`):
+  1. Pass 1 วัดค่า `measured_I`, `measured_TP`, `measured_LRA`, `measured_thresh`, `offset` ด้วย `I=-14:TP=-1.5:LRA=11`
+  2. Pass 2 ใช้ `linear=true` พร้อมค่า `measured_*` ตั้งเป้า `I=-13.5:TP=-1.5:LRA=11` (Day 41 ได้ผล **`-13.88 LUFS / -1.26 dBTP`**)
+
+### 12.4 การก๊อปปี้ไฟล์ส่งมอบขึ้น Google Drive
+- ห้ามคัดลอกทับไฟล์ `16:9` และ `9:16` ลงโฟลเดอร์ Google Drive พร้อมกัน (Day 41 พบไฟล์ `9x16` หายหลังการคัดลอกทับพร้อมกัน) ให้คัดลอกทีละไฟล์และตรวจ MD5 checksum ของไฟล์ปลายทางทุกตัวหลังคัดลอกเสร็จ
 
