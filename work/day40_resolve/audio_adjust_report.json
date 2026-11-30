@@ -1,0 +1,124 @@
+{
+  "backup_drp": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\backups\\day40_pre_audio_20261129.drp",
+  "delta_db": 12.5,
+  "results": [
+    {
+      "timeline": "Day40_16x9",
+      "track": "A1",
+      "items": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        }
+      ]
+    },
+    {
+      "timeline": "Day40_9x16",
+      "track": "A1",
+      "items": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "before_db": 2.5,
+          "requested_db": 15.0,
+          "after_db": 15.0,
+          "set_return": true,
+          "readback_ok": true
+        }
+      ]
+    }
+  ],
+  "save_project": true,
+  "limiter_added": false,
+  "cuts_changed": false,
+  "subtitles_changed": false,
+  "timeline1_changed": false,
+  "source_footage_modified": false
+}

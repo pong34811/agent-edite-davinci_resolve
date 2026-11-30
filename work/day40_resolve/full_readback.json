@@ -1,0 +1,744 @@
+{
+  "Timeline 1": {
+    "name": "Timeline 1",
+    "id": "4327a92b-c06c-47b4-87f8-878bc201a4ff",
+    "start_frame": 0,
+    "end_frame": 4401,
+    "duration_frames": 4401,
+    "fps": 60.0,
+    "resolution": [
+      "1920",
+      "1080"
+    ],
+    "video": {
+      "V1 (Video 1)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 4401,
+          "left_offset": 0,
+          "zoom_x": 1.0,
+          "zoom_y": 1.0,
+          "zoom_gang": true,
+          "pan": 0.0,
+          "tilt": 0.0,
+          "fusion_comps": 0
+        }
+      ]
+    },
+    "audio": {
+      "A1 (Dialogue 1)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 4401,
+          "left_offset": 0,
+          "volume_db": 8.2,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 2.0,
+            "FadeOut": 2.0
+          }
+        }
+      ]
+    },
+    "subtitle": {}
+  },
+  "Day40_16x9": {
+    "name": "Day40_16x9",
+    "id": "58358b8b-bd16-4535-8b7a-f770b27bbabf",
+    "start_frame": 0,
+    "end_frame": 3597,
+    "duration_frames": 3597,
+    "fps": 60.0,
+    "resolution": [
+      "1920",
+      "1080"
+    ],
+    "video": {
+      "V1 (Video 1)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "left_offset": 320,
+          "zoom_x": 1.0,
+          "zoom_y": 1.0,
+          "zoom_gang": true,
+          "pan": 0.0,
+          "tilt": 0.0,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "left_offset": 1364,
+          "zoom_x": 1.0,
+          "zoom_y": 1.0,
+          "zoom_gang": true,
+          "pan": 0.0,
+          "tilt": 0.0,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "left_offset": 2296,
+          "zoom_x": 1.0,
+          "zoom_y": 1.0,
+          "zoom_gang": true,
+          "pan": 0.0,
+          "tilt": 0.0,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "left_offset": 2481,
+          "zoom_x": 1.0,
+          "zoom_y": 1.0,
+          "zoom_gang": true,
+          "pan": 0.0,
+          "tilt": 0.0,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "left_offset": 2663,
+          "zoom_x": 1.0,
+          "zoom_y": 1.0,
+          "zoom_gang": true,
+          "pan": 0.0,
+          "tilt": 0.0,
+          "fusion_comps": 0
+        }
+      ],
+      "V2 (VTuber Zoom)": [
+        {
+          "name": "Adjustment Clip",
+          "start": 10,
+          "end": 250,
+          "left_offset": null,
+          "zoom_x": false,
+          "zoom_y": false,
+          "zoom_gang": false,
+          "pan": false,
+          "tilt": false,
+          "fusion_comps": 1
+        },
+        {
+          "name": "Adjustment Clip",
+          "start": 450,
+          "end": 915,
+          "left_offset": null,
+          "zoom_x": false,
+          "zoom_y": false,
+          "zoom_gang": false,
+          "pan": false,
+          "tilt": false,
+          "fusion_comps": 1
+        },
+        {
+          "name": "Adjustment Clip",
+          "start": 1060,
+          "end": 1340,
+          "left_offset": null,
+          "zoom_x": false,
+          "zoom_y": false,
+          "zoom_gang": false,
+          "pan": false,
+          "tilt": false,
+          "fusion_comps": 1
+        },
+        {
+          "name": "Adjustment Clip",
+          "start": 1400,
+          "end": 1550,
+          "left_offset": null,
+          "zoom_x": false,
+          "zoom_y": false,
+          "zoom_gang": false,
+          "pan": false,
+          "tilt": false,
+          "fusion_comps": 1
+        },
+        {
+          "name": "Adjustment Clip",
+          "start": 2790,
+          "end": 3050,
+          "left_offset": null,
+          "zoom_x": false,
+          "zoom_y": false,
+          "zoom_gang": false,
+          "pan": false,
+          "tilt": false,
+          "fusion_comps": 1
+        },
+        {
+          "name": "Adjustment Clip",
+          "start": 3160,
+          "end": 3580,
+          "left_offset": null,
+          "zoom_x": false,
+          "zoom_y": false,
+          "zoom_gang": false,
+          "pan": false,
+          "tilt": false,
+          "fusion_comps": 1
+        }
+      ]
+    },
+    "audio": {
+      "A1 (Dialogue 1)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "left_offset": 320,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "left_offset": 1364,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "left_offset": 2296,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "left_offset": 2481,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "left_offset": 2663,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        }
+      ],
+      "A2 (SFX)": [
+        {
+          "name": "Whoosh - Clean Fast.mp3",
+          "start": 10,
+          "end": 52,
+          "left_offset": 0,
+          "volume_db": -14.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 450,
+          "end": 479,
+          "left_offset": 0,
+          "volume_db": -12.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 1060,
+          "end": 1110,
+          "left_offset": 0,
+          "volume_db": -14.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Harp - Sparkle 01.mp3",
+          "start": 1400,
+          "end": 1480,
+          "left_offset": 0,
+          "volume_db": -15.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 2790,
+          "end": 2819,
+          "left_offset": 0,
+          "volume_db": -12.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 3160,
+          "end": 3210,
+          "left_offset": 0,
+          "volume_db": -14.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Harp - Sparkle 06.mp3",
+          "start": 3480,
+          "end": 3570,
+          "left_offset": 0,
+          "volume_db": -15.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        }
+      ],
+      "A3 (BGM)": [
+        {
+          "name": "bgm_cute_adventure_melody_island.wav",
+          "start": 0,
+          "end": 3597,
+          "left_offset": 0,
+          "volume_db": -20.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 96.0
+          }
+        }
+      ]
+    },
+    "subtitle": {
+      "S1": 49
+    }
+  },
+  "Day40_9x16": {
+    "name": "Day40_9x16",
+    "id": "cf1809be-7a4c-4901-83c7-3c16c436c333",
+    "start_frame": 0,
+    "end_frame": 3597,
+    "duration_frames": 3597,
+    "fps": 60.0,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "video": {
+      "V1 (Game Top)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "left_offset": 320,
+          "zoom_x": 2.0317460317460316,
+          "zoom_y": 2.0317460317460316,
+          "zoom_gang": true,
+          "pan": 34.28571428571428,
+          "tilt": 1625.3968253968255,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "left_offset": 1364,
+          "zoom_x": 2.0317460317460316,
+          "zoom_y": 2.0317460317460316,
+          "zoom_gang": true,
+          "pan": 34.28571428571428,
+          "tilt": 1625.3968253968255,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "left_offset": 2296,
+          "zoom_x": 2.0317460317460316,
+          "zoom_y": 2.0317460317460316,
+          "zoom_gang": true,
+          "pan": 34.28571428571428,
+          "tilt": 1625.3968253968255,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "left_offset": 2481,
+          "zoom_x": 2.0317460317460316,
+          "zoom_y": 2.0317460317460316,
+          "zoom_gang": true,
+          "pan": 34.28571428571428,
+          "tilt": 1625.3968253968255,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "left_offset": 2663,
+          "zoom_x": 2.0317460317460316,
+          "zoom_y": 2.0317460317460316,
+          "zoom_gang": true,
+          "pan": 34.28571428571428,
+          "tilt": 1625.3968253968255,
+          "fusion_comps": 0
+        }
+      ],
+      "V2 (REACTIONS)": [],
+      "V3 (VTuber Bottom)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "left_offset": 320,
+          "zoom_x": 3.259259259259259,
+          "zoom_y": 3.259259259259259,
+          "zoom_gang": true,
+          "pan": -1204.5,
+          "tilt": -43.851851851851855,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "left_offset": 1364,
+          "zoom_x": 3.259259259259259,
+          "zoom_y": 3.259259259259259,
+          "zoom_gang": true,
+          "pan": -1204.5,
+          "tilt": -43.851851851851855,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "left_offset": 2296,
+          "zoom_x": 3.259259259259259,
+          "zoom_y": 3.259259259259259,
+          "zoom_gang": true,
+          "pan": -1204.5,
+          "tilt": -43.851851851851855,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "left_offset": 2481,
+          "zoom_x": 3.259259259259259,
+          "zoom_y": 3.259259259259259,
+          "zoom_gang": true,
+          "pan": -1204.5,
+          "tilt": -43.851851851851855,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "left_offset": 2663,
+          "zoom_x": 3.259259259259259,
+          "zoom_y": 3.259259259259259,
+          "zoom_gang": true,
+          "pan": -1204.5,
+          "tilt": -43.851851851851855,
+          "fusion_comps": 0
+        }
+      ],
+      "V4 (VTuber Full)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 10,
+          "end": 250,
+          "left_offset": 330,
+          "zoom_x": 3.5555555555555554,
+          "zoom_y": 3.5555555555555554,
+          "zoom_gang": true,
+          "pan": -1314.0,
+          "tilt": 379.25925925925924,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 450,
+          "end": 915,
+          "left_offset": 770,
+          "zoom_x": 3.5555555555555554,
+          "zoom_y": 3.5555555555555554,
+          "zoom_gang": true,
+          "pan": -1314.0,
+          "tilt": 379.25925925925924,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1060,
+          "end": 1340,
+          "left_offset": 1456,
+          "zoom_x": 3.5555555555555554,
+          "zoom_y": 3.5555555555555554,
+          "zoom_gang": true,
+          "pan": -1314.0,
+          "tilt": 379.25925925925924,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1400,
+          "end": 1550,
+          "left_offset": 1796,
+          "zoom_x": 3.5555555555555554,
+          "zoom_y": 3.5555555555555554,
+          "zoom_gang": true,
+          "pan": -1314.0,
+          "tilt": 379.25925925925924,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 2790,
+          "end": 3050,
+          "left_offset": 3460,
+          "zoom_x": 3.5555555555555554,
+          "zoom_y": 3.5555555555555554,
+          "zoom_gang": true,
+          "pan": -1314.0,
+          "tilt": 379.25925925925924,
+          "fusion_comps": 0
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 3160,
+          "end": 3580,
+          "left_offset": 3830,
+          "zoom_x": 3.5555555555555554,
+          "zoom_y": 3.5555555555555554,
+          "zoom_gang": true,
+          "pan": -1314.0,
+          "tilt": 379.25925925925924,
+          "fusion_comps": 0
+        }
+      ]
+    },
+    "audio": {
+      "A1 (Dialogue 1)": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "left_offset": 320,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "left_offset": 1364,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "left_offset": 2296,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "left_offset": 2481,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "left_offset": 2663,
+          "volume_db": 2.5,
+          "leveler": true,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        }
+      ],
+      "A2 (SFX)": [
+        {
+          "name": "Whoosh - Clean Fast.mp3",
+          "start": 10,
+          "end": 52,
+          "left_offset": 0,
+          "volume_db": -14.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 450,
+          "end": 479,
+          "left_offset": 0,
+          "volume_db": -12.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 1060,
+          "end": 1110,
+          "left_offset": 0,
+          "volume_db": -14.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Harp - Sparkle 01.mp3",
+          "start": 1400,
+          "end": 1480,
+          "left_offset": 0,
+          "volume_db": -15.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 2790,
+          "end": 2819,
+          "left_offset": 0,
+          "volume_db": -12.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 3160,
+          "end": 3210,
+          "left_offset": 0,
+          "volume_db": -14.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        },
+        {
+          "name": "Harp - Sparkle 06.mp3",
+          "start": 3480,
+          "end": 3570,
+          "left_offset": 0,
+          "volume_db": -15.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 0.0,
+            "FadeOut": 0.0
+          }
+        }
+      ],
+      "A3 (BGM)": [
+        {
+          "name": "bgm_cute_adventure_melody_island.wav",
+          "start": 0,
+          "end": 3597,
+          "left_offset": 0,
+          "volume_db": -20.0,
+          "leveler": false,
+          "fades": {
+            "FadeIn": 12.0,
+            "FadeOut": 96.0
+          }
+        }
+      ]
+    },
+    "subtitle": {
+      "S1": 49
+    }
+  }
+}

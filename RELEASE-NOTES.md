@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.18.1 — งานตัด Katy404 Day 40 + แก้ checksum manifest
+
+### รายละเอียด
+- แก้ checksum ใน `docs/skills-manifest.json` ที่ไม่ตรงใน v0.18.0 (`RELEASE-NOTES.md`, `VERSION`, `hooks/run-hook.cmd` ถูกแก้หลังรีเฟรช manifest) — รุ่นนี้รีเฟรช manifest หลังแก้ VERSION/RELEASE-NOTES ใน commit เดียวกัน
+- เก็บงาน Katy404 Day 40 (`วันที่ 40ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม`): บรีฟ `work/day40_edit_brief.md`, transcript/SRT/thai-content ใน `work/day40/`, cut plan + readback + QC report/metrics ใน `work/day40_resolve/` (ไม่มีภาพ png, วิดีโอ, wav หรือ .drp ใน git)
+- Day 40 ส่งมอบ 16:9 และ 9:16 ยาว 59.95 วิ (3,597 เฟรม) ซูมอวาตาร์ 6 จุด, SFX 7 จุด, ซับ Mitr 49 คิว; เสียงสุดท้าย 16:9 -14.0 LUFS / 9:16 -13.9 LUFS, true peak -1.4 dBTP
+- `katy404-minecraft-editing` 0.5.0: เพิ่มบทเรียน Day 40 (cold open/ตัดช่วงเงียบ, กับดักไหล่อวาตาร์โผล่ใน Game Top 9:16, ใช้ ffmpeg 2-pass loudnorm เฉพาะเสียงเมื่อ Resolve API ใส่ limiter ไม่ได้)
+- `docs/channels/katy404.md` และ `docs/OPERATING-NOTES.md`: บันทึกงาน Day 40 และบทเรียน MCP (ติดตั้ง v5.7.1 ที่ `C:\Users\pc-server\tools\davinci-resolve-mcp`)
+- หลัง pull รัน `scripts/link_agent_skills.py` ด้วย Python 3.12 ได้ (เครื่องที่ไม่มี 3.13 ใช้ `py -3.12`)
+
 ## v0.18.0 — จัดโครงสร้างแบบ obra/superpowers (skills/ + plugin manifests)
 
 ### รายละเอียด

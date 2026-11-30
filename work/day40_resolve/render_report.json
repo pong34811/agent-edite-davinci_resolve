@@ -1,0 +1,89 @@
+{
+  "project": "วันที่ 40ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม - Katy404",
+  "preset": "H.264 Master",
+  "format": "MP4",
+  "codec": "H264",
+  "subtitle_format": "BurnIn",
+  "results": [
+    {
+      "timeline": "Day40_16x9",
+      "output": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render\\Day40_16x9.mp4",
+      "custom_name": "Day40_16x9",
+      "job_id": "d6b82176-d117-4572-8281-c63e47176841",
+      "expected_frames": 3597,
+      "fps": 60.0,
+      "width": 1920,
+      "height": 1080,
+      "subtitle_tracks": 1,
+      "subtitle_cues": 49,
+      "render_settings": {
+        "TargetDir": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render",
+        "CustomName": "Day40_16x9",
+        "SelectAllFrames": true,
+        "ExportVideo": true,
+        "ExportAudio": true,
+        "ExportSubtitle": true,
+        "SubtitleFormat": "BurnIn",
+        "FormatWidth": 1920,
+        "FormatHeight": 1080,
+        "FrameRate": 60.0
+      },
+      "render_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 78649
+      },
+      "job_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 78649
+      },
+      "output_exists": true,
+      "output_bytes": 382610899,
+      "delete_own_render_job": true
+    },
+    {
+      "timeline": "Day40_9x16",
+      "output": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render\\Day40_9x16.mp4",
+      "custom_name": "Day40_9x16",
+      "job_id": "e74f4b3c-876f-4d2c-85e0-9085923aae88",
+      "expected_frames": 3597,
+      "fps": 60.0,
+      "width": 1080,
+      "height": 1920,
+      "subtitle_tracks": 1,
+      "subtitle_cues": 49,
+      "render_settings": {
+        "TargetDir": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render",
+        "CustomName": "Day40_9x16",
+        "SelectAllFrames": true,
+        "ExportVideo": true,
+        "ExportAudio": true,
+        "ExportSubtitle": true,
+        "SubtitleFormat": "BurnIn",
+        "FormatWidth": 1080,
+        "FormatHeight": 1920,
+        "FrameRate": 60.0
+      },
+      "render_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 75971
+      },
+      "job_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 75971
+      },
+      "output_exists": true,
+      "output_bytes": 421364790,
+      "delete_own_render_job": true
+    }
+  ],
+  "save_project": true,
+  "render_queue_jobs_added_by_this_script_remaining": [],
+  "render_job_count_after": 0,
+  "original_format_restored": true,
+  "source_footage_modified": false,
+  "timeline_edits_made": false
+}

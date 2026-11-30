@@ -1,0 +1,162 @@
+[
+  {
+    "timeline": "Day40_16x9",
+    "tag": "zoom1",
+    "frame": 120,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_16x9_zoom1_f120.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "edges": {
+      "top": 78.47,
+      "bottom": 65.96,
+      "left": 89.91,
+      "right": 58.59
+    }
+  },
+  {
+    "timeline": "Day40_16x9",
+    "tag": "normal",
+    "frame": 350,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_16x9_normal_f350.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "edges": {
+      "top": 103.52,
+      "bottom": 68.25,
+      "left": 82.01,
+      "right": 64.6
+    }
+  },
+  {
+    "timeline": "Day40_16x9",
+    "tag": "zoom3_2400",
+    "frame": 1200,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_16x9_zoom3_2400_f1200.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "edges": {
+      "top": 85.93,
+      "bottom": 65.65,
+      "left": 78.52,
+      "right": 76.08
+    }
+  },
+  {
+    "timeline": "Day40_16x9",
+    "tag": "normal_mid",
+    "frame": 2200,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_16x9_normal_mid_f2200.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "edges": {
+      "top": 37.92,
+      "bottom": 47.5,
+      "left": 28.93,
+      "right": 21.2
+    }
+  },
+  {
+    "timeline": "Day40_16x9",
+    "tag": "zoom6_cta",
+    "frame": 3350,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_16x9_zoom6_cta_f3350.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "edges": {
+      "top": 42.52,
+      "bottom": 53.51,
+      "left": 77.12,
+      "right": 24.5
+    }
+  },
+  {
+    "timeline": "Day40_9x16",
+    "tag": "zoom1",
+    "frame": 120,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_9x16_zoom1_f120.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "edges": {
+      "top": 104.87,
+      "bottom": 63.3,
+      "left": 86.9,
+      "right": 64.14
+    }
+  },
+  {
+    "timeline": "Day40_9x16",
+    "tag": "normal",
+    "frame": 350,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_9x16_normal_f350.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "edges": {
+      "top": 105.22,
+      "bottom": 62.14,
+      "left": 82.73,
+      "right": 71.24
+    }
+  },
+  {
+    "timeline": "Day40_9x16",
+    "tag": "zoom3_2400",
+    "frame": 1200,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_9x16_zoom3_2400_f1200.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "edges": {
+      "top": 84.59,
+      "bottom": 62.92,
+      "left": 86.59,
+      "right": 83.03
+    }
+  },
+  {
+    "timeline": "Day40_9x16",
+    "tag": "normal_mid",
+    "frame": 2200,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_9x16_normal_mid_f2200.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "edges": {
+      "top": 50.13,
+      "bottom": 51.37,
+      "left": 34.93,
+      "right": 26.02
+    }
+  },
+  {
+    "timeline": "Day40_9x16",
+    "tag": "zoom6_cta",
+    "frame": 3350,
+    "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\stills\\Day40_9x16_zoom6_cta_f3350.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "edges": {
+      "top": 27.8,
+      "bottom": 51.9,
+      "left": 52.12,
+      "right": 23.2
+    }
+  }
+]

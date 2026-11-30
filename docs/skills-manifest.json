@@ -1470,13 +1470,13 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "4a0badcd95a01cf1a335bb094e7de137e6e700338bddb07881f6ef0177b736ec",
+      "sha256": "f6f5c9b43463aefad75bdc20fcd038a69796478abb726a93b6027ed9945d2075",
       "kind": "integration_or_validation"
     },
     {
       "path": "VERSION",
       "source": "project-authored",
-      "sha256": "7592c01cc35f84aa3b519ca651c8d330662e79c2f64468e3a8758d02a16fea1f",
+      "sha256": "329776b737990f63501bd1e8b146d452a3f1c3d97856a198b106444dc4a35749",
       "kind": "integration_or_validation"
     },
     {
@@ -1489,7 +1489,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "d0f1627d9795682080220a01bd86cde01401585babe9ce53b32d6ad2b599a1f2"
+      "sha256": "fa9803ce90ff49f656de6ef02eb70aacd94af0cadaf40cccb91573a813b0eece"
     },
     {
       "path": "docs/README.md",
@@ -1601,7 +1601,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "15f47360b05cf090250c916ef409c677bc859abc560ef12685dee5eb999f8132"
+      "sha256": "f922aba0a90599884c8c48ce2bcff2635df6b307f57e5b5769d94e7eb38d09ed"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -3683,7 +3683,7 @@
       "path": "hooks/run-hook.cmd",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "d3d9c6199678dab2858e60509dde5e7414f13c2a2b5e48a38b1d368b6e1d6abb"
+      "sha256": "92bc19d8bf14a63019d123413beda3ba170f91d3b5de968cdcd85224c177cad1"
     },
     {
       "path": "hooks/session-start",
@@ -6570,7 +6570,7 @@
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "7f7eff03966721970da967f23c1c7271a7c0ba97379b96286b5ff2eca5ad69a0"
+      "sha256": "5545b88d0bdcfa2b6f1fca615f060ece9dbebca2de06348f0d7c17c22c54b9ab"
     },
     {
       "path": "skills/kt404-youtube-upload/SKILL.md",
@@ -10467,7 +10467,7 @@
     "supporting_skills": 74,
     "active_skills": 91
   },
-  "bundle_version": "0.17.126",
+  "bundle_version": "0.18.1",
   "excluded_repository_paths": [
     {
       "path": "scripts/scratch/chaiwithjai-review/**",

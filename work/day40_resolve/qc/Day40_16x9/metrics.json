@@ -1,0 +1,219 @@
+{
+  "name": "Day40_16x9",
+  "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render\\Day40_16x9.mp4",
+  "output_bytes": 382610899,
+  "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+  "duration_seconds": 59.968,
+  "expected_duration_seconds": 59.95,
+  "duration_delta_seconds": 0.018000000000000682,
+  "duration_ok": true,
+  "actual_frames": 3597,
+  "expected_frames": 3597,
+  "frame_count_ok": true,
+  "width": 1920,
+  "height": 1080,
+  "resolution_ok": true,
+  "r_frame_rate": "60/1",
+  "avg_frame_rate": "60/1",
+  "fps": 60.0,
+  "fps_ok": true,
+  "video_codec": "h264",
+  "video_codec_ok": true,
+  "pixel_format": "yuv420p",
+  "audio_codec": "aac",
+  "audio_ok": true,
+  "audio_sample_rate": 48000,
+  "audio_sample_rate_ok": true,
+  "audio_channels": 2,
+  "subtitle_stream_count": 0,
+  "subtitle_mode": "burn-in; no separate subtitle stream expected",
+  "loudnorm": {
+    "input_i": "-26.20",
+    "input_tp": "-5.31",
+    "input_lra": "4.80",
+    "input_thresh": "-36.22",
+    "output_i": "-14.04",
+    "output_tp": "-1.00",
+    "output_lra": "2.90",
+    "output_thresh": "-24.04",
+    "normalization_type": "dynamic",
+    "target_offset": "0.54"
+  },
+  "loudness_target": {
+    "integrated_lufs_min": -14.0,
+    "integrated_lufs_max": -13.0,
+    "true_peak_dbtp_max": -1.0
+  },
+  "loudness_ok": false,
+  "black_segments": [],
+  "black_segment_count": 0,
+  "black_frames": [],
+  "black_frame_count": 0,
+  "black_ok": true,
+  "black_frame_rule": "ffmpeg blackdetect d=0.1 + blackframe amount=98 threshold=32; no full black frames/segments >=0.1 s",
+  "sampled_frames": [
+    {
+      "frame": 60,
+      "seconds": 1.0,
+      "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\qc\\Day40_16x9\\frames\\Day40_16x9_f60.png",
+      "cue_context": "1.0 s; native subtitle active",
+      "edge_metrics": {
+        "left": {
+          "mean_luma": 90.20462962962964,
+          "min_luma": 1,
+          "max_luma": 203,
+          "near_black_fraction": 0.00949074074074074
+        },
+        "right": {
+          "mean_luma": 61.50856481481482,
+          "min_luma": 23,
+          "max_luma": 92,
+          "near_black_fraction": 0.0
+        },
+        "top": {
+          "mean_luma": 77.22864583333333,
+          "min_luma": 27,
+          "max_luma": 186,
+          "near_black_fraction": 0.0
+        },
+        "bottom": {
+          "mean_luma": 66.84479166666667,
+          "min_luma": 1,
+          "max_luma": 227,
+          "near_black_fraction": 0.013671875
+        }
+      }
+    },
+    {
+      "frame": 600,
+      "seconds": 10.0,
+      "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\qc\\Day40_16x9\\frames\\Day40_16x9_f600.png",
+      "cue_context": "10.0 s; native subtitle active",
+      "edge_metrics": {
+        "left": {
+          "mean_luma": 90.19490740740741,
+          "min_luma": 1,
+          "max_luma": 204,
+          "near_black_fraction": 0.010185185185185186
+        },
+        "right": {
+          "mean_luma": 57.763888888888886,
+          "min_luma": 19,
+          "max_luma": 93,
+          "near_black_fraction": 0.0
+        },
+        "top": {
+          "mean_luma": 74.411328125,
+          "min_luma": 27,
+          "max_luma": 180,
+          "near_black_fraction": 0.0
+        },
+        "bottom": {
+          "mean_luma": 62.73802083333333,
+          "min_luma": 0,
+          "max_luma": 209,
+          "near_black_fraction": 0.019661458333333333
+        }
+      }
+    },
+    {
+      "frame": 1320,
+      "seconds": 22.0,
+      "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\qc\\Day40_16x9\\frames\\Day40_16x9_f1320.png",
+      "cue_context": "22.0 s; native subtitle active; 2,400 zoom",
+      "edge_metrics": {
+        "left": {
+          "mean_luma": 77.52939814814815,
+          "min_luma": 5,
+          "max_luma": 251,
+          "near_black_fraction": 0.008333333333333333
+        },
+        "right": {
+          "mean_luma": 37.13333333333333,
+          "min_luma": 11,
+          "max_luma": 64,
+          "near_black_fraction": 0.05023148148148148
+        },
+        "top": {
+          "mean_luma": 67.923828125,
+          "min_luma": 35,
+          "max_luma": 168,
+          "near_black_fraction": 0.0
+        },
+        "bottom": {
+          "mean_luma": 54.912760416666664,
+          "min_luma": 0,
+          "max_luma": 219,
+          "near_black_fraction": 0.08567708333333333
+        }
+      }
+    },
+    {
+      "frame": 3000,
+      "seconds": 50.0,
+      "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\qc\\Day40_16x9\\frames\\Day40_16x9_f3000.png",
+      "cue_context": "50.0 s; native subtitle active",
+      "edge_metrics": {
+        "left": {
+          "mean_luma": 79.1349537037037,
+          "min_luma": 6,
+          "max_luma": 250,
+          "near_black_fraction": 0.014351851851851852
+        },
+        "right": {
+          "mean_luma": 26.36550925925926,
+          "min_luma": 11,
+          "max_luma": 44,
+          "near_black_fraction": 0.060648148148148145
+        },
+        "top": {
+          "mean_luma": 45.073307291666666,
+          "min_luma": 11,
+          "max_luma": 173,
+          "near_black_fraction": 0.11184895833333333
+        },
+        "bottom": {
+          "mean_luma": 55.396875,
+          "min_luma": 0,
+          "max_luma": 175,
+          "near_black_fraction": 0.091015625
+        }
+      }
+    },
+    {
+      "frame": 3450,
+      "seconds": 57.5,
+      "path": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\qc\\Day40_16x9\\frames\\Day40_16x9_f3450.png",
+      "cue_context": "57.5 s; native subtitle active; 10,000 CTA zoom",
+      "edge_metrics": {
+        "left": {
+          "mean_luma": 65.88912037037036,
+          "min_luma": 1,
+          "max_luma": 252,
+          "near_black_fraction": 0.011111111111111112
+        },
+        "right": {
+          "mean_luma": 53.83449074074074,
+          "min_luma": 17,
+          "max_luma": 87,
+          "near_black_fraction": 0.0
+        },
+        "top": {
+          "mean_luma": 48.07994791666667,
+          "min_luma": 11,
+          "max_luma": 156,
+          "near_black_fraction": 0.04244791666666667
+        },
+        "bottom": {
+          "mean_luma": 51.79375,
+          "min_luma": 0,
+          "max_luma": 177,
+          "near_black_fraction": 0.083984375
+        }
+      }
+    }
+  ],
+  "contact_sheet": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\qc\\Day40_16x9\\contact_sheet_Day40_16x9.png",
+  "technical_pass": false,
+  "evidence_dir": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\qc\\Day40_16x9"
+}

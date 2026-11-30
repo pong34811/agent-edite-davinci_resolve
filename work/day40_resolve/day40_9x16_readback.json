@@ -1,0 +1,100 @@
+{
+  "timeline_name": "Day40_9x16",
+  "timeline_id": "df445e6f-b3f0-4812-9c3f-fa770cd5dec6",
+  "start_frame": 0,
+  "end_frame": 3597,
+  "duration_frames": 3597,
+  "fps": 60.0,
+  "resolution": [
+    "1080",
+    "1920"
+  ],
+  "tracks": {
+    "video": {
+      "1": 5,
+      "2": 0,
+      "3": 5,
+      "4": 6
+    },
+    "audio": {
+      "1": 5,
+      "2": 7,
+      "3": 1
+    },
+    "subtitle": {}
+  },
+  "focus": [
+    [
+      10,
+      250
+    ],
+    [
+      450,
+      915
+    ],
+    [
+      1060,
+      1340
+    ],
+    [
+      1400,
+      1550
+    ],
+    [
+      2790,
+      3050
+    ],
+    [
+      3160,
+      3580
+    ]
+  ],
+  "layout": {
+    "V1": {
+      "ZoomX": 2.032,
+      "ZoomY": 2.032,
+      "Pan": -8.571,
+      "Tilt": 1625.397,
+      "CropLeft": 278.438,
+      "CropRight": 270.0,
+      "CropTop": 84.375,
+      "CropBottom": 50.625
+    },
+    "V3": {
+      "ZoomX": 3.259,
+      "ZoomY": 3.259,
+      "Pan": -1204.5,
+      "Tilt": -43.852,
+      "CropLeft": 743.881,
+      "CropRight": 4.756,
+      "CropTop": 299.493,
+      "CropBottom": 13.462
+    },
+    "FULL": {
+      "ZoomX": 3.556,
+      "ZoomY": 3.556,
+      "Pan": -1314.0,
+      "Tilt": 379.259,
+      "CropLeft": 0.0,
+      "CropRight": 0.0,
+      "CropTop": 0.0,
+      "CropBottom": 0.0
+    }
+  },
+  "zoom_gang_v3": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "zoom_gang_v4": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "subtitle_cues": 0
+}

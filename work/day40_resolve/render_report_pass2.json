@@ -1,0 +1,89 @@
+{
+  "project": "วันที่ 40ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม - Katy404",
+  "preset": "H.264 Master",
+  "format": "MP4",
+  "codec": "H264",
+  "subtitle_format": "BurnIn",
+  "results": [
+    {
+      "timeline": "Day40_16x9",
+      "output": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render\\Day40_16x9_pass2.mp4",
+      "custom_name": "Day40_16x9_pass2",
+      "job_id": "9b67a4f1-69c0-466a-875a-703c32ca4dae",
+      "expected_frames": 3597,
+      "fps": 60.0,
+      "width": 1920,
+      "height": 1080,
+      "subtitle_tracks": 1,
+      "subtitle_cues": 49,
+      "render_settings": {
+        "TargetDir": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render",
+        "CustomName": "Day40_16x9_pass2",
+        "SelectAllFrames": true,
+        "ExportVideo": true,
+        "ExportAudio": true,
+        "ExportSubtitle": true,
+        "SubtitleFormat": "BurnIn",
+        "FormatWidth": 1920,
+        "FormatHeight": 1080,
+        "FrameRate": 60.0
+      },
+      "render_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 85634
+      },
+      "job_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 85634
+      },
+      "output_exists": true,
+      "output_bytes": 382610907,
+      "delete_own_render_job": true
+    },
+    {
+      "timeline": "Day40_9x16",
+      "output": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render\\Day40_9x16_pass2.mp4",
+      "custom_name": "Day40_9x16_pass2",
+      "job_id": "eb7f374b-e428-4613-80b7-78c342faf451",
+      "expected_frames": 3597,
+      "fps": 60.0,
+      "width": 1080,
+      "height": 1920,
+      "subtitle_tracks": 1,
+      "subtitle_cues": 49,
+      "render_settings": {
+        "TargetDir": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\render",
+        "CustomName": "Day40_9x16_pass2",
+        "SelectAllFrames": true,
+        "ExportVideo": true,
+        "ExportAudio": true,
+        "ExportSubtitle": true,
+        "SubtitleFormat": "BurnIn",
+        "FormatWidth": 1080,
+        "FormatHeight": 1920,
+        "FrameRate": 60.0
+      },
+      "render_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 84050
+      },
+      "job_status": {
+        "JobStatus": "Complete",
+        "CompletionPercentage": 100,
+        "TimeTakenToRenderInMs": 84050
+      },
+      "output_exists": true,
+      "output_bytes": 421364795,
+      "delete_own_render_job": true
+    }
+  ],
+  "save_project": true,
+  "render_queue_jobs_added_by_this_script_remaining": [],
+  "render_job_count_after": 0,
+  "original_format_restored": true,
+  "source_footage_modified": false,
+  "timeline_edits_made": false
+}

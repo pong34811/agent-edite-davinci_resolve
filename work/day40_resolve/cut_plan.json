@@ -1,0 +1,110 @@
+{
+  "project": "วันที่ 40ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม - Katy404",
+  "project_id": "f287fbbe-6153-4ec4-8a45-2c5a26392217",
+  "source_timeline": "Timeline 1",
+  "source_timeline_id": "4327a92b-c06c-47b4-87f8-878bc201a4ff",
+  "source_media": "G:\\My Drive\\Projects\\Katy404\\Mincecraft_100_day\\วันที่ 40ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม - Katy404\\2026-11-29 11-28-51.mp4",
+  "backup_drp": "backups/day40_pre_edit_20261129.drp",
+  "fps": 60,
+  "source_total_frames": 4401,
+  "segments": [
+    {
+      "id": 1,
+      "src_in": 320,
+      "src_out": 1288,
+      "rec_in": 0,
+      "rec_out": 968,
+      "src_time": "5.33s-21.47s",
+      "note": "Cold open at greeting (cuts 0-1.9s Game Menu + 1-2-3 count); ends after yay before Game Menu silence"
+    },
+    {
+      "id": 2,
+      "src_in": 1364,
+      "src_out": 2207,
+      "rec_in": 968,
+      "rec_out": 1811,
+      "src_time": "22.73s-36.78s",
+      "note": "After Game Menu pause; includes 2,400 subs + inventory talk"
+    },
+    {
+      "id": 3,
+      "src_in": 2296,
+      "src_out": 2434,
+      "rec_in": 1811,
+      "rec_out": 1949,
+      "src_time": "38.27s-40.57s",
+      "note": "Post-inventory gameplay speech; cuts 36.78-38.27s UI silence"
+    },
+    {
+      "id": 4,
+      "src_in": 2481,
+      "src_out": 2525,
+      "rec_in": 1949,
+      "rec_out": 1993,
+      "src_time": "41.35s-42.08s",
+      "note": "Gameplay speech; cuts 40.57-41.35s UI silence"
+    },
+    {
+      "id": 5,
+      "src_in": 2663,
+      "src_out": 4267,
+      "rec_in": 1993,
+      "rec_out": 3597,
+      "src_time": "44.38s-71.12s",
+      "note": "Cuts 42.08-44.38s silent dark rain walk and 71.12-73.35s tail silence + menu; ends cleanly after thank-you"
+    }
+  ],
+  "total_frames": 3597,
+  "total_seconds": 59.95,
+  "avatar_measured_720p": {
+    "hair_x0": 972,
+    "hair_x1": 1186,
+    "av_cx": 1078.0,
+    "ahoge_y0": 377,
+    "eye_cy": 508.5
+  },
+  "zoom_16x9": {
+    "window": [0.485, 1.0, 0.7425],
+    "ranges": [
+      [10, 250],
+      [450, 915],
+      [1060, 1340],
+      [1400, 1550],
+      [2790, 3050],
+      [3160, 3580]
+    ]
+  },
+  "layout_9x16": {
+    "game_win": [305.0, 100.0, 935.0, 660.0],
+    "av_centre_stack": [1078.0, 529.5],
+    "k_stack": 2.75,
+    "av_cx_full": 1078.0,
+    "k_full": 3.0,
+    "full_top": 80.0
+  },
+  "audio": {
+    "a1_gain_db": 2.5,
+    "a1_dialogue_leveler": {
+      "enabled": true,
+      "reduce_loud": true,
+      "lift_soft": true,
+      "background_reduction": false,
+      "output_gain": 0.0
+    },
+    "bgm": {
+      "file": "G:\\My Drive\\Projects\\1.1 bgm\\bgm_cute_adventure_melody_island.wav",
+      "db": -20.0,
+      "fade_in": 12,
+      "fade_out": 96
+    },
+    "sfx": [
+      ["whoosh", 10, 42, -14.0],
+      ["pop", 450, 29, -12.0],
+      ["ding", 1060, 50, -14.0],
+      ["sparkle1", 1400, 80, -15.0],
+      ["pop", 2790, 29, -12.0],
+      ["ding", 3160, 50, -14.0],
+      ["sparkle6", 3480, 90, -15.0]
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "backup_drp": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\backups\\day40_pre_subs_20261129.drp",
+  "backup_bytes": 92351,
+  "remapped_srt": "C:\\Users\\pc-server\\Desktop\\agent-edite-davinci_resolve\\work\\day40_resolve\\day40_remapped.srt",
+  "cues_count": 49,
+  "Day40_16x9": {
+    "timeline_name": "Day40_16x9",
+    "timeline_id": "58358b8b-bd16-4535-8b7a-f770b27bbabf",
+    "duration_frames": 3597,
+    "subtitle_cues": 49,
+    "preset": "Mitr Font",
+    "preset_verified": true,
+    "audio_verified": {
+      "1": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        }
+      ],
+      "2": [
+        {
+          "name": "Whoosh - Clean Fast.mp3",
+          "start": 10,
+          "end": 52,
+          "vol": -14.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 450,
+          "end": 479,
+          "vol": -12.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 1060,
+          "end": 1110,
+          "vol": -14.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Harp - Sparkle 01.mp3",
+          "start": 1400,
+          "end": 1480,
+          "vol": -15.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 2790,
+          "end": 2819,
+          "vol": -12.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 3160,
+          "end": 3210,
+          "vol": -14.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Harp - Sparkle 06.mp3",
+          "start": 3480,
+          "end": 3570,
+          "vol": -15.0,
+          "fades": {},
+          "leveler": false
+        }
+      ],
+      "3": [
+        {
+          "name": "bgm_cute_adventure_melody_island.wav",
+          "start": 0,
+          "end": 3597,
+          "vol": -20.0,
+          "fades": {
+            "FadeIn": 12,
+            "FadeOut": 96
+          },
+          "leveler": false
+        }
+      ]
+    }
+  },
+  "Day40_9x16": {
+    "timeline_name": "Day40_9x16",
+    "timeline_id": "cf1809be-7a4c-4901-83c7-3c16c436c333",
+    "duration_frames": 3597,
+    "subtitle_cues": 49,
+    "preset": "Mitr-short-001",
+    "preset_verified": true,
+    "audio_verified": {
+      "1": [
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 0,
+          "end": 968,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 968,
+          "end": 1811,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1811,
+          "end": 1949,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1949,
+          "end": 1993,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        },
+        {
+          "name": "2026-11-29 11-28-51.mp4",
+          "start": 1993,
+          "end": 3597,
+          "vol": 2.5,
+          "fades": {},
+          "leveler": true
+        }
+      ],
+      "2": [
+        {
+          "name": "Whoosh - Clean Fast.mp3",
+          "start": 10,
+          "end": 52,
+          "vol": -14.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 450,
+          "end": 479,
+          "vol": -12.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 1060,
+          "end": 1110,
+          "vol": -14.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Harp - Sparkle 01.mp3",
+          "start": 1400,
+          "end": 1480,
+          "vol": -15.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Pop - Short 06.mp3",
+          "start": 2790,
+          "end": 2819,
+          "vol": -12.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Bell - Ding 02.wav",
+          "start": 3160,
+          "end": 3210,
+          "vol": -14.0,
+          "fades": {},
+          "leveler": false
+        },
+        {
+          "name": "Harp - Sparkle 06.mp3",
+          "start": 3480,
+          "end": 3570,
+          "vol": -15.0,
+          "fades": {},
+          "leveler": false
+        }
+      ],
+      "3": [
+        {
+          "name": "bgm_cute_adventure_melody_island.wav",
+          "start": 0,
+          "end": 3597,
+          "vol": -20.0,
+          "fades": {
+            "FadeIn": 12,
+            "FadeOut": 96
+          },
+          "leveler": false
+        }
+      ]
+    }
+  }
+}
