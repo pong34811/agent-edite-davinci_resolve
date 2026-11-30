@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.18.2 — บันทึกบทเรียน Katy404 Day 41 + กฎเรนเดอร์และส่งมอบบน Drive
+
+### รายละเอียด
+- บันทึกกฎใหม่ใน `docs/OPERATING-NOTES.md`: ตัด `SetCurrentRenderFormatAndCodec` ออกเมื่อใช้พรีเซ็ต `H.264 Master` (แก้ปัญหา Resolve ค้าง 2 ครั้งระหว่างเรนเดอร์ Day 41) พร้อมตรวจ `GetRenderJobStatus` และ `ffprobe` ไฟล์เดิมก่อนเรนเดอร์ซ้ำ และให้คัดลอกไฟล์ส่งมอบขึ้น Google Drive ทีละไฟล์พร้อมเช็ก MD5 ทุกไฟล์หลังคัดลอก
+- เพิ่มบันทึกงาน Katy404 Day 41 ใน `docs/channels/katy404.md` ครบทั้งสเปก `Day41_16x9` / `Day41_9x16` (3,490 เฟรม @60fps), พิกัดอวาตาร์, ผล 2-pass linear `loudnorm` (`-13.88 LUFS / -1.26 dBTP` โดยไม่ encode วิดีโอใหม่), ผล QC, MD5 ไฟล์ส่งมอบ และรายการคำที่ต้องฟังยืนยันด้วยหูก่อนขึ้นซับจริง (`10,000` vs `1,000`, `วันที่ 41`, `+7 คน`, ยอดผู้ติดตาม ~18–22 วิ)
+- อัปเดตสกิล `skills/katy404-minecraft-editing/SKILL.md` เป็น `0.5.1` เพิ่มหัวข้อ Day 41 Learned Rules & Traps และรีเฟรช `docs/skills-manifest.json` (`1,421` ไฟล์, `ok: true`)
+- ผลรันชุดทดสอบทั้งหมด (`pytest -q`): 466 passed, 35 skipped, 10 subtests passed, 1 failed เดิมที่ `tests/test_channel_profiles.py::test_profiles_reference_only_existing_scripts` (`katy404.md` อ้างถึง `sfx_trim.py` ที่มีอยู่ก่อนหน้า)
+
+### Skill ที่อัปเดต
+- `katy404-minecraft-editing` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `skills/katy404-minecraft-editing/SKILL.md`
+
 ## v0.18.1 — งานตัด Katy404 Day 40 + แก้ checksum manifest
 
 ### รายละเอียด
