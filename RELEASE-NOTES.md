@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.18.3 — บันทึกบทเรียน Katy404 Day 41 v2 + กฎ Cold Open และซับไตเติล
+
+### รายละเอียด
+- เพิ่มกฎตัดหัวคลิป Cold Open หลังช่วงนับ `1–2–3` ใน `katy404-minecraft-editing` (`v0.5.2`): ตั้งจุดเริ่มก่อนคำทักทาย `"สวัสดี"` `0.1 วินาที` เลื่อน zoom/SFX/ซับตามเมื่อขยับหัว และถอดเสียง 3 วินาทีแรกตรวจยืนยันไม่ให้ติดเศษคำว่า `"สาม"` (`"ซัมอยู่นะ"`)
+- เพิ่มกฎห้ามกะเวลาซับไตเติลใน `katy404-minecraft-editing` (`v0.5.2`) และ `thai-subtitles-resolve` (`v0.5.17`): ต้องตั้งเวลาทุกคิวจากจุดเริ่มเสียงจริงระดับคำของคลิปที่ตัดแล้ว และตรวจคำพูดตรงตามเสียงก่อนส่งมอบ
+- เพิ่มกฎ `Modal dialog blocks SaveProject` ใน `docs/OPERATING-NOTES.md` สำหรับกรณี dialog ค้างใน Resolve (เช่น `"Remote Audio not found"`) ที่ทำให้บันทึกโปรเจกต์ไม่ได้
+- บันทึกประวัติงาน `day 41 v2` (`Day41v2_16x9`, `Day41v2_9x16`, `61.8 วิ`, `-13.88 / -13.76 LUFS`) และรายการที่รอผู้ใช้ฟังยืนยันใน `docs/channels/katy404.md`
+- รีเฟรช `docs/skills-manifest.json` และตรวจ `tests/test_skill_bundle.py` ผ่านครบทั้งหมด (1421 ไฟล์)
+
+### Skill ที่อัปเดต
+- `katy404-minecraft-editing` (แก้ไข): `SKILL.md`
+- `thai-subtitles-resolve` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `skills/katy404-minecraft-editing/SKILL.md`
+- แก้ไข `skills/thai-subtitles-resolve/SKILL.md`
+
 ## v0.18.2 — บันทึกบทเรียน Katy404 Day 41 + กฎเรนเดอร์และส่งมอบบน Drive
 
 ### รายละเอียด
