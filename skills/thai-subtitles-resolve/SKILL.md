@@ -1,7 +1,7 @@
 ---
 name: thai-subtitles-resolve
 description: Insert, style, and CTC-sync Thai subtitles in Resolve.
-version: 0.5.16
+version: 0.5.17
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -98,6 +98,7 @@ Worked for a 72 s gameplay clip: ffmpeg decode -> `scripts/asr_words_th.py` (fas
 - `scripts/load_subtitle_preset.py --backup-dir` is now resolved to an absolute path; a relative
   path made Resolve's `ExportProject` fail ("DRP backup failed; nothing written").
 - Preset names are exact: `Mitr Font` exists, `Mitr-Font` does not. Ask, never substitute.
+- **Never estimate cue timestamps**: Guessing cue starts without word-level timestamps or speech-onset alignment causes `0.3–1.0 s` early/late drift. Always derive cue starts from word-level ASR (or forced alignment + RMS onset) on the **cut** timeline audio, and verify spoken phrasing (e.g. `ทุกคน` vs `ทุกๆคน`, `ให้ผมด้วย` vs `ให้ผมเลย`, trailing particles like `แล้วนะครับ`) before final delivery.
 
 ## Long free-talk clips: use Descript, not local Whisper (2026-11-07, Aomi-mama flood day 1, 18:45 @ 60 fps)
 

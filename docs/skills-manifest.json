@@ -1489,7 +1489,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "cdadf085d870899a5ac262d835e8a62d53167c021096c31e2d8d4201106c7eb2"
+      "sha256": "18a118e35e4c34c471d615ecf80a736d7bc462f56e1693bfc5fa594f1f9079d5"
     },
     {
       "path": "docs/README.md",
@@ -1601,7 +1601,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "503ea403ecacc2214c37e1c7aa5288d8ee29b8d507f7a6f4e755b19bd1f58b27"
+      "sha256": "994985a69747a79821337431fbfa0ffb4f4a0cc167a2f4bac78cd2745881931c"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -6570,7 +6570,7 @@
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "bbb1a84da602e6a51c85e66d43dc6da51c9f02b7ef5ee8f05c30cfd8e8f0697a"
+      "sha256": "29c5ee9c12a221bee985d48a9c4b025e3b85d573d2b0402e7d733ac8fd2168b1"
     },
     {
       "path": "skills/kt404-youtube-upload/SKILL.md",
@@ -9327,7 +9327,7 @@
       "source_sha256": "13a8673442d604f220e61c0681bfcf5a370be131cd623295e1313385a2a8a49b",
       "kind": "editing_skill",
       "local_amendment": "House-style 1.5s cue cap; bare SRT payload; conservative structural mutation pacing; native-only migration reference; current-state readback and explicit style/SQL scope.",
-      "sha256": "053cb7d453ca003211e5a4b4161fc69232e1abff9e370d5ce46f8cd035e113df"
+      "sha256": "e38daf2943b484a7e6e1738534a8727c5249938300a178043bec2ff1a7f3e687"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/ctc-retime-delivery.md",

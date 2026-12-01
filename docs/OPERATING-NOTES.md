@@ -18,6 +18,7 @@ When you learn a new rule, add a row here (see `skills/project-learning/SKILL.md
 
 | Topic | This project's rule | Why |
 |---|---|---|
+| Modal dialog blocks SaveProject | Check for and dismiss lingering modal dialogs (such as `"Remote Audio not found"`) before editing or saving; ask the user to close UI dialogs that block scripting | On Katy404 Day 41 v2 (2026-12-01), an open `"Remote Audio not found"` dialog in Resolve prevented `SaveProject()` from succeeding until dismissed. |
 | Render codec setter hang | Omit `SetCurrentRenderFormatAndCodec` after `LoadRenderPreset('H.264 Master')` (the preset already sets `mp4`/`H264`); on reconnect after a hang, check `GetRenderJobStatus` and `ffprobe` existing outputs before re-queuing completed timelines | Calling `SetCurrentRenderFormatAndCodec` hung DaVinci Resolve twice on Katy404 Day 41; after reconnecting, `16:9` was already complete and only `9:16` needed rendering (2026-11-30). |
 | Concurrent Drive delivery copy | Copy/overwrite deliverables to `G:\My Drive\...` sequentially rather than concurrently, then verify MD5 checksums of every target file in the destination folder | Simultaneous overwrite copies caused `Timeline 1_9x16.mp4` to disappear from the Katy404 Day 41 folder until re-copied and MD5-checked (2026-11-30). |
 | Tool selection | MCP catalog first; scripting-API script only after a stated `MCP-GAP:` line; shared `scripts/resolve_common.py` | Agents skipped the MCP and wrote ad-hoc scripts, each with its own copy of the connect code. |
