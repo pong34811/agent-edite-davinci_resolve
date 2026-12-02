@@ -1533,13 +1533,13 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "115a6e944f96cf637cc5b9243b6e29d65aed56d62704f0f07095734fcdca853b",
+      "sha256": "a04d31eeac829d0c83cfb48d365c4ff8a3aae74603c8c78f37ec573a1774df46",
       "kind": "integration_or_validation"
     },
     {
       "path": "VERSION",
       "source": "project-authored",
-      "sha256": "61297bd6990a5cabb80e92d6067e33bd631b70bb3483795fd8737cd50e4158d3",
+      "sha256": "0fec7ea50a27460eee2572da6185914b859b10314ae1aea30c0d942304ca81a2",
       "kind": "integration_or_validation"
     },
     {
@@ -1552,7 +1552,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "905b821b69eff67bde12474e052d2b21cff676e8fb8b85cf796c3db3473414c1"
+      "sha256": "7c8b332e8eb00418dd403d9a8513dc0574f88740e287673c094d5728881b05a5"
     },
     {
       "path": "docs/README.md",
@@ -1664,7 +1664,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "36a85fc497a47b6f3d2929964a0d3e2fb235d63b7232054449a9afbfeb719510"
+      "sha256": "2581d6ceebdece36cb2d7bfbf88850a781e6747b3b09bff6d2c75f9f59ebb5ee"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -3737,6 +3737,12 @@
       "sha256": "0da33ed814ee87e72db078f489c4447af72f13d9f25d9e17476f32efd77705fc"
     },
     {
+      "path": "docs/youtube-trends/vtuber-thai-trends.md",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "b3d0f4c6e143291da3c0c74f1ccd3d235daf9c00263e8c2fe4d7380c032e2a2f"
+    },
+    {
       "path": "hooks/hooks.json",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4965,7 +4971,7 @@
       "source_sha256": "2262cbf0ed33e48aaebc893f62b067574012d33fb7afe9f34151407e0f486d92",
       "kind": "editing_skill",
       "local_amendment": "Native Subtitle-only workflow; migration targets, protected legacy timelines, preserved text/timing, and user-owned style scope.",
-      "sha256": "34f62e639e737320aaf7d51ca7429c443459d0dabc4f47e87e5925818e0e039c"
+      "sha256": "4c3108d9df869ba82314be3eed6188c45e02ebaa637bd3dee1449db15663ebc2"
     },
     {
       "path": "skills/hyperframes-animation/SKILL.md",
@@ -10624,11 +10630,11 @@
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1436,
+    "manifest_files": 1437,
     "supporting_skills": 81,
     "active_skills": 98
   },
-  "bundle_version": "0.18.4",
+  "bundle_version": "0.18.5",
   "excluded_repository_paths": [
     {
       "path": "scripts/scratch/chaiwithjai-review/**",

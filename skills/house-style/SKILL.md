@@ -1,7 +1,7 @@
 ---
 name: house-style
 description: The editorial and finishing preferences this project's work is judged against — cut rhythm, shot selection, delivery conventions, and the corrections that have already been given. Load before assembling, restructuring, or refining any cut so the same note does not have to be given twice.
-version: 0.3.13
+version: 0.3.14
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -205,6 +205,8 @@ The trap: a centre crop of a wide image (1200x600, 686x386) cuts its sides,
 including meme captions. Report what was cut instead of guessing a pan.
 
 In a 9:16 Pop Kinetic overlay (rendered HyperFrames graphics: slams, tag chips, cards, stickers, chapter title), centre every graphic horizontally on x 540 inside the safe zone (x 100-980); a single card sits at the centre and a pair is symmetric about it. Why: the user asked "รูปภาพประกอบย้ายให้อยู่ตรงกลางทั้งหมด" on the left-aligned Bunny Girl ep1 layout (2026-11-21). The trap: centring the slam box with a fixed width leaves the spark and rotation anchored to its left edge; size the box to its content (`width:max-content; margin:0 auto`).
+
+In a 9:16 Pop Kinetic overlay, design info graphics natively for `1080x1920` at 100% scale (full-width band, e.g. 2-column grids) instead of scaling down a 16:9 layout to fit under the subtitles; measure the live burned-in subtitle Y-band first and keep graphics clear of both the subtitles and the Shorts UI zone (`y > 1660` and right edge `x > 960` below `y 1000`), or flag the trade-off (lower-torso/Shorts-UI overlap vs raising subtitles) before finalizing. Why: on `1.Bunny Girl คืออะไร` 9:16 (2026-12-01–02), shrinking the 16:9 layout to 62%/85% to dodge subtitles made cards and chips too small, while a 100% vertical-native band restored legibility (`y 1351-1785`) and surfaced the Shorts-UI trade-off clearly. The trap: trusting hardcoded subtitle coordinates in an older generator (`y 1500-1620`) when actual `Mitr-short-001` cues sit elsewhere (`y ~1250-1340` on ep1).
 
 ## Shot selection
 
