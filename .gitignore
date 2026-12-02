@@ -59,3 +59,17 @@ work/highlight/Katy404/2026-11/**/*.jpg
 work/highlight/Katy404/2026-11/**/*.png
 work/highlight/Katy404/2026-11/**/*.ttf
 work/highlight/**/descript/upload_urls.tsv
+
+# Windows `> nul` redirects run under bash create a real file named nul
+nul
+# Per-day edit job media (stills, contact sheets, extracted audio) stay on disk; text reports stay tracked
+work/**/*.png
+work/**/*.jpg
+work/**/*.jpeg
+work/**/*.wav
+# One-off cutlists dropped at the repo root
+/*_cutlist.csv
+# Skills live in skills/ only; local .claude/skills copies cause duplicate-name conflicts
+.claude/skills/
+# Per-day edit job folders stay on disk (already-tracked day folders remain tracked)
+work/day*/
