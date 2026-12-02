@@ -1,7 +1,7 @@
 ---
 name: highlight
 description: Entry point for finding the interesting moments in long livestream/VOD files (2-3 h mp4, Thai audio) and turning them into one Resolve timeline per clip. Use when the user runs /highlight, gives a footage folder and asks to find highlights, "หาช่วงน่าสนใจ", "ตัดไฮไลต์", or asks to resume a highlight job. Works the same in Claude Code, Codex and Hermes.
-version: 0.2.0
+version: 0.3.0
 ---
 
 # /highlight
@@ -42,12 +42,13 @@ GPU: run `python tools/gpu_smoke.py` once before `fulltext` (CUDA DLLs on Window
      - Codex: `nohup <cmd> > <WORK_DIR>/<stage>.log 2>&1 &`, then read the log.
 2. **Cheap signals.** `features`, then `shortlist` (loudness windows). Footage on `G:/My Drive`: set `DEMUX_WORKERS` 1-2 first.
 3. **Whole transcript.** `fulltext` (background; about 34x realtime on the 8 GB RTX, so a 3 h stream takes about 5 min). If repo `.venv` lacks `faster-whisper` or CUDA DLLs, run with base system Python (e.g. `Python313`) where CUDA libraries are installed. Cloud drive reads add latency (~45 min for 14 streams). It writes `transcripts/<id>.fulltext.txt`: `[H:MM:SS] text   [ends s]`.
-4. **Readers.** `readpacks` then `readbriefs`. Assign packs explicitly per subagent/member before `@everyone` calls so packs are not duplicated or skipped. Spawn one subagent per pack with the prompt `Read <WORK_DIR>/review/<pack>.brief.md and follow it exactly.` Run up to 8 at a time. Then `proposals`; it prints rejected items (quote not in the pack, bad order/length) and missing packs.
-5. **Final reviewers.** `sheets`, `packets`, `briefs <channel hint>` (rebuild packets after `fulltext`, so they show `[ends]`). Spawn one subagent per video: `Read <WORK_DIR>/review/<id>.brief.md and follow it exactly.` It reads `<id>.proposals.md` first and writes `review/<id>.json`.
+4. **Readers.** `readpacks` then `readbriefs`. If `docs/channels/<channel>-games.md` exists, read the game glossary first and pass it into `briefs.run_readers(..., hint=...)` (or append to the brief context) so readers catch garbled game nouns. Assign packs explicitly per subagent/member before `@everyone` calls so packs are not duplicated or skipped. Spawn one subagent per pack with the prompt `Read <WORK_DIR>/review/<pack>.brief.md and follow it exactly.` Run up to 8 at a time. Then `proposals`; it prints rejected items (quote not in the pack, bad order/length) and missing packs.
+5. **Final reviewers.** `sheets`, `packets`, `briefs <channel hint>` (rebuild packets after `fulltext`, so they show `[ends]`; include key game terms from `docs/channels/<channel>-games.md` in `<channel hint>`). Check that each contact sheet's burned-in tile timestamps match the window filename before delegating, and inspect opening tiles to avoid champion-select/loadout screens or chat/Discord openings unless requested. Spawn one subagent per video: `Read <WORK_DIR>/review/<id>.brief.md and follow it exactly.` It reads `<id>.proposals.md` first and writes `review/<id>.json`.
 6. **Gate.** `python -m pytest -q ../../tests/highlight -k review_files_match_schema`. Check the files, not the subagents' summaries.
 7. **Plan.** Read the Resolve project read-only. Save the MCP `media_pool probe_media_pool` result to a file, then run `python resolve_clips.py <file>` to get `resolve_clips.json`. Then `python build_timelines.py` writes `candidates.json` and `timeline_plan.json`. Show the clip list to the user and stop if `APPROVAL` is `ask`.
 8. **Resolve.** Follow the `long-video-highlight-clipping` section "Building the timelines": one `media_pool create_timeline_from_clips` per clip (`if_exists: "fail"`). Note: `CreateTimelineFromClips` expects `endFrame` to be exclusive (`[startFrame, endFrame)`); passing `end - 1` cuts the timeline 1 frame short. Then `project_manager save`, and verify all timelines with `python scripts/highlight/verify_timelines.py` (confirm 100% pass, e.g. 56/56).
 9. **Hand over.** Report in Thai: timelines made, `quiet` picks, low-confidence clips, and what nobody has watched yet.
+10. **Learn from the user's QC** (user asks to learn/analyse after QC, e.g. "เรียนรู้ วิเคราะห์ หาช่วงคลิปน่าสนใจ"). Read `skills/highlight/references/qc-retro-per-game.md`: diff the live project against `timeline_plan.json` (match on source + start frame, not name), pass rate and failure mode per game, Thai `SUMMARY.md`, then `user-feedback-capture`.
 
 Subagents per agent:
 
@@ -77,6 +78,8 @@ When you do it yourself, write exactly the JSON file the brief names, and nothin
 - A quiet clip (a story or a dry joke) is as good as a loud one. A loud minute with no words is often just game audio.
 - Never put words in the streamer's mouth. Titles and quotes come from the transcript, and the Thai ASR is unverified, so flag low-confidence clips. Do not present the list as watched.
 - Timelines only: no titles, captions or effects. Name them `{ชื่อคลิป}-{ชื่อเกม}-vdo`, with the game taken from the picture or from the user, never from the file name alone.
+- The moment must be visible on screen. Reject clips told only as a story over an empty screen, or opening on chat reading / a Discord line (KT404 2026-11-2 QC).
+- If ASR garbles names (champions, skills, NPCs), title from what is certain and flag it; never guess a name.
 - Footage folders are read-only. Approved `review/<id>.json` files are the user's decisions, so do not overwrite them without asking.
 
 Details and traps for each stage are in `long-video-highlight-clipping`. Load it before step 8, or when a stage fails.

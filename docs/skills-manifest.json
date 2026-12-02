@@ -1552,7 +1552,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "7c8b332e8eb00418dd403d9a8513dc0574f88740e287673c094d5728881b05a5"
+      "sha256": "743e9c2c9dec88073ac8405e60d899dc974830abf686d613cbb2e429e5dd91b8"
     },
     {
       "path": "docs/README.md",
@@ -1661,10 +1661,16 @@
       "sha256": "41641c5f12461768e54f96fb3ccf9fca9509bc1cb4e753bb08e7ce90b78a8c3c"
     },
     {
+      "path": "docs/channels/katy404-games.md",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "d9454282454b32219dafc6008264fb582998e91837c7356f8c7cc6e1a7aa3abd"
+    },
+    {
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "2581d6ceebdece36cb2d7bfbf88850a781e6747b3b09bff6d2c75f9f59ebb5ee"
+      "sha256": "deb10edb271176a07558512a332d3cfccea6465e3a7a4016a96326b811583f27"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -4963,7 +4969,13 @@
       "path": "skills/highlight/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "c147a481b8af141679344fff475d492131884fad2fb079eb471cb8aac517577b"
+      "sha256": "637fc739ee50b3a8566b7e3f18472481ace363dd8de5cbce0528e408e30a5737"
+    },
+    {
+      "path": "skills/highlight/references/qc-retro-per-game.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "6ff35d7cb60cc88560ebc7b521004b292fa7ba5625954b3e4abb1b4b12684b6e"
     },
     {
       "path": "skills/house-style/SKILL.md",
@@ -7839,7 +7851,7 @@
       "path": "skills/long-video-highlight-clipping/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "12b4ac466e9641e006cb5bffa19203067e9080423c2c0e0234959b43da20466d"
+      "sha256": "3ec29919e9ee86deb384e18f02e89608675a1627df5cfd20c4f5cf68074dff90"
     },
     {
       "path": "skills/long-video-highlight-clipping/templates/reviewer_brief.md",
@@ -10630,7 +10642,7 @@
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1437,
+    "manifest_files": 1439,
     "supporting_skills": 81,
     "active_skills": 98
   },

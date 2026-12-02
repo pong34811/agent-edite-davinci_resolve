@@ -1,7 +1,7 @@
 ---
 name: long-video-highlight-clipping
 description: Use when cutting highlights from long VODs into Resolve.
-version: 0.2.0
+version: 0.2.1
 ---
 
 # Long-video highlight clipping -> Resolve timelines
@@ -25,7 +25,8 @@ Also load `resolve-rough-cut` (assembly traps, no titles/captions/effects), `res
 - Ask the user all open questions ONCE up front (one `clarify`: aspect, clips per video, approval pause, Resolve series-vs-new project); skip anything the user already stated.
 - Check the live Resolve state read-only first (`resolve_control runtime_mode`, `project_manager get_current/list/snapshot`, `media_pool probe_media_pool`). If the open project is named for the job and already holds the files, reuse it; do not recreate or re-import. If its name differs but its media paths match, offer reuse in the upfront questions instead of switching automatically. Record the user's chosen `RESOLVE_PROJECT` separately from `JOB`: a project name need not change the artifact directory. Include Playback frame rate confirmation in the same upfront form when the source rate is already known.
 - Deliverable is timelines only, one per approved clip, plus an approval checkpoint (default `ask`) before building them.
-- Name highlight timelines exactly `{ชื่อคลิป}-{ชื่อเกม}-vdo`: no source/candidate ID or category prefix. Keep IDs and categories in metadata instead. Resolve the game label before assembly from verified content or the user's explicit label, never the filename alone. When the user supplies a label for the whole set, use it consistently, including chat clips, without asking the same naming question again. Carry this convention into the actual name generator and its tests; changing only prompt text or adding an unused job field does not change a builder's output.
+- Name highlight timelines exactly `{ชื่อคลิป}-{ชื่อเกม}-vdo`: no source/candidate ID or category prefix. Keep IDs and categories in metadata instead. Resolve the game label before assembly from verified content or the user's explicit label, never the filename alone. When the user supplies a label for the whole set, use it consistently, including chat clips, without asking the same naming question again. Carry this convention into the actual name generator and its tests; changing only prompt text or adding an unused job field does not change a builder's output. When the user renames clips during QC, preserve their exact spelling verbatim (even apparent typos such as `เพือน`, `พีเชื่อผม`, `พีจ้าา`) unless asked to edit them; flag suspected typos in the handoff instead.
+- Check `docs/channels/<channel>-games.md` (if present) before generating reader or reviewer briefs and pass per-game terms, character/champion names, and visual event markers via `pipeline.py briefs "<hint>"` (and `briefs.run_readers(..., hint=...)` in Python): Thai Whisper routinely garbles English/game nouns (`Shen`, `Zed`, `Teemo`, `R`) and causes reviewers to misname clips or guess from broken ASR.
 
 ## Efficient funnel (cheapest signal first)
 
@@ -50,8 +51,9 @@ Also load `resolve-rough-cut` (assembly traps, no titles/captions/effects), `res
    - Readers often mislabel H:MM:SS in their summaries; their JSON seconds were right every time. Read the files, not the summaries.
  the brief uses (`<id>-read-NN.md`); a dot/dash mismatch made all three trial readers guess the input file.
    - A fixed dB bar for `!!` flagged 89 of 90 minutes on Katy404 v05, because every minute's peak jump is high; flag relative to the stream instead.
-5. Contact sheets of 6 small frames per window via `ffmpeg -ss <t> -i ... -frames:v 1` (fast seek). Do not use Resolve `analyze_bin` for this: it pulls full-res frames.
+5. Contact sheets of 6 small frames per window via `ffmpeg -ss <t> -i ... -frames:v 1` (fast seek). Do not use Resolve `analyze_bin` for this: it pulls full-res frames. Spot-check that each sheet's burned-in yellow `H:MM:SS` tile timestamps match the window start in its filename (`frames/<id>_*.jpg`); if a sheet is mismatched (e.g., `v06_000180.jpg` labeled `1:06:52–1:10:37` in `KT404 Highlights 2026-11-2`), delete and regenerate it before readers or reviewers inspect it.
 6. Parallel subagents (one per video, max 8 per call) pick clips from a per-video packet; snap cut points to silence (`silencedetect n=-35dB:d=0.4`). The parent verifies subagent output with a schema pytest (keys, category set, length bounds, end <= duration, no overlaps), not their summaries.
+    - Opening-frame & visual-action check: inspect contact sheet tiles before approving a candidate; reject or down-rank windows sitting on champion-select/loadout screens (even at loudness score `1.00`), opening on chat/Discord windows, or carrying static visuals during storytelling unless the channel explicitly requests pure talk clips.
     - Antigravity mapping: `delegate_task` -> `invoke_subagent` (`TypeName: "self"`, one per video, max 8 per call; pass the brief text as `Prompt` and the exact `HIGHLIGHT_JOB` export inside it). Hermes `terminal` background/`notify` -> `run_command` for long stages; the system notifies on completion, so do not poll. Load other skills by reading `skills/<name>/SKILL.md` directly rather than reporting them missing.
    - Batched Whisper returns coarse ~30 s segments with little timing precision, so reviewers place cut points only approximately and `snap.py` often returns the time unchanged. Tell reviewers to flag low-confidence clips in their reply and surface those ids to the user in the final report; do not present the clip list as verified content.
    - Do not trust filenames or titles for category: a stream titled for one game can contain another. Let reviewers categorise from transcript plus contact sheet.
