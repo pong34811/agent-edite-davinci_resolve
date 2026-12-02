@@ -1231,6 +1231,15 @@
       "history_sessions": 23
     },
     {
+      "name": "thai-vtuber-clip-team-pipeline",
+      "tier": "supporting",
+      "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
       "name": "timeline-naming-convention",
       "tier": "supporting",
       "path": "skills/timeline-naming-convention/SKILL.md",
@@ -9348,6 +9357,30 @@
       "sha256": "dc8dd596f6aea69d7d1168e0322196b4a14ccb57d4fc67beb0a5b3f0c0d07849"
     },
     {
+      "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "212e21d0da3c3d50698895758adf70ae391c863b91e9a2c6057584e0d5188df0"
+    },
+    {
+      "path": "skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "fae226cdb5ff9ca3a30006466114997795e80eb122747e8b63e79aae4f660ff3"
+    },
+    {
+      "path": "skills/thai-vtuber-clip-team-pipeline/references/render-delivery.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "c90dbaab82ec429a5e900658d423001b4acbf836bc9296d8a0a80ffab8668d13"
+    },
+    {
+      "path": "skills/thai-vtuber-clip-team-pipeline/references/worked-example-day41.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "50b8a339d4643393434a2272c92848e82c54b78eb96b48189f29c932be0b53cb"
+    },
+    {
       "path": "skills/timeline-naming-convention/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
@@ -10457,15 +10490,19 @@
     {
       "path": "README.md",
       "reason": "อัปเดตจำนวน skills (91/74), เพิ่ม video-cut-review, เลขรุ่น v0.18.0"
+    },
+    {
+      "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
+      "reason": "Day 42 team retro: unsplit job, false done reports, A/B set choice"
     }
   ],
   "counts": {
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1421,
-    "supporting_skills": 74,
-    "active_skills": 91
+    "manifest_files": 1425,
+    "supporting_skills": 75,
+    "active_skills": 92
   },
   "bundle_version": "0.18.3",
   "excluded_repository_paths": [

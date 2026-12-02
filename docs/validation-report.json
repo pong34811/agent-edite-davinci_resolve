@@ -1,13 +1,13 @@
 {
   "ok": true,
   "core_skill_count": 17,
-  "supporting_skill_count": 74,
-  "active_skill_count": 91,
+  "supporting_skill_count": 75,
+  "active_skill_count": 92,
   "related_archive_count": 13,
   "history_evidenced_core_count": 14,
-  "manifest_file_count": 1421,
+  "manifest_file_count": 1425,
   "excluded_repository_path_count": 43,
-  "local_reference_count": 420,
+  "local_reference_count": 428,
   "documented_example_link_exception_count": 14,
   "documented_example_link_exceptions": [
     {
