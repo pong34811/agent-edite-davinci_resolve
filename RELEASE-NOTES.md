@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.18.5 — บทเรียนกราฟิก 9:16 ทับซับไทย (Bunny Girl ep1)
+
+### รายละเอียด
+- เพิ่มบทเรียนงาน Bunny Girl ep1 แนวตั้ง 9:16 ลง skill `pop-kinetic-chapter-gap` (0.2.0): กราฟิก Pop Kinetic ทับซับไทย, เอาคำกระแทกออก, ย้ายใต้ซับ, ขยาย 85%, ออกแบบใหม่ขนาดเต็ม 9:16
+- ไฟล์อ้างอิงใหม่ `references/vertical-graphics-vs-subtitles.md`: ลำดับ variant, กติกาวัดตำแหน่งซับจากภาพ burn-in จริง (ไม่เชื่อคอมเมนต์ในตัวสร้าง), การสลับ V3 แบบทน Resolve ปิดตัวเอง (import ทีละไฟล์), ตารางปัญหา→วิธีแก้, การแบ่งบทบาททีม และงานที่ยังค้าง
+- เพิ่ม Pitfalls 3 ข้อใน SKILL.md และ trigger ใหม่ที่ชี้ไปไฟล์อ้างอิง
+- รีเฟรช manifest แล้ว ตรวจ `tests/test_skill_bundle.py` + `tests/test_agent_entrypoints.py` ผ่าน 15 ข้อ
+- หมายเหตุ: `.gitignore` ในรายการไฟล์มาจาก commit `fd5f807` (ignore ไฟล์งานในเครื่อง) ของงานอื่นหลัง tag ก่อนหน้า ไม่ใช่ของงานนี้
+
+### Skill ที่อัปเดต
+- `pop-kinetic-chapter-gap` (แก้ไข): `SKILL.md`, `references/vertical-graphics-vs-subtitles.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `.gitignore`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `skills/pop-kinetic-chapter-gap/SKILL.md`
+- เพิ่ม `skills/pop-kinetic-chapter-gap/references/vertical-graphics-vs-subtitles.md`
+
 ## v0.18.4 — นำสกิลจาก Hermes profile เข้า repo + บทเรียนทีม Day 42
 
 ### รายละเอียด
