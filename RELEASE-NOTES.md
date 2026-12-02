@@ -1,5 +1,52 @@
 # Changelog
 
+## v0.18.4 — นำสกิลจาก Hermes profile เข้า repo + บทเรียนทีม Day 42
+
+### รายละเอียด
+- เพิ่มสกิล thai-vtuber-clip-team-pipeline (v0.1.3) เข้า repo พร้อมบทเรียนทีม Day 42 ได้แก่ ต้องแบ่งงานก่อนสั่งทุกคนพร้อมกัน, รายงานว่า "เสร็จแล้ว" ต้องตรวจไทม์ไลน์ใน Resolve ก่อนเชื่อ, คลิปตัดด้วย ffmpeg ใช้เป็นงานส่งมอบไม่ได้ และให้ผู้ใช้เลือกชุด A/B ก่อนเรนเดอร์ พร้อมแม่แบบสรุปงานทีมภาษาไทยใน references/day42-team-retro.md
+- นำสกิลที่เคยอยู่แค่ใน Hermes profile เข้า repo 6 ชุด: katy404-series-workflow, katy404-day41-workflow, openbot-channel-task, resolve-recon-readback, hermes-mcp-setup, vtuber-thai-cover-design เพื่อให้สกิลทั้งหมดอยู่ใน repo ตามกฎ AGENTS.md
+- อัปเดต resolve-clip-editing เป็น v0.1.1 จาก profile (เพิ่มขั้นตอนตัดหัว/ท้ายคลิปสั้น, การสุ่มภาพละเอียดรอบจุดตัด และการตรวจงานก่อนรายงานว่าเสร็จ) และแก้ path จาก .agents/skills/ เป็น skills/ ให้ตรงกับโครงสร้าง repo
+- แก้ลิงก์ที่ชี้ไปไฟล์ที่ไม่มีอยู่จริง: ตัด scripts/verify_day41_workflow.py ออกจากสกิล Katy404 สองชุด (เปลี่ยนเป็นตรวจด้วยมือ) และให้ vtuber-thai-cover-design ชี้ไป skills/vtuber-thumbnail-layout และ skills/vtuber-thumbnail-qc ใน repo นี้
+- รวม commit ccda7b9 จาก session อื่น (บทเรียน Katy404 Day 42 + กติกาทีมและการอ่านค่าเสียง ใน .agents/roles, OPERATING-NOTES, โปรไฟล์ช่อง katy404 และ katy404-minecraft-editing) ซึ่ง push ขึ้น main ก่อน release นี้
+- ตรวจแล้ว: verify_skill_bundle.py ผ่าน (exit 0) และ pytest กลุ่ม skill/bundle/manifest ผ่าน 22 ข้อ
+
+### Skill ที่อัปเดต
+- `hermes-mcp-setup` (ใหม่): `SKILL.md`, `references/server-recipes.md`, `scripts/verify_mcp_config.py`
+- `katy404-day41-workflow` (ใหม่): `SKILL.md`
+- `katy404-minecraft-editing` (แก้ไข): `SKILL.md`
+- `katy404-series-workflow` (ใหม่): `SKILL.md`
+- `openbot-channel-task` (ใหม่): `SKILL.md`
+- `resolve-clip-editing` (แก้ไข): `SKILL.md`, `references/assembly-and-tightening.md`, `references/editorial-craft.md`, `references/verification-and-safety.md`
+- `resolve-recon-readback` (ใหม่): `SKILL.md`
+- `thai-vtuber-clip-team-pipeline` (ใหม่): `SKILL.md`, `references/day42-team-retro.md`, `references/render-delivery.md`, `references/worked-example-day41.md`
+- `vtuber-thai-cover-design` (ใหม่): `SKILL.md`, `references/click-appeal.md`, `references/text-placement.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `.agents/roles/README.md`
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- เพิ่ม `skills/hermes-mcp-setup/SKILL.md`
+- เพิ่ม `skills/hermes-mcp-setup/references/server-recipes.md`
+- เพิ่ม `skills/hermes-mcp-setup/scripts/verify_mcp_config.py`
+- เพิ่ม `skills/katy404-day41-workflow/SKILL.md`
+- แก้ไข `skills/katy404-minecraft-editing/SKILL.md`
+- เพิ่ม `skills/katy404-series-workflow/SKILL.md`
+- เพิ่ม `skills/openbot-channel-task/SKILL.md`
+- แก้ไข `skills/resolve-clip-editing/SKILL.md`
+- แก้ไข `skills/resolve-clip-editing/references/assembly-and-tightening.md`
+- แก้ไข `skills/resolve-clip-editing/references/editorial-craft.md`
+- แก้ไข `skills/resolve-clip-editing/references/verification-and-safety.md`
+- เพิ่ม `skills/resolve-recon-readback/SKILL.md`
+- เพิ่ม `skills/thai-vtuber-clip-team-pipeline/SKILL.md`
+- เพิ่ม `skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md`
+- เพิ่ม `skills/thai-vtuber-clip-team-pipeline/references/render-delivery.md`
+- เพิ่ม `skills/thai-vtuber-clip-team-pipeline/references/worked-example-day41.md`
+- เพิ่ม `skills/vtuber-thai-cover-design/SKILL.md`
+- เพิ่ม `skills/vtuber-thai-cover-design/references/click-appeal.md`
+- เพิ่ม `skills/vtuber-thai-cover-design/references/text-placement.md`
+
 ## v0.18.3 — บันทึกบทเรียน Katy404 Day 41 v2 + กฎ Cold Open และซับไตเติล
 
 ### รายละเอียด
