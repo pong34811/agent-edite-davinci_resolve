@@ -1,5 +1,32 @@
 # Changelog
 
+## v0.18.6 — เรียนรู้จาก QC ไฮไลต์รายเกม (KT404 2026-11-2)
+
+### รายละเอียด
+- เพิ่มขั้นที่ 10 "Learn from the user's QC" ในสกิล `highlight` (0.3.0): เทียบโปรเจกต์ Resolve หลังผู้ใช้ QC กับ `timeline_plan.json` แบบอ่านอย่างเดียว (จับคู่ด้วยต้นฉบับ+เฟรมเริ่ม ไม่ใช่ชื่อ) หาอัตราผ่านและสาเหตุที่พลาดรายเกม แล้วเขียน `SUMMARY.md` ภาษาไทย
+- เพิ่ม `skills/highlight/references/qc-retro-per-game.md`: ขั้นตอน retro และผลงาน KT404 2026-11-2 (24 คลิป เหลือ 12; LoL 7/8, Minecraft 3/8, Arpiel 1/4, Ever Planet 1/4)
+- เพิ่มกฎคัดคลิป: เหตุการณ์ต้องเห็นบนจอ ไม่เปิดคลิปด้วยการอ่านแชต/Discord และไม่เดาชื่อแชมป์/สกิลจากเสียงถอดที่เพี้ยน
+- เพิ่ม `docs/channels/katy404-games.md` ข้อมูลรายเกมจากผล QC รอบนี้ และให้ `long-video-highlight-clipping` ส่งศัพท์เกมผ่าน `pipeline.py briefs "<hint>"` พร้อมเก็บชื่อที่ผู้ใช้ตั้งตามตัวสะกดเดิม
+- เพิ่มกฎตรวจเวลาที่พิมพ์บน contact sheet ใน `docs/OPERATING-NOTES.md` (พบ `v06_000180.jpg` เวลาผิด) และบันทึกงาน 2026-11-2 ใน `docs/channels/katy404.md`
+- ตรวจแล้ว: `verify_skill_bundle.py` ผ่าน (`ok: true`), pytest ของ skill bundle/manifest ผ่าน 11 ข้อ
+- รวมงานที่ commit หลัง tag ก่อนหน้า: `house-style` 0.3.14 (กราฟิก 9:16 แบบ vertical-native จาก Bunny Girl ep2, commit `5c7d9bd`) ไม่ใช่งานของหัวข้อนี้
+
+### Skill ที่อัปเดต
+- `highlight` (แก้ไข): `SKILL.md`, `references/qc-retro-per-game.md`
+- `house-style` (แก้ไข): `SKILL.md`
+- `long-video-highlight-clipping` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `docs/OPERATING-NOTES.md`
+- เพิ่ม `docs/channels/katy404-games.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `skills/highlight/SKILL.md`
+- เพิ่ม `skills/highlight/references/qc-retro-per-game.md`
+- แก้ไข `skills/house-style/SKILL.md`
+- แก้ไข `skills/long-video-highlight-clipping/SKILL.md`
+
 ## v0.18.5 — บทเรียนกราฟิก 9:16 ทับซับไทย (Bunny Girl ep1)
 
 ### รายละเอียด
