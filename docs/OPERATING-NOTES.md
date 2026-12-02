@@ -374,3 +374,7 @@ Official Hermes reference: https://hermes-agent.nousresearch.com/docs/user-guide
 - 2026-11-29 (Windows PowerShell Script Execution Policy Fallback — tokscale): บนระบบปฏิบัติการ Windows การรันสคริปต์ภายนอกหรือ CLI wrapper เช่น tokscale ผ่าน PowerShell อาจถูกบล็อกด้วย `ExecutionPolicy` (Restricted/RemoteSigned) วิธีแก้ปัญหาที่รวดเร็วและแน่นอนคือการรันคำสั่งผ่าน `cmd.exe /c "<command>"` แทน
 
 - 2026-11-29 (Release Manifest Drift & Checksum Refresh — v0.18.0): หลังจากการรัน `scripts/release.py --publish` หรือการดึงอัปเดต release ใหม่ ไฟล์ `VERSION` และ `RELEASE-NOTES.md` จะถูกแก้ไข ทำให้ `verify_skill_bundle.py` รายงาน Checksum mismatch (2 ไฟล์) วิธีแก้คือต้องรัน `python scripts/refresh_skill_manifest.py` เพื่อซิงก์ hash ล่าสุดลงใน `docs/skills-manifest.json` ก่อนรันเทสต์ชุดสมบูรณ์
+
+- 2026-12-02 (Whisper GPU vs CPU — Katy404 Day 42): Check `nvidia-smi` before running Whisper. When GPU VRAM is available, run on CUDA/GPU (finished Day 42 in < 1 min vs ~20 min hang on CPU); only fall back to `device='cpu', compute_type='int8'` when a game or OBS holds nearly all VRAM (contrast row 67).
+
+- 2026-12-02 (Dialogue Leveler / AudioVolume persistence across timeline switches — Katy404 Day 42): Switching timelines (`SetCurrentTimeline`) can drop unsaved `Dialogue Leveler` / `AudioVolume` changes. Always call `SaveProject()` after applying audio adjustments and read back the audio settings on each target timeline after switching.

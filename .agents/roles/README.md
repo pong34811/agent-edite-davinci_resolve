@@ -61,10 +61,18 @@ work and rework, not editing. These rules remove those losses.
 
 7. **Lead splits every @everyone job in the first reply**: one owner per part,
    by name, with the output path each part must produce. Others do not start
-   that part. Parallel work only on parts that do not touch Resolve (ASR,
-   subtitles, loudness, title review, frame QC).
+   that part or produce competing full edits (in Resolve or via standalone
+   ffmpeg). Parallel work is only for non-Resolve prep/QC (ASR, subtitle
+   drafts, cutlist tables, loudness, frame QC) handed off to the Resolve
+   editor.
 8. **"Done" = path + count + one check.** e.g. "`edit/qc_render/` 56/56 mp4,
    all > 0 bytes, ffprobe OK". A claim without files on disk is not done.
+   For Resolve timeline edits, "Done" requires live readback *after*
+   `SaveProject()`: exact timeline name, actual edited duration (proving it
+   is not still the raw source length), and item counts for every target
+   track (`V1..V4`, `A1..A3`, `Subtitle 1`). If a script crashed, timed out,
+   or stopped mid-run, report `FAILED / INCOMPLETE` with the last verified
+   step — never report "done" or guess teammate names/results.
 9. **Long Resolve batches run under the watchdog**, never in a chat turn:
    `python scripts/scratch/hl2611/supervise.py --out <dir> --project "<P>" -- <py> <resume-safe script>`
    started detached. It restarts Resolve and resumes after a hang (no new file

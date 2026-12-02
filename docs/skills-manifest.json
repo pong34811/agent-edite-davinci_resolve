@@ -1394,7 +1394,7 @@
       "path": ".agents/roles/README.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "78a0501ac19606517f989449e2ccf885a9aee66ab6c761ecacb2a348ecdff27b"
+      "sha256": "22b4964191430ee7a1622aa803e578fa3cefc829dd17b55b69ca5bd46f5bd37d"
     },
     {
       "path": ".agents/roles/cut-reviewer.md",
@@ -1498,7 +1498,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "18a118e35e4c34c471d615ecf80a736d7bc462f56e1693bfc5fa594f1f9079d5"
+      "sha256": "905b821b69eff67bde12474e052d2b21cff676e8fb8b85cf796c3db3473414c1"
     },
     {
       "path": "docs/README.md",
@@ -1610,7 +1610,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "994985a69747a79821337431fbfa0ffb4f4a0cc167a2f4bac78cd2745881931c"
+      "sha256": "36a85fc497a47b6f3d2929964a0d3e2fb235d63b7232054449a9afbfeb719510"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -3750,6 +3750,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "f8ce858dda66c8480d52ca69d4278e4736c2869dc2d215f5ccc7417a8a21e495"
+    },
+    {
+      "path": "scripts/apply_cutlist.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "c7641b3c12b525a11cb79f8913a78cdbe8d34ca027294b910c4cab0809f8babe"
     },
     {
       "path": "scripts/apply_enrichment_d22.py",
@@ -6579,7 +6585,7 @@
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "29c5ee9c12a221bee985d48a9c4b025e3b85d573d2b0402e7d733ac8fd2168b1"
+      "sha256": "eba0110266c12d1fb88748b07edbcbe1f8110ee9c15c37ad8b02eceb9b425a8a"
     },
     {
       "path": "skills/kt404-youtube-upload/SKILL.md",
@@ -10500,7 +10506,7 @@
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1425,
+    "manifest_files": 1426,
     "supporting_skills": 75,
     "active_skills": 92
   },
