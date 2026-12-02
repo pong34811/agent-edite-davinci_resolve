@@ -1,7 +1,7 @@
 ---
 name: pop-kinetic-chapter-gap
 description: Give chapter cards a silent gap; rebuild the vertical cut.
-version: 0.1.1
+version: 0.2.0
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -19,6 +19,7 @@ Retrofit a finished Pop Kinetic explainer (full-screen CHAPTER cards on V3, cont
 - "ตอนเปลี่ยนฉาก ... เปลี่ยนฉากให้เสร็จก่อน แล้วเริ่มต่อ" / "เสียงพูดเริ่มก่อนการ์ดจบ" / "ให้การ์ดเล่นเงียบ ๆ ก่อน"
 - "ทำแนวตั้งใหม่ให้หน่อย" after the 16:9 got gaps, on an episode whose 9:16 copy predates them
 - "รูปภาพประกอบย้ายให้อยู่ตรงกลาง" on a left-aligned 9:16 Pop Kinetic overlay
+- 9:16 graphics cover the Thai subtitles, read too small, or the user wants the slam words gone: load `references/vertical-graphics-vs-subtitles.md` with `skill_view` (file_path="references/vertical-graphics-vs-subtitles.md")
 - Don't use for: a 0.5 s cut wipe (rejected look, see `house-style`), highlight cuts, or a timeline that already has gaps (ep2.5 onward were built with them).
 
 ## Prerequisites
@@ -93,6 +94,9 @@ with `_patch_fields_blob(blob, old_start, new_start)` as well as its Start.
 - HyperFrames rounds a composition up to a whole frame (1135 planned -> 1136 rendered); place `endFrame` at the planned count.
 - Never overwrite placed media; new renders get a suffix. Keep the old timeline until the user says to delete it, and back up first.
 - `pick_cut` returns None when there is no pause: do not cut mid-word; report it instead.
+- A generator's documented subtitle zone can be wrong (ep1 said y 1500-1620; real cues y ~1250-1340). Measure subs from a burn-in frame and graphics with `measure_overlay_zone.py` before placing anything.
+- Resolve 21.1 can close itself on multi-file `ImportMedia`: import one file per run and use a resumable swap (`swap_v3_suffix.py`, see the reference).
+- Downscaling the 16:9 Pop Kinetic layout into 9:16 reads too small; redesign at 100% for 1080x1920 instead.
 
 ## Verification
 

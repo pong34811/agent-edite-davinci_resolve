@@ -1516,7 +1516,7 @@
       "path": ".gitignore",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "6a7efaac84c406d237d2f7e303fbf6a86802080694d04c201b2f6f97fcbe0e7b"
+      "sha256": "5bd1ba1882daa8f95f2b15343f10ee94af763d65cfd65a4ada93994edaf9abc0"
     },
     {
       "path": "AGENTS.md",
@@ -3746,7 +3746,7 @@
       "path": "hooks/run-hook.cmd",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "92bc19d8bf14a63019d123413beda3ba170f91d3b5de968cdcd85224c177cad1"
+      "sha256": "d3d9c6199678dab2858e60509dde5e7414f13c2a2b5e48a38b1d368b6e1d6abb"
     },
     {
       "path": "hooks/session-start",
@@ -8565,7 +8565,13 @@
       "path": "skills/pop-kinetic-chapter-gap/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "4544e9aae299505603c17e064f1de1e69a89aace31b562b8b4416c7377e18716"
+      "sha256": "46d55b26c4b4a24ab89cef9b7cc524b36b2866b2ff5c6ce3fbc345612a28f864"
+    },
+    {
+      "path": "skills/pop-kinetic-chapter-gap/references/vertical-graphics-vs-subtitles.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "d50860d6ce842086e24e3c69fcbd9185079c5531a6e98ea272654f4c2874b12b"
     },
     {
       "path": "skills/project-learning/SKILL.md",
@@ -10618,7 +10624,7 @@
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1435,
+    "manifest_files": 1436,
     "supporting_skills": 81,
     "active_skills": 98
   },
