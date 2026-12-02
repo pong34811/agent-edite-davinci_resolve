@@ -89,6 +89,17 @@ When trimming, preserve complete thoughts and clean transitions in breath, tone,
 and room sound. **Visual cutaways can hide picture edits, but they cannot fix a
 broken idea.**
 
+## Local ASR → transcript and source-time SRT handoff
+
+Use this workflow when spoken-word captions or a transcript are part of an edit handoff.
+
+1. **Respect the audio data policy first.** Use the local word-timed ASR workflow (`scripts/asr_words_th.py`) when local processing is required; never upload source audio to an external transcription service without explicit approval.
+2. **Inspect existing word-timed ASR before rerunning.** Mark low-confidence spans, then rerun only short, isolated excerpts when useful; compare the excerpt with the full-pass output. A filtered rerun from the same model is corroboration, not human confirmation. When a chunk has local-relative timestamps, add its source offset before merging it into a source-time transcript.
+3. **Write a reviewable transcript, not an ASR transcript dump.** Correct words only when supported by the audio or explicit project context. Mark unresolved words/spans `⚠️` with source time and brief alternatives; never claim a phrase, proper name, or numeral was ear-verified unless the source was actually listened to. If wording remains undecidable, omit it from SRT rather than guessing; keep the uncertainty in the transcript for the editor/reviewer.
+4. **Keep the SRT in source time for an edit handoff.** Do not shift cue times until the target timeline's source in/out and the SRT's timebase are proven; use the head/tail trim recipe's timebase check before any remap.
+5. **Format and validate after every edit.** Convert seconds to `HH:MM:SS,mmm` with carry (`divmod` by 1000, then 60, then 60); do not leave a seconds field at 60 or above. Run `python scripts/caption_lint.py <file.srt>`, split any overlong/over-duration cues at natural speech boundaries, then lint again. Independently parse the final SRT to check sequential cue numbers, valid timestamps, positive duration, no overlap, and an end time within source duration; lint output alone does not prove the words match the audio.
+6. **Package retention metadata conservatively.** Anchor hook, title, description, and thumbnail copy in verified speech/visuals and the user's stated goal. If an important numeral or name is still uncertain, label the metadata draft and keep the ear-check outstanding instead of turning an ASR guess into a promise to viewers.
+
 ## Finished-video guardrails
 
 When analyzing an already-finished video, **do not treat every detected cut as an

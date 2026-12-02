@@ -344,6 +344,15 @@
       "history_sessions": 0
     },
     {
+      "name": "hermes-mcp-setup",
+      "tier": "supporting",
+      "path": "skills/hermes-mcp-setup/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
       "name": "highlight",
       "tier": "supporting",
       "path": "skills/highlight/SKILL.md",
@@ -460,9 +469,27 @@
       "history_sessions": 0
     },
     {
+      "name": "katy404-day41-workflow",
+      "tier": "supporting",
+      "path": "skills/katy404-day41-workflow/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
       "name": "katy404-minecraft-editing",
       "tier": "supporting",
       "path": "skills/katy404-minecraft-editing/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
+      "name": "katy404-series-workflow",
+      "tier": "supporting",
+      "path": "skills/katy404-series-workflow/SKILL.md",
       "source": "profile skill sync (commit 10370a1)",
       "history_evidence": [],
       "history_loads": 0,
@@ -526,6 +553,15 @@
       "name": "new-channel-job-setup",
       "tier": "supporting",
       "path": "skills/new-channel-job-setup/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
+      "name": "openbot-channel-task",
+      "tier": "supporting",
+      "path": "skills/openbot-channel-task/SKILL.md",
       "source": "profile skill sync (commit 10370a1)",
       "history_evidence": [],
       "history_loads": 0,
@@ -888,6 +924,15 @@
       "name": "resolve-project-media-storage",
       "tier": "supporting",
       "path": "skills/resolve-project-media-storage/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
+      "name": "resolve-recon-readback",
+      "tier": "supporting",
+      "path": "skills/resolve-recon-readback/SKILL.md",
       "source": "profile skill sync (commit 10370a1)",
       "history_evidence": [],
       "history_loads": 0,
@@ -1341,6 +1386,15 @@
       "name": "vtuber-cover-source-video",
       "tier": "supporting",
       "path": "skills/vtuber-cover-source-video/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
+      "name": "vtuber-thai-cover-design",
+      "tier": "supporting",
+      "path": "skills/vtuber-thai-cover-design/SKILL.md",
       "source": "profile skill sync (commit 10370a1)",
       "history_evidence": [],
       "history_loads": 0,
@@ -3752,12 +3806,6 @@
       "sha256": "f8ce858dda66c8480d52ca69d4278e4736c2869dc2d215f5ccc7417a8a21e495"
     },
     {
-      "path": "scripts/apply_cutlist.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "c7641b3c12b525a11cb79f8913a78cdbe8d34ca027294b910c4cab0809f8babe"
-    },
-    {
       "path": "scripts/apply_enrichment_d22.py",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4886,6 +4934,24 @@
       "source": "project-authored",
       "kind": "editing_skill_reference",
       "sha256": "ad75163922ff8263acdd25ebc37420e8fcf1fccb93483fd5742e9bd26f5c45f6"
+    },
+    {
+      "path": "skills/hermes-mcp-setup/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "13f991bc1f29c39d5ae3099083b93ed50cc60e212405eef237cc29b55021ea13"
+    },
+    {
+      "path": "skills/hermes-mcp-setup/references/server-recipes.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "f692c8411c634c8f279f7b485759633a96e3a0de949f3ecfe97ae345d0a0beb8"
+    },
+    {
+      "path": "skills/hermes-mcp-setup/scripts/verify_mcp_config.py",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "eb5ea5e0d32b9800605a03a9d8aaca62ce3e2cf54a2b33e825b13cb95b243d74"
     },
     {
       "path": "skills/highlight/SKILL.md",
@@ -6582,10 +6648,22 @@
       "sha256": "9d3f0dc66d24f83d24e09c769a5e46e9aa5a43c1c74fab5253c0844e19d1fa26"
     },
     {
+      "path": "skills/katy404-day41-workflow/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "567ab895226b5a71d7ebb5229ea39ddf38153b78a4d19eb9407cf8461644a2db"
+    },
+    {
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
       "sha256": "eba0110266c12d1fb88748b07edbcbe1f8110ee9c15c37ad8b02eceb9b425a8a"
+    },
+    {
+      "path": "skills/katy404-series-workflow/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "0b243d2643275658b097d4f09930f5b9d137250677eac998a17c39eab3b14500"
     },
     {
       "path": "skills/kt404-youtube-upload/SKILL.md",
@@ -8442,6 +8520,12 @@
       "sha256": "9069e55ad90cbcd364360749096db000c65c5ace65d974e7d1ae470babb16b98"
     },
     {
+      "path": "skills/openbot-channel-task/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "27082b90be96097ca810771c97f830b0335b8c9a5e65d09bde15edd6e561fbf9"
+    },
+    {
       "path": "skills/ponytail-audit/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
@@ -8512,19 +8596,19 @@
       "path": "skills/resolve-clip-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "adff5525a09f5ca3215b3008d431286971248792ba101b35bd39c9a4b43f4c82"
+      "sha256": "71d4d068da3014d648578fa99f9cfe5401d729888ab968b154e69fe997a03e8d"
     },
     {
       "path": "skills/resolve-clip-editing/references/assembly-and-tightening.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "fbd2dacc8d274bc8628c1c707c25f7e9a26ca419a8d2c0819fecacd4aa4e2572"
+      "sha256": "a44d51346dc928d6b455628e4a6f2594e0fa066c90ed9aebdd47cb1e78eb3f9f"
     },
     {
       "path": "skills/resolve-clip-editing/references/editorial-craft.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "3d6144afb9227d279da8be4243959da2579254848cd9b4fdc5cdbcc551d8a1ab"
+      "sha256": "8aef364c8ac3d1ad6252805a3812d0729927bf62cdb4bb3775e14c9235bd51e3"
     },
     {
       "path": "skills/resolve-clip-editing/references/interchange-and-drt.md",
@@ -8548,7 +8632,7 @@
       "path": "skills/resolve-clip-editing/references/verification-and-safety.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "c1c46d4cbedca16830d7d65d3014f8deb86d5a1976c08e480635766b0510160a"
+      "sha256": "247d452c0d580d81f4d5151ab209ea8d1a4b2def6bc2de24c80c5022bd717125"
     },
     {
       "path": "skills/resolve-color/SKILL.md",
@@ -8654,6 +8738,12 @@
       "source": "project-authored",
       "kind": "editing_skill",
       "sha256": "e26b0b7d6303e14f2a175f4bf2c0f53f35781582685bb690f6c43b422c907787"
+    },
+    {
+      "path": "skills/resolve-recon-readback/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "336744dab40aed3fe23afe96a0b07446ea150acfee5f5ca60bc0df2b2c5574eb"
     },
     {
       "path": "skills/resolve-rough-cut/SKILL.md",
@@ -9519,6 +9609,24 @@
       "source": "project-authored",
       "kind": "editing_skill_reference",
       "sha256": "74a646a87ace34391e12a4b2a26f4f2e4421b0691a495b91789b1d44acb270d1"
+    },
+    {
+      "path": "skills/vtuber-thai-cover-design/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "5bb462c0a53dda44937923069c652c6c880290701006bb2a60b4905f07ab91f9"
+    },
+    {
+      "path": "skills/vtuber-thai-cover-design/references/click-appeal.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "eb8b1cacbc7519f01073c5fb8625194cd1ed04db5933944bdfd45323a13b1e3b"
+    },
+    {
+      "path": "skills/vtuber-thai-cover-design/references/text-placement.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "a6622b63f9549050999ecd16ae02641619f525a44d05bd955ebcd239038f6b4c"
     },
     {
       "path": "skills/vtuber-thumbnail-layout/SKILL.md",
@@ -10500,15 +10608,19 @@
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
       "reason": "Day 42 team retro: unsplit job, false done reports, A/B set choice"
+    },
+    {
+      "path": "skills/resolve-clip-editing/SKILL.md",
+      "reason": "sync v0.1.1 from Hermes profile"
     }
   ],
   "counts": {
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1426,
-    "supporting_skills": 75,
-    "active_skills": 92
+    "manifest_files": 1435,
+    "supporting_skills": 81,
+    "active_skills": 98
   },
   "bundle_version": "0.18.3",
   "excluded_repository_paths": [

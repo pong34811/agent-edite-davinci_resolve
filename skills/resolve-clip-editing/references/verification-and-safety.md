@@ -27,9 +27,33 @@ compare against what you intended.
 - **Render is truth** for anything authored offline. Structural readback cannot
   detect a black or silent timeline.
 - For renders generally: require `Complete` status, a nonempty output, `ffprobe`
-  video/audio verification, and visual QC. **Native still export can omit
-  subtitles** — use viewer captures or an authorized burn-in preview for caption
-  legibility.
+  video/audio verification, and visual QC. Compare probed duration/frame count,
+  frame rate, resolution, and streams against the intended timeline; a file that
+  opens successfully is not necessarily the intended render. A useful probe is:
+  `ffprobe -v error -show_entries format=duration,size:stream=codec_type,codec_name,width,height,avg_frame_rate,duration -of json R.mp4`.
+  Confirm captions in a decoded output frame during a known dialogue cue (an SRT
+  file or subtitle track alone does not prove they are present in the delivered
+  video); native still export can omit subtitles, so use viewer captures or an
+  authorized burn-in preview when needed. Inspect the final seconds for the
+  intended CTA/bye or other planned ending, not merely absence of black. If any
+  output check contradicts the edit plan, mark the render not final and hold
+  delivery until it is corrected and re-verified.
+
+## Full-clip render strips (cheap, catches what spot stills miss)
+
+Spot-checking 4-6 stills misses problems that appear only on some cues or
+ranges. On the rendered file, tile the whole clip in one image and inspect it:
+
+- Subtitle edge overflow (9:16): one tile per second of the subtitle band only —
+  `ffmpeg -i R.mp4 -vf "fps=1,crop=1080:200:0:860,scale=360:-1,tile=4x16" -frames:v 1 subs.png`
+  (adjust the crop y to the preset's band). Any glyph touching a tile edge is cut
+  off; fix by splitting the cue (≈14 Thai base characters per line), not by
+  shrinking that cue's font.
+- Framing/centering: one frame every 5 s at ~216 px wide, `tile=13x1`; check the
+  subject sits on the centre line and no black edges in every tile, including
+  full-screen zoom ranges.
+- Tail: `-sseof -6 ... fps=1,tile=3x2` to confirm the last seconds are content,
+  not a menu or black.
 
 ## Safety and recoverability
 

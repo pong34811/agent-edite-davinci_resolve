@@ -147,6 +147,43 @@ dropped from the variant, silently. To rebuild it:
   part of verification, not extras.
 - Verifying audio by "the response said success" — **count the variant's audio items**.
 
+## Head/tail trim of a short single-take recording (ffmpeg-first)
+
+For a short gameplay/VTuber take (≈1 min) the whole job is usually "drop the
+pause-menu / dead head and tail" — no `media_analysis` batch needed. Find the
+keep range from the source file before touching Resolve:
+
+0. **Read the target timeline's existing trim first.** When the user names a
+   timeline ("ตัดต่อใน timeline 1"), read its V1 item `GetLeftOffset()` and
+   duration (or have the editor report them) before planning from the raw file —
+   the user often has already cut the head/tail there, and any sidecar SRT in the
+   folder was usually made on that trimmed timeline. A plan computed only from
+   the raw source then proposes the wrong keep range and a wrong subtitle shift.
+1. `ffprobe -show_entries format=duration:stream=width,height,r_frame_rate` —
+   plan frames in the source rate (OBS captures are often 60 fps).
+2. Visual boundaries: scene cuts mark menu ↔ gameplay switches —
+   `ffmpeg -i SRC -vf "scale=320:-1,select='gt(scene,0.25)',showinfo" -an -f null - 2>&1 | grep -o "pts_time:[0-9.]*"`
+3. Speech boundaries: `ffmpeg -i SRC -af silencedetect=n=-35dB:d=0.6 -f null - 2>&1 | grep silence_`
+4. Confirm with one contact sheet (`-vf "fps=1/4,scale=320:-1,tile=6x3" -frames:v 1`)
+   plus a zoomed sheet of the first/last seconds. Do not combine `select` with
+   `fps` for the zoom sheet — `fps` duplicates the selected frames and the tiles
+   no longer map to the timestamps you think.
+5. Choose the keep range from inspected source frames and speech/action evidence;
+   do not assume the source begins with a menu or that the menu/gameplay order is
+   fixed. Keep the first useful moment through the last relevant spoken/action
+   frame with a short tail handle. Treat scene cuts and silence as candidate
+   boundaries, confirm them visually and against audio, then record source in/out,
+   timeline duration, and the head offset.
+6. **Prove the SRT timebase before shifting it.** Compare cue extents with the
+   current timeline duration and the timeline items' source in/out; confirm with
+   subtitle-item readback or audio alignment whether cues are source-relative or
+   timeline-relative. Apply the head offset only to a source-relative SRT. Treat
+   `silencedetect` as a candidate signal, not speech ground truth: quiet speech
+   can fall below its threshold, and auto-caption onsets may lead the voice.
+7. Match the series' previous-episode deliverables (check the prior day's
+   folder: e.g. `Timeline 1.mov` 16:9 + `Timeline 1_9x16.mov` + subtitle file)
+   rather than inventing the output set.
+
 ## Trim a timeline to a target length
 
 1. **Read-only audit:** for every timeline,

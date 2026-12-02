@@ -1,7 +1,7 @@
 ---
 name: resolve-clip-editing
 description: Cut, trim, and assemble clips in DaVinci Resolve.
-version: 0.1.0
+version: 0.1.1
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -61,7 +61,7 @@ Distilled from this repo's own verified sources (`docs/kernels/`,
 | `references/resolve-timeline-model.md` | Frames, timebase, pages, clip IDs, track architecture |
 | `references/live-cut-operations.md` | Duplicate/move/range/copy-properties, append semantics, what the API cannot do |
 | `references/interchange-and-drt.md` | Format choice, round-trip traps, offline `.drt` authoring |
-| `references/assembly-and-tightening.md` | Rough cut, tighten, trim-to-length, headless loop |
+| `references/assembly-and-tightening.md` | Rough cut, tighten, head/tail trim of a short take (ffmpeg scene+silence probe, SRT shift), trim-to-length, headless loop |
 | `references/editorial-craft.md` | Where to cut, coverage pre-flight, sound first, house style |
 | `references/verification-and-safety.md` | Read-back, render-is-truth, backups, batch pipeline |
 
@@ -90,7 +90,13 @@ resolve_control(action="api_truth", params={"topic": "timeline"})
    request does not imply titles, transitions, music, grading, or a render.
 3. **Gather evidence before choosing frames.** For cut/pacing/shot questions,
    lead the answer with `media_analysis(action="coverage_report")`'s
-   `evidence_base` line before any creative recommendation.
+   `evidence_base` line before any creative recommendation. Treat a coarse
+   contact sheet as orientation, not an exact edit decision: re-sample around
+   candidate boundaries at about 0.5 s or finer with input-side seek, recording
+   the source start time and sample interval beside the sheet. For example:
+   `ffmpeg -ss <start> -i <source> -t <duration> -vf "fps=2,scale=480:-1,tile=4x4" -frames:v 1 <sheet.jpg>`.
+   Map each tile from that stated origin and interval, then inspect the frames
+   immediately before and after the proposed cut before locking its timecode.
 4. **Plan in timeline frames**, not source frames — mixed-fps sources floor on
    conversion (see `references/live-cut-operations.md`).
 5. **Work in a variant.** Back up first, prefer `_variant`/`_150s` copies over
@@ -124,9 +130,20 @@ resolve_control(action="api_truth", params={"topic": "timeline"})
   than trusting either from memory.
 - **`SaveProject()` on the never-saved `Untitled Project` blocks the whole
   application** and needs a force-kill. Check the project name first.
+- **Scripting writes returning `None` while reads work usually means a modal dialog is open** (e.g. "Remote Audio not found"). Enumerate Resolve's windows via computer_use, dismiss the "Message" window's OK, and retry before concluding the bridge is broken or asking for a restart.
 - **A repeated `timelineName` silently stops working** — the second import
   returns `None` with no error.
 - Generated probe reports and analysis artifacts are scratch, not committed files.
+- **In a multi-agent channel, only the editor explicitly assigned the Resolve write turn mutates timelines.** Before writing, read recent channel history and task assignments, identify the project/timeline, and confirm no other writer owns the turn; an @everyone broadcast or a separately queued copy of it is not a write-turn assignment. If the turn is not yours, stay read-only; report only verified findings, label unavailable details as unverified, and state explicitly that no edit was made. Still deliver the useful handoff — a read-only source probe and a frame-accurate **draft** in/out plan with evidence paths — instead of ending with only a refusal; concurrent edits can overwrite trims or subtitle timing.
+- **As lead/coordinator, verify a teammate's "done" on the rendered file before
+  reporting done** — check file mtime/duration with `ffprobe` and run the
+  full-clip strips in `references/verification-and-safety.md`. Editor-reported
+  still QC has passed while cues were cut off at the frame edge. When a check
+  fails, assign the fix to the editor with the exact timestamps and what not to
+  touch, then re-verify the new render.
+- **9:16 VTuber layouts: centre the avatar on its measured position in the first
+  pass** (face at x ≈ 540, uniform zoom, no black edges); the user repeatedly asks
+  for this when it is left off-centre.
 
 ## Verification
 
