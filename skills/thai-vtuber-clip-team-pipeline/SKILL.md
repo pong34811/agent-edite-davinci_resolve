@@ -1,7 +1,7 @@
 ---
 name: thai-vtuber-clip-team-pipeline
 description: Run a Thai VTuber clip job from brief to verified export.
-version: 0.1.3
+version: 0.1.5
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -37,13 +37,14 @@ Follow the numbered Procedure with `terminal` for commands, `read_file` for brie
 
 - Brief: `work/day40_edit_brief.md`; Thai content: `work/day40/thai-content.md`; report: `work/day40_resolve/QC_REPORT.md`.
 - Backups: `backups/day40_pre_edit_*.drp`, `day40_pre_subs_*.drp`, `day40_pre_audio_*.drp` (verify each with zip test).
-- Audio fix: `ffmpeg -i in.mp4 -c:v copy -map 0:v:0 -map 0:a:0 -af loudnorm=I=-13.5:TP=-1.5:LRA=11 ... out.mp4` (audio-only 2-pass; video never re-encoded).
+- Audio fix: `ffmpeg -i in.mp4 -c:v copy -c:a aac -ar 48000 -map 0:v:0 -map 0:a:0 -af loudnorm=I=-13.5:TP=-1.5:LRA=11 ... out.mp4` (audio-only 2-pass; video never re-encoded).
 - QC: `ffprobe -v error -count_frames -print_format json -show_format -show_streams out.mp4`.
 - Loudness measure: `ffmpeg -nostats -i out.mp4 -vn -map 0:a:0 -af loudnorm=I=-13.5:TP=-1:print_format=json -f null NUL`.
 - Black frames: `blackdetect=d=0.1:pic_th=0.98:pix_th=0.10` + `blackframe=amount=98:threshold=32`.
 - Render-job lifecycle, exact loudnorm 2-pass mapping, QC commands, and the drive-export gate: `references/render-delivery.md`.
 - Verified frame-accurate cut + loudness worked example with day-41 numbers: `references/worked-example-day41.md` — load for a "day N" cut or a quiet render. Load with `skill_view(file_path="references/worked-example-day41.md")`.
 - Day 42 team retro (unsplit `@everyone` job, false "done" reports, A/B sets) and the plain-Thai per-member summary template: `skill_view(file_path="references/day42-team-retro.md")`.
+- The three pending-list item types every job ends with (ear-checks with timestamps, team proposals awaiting user decision, FINAL-render/upload gates) and the carry-forward protocol: `skill_view(file_path="references/pending-items.md")`.
 - Final export targets: `Timeline 1.mp4` (16:9), `Timeline 1_9x16.mp4` (9:16) on the channel drive; compare MD5 to source render.
 
 ## Procedure
@@ -54,7 +55,7 @@ Follow the numbered Procedure with `terminal` for commands, `read_file` for brie
 4. **Back up three times, on a copy.** If the backup owner is idle or blocked, the lead takes the first backup himself to unblock the editor (`pm.SaveProject(); pm.ExportProject(name, abs_path, False)`, then `zipfile.ZipFile(p).testzip() is None`). If `SaveProject`/`ExportProject` return `None` while reads work, look for a modal Resolve dialog before blaming the bridge: list Resolve's windows with computer_use `list_windows`, read any small "Message" window (e.g. "Audio Output — Remote Audio not found"), invoke its OK button, then retry — writes return `True` again once the modal is gone. Export a verified `.drp` before the cut, before subtitles, and before audio (`backup_drp.py` + zip test). Never edit `Timeline 1`; work on named variants and read back every change.
 5. **Edit in one write turn.** Cold open, no title card/chibi; cut to ~60 s / 5 segments: drop menu head, 1-2-3 count, in-game menu, inventory silence, rain walk, tail; open on the greeting, end on the CTA. Place 6 zoom points on the avatar using **that day's own avatar coordinates** (never copy a previous day's), 7 SFX points and BGM `Melody Island`. Build 9:16 with game on top / avatar below; fix any avatar remnant bleeding into the game area. The editor owns all timeline writes until handoff.
 6. **Subtitle both formats.** Source SRT in source time, remap after the cut; remove cue "1 2 3" (52 → 49 cues). Apply Mitr (`Mitr Font` 16:9, `Mitr-short-001` 9:16), <=14 chars/cue vertical, pass `caption_lint.py`, confirm no face/eye coverage.
-7. **Render, then rescue loudness.** Use Resolve `AddRenderJob`/`StartRendering` on uniquely named outputs. When the render misses the gate on true peak (no scripted Main Bus limiter), the lead runs the audio-only ffmpeg 2-pass loudnorm directly rather than another Resolve gain round: pass 1 `loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json` on the render; map its `input_i/input_tp/input_lra/input_thresh/target_offset` fields to pass-2 `measured_I/measured_TP/measured_LRA/measured_thresh/offset` (pass 1 does not emit `measured_*` keys), target `I=-13.5:TP=-1.5`, `-map 0:v:0 -map 0:a:0 -c:v copy -c:a aac -b:a 320k -movflags +faststart` → `*_final.mp4`. Re-measure the final file; this lands about -14 LUFS / -1.4 dBTP. Keep the Resolve render untouched beside it.
+7. **Render, then rescue loudness.** Use Resolve `AddRenderJob`/`StartRendering` on uniquely named outputs. When the render misses the gate on true peak (no scripted Main Bus limiter), the lead runs the audio-only ffmpeg 2-pass loudnorm directly rather than another Resolve gain round: pass 1 `loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json` on the render; map its `input_i/input_tp/input_lra/input_thresh/target_offset` fields to pass-2 `measured_I/measured_TP/measured_LRA/measured_thresh/offset` (pass 1 does not emit `measured_*` keys), target `I=-13.5:TP=-1.5`, `-map 0:v:0 -map 0:a:0 -c:v copy -c:a aac -ar 48000 -b:a 320k -movflags +faststart` → `*_final.mp4`. Re-measure the final file; this lands about -14 LUFS / -1.4 dBTP. Keep the Resolve render untouched beside it.
 8. **QC every output, not one example.** ffprobe codec/res/60 fps/`-count_frames` equal to the timeline length, blackdetect + blackframe = 0, and visual review of contact sheets (`-vf "fps=1/6,scale=640:-1,tile=3x4" -frames:v 1` for 16:9, `scale=270:-1,tile=5x2` for 9:16). If the QC agent cannot read images, the lead views the sheets himself and appends a signed section to the QC report — never leave visual QC as "not verified" at delivery. Check: no black bars, subtitles never over eyes, full head in zooms, no avatar remnant in 9:16 game top. Write `work/dayNN_resolve/QC_REPORT.md` with passed/failed/not-verified sections and evidence paths.
 9. **Export and verify.** Copy only the approved files to the channel drive (`Timeline 1.mp4`, `Timeline 1_9x16.mp4`), compare MD5 against the source render, then save (`ProjectManager.SaveProject()`) and restore original project/timeline/playhead state. Re-check both drive files and their MD5 once more at the very end of the turn: in a multi-agent job a peer can copy or remove the same names after your first check — restore the QC-approved bytes and re-verify before reporting done. No YouTube upload.
 10. **Summarize per member, then wait.** If parallel sets exist (Day 42: set A 80 s/71 cues vs set B 74 s/83 cues), present them side by side: duration, cue count, unclear items left blank. Have the user pick one before any render. Write the per-member summary with the template in `references/day42-team-retro.md`.
@@ -98,6 +99,8 @@ A broadcast is not a write-turn assignment. If the lead has not split the job an
 - **An ffmpeg-only cut is not a deliverable**: it has no subs, zoom, BGM or SFX and breaks the Resolve-only edit rule. Use its cut table only as input for the Resolve editor.
 - **Dialogue-leveler settings can drop after switching timelines**: re-read them on each timeline after switching back, before calling the mix done.
 - **CPU ASR stalls or times out on a full clip**: use GPU chunks (see `katy404-series-workflow`).
+- **`.venv` may lack `faster_whisper`** (Day 44: `ModuleNotFoundError`): run `scripts/asr_words_th.py` with `py -3.13`, which has it plus CUDA.
+- **`AppendToTimeline` `endFrame` on Resolve 21.2**: passing `endFrame=src_out - 1` for a half-open cut `[src_in, src_out)` placed every item 1 frame short (Day 44). Pass `endFrame=src_out`, then read back `GetStart/GetEnd/GetLeftOffset` against the plan before building on it.
 - **Native stills omit subtitles**: QC burn-in from the rendered video frames, not `ExportCurrentFrameAsStill`.
 
 ## Verification

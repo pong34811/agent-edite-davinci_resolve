@@ -1,0 +1,42 @@
+[
+ {
+  "id": "v03-01",
+  "source_id": "v03",
+  "start_s": 1520.48,
+  "end_s": 1615.23,
+  "category": "meme",
+  "title_th": "สิ่งที่เกิดขึ้นคือ หัวร้อนแล้วก็ตาย",
+  "reason": "He breaks down Wukong losing a winnable 1v1 to Mordekaiser on 100 HP, then gives the deadpan verdict 'what happened was: he tilted, then died'. Quotable on its own.",
+  "score": 0.72
+ },
+ {
+  "id": "v03-02",
+  "source_id": "v03",
+  "start_s": 2133.11,
+  "end_s": 2237.82,
+  "category": "gameplay",
+  "title_th": "อวดว่าเล่นได้คนเดียว แล้วโดนคอมโบตาย",
+  "reason": "He brags his champ is the only one in the game that can make the play, gets combo'd almost instantly ('ไม่ได้ ไม่ได้ เหี้ย'), then grumbles that his teammate plays even worse than he does.",
+  "score": 0.6
+ },
+ {
+  "id": "v03-03",
+  "source_id": "v03",
+  "start_s": 5726.23,
+  "end_s": 5805.44,
+  "category": "meme",
+  "title_th": "บอกไม่ตายง่าย สุดท้าย ช่วยด้วย!",
+  "reason": "His duo claims that with three items he won't die easily. Seconds later the streamer narrates 'this is what a man about to die looks like' while the duo spams 'help help help'. Clean setup and payoff.",
+  "score": 0.75
+ },
+ {
+  "id": "v03-04",
+  "source_id": "v03",
+  "start_s": 6715.13,
+  "end_s": 6801.44,
+  "category": "fun",
+  "title_th": "ทีโม่! อย่าไปยอมพี่",
+  "reason": "In champ select he can't decide what to play, and his duo keeps chanting Teemo ('อย่าไปยอม จำคำผมไว้'). It ends with 'why didn't you pick Teemo?' and a panic about forgetting runes.",
+  "score": 0.62
+ }
+]

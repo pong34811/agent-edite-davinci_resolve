@@ -1,0 +1,42 @@
+[
+ {
+  "id": "v06-01",
+  "source_id": "v06",
+  "start_s": 712.06,
+  "end_s": 771.75,
+  "category": "fun",
+  "title_th": "กินเนื้อซอมบี้ทั้งที่หลังบ้านมีข้าว",
+  "reason": "Katy tells the newbie to toss his netherite gear for the adventure, then catches him eating zombie flesh with wheat right behind the house and roasts him: 'the evil aura is coming out of him'. Clear setup and an indignant character reaction.",
+  "score": 0.72
+ },
+ {
+  "id": "v06-02",
+  "source_id": "v06",
+  "start_s": 2079.63,
+  "end_s": 2121.29,
+  "category": "gameplay",
+  "title_th": "น้ำแข็งแล้วไอ้เฮีย!",
+  "reason": "Setting up farm water in a snowy biome, the water freezes and the bucket gets eaten. He reacts with an exasperated 'โอ้โหยเฮีย'. It's a short Minecraft fail with a loud payoff.",
+  "score": 0.68
+ },
+ {
+  "id": "v06-03",
+  "source_id": "v06",
+  "start_s": 4904.33,
+  "end_s": 4944.04,
+  "category": "meme",
+  "title_th": "หลอก NPC เข้าแก๊งคอลเซ็นเตอร์",
+  "reason": "Asked what he is doing while herding villagers, he deadpans that he's luring NPCs into a call-center scam gang, 'professional, very Thailand'. It's a quotable standalone line.",
+  "score": 0.74
+ },
+ {
+  "id": "v06-04",
+  "source_id": "v06",
+  "start_s": 5915.8,
+  "end_s": 5981.59,
+  "category": "fun",
+  "title_th": "อย่าชวนอันนาดื่มน้ำเปล่าที่ติดไฟได้",
+  "reason": "Reading chat, he warns Yo not to lure Anna into 'water that catches fire' (liquor) and then bursts into a long fit of laughter.",
+  "score": 0.64
+ }
+]

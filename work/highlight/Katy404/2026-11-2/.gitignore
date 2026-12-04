@@ -1,0 +1,10 @@
+audio/
+frames/
+transcripts/
+scores/
+proxy/
+assets/
+backup/
+qc_stills/
+edit_drts/
+*.log

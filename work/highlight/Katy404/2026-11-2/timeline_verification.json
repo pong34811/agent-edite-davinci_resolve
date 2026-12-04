@@ -1,0 +1,200 @@
+{
+ "project": "KT404 Highlights 2026-11-2",
+ "timeline_count": 24,
+ "planned": 24,
+ "ok": 24,
+ "rows": [
+  {
+   "name": "ดักผู้โชคดี ถีบยันชาติหน้า-Ever Planet-vdo",
+   "candidate": "v01-01",
+   "ok": true,
+   "problems": [],
+   "video_duration": 6958,
+   "expected_duration": 6958
+  },
+  {
+   "name": "ขอลูกอมแปลงเพศแบบโคนัน-Ever Planet-vdo",
+   "candidate": "v01-02",
+   "ok": true,
+   "problems": [],
+   "video_duration": 2685,
+   "expected_duration": 2685
+  },
+  {
+   "name": "ร่ายคาถาอวาดา เคดาฟรา-Ever Planet-vdo",
+   "candidate": "v01-03",
+   "ok": true,
+   "problems": [],
+   "video_duration": 3464,
+   "expected_duration": 3464
+  },
+  {
+   "name": "แทงก์ไม่ไปหน้า ฮีลเลอร์ไม่ฮีลคนหมั่นไส้-Ever Planet-vdo",
+   "candidate": "v01-04",
+   "ok": true,
+   "problems": [],
+   "video_duration": 6739,
+   "expected_duration": 6739
+  },
+  {
+   "name": "โอกาส 30% ไม่มีอยู่จริง-Arpiel Online-vdo",
+   "candidate": "v02-01",
+   "ok": true,
+   "problems": [],
+   "video_duration": 3080,
+   "expected_duration": 3080
+  },
+  {
+   "name": "บอกว่าตัวนี้เล่นยาก  Are you challenging m-Arpiel Online-vdo",
+   "candidate": "v02-02",
+   "ok": true,
+   "problems": [],
+   "video_duration": 2257,
+   "expected_duration": 2257
+  },
+  {
+   "name": "เจอบ้านไม่รู้ของใคร ที่แท้บ้านตัวเอง-Arpiel Online-vdo",
+   "candidate": "v02-03",
+   "ok": true,
+   "problems": [],
+   "video_duration": 4480,
+   "expected_duration": 4480
+  },
+  {
+   "name": "ดีวิทย์กลายเป็นน้องแมว-Arpiel Online-vdo",
+   "candidate": "v02-04",
+   "ok": true,
+   "problems": [],
+   "video_duration": 6727,
+   "expected_duration": 6727
+  },
+  {
+   "name": "สิ่งที่เกิดขึ้นคือ หัวร้อนแล้วก็ตาย-League of Legends-vdo",
+   "candidate": "v03-01",
+   "ok": true,
+   "problems": [],
+   "video_duration": 5685,
+   "expected_duration": 5685
+  },
+  {
+   "name": "อวดว่าเล่นได้คนเดียว แล้วโดนคอมโบตาย-League of Legends-vdo",
+   "candidate": "v03-02",
+   "ok": true,
+   "problems": [],
+   "video_duration": 6283,
+   "expected_duration": 6283
+  },
+  {
+   "name": "บอกไม่ตายง่าย สุดท้าย ช่วยด้วย!-League of Legends-vdo",
+   "candidate": "v03-03",
+   "ok": true,
+   "problems": [],
+   "video_duration": 4753,
+   "expected_duration": 4753
+  },
+  {
+   "name": "ทีโม่! อย่าไปยอมพี่-League of Legends-vdo",
+   "candidate": "v03-04",
+   "ok": true,
+   "problems": [],
+   "video_duration": 5179,
+   "expected_duration": 5179
+  },
+  {
+   "name": "Enderman ขโมยบล็อกที่ยืนอยู่-Minecraft-vdo",
+   "candidate": "v04-01",
+   "ok": true,
+   "problems": [],
+   "video_duration": 4381,
+   "expected_duration": 4381
+  },
+  {
+   "name": "ขอแค่ไม่ระเบิดก็เป็นนักวิทยาศาสตร์-Minecraft-vdo",
+   "candidate": "v04-02",
+   "ok": true,
+   "problems": [],
+   "video_duration": 4275,
+   "expected_duration": 4275
+  },
+  {
+   "name": "แมวหายนึกว่ากลายเป็นซอมบี้ เจออยู่บนหลังคาแบบ-Minecraft-vdo",
+   "candidate": "v04-03",
+   "ok": true,
+   "problems": [],
+   "video_duration": 4101,
+   "expected_duration": 4101
+  },
+  {
+   "name": "ลุ้นวิลเลจเจอร์รักกัน ท้องซ้า!-Minecraft-vdo",
+   "candidate": "v04-04",
+   "ok": true,
+   "problems": [],
+   "video_duration": 7402,
+   "expected_duration": 7402
+  },
+  {
+   "name": "ไฟต์สวย คุ้ม คุ้ม คุ้มแล้ว ได้มังกรฟรี-League of Legends-vdo",
+   "candidate": "v05-01",
+   "ok": true,
+   "problems": [],
+   "video_duration": 4175,
+   "expected_duration": 4175
+  },
+  {
+   "name": "ลูกผู้ชายเขาไม่ออกปืน เขาปามีดกัน-League of Legends-vdo",
+   "candidate": "v05-02",
+   "ok": true,
+   "problems": [],
+   "video_duration": 5426,
+   "expected_duration": 5426
+  },
+  {
+   "name": "ทีมโปรไปถามหมอดูก่อนเจอ Faker-League of Legends-vdo",
+   "candidate": "v05-03",
+   "ok": true,
+   "problems": [],
+   "video_duration": 5474,
+   "expected_duration": 5474
+  },
+  {
+   "name": "บารอนหาย รอดหวุดหวิด เฮ้ยๆๆ-League of Legends-vdo",
+   "candidate": "v05-04",
+   "ok": true,
+   "problems": [],
+   "video_duration": 5456,
+   "expected_duration": 5456
+  },
+  {
+   "name": "กินเนื้อซอมบี้ทั้งที่หลังบ้านมีข้าว-Minecraft-vdo",
+   "candidate": "v06-01",
+   "ok": true,
+   "problems": [],
+   "video_duration": 3581,
+   "expected_duration": 3581
+  },
+  {
+   "name": "น้ำแข็งแล้วไอ้เฮีย!-Minecraft-vdo",
+   "candidate": "v06-02",
+   "ok": true,
+   "problems": [],
+   "video_duration": 2500,
+   "expected_duration": 2500
+  },
+  {
+   "name": "หลอก NPC เข้าแก๊งคอลเซ็นเตอร์-Minecraft-vdo",
+   "candidate": "v06-03",
+   "ok": true,
+   "problems": [],
+   "video_duration": 2383,
+   "expected_duration": 2383
+  },
+  {
+   "name": "อย่าชวนอันนาดื่มน้ำเปล่าที่ติดไฟได้-Minecraft-vdo",
+   "candidate": "v06-04",
+   "ok": true,
+   "problems": [],
+   "video_duration": 3947,
+   "expected_duration": 3947
+  }
+ ]
+}

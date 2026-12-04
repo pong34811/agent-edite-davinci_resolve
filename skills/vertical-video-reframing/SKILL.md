@@ -1,7 +1,7 @@
 ---
 name: vertical-video-reframing
 description: Use when reframing edited landscape video to portrait.
-version: 0.3.0
+version: 0.3.1
 ---
 
 # Reframe an existing cut for portrait delivery
@@ -75,6 +75,7 @@ This is a **reframing** workflow, not the raw-footage assembly covered by `resol
 When adding or fixing `V3` `"VTuber Zoom"` punch-ins on stacked `9:16` timelines (`V1` top game, `V2` bottom avatar, `Mitr-short-001` at `y ≈ 974–1090`), replace `16:9` Adjustment Clips with **raw uncropped source clip segments** on `V3` (`CropTop=0`, `AppendToTimeline`, `trackIndex=3`) matching the original `16:9` V2 ranges:
 
 - **Why not scale `V2` via a `V3` Adjustment Clip Fusion Transform**: `Pivot=(0.5,0), Center=(0.5,0.5)` lifts the bottom panel into a half-screen black void; scaling `V2` when `CropTop > 0` also crops avatar width down tightly. Raw `V3` source segments fill `1080x1920` cleanly and align source bottom (`1080`) to canvas bottom (`1920`) so **eyes sit below `Mitr-short-001`** (`y > 1090`) while hair/ahoge, mic, hands, and shoulders remain unclipped.
+- **Split zoom ranges across multi-segment `V1` cuts:** When the `16:9` timeline has multiple cut segments `(s0, s1, lo)` (e.g. silence cuts), a single `16:9` zoom range `[a, b)` can span one or more `V1` cut boundaries. Never append `[a, b)` as one contiguous source span on the vertical full-screen avatar track (`V3`/`V4`): split `[a, b)` at every `V1` segment into `x0 = max(a, s0) .. x1 = min(b, s1)` with `src_in = lo + (x0 - s0)` and append each piece in order (Katy404 Day 44: 15 `V1` segments, 6 zoom ranges → 8 vertical pieces).
 - **No DRT round-trip**: Removing/appending `V3` via Python avoids DRT export/import, preserving `Mitr-short-001` (`EffectFiltersBA`) and zero `_archived` timelines (whereas MCP `delete_clips` / `set_track_enable` auto-archive copies).
 - **Mandatory guards on Resolve `21.1.0.17`**:
   1. Call `r.OpenPage("edit")` before `tl.DeleteClips` and confirm `items(tl, "video", 3) == []` via readback retry.

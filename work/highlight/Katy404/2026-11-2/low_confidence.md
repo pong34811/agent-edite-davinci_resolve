@@ -1,0 +1,19 @@
+# Low-confidence clips (from final reviewers; ASR unverified)
+- v01-01 ดักผู้โชคดี: transcript mostly filler, payoff scream 0:06:18 guessed
+- v01-02 ลูกอมโคนัน: setup guessed from garbled text
+- v01-03 อวาดา เคดาฟรา: start/end approximate, possible Whisper repeat
+- v02-02 Are you challenging me: first seconds may be messy
+- v02-03 บ้านตัวเอง: payoff from garbled transcript
+- v02-04 ดีวิทย์น้องแมว: ~11 s quiet mid-clip (6168-6179 s)
+- v05-01 ไฟต์สวยมังกรฟรี: start approximate (garbled setup)
+- v05-03 หมอดู Faker: champion name garbled
+- v05-04 บารอนหาย: repeated "เฮ้ย" text, fight flow guessed
+- v06-02 น้ำแข็ง: end edge approximate
+- v06-03 แก๊งคอลเซ็นเตอร์: first ~17 s unrelated chat reading, weak setup
+- v06-04 อันนาน้ำติดไฟ: opens on unrelated Discord line, screen not checked
+- v03-01 หัวร้อนแล้วก็ตาย: not on loudness shortlist, picture unchecked
+- v03-02 คอมโบตาย: looped ASR mid-clip; setup may start ~0:35:10
+- v03-04 ทีโม่: cut points approximate
+- v04-02 นักวิทยาศาสตร์: ~28 s repeated "โอ้โห" near start (ASR loop or dead air)
+- v04-03 แมวบนหลังคา: told as a story, not on screen (dark cave); laughter garbled
+- v04-04 วิลเลจเจอร์ท้องซ้า: payoff timing guessed, 123 s

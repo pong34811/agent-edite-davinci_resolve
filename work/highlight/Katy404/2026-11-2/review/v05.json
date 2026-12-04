@@ -1,0 +1,42 @@
+[
+ {
+  "id": "v05-01",
+  "source_id": "v05",
+  "start_s": 916.52,
+  "end_s": 986.11,
+  "category": "gameplay",
+  "title_th": "ไฟต์สวย คุ้ม คุ้ม คุ้มแล้ว ได้มังกรฟรี",
+  "reason": "Team engages while the enemy is split, the fight swings their way and he yells 'คุ้ม คุ้ม คุ้มแล้ว', then breaks down the timing and the free dragon.",
+  "score": 0.62
+ },
+ {
+  "id": "v05-02",
+  "source_id": "v05",
+  "start_s": 2746.54,
+  "end_s": 2836.98,
+  "category": "meme",
+  "title_th": "ลูกผู้ชายเขาไม่ออกปืน เขาปามีดกัน",
+  "reason": "Post-win lobby rant hyping his champion ('would sell my soul to play it') that lands on the quotable line 'ลูกผู้ชายเขาปามีดกันเว้ย' and a jab that Kata is weirdly easy to deal with.",
+  "score": 0.66
+ },
+ {
+  "id": "v05-03",
+  "source_id": "v05",
+  "start_s": 4722.11,
+  "end_s": 4813.35,
+  "category": "fun",
+  "title_th": "ทีมโปรไปถามหมอดูก่อนเจอ Faker",
+  "reason": "In queue he tells a Worlds story: pro teams asked a fortune teller which champion to pick vs Faker, played it and actually won; a self-contained funny anecdote.",
+  "score": 0.72
+ },
+ {
+  "id": "v05-04",
+  "source_id": "v05",
+  "start_s": 6699.61,
+  "end_s": 6790.54,
+  "category": "gameplay",
+  "title_th": "บารอนหาย รอดหวุดหวิด เฮ้ยๆๆ",
+  "reason": "Baron is lost and the enemy pushes in; chaotic teamfight where he survives with nonstop 'เฮ้ย เฮ้ย เฮ้ย' screaming, then explains his ult did no damage.",
+  "score": 0.6
+ }
+]

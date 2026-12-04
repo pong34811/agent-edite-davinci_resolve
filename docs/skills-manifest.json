@@ -1533,13 +1533,13 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "a04d31eeac829d0c83cfb48d365c4ff8a3aae74603c8c78f37ec573a1774df46",
+      "sha256": "ab3175c2dc653d7d4a7a4be57c8d0760f9520e122cb52cd31d040bf2d758ed61",
       "kind": "integration_or_validation"
     },
     {
       "path": "VERSION",
       "source": "project-authored",
-      "sha256": "0fec7ea50a27460eee2572da6185914b859b10314ae1aea30c0d942304ca81a2",
+      "sha256": "ef851d805d56e9acf426466ddfb7928d39511d227e52b76edb3feb38da970242",
       "kind": "integration_or_validation"
     },
     {
@@ -1552,7 +1552,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "743e9c2c9dec88073ac8405e60d899dc974830abf686d613cbb2e429e5dd91b8"
+      "sha256": "3682e4472fc1bab286cde974f7cdbc95776a6339a3957c8d2a1cb23132bc308d"
     },
     {
       "path": "docs/README.md",
@@ -1670,7 +1670,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "deb10edb271176a07558512a332d3cfccea6465e3a7a4016a96326b811583f27"
+      "sha256": "7396ea15e0413df63b5abfda35103b0a086a1ddd17bc177eb67fc8003f0afb9d"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -3741,6 +3741,12 @@
       "source_sha256": "0da33ed814ee87e72db078f489c4447af72f13d9f25d9e17476f32efd77705fc",
       "kind": "license",
       "sha256": "0da33ed814ee87e72db078f489c4447af72f13d9f25d9e17476f32efd77705fc"
+    },
+    {
+      "path": "docs/youtube-trends/feed-research-log.md",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "a980076d799ed83b403778d5e4d382bd6a3c568b8772c43af2b6e92b7be55c11"
     },
     {
       "path": "docs/youtube-trends/vtuber-thai-trends.md",
@@ -6675,7 +6681,7 @@
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "eba0110266c12d1fb88748b07edbcbe1f8110ee9c15c37ad8b02eceb9b425a8a"
+      "sha256": "cc449abed15603d69cd4ce61d0dc60758b5fee9896b890e458a2ab4fa29f73cd"
     },
     {
       "path": "skills/katy404-series-workflow/SKILL.md",
@@ -9480,7 +9486,7 @@
       "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "212e21d0da3c3d50698895758adf70ae391c863b91e9a2c6057584e0d5188df0"
+      "sha256": "732350604af0a51da440a01f6311ca9887c0621351794d4d2f99d896f5570ae4"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md",
@@ -9489,10 +9495,16 @@
       "sha256": "fae226cdb5ff9ca3a30006466114997795e80eb122747e8b63e79aae4f660ff3"
     },
     {
+      "path": "skills/thai-vtuber-clip-team-pipeline/references/pending-items.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "4f702ed87ec0d77b22c6407a97a0388f57ff9794e43c7054986b9fbf070accde"
+    },
+    {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/render-delivery.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "c90dbaab82ec429a5e900658d423001b4acbf836bc9296d8a0a80ffab8668d13"
+      "sha256": "f763bb747412134f5a578590a201971b4e397e8bba5649aa53c56e47a2f392af"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/worked-example-day41.md",
@@ -9516,7 +9528,7 @@
       "path": "skills/vertical-video-reframing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "32882ee9a0e558b3085f99b10b89e45afc8a41d8c4137e9e00554441c63c0573"
+      "sha256": "20d26c8419e32e35835c67395969cae07efac8797eec0ad4a9dfbe238f279425"
     },
     {
       "path": "skills/vertical-video-reframing/references/reference-study.md",
@@ -10642,11 +10654,11 @@
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1439,
+    "manifest_files": 1441,
     "supporting_skills": 81,
     "active_skills": 98
   },
-  "bundle_version": "0.18.5",
+  "bundle_version": "0.18.6",
   "excluded_repository_paths": [
     {
       "path": "scripts/scratch/chaiwithjai-review/**",

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "v01-01",
+    "source_id": "v01",
+    "start_s": 286.5,
+    "end_s": 402.46,
+    "category": "fun",
+    "title_th": "ดักผู้โชคดี ถีบยันชาติหน้า",
+    "reason": "Waiting in a room to trap 'lucky' players and threatening to kick them 'to the next life', then a sudden scream/swear and laughing it off as a ghost waiting for victims.",
+    "score": 0.55
+  },
+  {
+    "id": "v01-02",
+    "source_id": "v01",
+    "start_s": 1006.45,
+    "end_s": 1051.2,
+    "category": "meme",
+    "title_th": "ขอลูกอมแปลงเพศแบบโคนัน",
+    "reason": "Reading Loy Krathong costume stats turns into a gender-change joke: surgery with a knife vs. wanting a Conan-style candy that changes gender instead of age. Quotable absurd riff.",
+    "score": 0.65
+  },
+  {
+    "id": "v01-03",
+    "source_id": "v01",
+    "start_s": 1443.15,
+    "end_s": 1500.89,
+    "category": "meme",
+    "title_th": "ร่ายคาถาอวาดา เคดาฟรา",
+    "reason": "Warning the party not to die because of the EXP loss, then an explosion and a repeated Avada Kedavra chant followed by 'กินแล้ว' spam - over-the-top bit that works standalone.",
+    "score": 0.6
+  },
+  {
+    "id": "v01-04",
+    "source_id": "v01",
+    "start_s": 1992.76,
+    "end_s": 2105.07,
+    "category": "meme",
+    "title_th": "แทงก์ไม่ไปหน้า ฮีลเลอร์ไม่ฮีลคนหมั่นไส้",
+    "reason": "Self-declared tank who refuses to go in front gets called out, then announces he can heal now - 'behave, if I get annoyed with you I won't heal you' - healing as a bargaining chip. Strong banter with a clear punchline.",
+    "score": 0.8
+  }
+]
