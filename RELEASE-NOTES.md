@@ -1,5 +1,66 @@
 # Changelog
 
+## v0.18.7 — บทเรียน Day 44 Katy404 และ skill รายการค้าง (pending-items)
+
+### รายละเอียด
+- เพิ่ม `skills/thai-vtuber-clip-team-pipeline/references/pending-items.md` (skill 0.1.5): รูปแบบรายการค้าง 3 ประเภทที่ทุกงาน Day-N ต้องปิดด้วย — (1) ear-check ตัวเลข/คำจาก ASR พร้อม timestamp (3 โมเดลเห็นตรงกันยังไม่ใช่การยืนยัน), (2) ข้อเสนอทีมรอผู้ใช้ตัดสิน (บันทึกพร้อมเจ้าของ+หลักฐานวัดจริง ห้ามลงมือแทน), (3) ประตูเรนเดอร์ FINAL/อัปโหลด (รอคำสั่งชัดเจน) พร้อม carry-forward protocol บันทึก 3 ไฟล์ (WORKLOG §ยังค้าง / QC_REPORT / channel profile)
+- อัปเดต `thai-vtuber-clip-team-pipeline` 0.1.4 → 0.1.5: บทเรียน Day 44 — loudnorm pass 2 บังคับ `-c:a aac -ar 48000`, `AppendToTimeline` บน Resolve 21.2 ใช้ `endFrame=src_out` (ไม่ลบ 1) แล้วอ่านกลับ, `.venv` ไม่มี `faster_whisper` ให้รันด้วย `py -3.13`
+- อัปเดต `references/render-delivery.md`: เพิ่ม `-ar 48000` ในคำสั่ง pass 2 และเช็ก `sample_rate=48000` ใน QC gate (Day 44 16:9 ไม่ใส่ `-ar` ออก AAC 96 kHz ถูกทักใน RENDER_QC)
+- อัปเดต `katy404-minecraft-editing` 0.5.3 → 0.5.4: กฎ Day 44 — ซอยช่วงซูม `V4 VTuber Full` ข้ามรอยคัต V1 (6 ช่วง → 8 ชิ้น), กรอบ `Game Top` (265,60,895,620) พ้นแถบหัวใจ/ไหล่, ปล่อยซูมก่อนประโยคเฉลย, แยกซับล้นเฉพาะ 9:16 ผ่าน DRT (47 → 48 คิว), เทียบซับบน cut WAV + cross-check ตัวเลข 3 โมเดล
+- อัปเดต `vertical-video-reframing` 0.3.0 → 0.3.1: กฎ split zoom ranges ข้าม multi-segment `V1` cuts (`x0=max(a,s0)..x1=min(b,s1)`, `src_in=lo+(x0-s0)`)
+- เพิ่มบันทึกบทเรียนใน `docs/OPERATING-NOTES.md` (loudnorm AAC 96 kHz, `endFrame` half-open) และสถานะงาน Day 44 ใน `docs/channels/katy404.md` (QC ผ่าน 2 สัดส่วน, ส่งไฟล์ `_test` 2 ไฟล์เข้า Drive Z, รายการค้าง ear-check/ข้อเสนอทีม/เรนเดอร์ FINAL)
+- เพิ่ม `docs/youtube-trends/`: บันทึกวิจัย YouTube Feed & Discovery และเทรนด์ VTuber ไทย (ทุกข้อมูลเป็น hypothesis, ห้ามใส่ analytics ส่วนตัว)
+- เพิ่มไฟล์งานไฮไลต์ KT404 2026-11-2 ลง repo (JSON/md/review ขนาดเล็กตามรูปแบบงาน Aommimama) พร้อม `.gitignore` กัน media/frames/transcripts/backup/qc_stills/edit_drts เข้า git
+- ตรวจแล้ว: manifest refresh ผ่าน (1,441 ไฟล์, เพิ่ม pending-items.md), `tests/test_skill_bundle.py` ผ่าน 9/9, ไม่มีไฟล์ media/>1MB/credential ใน commit
+
+### Skill ที่อัปเดต
+- `katy404-minecraft-editing` (แก้ไข): `SKILL.md`
+- `thai-vtuber-clip-team-pipeline` (แก้ไข): `SKILL.md`, `references/pending-items.md`, `references/render-delivery.md`
+- `vertical-video-reframing` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- เพิ่ม `docs/youtube-trends/feed-research-log.md`
+- เพิ่ม `docs/youtube-trends/vtuber-thai-trends.md`
+- แก้ไข `skills/katy404-minecraft-editing/SKILL.md`
+- แก้ไข `skills/thai-vtuber-clip-team-pipeline/SKILL.md`
+- เพิ่ม `skills/thai-vtuber-clip-team-pipeline/references/pending-items.md`
+- แก้ไข `skills/thai-vtuber-clip-team-pipeline/references/render-delivery.md`
+- แก้ไข `skills/vertical-video-reframing/SKILL.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/.gitignore`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/SUMMARY.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/_CLAIMED_by_claude.txt`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/candidates.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/inventory.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/inventory.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/job.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/low_confidence.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/probe_media_pool.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/qc-opencode.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/resolve_clips.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/read-plan.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v01-read-01.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v01-read-02.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v01.brief.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v01.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v01.packet.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v01.proposals.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v01.proposals.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02-read-01.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02-read-02.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02-read-03.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02-read-04.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02-read-05.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02.brief.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02.packet.md`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02.proposals.json`
+- เพิ่ม `work/highlight/Katy404/2026-11-2/review/v02.proposals.md`
+- ... และอีก 44 ไฟล์ (ดู `git diff --name-status` ของ tag นี้)
+
 ## v0.18.6 — เรียนรู้จาก QC ไฮไลต์รายเกม (KT404 2026-11-2)
 
 ### รายละเอียด
