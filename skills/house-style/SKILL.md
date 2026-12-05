@@ -1,7 +1,7 @@
 ---
 name: house-style
 description: The editorial and finishing preferences this project's work is judged against — cut rhythm, shot selection, delivery conventions, and the corrections that have already been given. Load before assembling, restructuring, or refining any cut so the same note does not have to be given twice.
-version: 0.3.14
+version: 0.3.15
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -136,6 +136,8 @@ item (a pop on a loud word: -9 to -12 dB) and re-render under a new name; do not
 drop A1 or every SFX (Bunny Girl ep6, 2026-11-08: -0.3 -> -1.1 dBFS).
 
 ## Saved subtitle font presets
+
+For **9:16 vertical timelines**, always use the exact saved preset **`mitr-short`** (never `Mitr-short-001`). Why: the user explicitly corrected this on 2026-12-05 (`"เราบอกให้ใช่ mitr-short เท่านั้น"`) after `Mitr-short-001` placed cues across the eyes. The trap is assuming `Mitr-short-001` and `mitr-short` are interchangeable or that `mitr-short` is an unused basic preset.
 
 When the user requests subtitle font styling by preset, load the exact approved
 saved Subtitle-track preset instead of manually guessing font, size, stroke or

@@ -2197,7 +2197,7 @@
       "path": "AGENTS.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "1fded916cdd977111f40f7df97b7670e62a1aaad996ee09208bef5e110793f7e"
+      "sha256": "af381ec8a1fa7d03c6a97f9563bec003f776e2bb90ba874f7c8c91eae3cb9d93"
     },
     {
       "path": "README.md",
@@ -2208,13 +2208,13 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "6ae4ccf56429ae53815037284ce4186ee5135f8dd5eedf84c920c64353d3514e",
+      "sha256": "98b78fb9104a2c85425ea83d069dbf30c3df5dbd6095ad58621dcfd72b9872b1",
       "kind": "integration_or_validation"
     },
     {
       "path": "VERSION",
       "source": "project-authored",
-      "sha256": "8091794382103307d1e186a89512fec840ad1e992969444e47a2ca8d0172bfe4",
+      "sha256": "91b9e46c41d90a0d2fa5f07f0fa2dd22e63871aed6e883082155c6f61d8e2e14",
       "kind": "integration_or_validation"
     },
     {
@@ -2345,7 +2345,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "735ca223c9fbf377c4443ace53298169cf4b032a963eb450c72ea83e8791dd42"
+      "sha256": "5c1e1f2db1fe17d6b1be22130683b3f5b8eca02f519690a263743ac8af1c6837"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -6798,7 +6798,7 @@
       "source_sha256": "2262cbf0ed33e48aaebc893f62b067574012d33fb7afe9f34151407e0f486d92",
       "kind": "editing_skill",
       "local_amendment": "Native Subtitle-only workflow; migration targets, protected legacy timelines, preserved text/timing, and user-owned style scope.",
-      "sha256": "4c3108d9df869ba82314be3eed6188c45e02ebaa637bd3dee1449db15663ebc2"
+      "sha256": "b2463c2df87ecf4015e65333008efa6ab95660a6767eb927276084526d994510"
     },
     {
       "path": "skills/hyperframes-animation/SKILL.md",
@@ -8856,7 +8856,7 @@
       "path": "skills/katy404-bunny-girl-vertical/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "53520dd92f0c2f54e211a0e1d92e2a18f647006d10b2005261f52a6634677817"
+      "sha256": "70ca4a469039a7b651723d50a47cc17e8782ada6cff9f64c781706dda058a2cf"
     },
     {
       "path": "skills/katy404-canva-thumbnails/SKILL.md",
@@ -12016,7 +12016,7 @@
       "path": "skills/resolve-mitr-subtitle-presets/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "aa709d5608ec969a8e099258fcbbe17e26de8ed4540f3405dcce62086b9554e1"
+      "sha256": "ded020db8fc45665904bbe755d3696f8645ba9d3be8699734891e312a836f215"
     },
     {
       "path": "skills/resolve-mitr-subtitle-presets/scripts/load_subtitle_preset.py",
@@ -13201,7 +13201,7 @@
       "path": "skills/talking-avatar-vertical-copy/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "bb6e0a8c4385e0873511368cf3bb0eb5c70d2ccde7049bbc3fa992f95a2a00f2"
+      "sha256": "f64bca27b18c978fdb8ee817f48de37bb9d58291a0e5fb94751b3b8a485190ed"
     },
     {
       "path": "skills/talking-avatar-vertical-copy/scripts/overlay_place.py",
@@ -14783,7 +14783,7 @@
     "supporting_skills": 156,
     "active_skills": 173
   },
-  "bundle_version": "0.19.0",
+  "bundle_version": "0.19.1",
   "excluded_repository_paths": [
     {
       "path": "scripts/scratch/chaiwithjai-review/**",

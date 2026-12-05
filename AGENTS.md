@@ -100,7 +100,7 @@ For any task touching DaVinci Resolve, follow this exact sequence:
   - `Video 2`: `REACTIONS` (GIFs / popups)
   - `Video 3`: `VTuber Bottom` (Framed avatar in bottom frame)
   - `Video 4`: `VTuber Zoom` (Adjustment Clip track zooming the avatar)
-  - `Subtitle 1`: Native Thai Subtitles (always on top)
+  - `Subtitle 1`: Native Thai Subtitles (always on top; **always use exact preset `mitr-short`** on 9:16 vertical timelines, never `Mitr-short-001`)
 
 ### 2. VTuber Zoom Focus Guidelines
 - **Target Adjustment Clips only**: Never modify underlying Video 1/3 clips or audio/subtitle tracks.

@@ -1,7 +1,7 @@
 ---
 name: katy404-bunny-girl-vertical
 description: Use when building Katy404 Bunny Girl 9:16 vertical cuts in Resolve.
-version: 0.1.0
+version: 0.1.2
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -12,7 +12,7 @@ metadata:
 
 # Katy404 Bunny Girl 9:16 Vertical Video Editing
 
-Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Girl master (`Timeline 1`) in DaVinci Resolve Studio without altering the master cut or queuing final video renders without explicit authorization. It pairs DRT-based `Mitr-short-001` subtitle preset injection with the **Project 7** 9:16 HyperFrames overlay layout (no text slams, top CARD zone, bottom INFO band, 1.6 s silent CHAPTER wipes).
+Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Girl master (`Timeline 1`) in DaVinci Resolve Studio without altering the master cut or queuing final video renders without explicit authorization. It pairs DRT-based `mitr-short` subtitle preset injection with the **Project 7** 9:16 HyperFrames overlay layout (no text slams, top CARD zone, bottom INFO band, 1.6 s silent CHAPTER wipes).
 
 > For retrofitting 96-frame silent gaps onto older timelines or building the `ep1` full-width band layout (`y 1351–1785`), load `pop-kinetic-chapter-gap` instead.
 
@@ -20,7 +20,7 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 
 - Converting a finished 16:9 Bunny Girl `Timeline 1` into `Timeline 1_9x16` (1080×1920 @ 60 fps)
 - Applying the **Project 7** vertical design (`DROP_ALL = True`, top CARD zone, bottom INFO zone, full-screen CHAPTER wipes)
-- Injecting `Mitr-short-001` onto `Subtitle 1` via DRT without touching `Project.db` or restarting Resolve
+- Injecting `mitr-short` onto `Subtitle 1` via DRT without touching `Project.db` or restarting Resolve
 - Framing V1 (`3.1605x` full-height) from per-episode face center `CX` and tuning V2 1.1x zooms
 - Swapping low-resolution channel screenshots for high-resolution circular avatar art on V3 without overwriting placed media
 - Recovering safely from Google Drive save locks or `scriptapp('Resolve') == None` disconnects
@@ -30,7 +30,7 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 - Windows host with DaVinci Resolve Studio (`External scripting = Local`), attached `davinci-resolve` MCP (probe `resolve_control get_version` first; print `MCP-GAP:` before Python fallback)
 - `py -3.13` (or repo `.venv` where `numpy` / `pillow` / `PyYAML` live — check machine Python first) + `ffmpeg` / `ffprobe` on `PATH`
 - Node.js + `npx --yes hyperframes@0.8.191` cached with `assets/gsap.min.js` and `assets/fonts/Mitr-{Bold,SemiBold,Medium}.ttf`
-- Database `Google drive`, folder `Katy404/bunny girl/<ep>.*`, with `Mitr-short-001` present in `User.db` (`guest`)
+- Database `Google drive`, folder `Katy404/bunny girl/<ep>.*`, with `mitr-short` present in `User.db` (`guest`)
 - Explicit user choice of layout if ambiguous: **Project 7 layout** (top CARD + bottom INFO, default for this skill) vs **`ep1` v916 band**
 
 ## Quick Reference
@@ -39,7 +39,7 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 |---|---|---|
 | Open project via script | `SetCurrentDatabase({'DbType':'Disk','DbName':'Google drive'})` → `GotoRootFolder()` → `OpenFolder('Katy404')` → `OpenFolder('bunny girl')` → `LoadProject(...)` | `p.GetUniqueId()` matches target |
 | Verified `.drp` backup | `scripts/backup_drp.py`: `export_verified(pm, project, abs_drp_path)` | Valid non-empty ZIP size > 0 |
-| DRT subtitle preset | `py -3.13 -m scripts.drt_set_subtitle_preset <in.drt> <out.drt> --user-db "<User.db>" --preset Mitr-short-001` (`User.db` via `find_user_db(library_roots()['Google drive'], 'guest')`) | `Subtitle 1` styled; Resolve open |
+| DRT subtitle preset | `py -3.13 -m scripts.drt_set_subtitle_preset <in.drt> <out.drt> --user-db "<User.db>" --preset mitr-short` (`User.db` via `find_user_db(library_roots()['Google drive'], 'guest')`) | `Subtitle 1` styled; Resolve open |
 | Timeline raster | `useCustomSettings=1`, `1080x1920`, `timelineOutputResMatchTimelineRes=1`, `square`, `scaleToFit` | Read back every setting |
 | V1 framing | `FIT = 1920 / (1080 * 1080 / 1920)` (`≈ 3.1605`), `Pan = -(CX - 0.5) * 1080 * FIT`, `Tilt = 0.0` (measure `CX` on 4 source frames with 5% grid) | Read back floats (±0.05), face centered |
 | V2 Fusion zoom | `1.1x` top-anchored (`Size 1.1, Center 0.5 / 0.45`; use `0.5 / 0.5` if low face puts mouth on subs) | `GetFusionCompCount() > 0` + Transform readback |
@@ -57,7 +57,7 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 
 ### 2. Build `Timeline 1_9x16` via DRT
 1. Export `Timeline 1` to an absolute DRT path (`timeline.Export(drt_path, r.EXPORT_DRT, r.EXPORT_NONE)`).
-2. Patch `Subtitle 1` offline with `scripts/drt_set_subtitle_preset.py` (`--preset Mitr-short-001`, `--user-db` from `find_user_db(library_roots()['Google drive'], 'guest')`).
+2. Patch `Subtitle 1` offline with `scripts/drt_set_subtitle_preset.py` (`--preset mitr-short`, `--user-db` from `find_user_db(library_roots()['Google drive'], 'guest')`).
 3. Import into the root folder as `Timeline 1_9x16` (`importSourceClips: False`), rename by ID if Resolve names it after the file, and verify every track signature equals `Timeline 1`.
 4. Apply the 1080×1920 `RASTER` settings (`scripts/p2_9x16_build.py`), checking each `SetSetting` return and readback.
 5. Set V1 `ZoomX = ZoomY = 3.1605`, `Pan = -(CX - 0.5) * 1080 * 3.1605`, `Tilt = 0.0` on every V1 piece.
@@ -92,6 +92,16 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 2. **Subtitle clearance caveat**: `ExportCurrentFrameAsStill` omits native `Subtitle 1` cues. Do not claim INFO/CARD clearance from `Mitr-short-001` or final loudness until an explicitly authorized burn-in subtitle frame/render and audio check are run.
 3. Leave no render jobs queued (`No rendering by default`).
 
+### 7. New 9:16 graphics as one native reel (user asks for new graphics)
+Reframing the 16:9 V4/V6 alpha MOVs with Inspector Zoom/Pan leaves cut-out figures with no card (~330 px) standing on the avatar's hair; the user rejected that look (ep11, 5 screenshots: "เราต้องการออก กราฟริกใหม่"). Build native 1080x1920 graphics instead:
+1. Map every graphic of the current master to its art: V4/V6 MOV frames vs the episode's `bunny/` and `school/` originals (compare the expression too), V3 keywords/countdown/chapters from the preview `cue_manifest.json`, V5 tada. Mirror the master only; do not add renders the master does not use.
+2. Measure the face on a V1-only still with a 100 px grid (ep11: eyes y 1040, chin 1300). Stills omit subtitles, so take the `mitr-short` band from the user's screenshot (ep11 9:16: y ~1110–1240) and keep graphics out of it.
+3. Zones: character cards 520x700 centred at y 90–790 (mock S/M/L over a still first: a 330x470 card still reads as a sign on the head), icon cards and countdown badges in the same top zone, keyword chips in INFO y 1510–1650, chapter and tada full-screen; skip a chip when an icon card on screen already carries the word.
+4. Put every segment back-to-back in ONE HyperFrames composition (2-frame gap) with `placements.json` `{start,end,src_start,src_end}`; mock with `hyperframes snapshot --at ... --no-end --keep` composited over V1 frames cut from `Timeline 1.mov` through the live V1 window; `check` must show 0 errors.
+5. Render to local `vrender/`, ffprobe `1080x1920 yuva444p12le 60/1` and the plan's frame count, copy to `Graphics/gfx_9x16/` under a new name, QC frames decoded from the MOV.
+6. Placement (Resolve editor's turn): verified `.drp`, import to bin `GFX 9x16`, new top track `GFX 9x16`, one `AppendToTimeline` per segment (exclusive end + `recordFrame`), disable (do not delete) V3–V6, assert every other track reads back identical, save; then stills at each piece's entry and middle.
+ep11 one-off scripts (git-ignored scratch folder `bunny_ep11/`, so they exist only on the PC that built ep11; the paths are listed in `docs/channels/katy404.md`): `build_gfx_916.py` (reel + placements), `qc_gfx_916.py` (mock/render QC), `render_gfx_916.py`, `place_gfx_916.py` (dry/backup/place/verify), `stills_916.py`. A 67 s reel (4019 frames) took ~9.5 min with 4 workers and is 2.1 GB: render in the background and poll the temp `hf-render-*` folder.
+
 ## Pitfalls
 
 - **Rendering ProRes overlays to Google Drive freezes Resolve**: Writing large `.mov` files directly into `G:/My Drive/...` while Resolve holds the project open can drop Google Drive and trigger `"Critical Error Saving Project"`. Always render to local `vrender/` first and copy after `ffprobe`; if a freeze happens, copy `Project.db` and run `sqlite3` `pragma integrity_check` before deciding next steps.
@@ -103,5 +113,5 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 ## Verification
 
 - `Timeline 1` (16:9 master) matches baseline signature 100% (untouched).
-- `Timeline 1_9x16` is `1080x1920 @ 60 fps`, V1/V2/A1–A3/`Subtitle 1` match master timing, `Subtitle 1` carries `Mitr-short-001`, V3 items match `v3_layout.json` record ranges and durations, and `ProjectManager.SaveProject()` succeeds.
+- `Timeline 1_9x16` is `1080x1920 @ 60 fps`, V1/V2/A1–A3/`Subtitle 1` match master timing, `Subtitle 1` carries `mitr-short`, V3 items match `v3_layout.json` record ranges and durations, and `ProjectManager.SaveProject()` succeeds.
 - QC stills confirm card centering, high-res circular avatar sharpness, and zero unintended black bands; open items (`Mitr-short-001` burn-in overlap check, top-card ear overlap, audio/loudness check) are explicitly reported as deferred unless rendered on user request.

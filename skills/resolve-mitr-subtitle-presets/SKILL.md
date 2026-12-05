@@ -1,7 +1,7 @@
 ---
 name: resolve-mitr-subtitle-presets
 description: "Apply Mitr subtitle presets to 16:9 and 9:16 Resolve tracks."
-version: 0.2.3
+version: 0.2.4
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -39,7 +39,7 @@ and refuses with "No animation preset".
 ## When to Use
 
 - "load preset Mitr Font ให้ทุก timeline", "ใส่ฟอนต์ Mitr ให้ซับ"
-- "จัดการ font mitr แนวนอน / แนวตั้ง", "ซับ shorts ใช้ Mitr-short-001"
+- "จัดการ font mitr แนวนอน / แนวตั้ง", "ซับ shorts ใช้ mitr-short"
 - Batch-applying one subtitle style across many timelines without clicking
   Inspector > Load Preset per track.
 
@@ -74,16 +74,16 @@ Preset mapping in the user's library (verified on project KT404_2026-09-29:
 30 tracks of 1920x1080 used Mitr Font, 30 tracks of 1080x1920 `_9x16` used
 Mitr-short-001):
 
-| Orientation | Raster | Preset | Font in preset |
+| Orientation | Raster | Preset | Notes |
 |---|---|---|---|
 | horizontal (แนวนอน) | 1920x1080 | `Mitr Font` | Mitr SemiBold, default position |
-| vertical (แนวตั้ง) | 1080x1920 | `Mitr-short-001` | Mitr Bold + custom position |
-| (unused/basic) | any | `mitr`, `mitr-short` | Mitr Regular, identical bytes |
+| vertical (แนวตั้ง) | 1080x1920 | `mitr-short` | **Required** vertical preset (171 bytes in `User.db`); never use `Mitr-short-001` |
+| (legacy/deprecated) | 1080x1920 | `Mitr-short-001`, `mitr` | Do not use for new 9:16 timelines; user mandated `mitr-short` only (2026-12-05) |
 
 ```
 python load_subtitle_preset.py --list
 python load_subtitle_preset.py --preset "Mitr Font" --orientation horizontal
-python load_subtitle_preset.py --preset "Mitr-short-001" --orientation vertical
+python load_subtitle_preset.py --preset "mitr-short" --orientation vertical
 python load_subtitle_preset.py --preset "Mitr Font" --all-timelines
 python load_subtitle_preset.py --preset "Mitr Font" --timeline "TL name" --timeline "TL 2"
 ```
@@ -103,7 +103,7 @@ No target flag = current timeline only.
 2. Dry run per orientation. Output lists every subtitle track and
    `already_matches`, then `N of M subtitle track(s) would change.`
    A mixed project (16:9 + `_9x16` copies) needs **two** runs: horizontal with
-   `Mitr Font`, vertical with `Mitr-short-001`. Never `--all-timelines` one
+   `Mitr Font`, vertical with `mitr-short`. Never `--all-timelines` one
    preset over a mixed project.
 3. Treat `--apply` as unavailable: it deliberately stops before writing because
    it cannot verify that Resolve fully exited. A future writer must be updated

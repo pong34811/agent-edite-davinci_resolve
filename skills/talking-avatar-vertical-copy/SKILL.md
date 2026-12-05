@@ -1,7 +1,7 @@
 ---
 name: talking-avatar-vertical-copy
 description: "Use when making a 9:16 copy of a solo VTuber Resolve clip."
-version: 0.1.7
+version: 0.1.8
 author: Hermes
 platforms: [windows]
 metadata:
@@ -62,7 +62,7 @@ Turns a 16:9 Resolve timeline whose V1 is **one avatar talking in a room (no gam
   Shorts/TikTok safe bottom (~1250, HyperFrames `outside_safe_zone`). Laffy's final choice was the TOP of the frame
   instead (cy 215, y 35-395, above the hair at ~434, outside every zoom range): offer the top first next time.
 - **Subtitles from a 16:9 Subtitle track get a 9:16 preset by DRT round trip**: export the master DRT,
-  `drt_set_subtitle_preset.patch_drt(..., read_presets(User.db)['Mitr-short-001'])`, import as `<name>_9x16`, compare
+  `drt_set_subtitle_preset.patch_drt(..., read_presets(User.db)['mitr-short'])`, import as `<name>_9x16`, compare
   every track with the master, then set raster/zoom on the import. Measure the longest cues afterwards: Latin-heavy
   cues (`Body Horror น่ะพวกแบบ`) overflow 1080; report them, do not split without the user.
 - **`ExportCurrentFrameAsStill` is enough for framing QC on such a copy**, because Text+ and still overlays sit on video tracks and appear in it. Only native Subtitle-track cues need a burn-in render.
