@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.19.1 — สกิลตัดต่อแนวตั้ง Bunny Girl 9:16
+
+### รายละเอียด
+- เพิ่ม skill `katy404-bunny-girl-vertical` สำหรับตัดต่อ Bunny Girl แนวตั้ง 9:16 ใน Resolve จากงาน ep10: ตำแหน่ง V1/V2, ดีไซน์โปรเจกต์ 7 (ไม่มี slam, โซน CARD/INFO), ใส่ซับ `Mitr-short-001` ผ่าน DRT, overlay HyperFrames บน V3, สลับรูปอวาตาร์ความละเอียดสูง และวิธีกู้ Resolve เมื่อค้าง
+- `docs/OPERATING-NOTES.md`: เพิ่ม 3 กฎ (อย่าเรนเดอร์ ProRes ลง Google Drive ตรงๆ ตอนเปิด Resolve, ปิด/เปิด Resolve ผ่าน Start Menu เมื่อ scripting หาย, กัน `AudioVolume` เป็น `None`)
+- `docs/channels/katy404.md`: เพิ่มบันทึก ep10 9:16 และแก้ชื่อสคริปต์ให้เป็น path เต็มใน `scripts/scratch/` เพื่อให้ test channel profiles ผ่าน
+- ตรวจแล้ว: `test_skill_bundle`, `test_channel_profiles`, `test_refresh_skill_manifest` ผ่าน 14 ข้อ; manifest มี 173 skill
+
+### Skill ที่อัปเดต
+- `katy404-bunny-girl-vertical` (ใหม่): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- เพิ่ม `skills/katy404-bunny-girl-vertical/SKILL.md`
+
 ## v0.19.0 — สกิลวิดีโอ 74 ตัว (FFmpeg, Shorts, Motion, Three.js) และ HyperFrames ล่าสุด
 
 ### รายละเอียด
