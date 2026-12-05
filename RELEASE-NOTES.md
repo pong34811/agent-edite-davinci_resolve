@@ -1,5 +1,31 @@
 # Changelog
 
+## v0.19.2 — ซับแนวตั้ง mitr-short และกราฟิก 9:16 ชุดใหม่ ep11
+
+### รายละเอียด
+- timeline แนวตั้ง 9:16 ใช้ preset ซับ `mitr-short` เท่านั้น ส่วน `Mitr-short-001` เลิกใช้แล้ว ตามที่ผู้ใช้แก้เมื่อ 2026-12-05: อัปเดต AGENTS.md, house-style 0.3.15, resolve-mitr-subtitle-presets 0.2.4, talking-avatar-vertical-copy 0.1.8 และ katy404-bunny-girl-vertical
+- katy404-bunny-girl-vertical 0.1.2: เพิ่มขั้นตอนทำกราฟิกแนวตั้งชุดใหม่เป็น reel 1080x1920 ไฟล์เดียว แทนการย่อกราฟิก 16:9 ด้วย Inspector ที่ผู้ใช้ไม่เอา (ตัวละครจิ๋วไม่มีกรอบยืนบนหัว) จากงาน ep11 ที่วางกราฟิก 22 ชิ้นบน `Timeline 1_9x16` และตรวจภาพนิ่งจาก timeline 45 จุดผ่าน (ยังไม่ได้เรนเดอร์)
+- docs/channels/katy404.md: บันทึก ep11 แนวตั้ง + กราฟิกใหม่ และ ep8 (promote, จัด zoom ให้ตัวละครอยู่กลาง, 9:16, ซับ 16:9 เป็น mitr-short)
+- QC ไฮไลต์ KT404 2026-11-2 (opencode): ยืนยันด้วย accurate seek ว่า contact sheet ของ v06 เสียแผ่นเดียว (`v06_000180`) ไม่ใช่ทั้งชุด
+- ตรวจแล้ว: `verify_skill_bundle.py` ok 0 error, pytest ทั้งชุด 467 passed / 35 skipped
+
+### Skill ที่อัปเดต
+- `house-style` (แก้ไข): `SKILL.md`
+- `katy404-bunny-girl-vertical` (แก้ไข): `SKILL.md`
+- `resolve-mitr-subtitle-presets` (แก้ไข): `SKILL.md`
+- `talking-avatar-vertical-copy` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `AGENTS.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `skills/house-style/SKILL.md`
+- แก้ไข `skills/katy404-bunny-girl-vertical/SKILL.md`
+- แก้ไข `skills/resolve-mitr-subtitle-presets/SKILL.md`
+- แก้ไข `skills/talking-avatar-vertical-copy/SKILL.md`
+- แก้ไข `work/highlight/Katy404/2026-11-2/qc-opencode.md`
+
 ## v0.19.1 — สกิลตัดต่อแนวตั้ง Bunny Girl 9:16
 
 ### รายละเอียด
