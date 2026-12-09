@@ -2208,7 +2208,7 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "613bde0671d934637efa33631b56d9796b39eabf8740ee22e2779312e2416684",
+      "sha256": "f0db5f562fac4b1270f432ac81337fbf627a11ac5e566695ebb38d04aec700cc",
       "kind": "integration_or_validation"
     },
     {
@@ -2227,7 +2227,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "44df31366289274c22bb2372f56ddd317b70bb32ce3d126361a6c3727b0c9a3d"
+      "sha256": "d0046b58b9c7e98bd37579a8de4bb123c57d1939f7b28e1b241d988941a4d7ae"
     },
     {
       "path": "docs/README.md",
@@ -2345,13 +2345,13 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "38d714233fc544b919a112858038b141bccf24a19b1619b4b73bc241fcbe9abb"
+      "sha256": "b7f2f88f3e82d6fc396adc60a2c5ddb7687ff761ed86bfd3207b12e82999d4b4"
     },
     {
       "path": "docs/channels/laffy.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "6d5434c6eac69c09a8681d40c30ee9431db96fba247a925b8b50ee4c00f76379"
+      "sha256": "11e5555bcabf0230caf4f83096864ac07b9db2ef7a312ef249f868a70a8138c3"
     },
     {
       "path": "docs/channels/sakuyako-cheris.md",
@@ -12101,7 +12101,7 @@
       "source_sha256": "2cc8d462fe479a2746f87cda0f332a58be105ca3432e671e960e615ceed8d575",
       "kind": "editing_skill",
       "local_amendment": "Retain regression-tested state, caption-legibility, and AAC verification guards in the lean core.",
-      "sha256": "5fedb467bb3d6b49d51408e4e977e77d1a54bab893dcbe700e3ece7c6349a1e8"
+      "sha256": "8eb3e22bd8445447cb864978174f4f0530dcc8dc988793c138296970ef89179a"
     },
     {
       "path": "skills/resolve-video-enrichment/assets/katy404-vertical-reaction-layout.png",
@@ -12155,7 +12155,7 @@
       "source": "C:\\Users\\warit\\AppData\\Local\\hermes\\skills\\media\\resolve-video-enrichment\\references\\illustration-assets.md",
       "source_sha256": "6715b3cf9456a3e29858546e8b6675c15d1ebd24e77f24ec14f59780498a3b82",
       "kind": "editing_skill",
-      "sha256": "0df78611907c37d5cea97b898d435b4e7bee243a426493f1863513acd16f17f0"
+      "sha256": "68994618010806012030c56d1f3efe63fa839f41d23452865035eb60a3d6f8a3"
     },
     {
       "path": "skills/resolve-video-enrichment/references/katy404-channel-study.md",

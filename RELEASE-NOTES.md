@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.19.3 — การ์ดคำสำคัญสไตล์ v2 ของช่อง Laffy และป้ายบท 9:16
+
+### รายละเอียด
+- resolve-video-enrichment 0.2.5: เพิ่มสเปกการ์ดคำสำคัญสไตล์ v2 ที่ผู้ใช้อนุมัติ 2026-12-09 (ไอคอน Lucide ในวงกลมชมพู, บรรทัดรอง Mitr Bold 46 px, 16:9 การ์ด 500x410, 9:16 การ์ด 860x560 ใต้ซับ) และวิธีทำ overlay มุมจอแบบ 9:16 แยก แทนการย่อไฟล์ 16:9 ใน Inspector
+- `docs/OPERATING-NOTES.md`: เพิ่มกฎป้ายบท 9:16 (ไฟล์ 16:9 ที่ย่อ 0.42 ไปทับตาตัวละครจนผู้ใช้คิดว่าหาย)
+- `docs/channels/laffy.md`: งานแนะนำตัว laffy และเหตุผลที่มาเป็นวี เปลี่ยนการ์ดเป็นสไตล์ v2 และเป็นตัวหลักแล้วทั้ง 16:9 และ 9:16, แก้ป้ายบท 9:16 ของเหตุผลฯ; ชื่อสคริปต์เป็น path เต็ม
+- `docs/channels/katy404.md`: บันทึก Bunny Girl ep14 และ ep15; เอาข้อความ ep14 ที่ถูกคัดลอกซ้ำไปต่อท้ายบันทึก ep13 และ ep7 ออก; ชื่อสคริปต์เป็น path เต็มเพื่อให้ test channel profiles ผ่าน
+
+### Skill ที่อัปเดต
+- `resolve-video-enrichment` (แก้ไข): `SKILL.md`, `references/illustration-assets.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `RELEASE-NOTES.md`
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/channels/laffy.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `skills/resolve-video-enrichment/SKILL.md`
+- แก้ไข `skills/resolve-video-enrichment/references/illustration-assets.md`
+
 ## v0.19.2 — ซับแนวตั้ง mitr-short และกราฟิก 9:16 ชุดใหม่ ep11
 
 ### รายละเอียด

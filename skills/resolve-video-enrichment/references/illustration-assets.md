@@ -114,3 +114,23 @@ A placement passes only when the manifest and Resolve readback agree on source/p
   -vf "format=argb,fade=t=in:st=0:d=0.3:alpha=1,fade=t=out:st=<sec-0.3>:d=0.3:alpha=1" -c:v qtrle`; place on V4
   `CHAPTER` above the Adjustment Clip so zoom does not scale it. Without `-f image2` ffmpeg looped forever printing
   `Failed to reallocate parser buffer to -2147482428`. Sample: `scripts/scratch/laffy_reason/chapters.py`.
+
+## Keyword card style v2 for the Laffy channel (user approved 2026-12-09, intro + reason videos)
+
+- Supersedes the emoji card above for talk/intro clips. Make it in HyperFrames as one reel per format and swap each V3
+  piece 1:1 on a COPY of the master (same record range, text, side and pop SFX); promote by rename, old kept `_old_hf1`.
+- Look: white Lucide line icon (lucide-static, ISC) in a `#ff4d6d` circle instead of emoji; detail line Mitr Bold 46 px
+  (was Medium 32, unreadable on phones); 16:9 card 500x410 with a drop shadow at cx 280/1640, cy 400.
+- 9:16: one large card 860x560 under the subtitles (y 1150-1710), the Fusion monster placement. A small card above the
+  head (460x360) was rejected as too small; keep every channel vertical on this one placement.
+- Real Yu-Gi-Oh! card art stays as the picture in card-explainer clips (viewers want the card); this style is for talk.
+- Samples: `scripts/scratch/laffy_intro/build_hf_cards_v2.py`, `build_reason_hf2.py`, `apply_hf2.py dump|apply|render`.
+
+## 9:16 copies of 16:9 corner overlays (verified 2026-12-09, Laffy reason chapter badges)
+
+- Never reuse a full-raster 16:9 overlay on a 9:16 timeline by shrinking it in the Inspector: the reason video's V4
+  chapter badge at Zoom 0.42 / Tilt 655 landed as a tiny label across the avatar's eyes and was reported as "missing".
+- Build a 1080x1920 version instead: `ffmpeg -i ch.mov -vf "format=rgba,crop=W:H:X:Y,scale=...,pad=1080:1920:x:y:
+  color=0x00000000,format=argb" -c:v qtrle` (find the crop box from the alpha bbox of sampled frames), then swap it in at
+  Zoom 1 / Pan 0 / Tilt 0 and check stills before, inside and after each chapter. Use qtrle, not ProRes 4444, for
+  mostly-empty alpha frames on Google Drive (108 MB vs 1.1 GB for 3 badges). Sample: `apply_chapter_916.py`.
