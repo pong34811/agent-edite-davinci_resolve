@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.19.5 — ponytail-review and skill bundle fix
+
+### รายละเอียด
+- เรียกสกิล ponytail-review ทบทวนโค้ดใน repo
+- ตรวจสอบสกิลทั้ง 173 สกิลใน repo ผ่าน verify_skill_bundle.py
+- ปรับปรุงไฟล์ .gitignore เพื่อข้ามไดเรกทอรี่งานพิเศษ
+
+### Skill ที่อัปเดต
+- ไม่มี
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `.gitignore`
+
 ## v0.19.4 — แก้ resolve_recover เมื่อ Resolve ค้างแบบ admin และบันทึกงาน Hoshi/KT404
 
 ### รายละเอียด
