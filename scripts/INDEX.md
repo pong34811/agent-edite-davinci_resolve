@@ -27,6 +27,7 @@
 | `refresh_skill_manifest.py` | อัปเดต `docs/skills-manifest.json` และตรวจซ้ำหลังแก้ repo | ใช้ซ้ำ |
 | `release.py` | สร้าง patch release ค่าเริ่มต้น พร้อม changelog ภาษาไทยแบบ bullet และสร้างหัวข้อ `Skill ที่อัปเดต` / `ไฟล์ที่เปลี่ยน` จาก git diff ตั้งแต่ tag ก่อนหน้าให้อัตโนมัติ; `--publish` อัปเดต VERSION/RELEASE-NOTES.md, commit, tag, push และสร้าง GitHub Release | ใช้ซ้ำ |
 | `link_agent_skills.py` | สร้าง junction `.agents/skills` → `skills/` (รันครั้งเดียวต่อเครื่อง/clone; `--check` ตรวจอย่างเดียว) | ใช้ซ้ำ |
+| `build_wiki_graph.py` | สร้างหน้า Map of Content ใน `wiki/maps/` เชื่อม `.md` ที่ track ทั้งหมดสำหรับ Obsidian Graph View (`--check` ตรวจไฟล์ลอยและ component) | ใช้ซ้ำ |
 
 ## 2. ซับไตเติลภาษาไทย
 
@@ -206,7 +207,7 @@
 | `highlight/verify_timelines.py` | อ่านกลับทุก timeline ใน `timeline_plan.json` จากโปรเจกต์ปัจจุบัน (read-only, ไม่สลับ timeline) เทียบ clip/source_start/ความยาว/เสียง → `timeline_verification.json` | ใช้ซ้ำ |
 | `highlight/tools/gpu_smoke.py` | ทดสอบ GPU/whisper กับวิดีโอแรกใน inventory ก่อน `transcribe` | ใช้ซ้ำ |
 | `highlight/tools/make_timelines.py` | สร้าง timeline จาก `timeline_plan.json` ผ่าน Resolve Python โดยตรง (ไม่ใช้ `resolve_common`, ชื่อ media folder `2026-09-aomimama` ฝังในโค้ด) — ตัวอย่างเท่านั้น ใช้ MCP ก่อน | ครั้งเดียว |
-| `highlight/tools/lint_vault.py` | ตรวจลิงก์/สารบัญของ wiki `docs/highlight/wiki` | ใช้ซ้ำ |
+| `highlight/tools/lint_vault.py` | wrapper ที่เรียก `skills/llm-wiki/scripts/lint_vault.py` เพื่อตรวจลิงก์/สารบัญ/frontmatter/drift ทั้ง `wiki/` และ `docs/highlight/wiki/` | ใช้ซ้ำ |
 
 ## เมื่อต้องเพิ่ม script ใหม่
 

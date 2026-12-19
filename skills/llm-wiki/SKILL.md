@@ -1,7 +1,7 @@
 ---
 name: llm-wiki
 description: "Karpathy's LLM Wiki: build/query interlinked markdown KB."
-version: 2.1.0
+version: 2.2.0
 author: Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -490,8 +490,10 @@ Sync recipe after a finished job or user decision:
    agent-measured numbers (link the job artifacts) and unverified claims (e.g. ASR text).
    A blanket approval without reasons is not a reusable preference.
 3. Patch the related concept/analysis pages, overview and index; append to `log.md`.
-4. Lint with `scripts/lint_vault.py <vault_dir>` (invoke through the `terminal` tool).
-   Expected on a clean vault: last line `hard=0 soft=0`, exit code 0.
+4. Lint with `skills/llm-wiki/scripts/lint_vault.py <vault_dir>` (supports both standard
+   `SCHEMA.md` + `[[wikilinks]]` vaults and sub-vault `AGENTS.md` + relative-link layouts;
+   checks tag taxonomy, `raw/**/*.md` `sha256` drift, log rotation >500, and treats broken
+   links in append-only `log.md` as `SOFT`). Expected on a clean vault: `hard=0`, exit code 0.
 5. Do not auto-commit the vault if its rules forbid it.
 
 ## Pitfalls

@@ -1,5 +1,9 @@
 # DaVinci Resolve MCP Documentation
 
+> **หมายเหตุ:** เอกสารนี้ถูกนำเข้ามาจาก upstream `samuelgursky/davinci-resolve-mcp` เพื่อใช้อ้างอิง
+> บาง path ที่กล่าวถึง (เช่น `src/server.py`, `scripts/agent-rules/`, `.agents/hooks/`, `release-check`) อยู่ใน repo ของ MCP server ไม่ใช่ repo นี้
+> สำหรับการใช้งาน repo นี้ เริ่มที่ [README.md](../README.md), [AGENTS.md](../AGENTS.md) และ [wiki/index.md](../wiki/index.md)
+
 This folder keeps durable project documentation. Temporary research notes,
 session logs, and build gameplans should live outside this folder or under
 ignored scratch folders such as `docs/_scratch/`.

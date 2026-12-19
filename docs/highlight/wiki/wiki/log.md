@@ -100,3 +100,10 @@
   - ผู้ใช้ยืนยันชื่อเกม v11/v12 คือ Soul Walker
 - ผลเสริม: ถอดเสียงทั้งไลฟ์ด้วย Whisper large-v3-turbo และอ่านทั้งไลฟ์ 61 packs ด้วย subagents ได้ข้อเสนอ 342 ช่วง (248 quiet, 36 confidence ≥ 0.5, 27 ช่วงแนะนำใน `whole_stream_proposals.md`)
 - รายงานละเอียด: `work/highlight/Katy404/2026-10/REPORT.md`
+
+## [2026-12-20] maintenance | ปรับ path หลังย้ายและตรวจ lint ด้วย linter ตัวใหม่
+
+- อัปเดต path เก่า (`llm_wiki/` → `docs/highlight/wiki/`, `work/` → `scripts/highlight/`) ใน `README.md` และ `wiki/analyses/skill-integration.md` พร้อมลิงก์กลับวิกิกลางระดับ repo (`wiki/index.md`)
+- ไม่แก้ `raw/` และไม่แก้รายการ `log.md` เก่า (ลิงก์ `../../AGENTS.md` เดิมถูกรายงานเป็น `SOFT historical log link`)
+- แทนที่ `scripts/highlight/tools/lint_vault.py` ด้วย thin wrapper ที่เรียก `skills/llm-wiki/scripts/lint_vault.py`
+- ผล lint: `layout=sub-vault pages=10 hard=0 soft=1` (exit 0)

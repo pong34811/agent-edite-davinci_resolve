@@ -3,7 +3,7 @@
 ชุด skills, roles, สคริปต์ และบทเรียนจากงานจริงของทีมตัดต่อคลิป VTuber ไทยใน DaVinci Resolve
 ไม่ใช่ MCP server ตัวใหม่ และไม่เก็บ source footage, SRT ของคลิป, render หรือ Project.db
 
-รุ่นของชุด: **v0.18.0** (ไฟล์ `VERSION`) — ดู [RELEASE-NOTES.md](RELEASE-NOTES.md) และ
+รุ่นของชุด: ดูไฟล์ `VERSION` และ [RELEASE-NOTES.md](RELEASE-NOTES.md) /
 [GitHub Releases](https://github.com/pong34811/agent-edite-davinci_resolve/releases)
 เลขรุ่นนี้ไม่ใช่เวอร์ชัน Resolve หรือ MCP server
 
@@ -16,7 +16,8 @@ skills/                 skill ทั้งหมด (<ชื่อ>/SKILL.md + r
 .agents/plugins/        marketplace.json สำหรับ Codex
 .agents/roles/          role ของทีม
 hooks/                  SessionStart hook ส่ง skills catalog ให้ agent
-docs/                   คู่มือ, ช่อง, kernels, plans (docs/superpowers/)
+docs/                   คู่มือ, ช่อง, kernels, plans (docs/superpowers/), highlight wiki (docs/highlight/wiki/)
+wiki/                   คลังความรู้ LLM Wiki ระดับ repo (SCHEMA.md, index.md, log.md, raw/, entities/, concepts/, comparisons/, queries/)
 scripts/                เครื่องมือ Resolve/ffmpeg (ดู scripts/INDEX.md)
 tests/                  pytest ของ scripts และกฎใน skills
 AGENTS.md  CLAUDE.md    กฎทำงาน (CLAUDE.md ชี้ไป AGENTS.md)
@@ -32,6 +33,8 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | ต้องการ | อ่าน |
 |---|---|
 | กฎทำงานทุกงาน (MCP ก่อน, backup ก่อนแก้, ไม่ render ถ้าไม่สั่ง) | [AGENTS.md](AGENTS.md) |
+| คลังความรู้ LLM Wiki กลางของ repo (เปิดใน Obsidian ได้) | [wiki/index.md](wiki/index.md) · [wiki/SCHEMA.md](wiki/SCHEMA.md) · [แผนที่รวม .md](wiki/maps/repo-overview-moc.md) |
+| คลังความรู้เฉพาะงานคัดไฮไลต์ VTuber ไทย | [docs/highlight/wiki/wiki/index.md](docs/highlight/wiki/wiki/index.md) |
 | ข้อผิดพลาดที่เคยเจอและกฎกันซ้ำ | [docs/OPERATING-NOTES.md](docs/OPERATING-NOTES.md) |
 | ค่าเฉพาะของแต่ละช่อง (ฟอนต์ซับ, เรขาคณิตอวตาร์, ชื่อ timeline) | [docs/channels/README.md](docs/channels/README.md) |
 | แบ่งงานในทีมหลาย agent | [.agents/roles/README.md](.agents/roles/README.md) |
@@ -40,7 +43,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | เปิดงาน/ช่องใหม่ | `skills/new-channel-job-setup/SKILL.md` |
 | บันทึกบทเรียนหลังจบงาน (/learn) | `skills/project-learning/SKILL.md` |
 
-## ทีมและหน้าที่ (Davinci Team, 2026-11-26)
+## ทีมและหน้าที่ (Davinci Team, 2026-11-28)
 
 | หน้าที่ | Agent | ไฟล์ role |
 |---|---|---|
@@ -48,13 +51,14 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | Resolve editor (16:9 + 9:16) | antigravity | `resolve-editor.md` |
 | Render & QC + editor สำรอง | opencode | `render-qc.md` |
 | Thai content + floating helper | Hermes chatgpt | `thai-content.md`, `floating-helper.md` |
+| Cut reviewer (read-only) | Learning Coach | `cut-reviewer.md` |
 
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
 ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `.agents/roles/`
 
-## ชุด Skills — 91 ชุดที่เปิดใช้ + 13 ชุดอ้างอิง
+## ชุด Skills — 173 ชุดที่เปิดใช้ + 13 ชุดอ้างอิง
 
-อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json`
+อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json` (ดูจำนวนจริงล่าสุดใน `docs/validation-report.json`)
 
 ### ชุดหลักงานตัดต่อ — 17 ชุด
 
@@ -78,7 +82,9 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | `resolve-conform` | Conform/interchange ตรวจ source range และ relink |
 | `resolve-delivery` | Render และตรวจไฟล์ส่งมอบตามสเปก |
 
-### ชุดเสริม — 74 ชุด
+### ชุดเสริม — 156 ชุด
+
+รายการครบทั้ง 156 ชุดดูได้ใน `skills/agent-edite-skills-catalog/SKILL.md` และ `docs/skills-manifest.json` (ตัวอย่างหมวดหลัก):
 
 - **งานไฮไลต์และแนวตั้ง:** `resolve-highlight-batch-production`, `long-video-highlight-clipping`, `livestream-highlight-clipping`, `highlight`, `vertical-video-reframing`, `talking-avatar-vertical-copy`, `resolve-clip-editing`, `video-cut-review`, `resolve-smart-edit`, `resolve-trim-to-length`
 - **Resolve workflow:** `davinci-resolve-api`, `resolve-batch-export`, `resolve-folder-cover-batch`, `resolve-mitr-subtitle-presets`, `resolve-offline-media-repair`, `resolve-project-folder-targeting`, `resolve-project-media-storage`, `resolve-still-qc-capture`, `timeline-naming-convention`, `video-provider-smoke-qc`
@@ -167,12 +173,14 @@ hermes skills trust
 แล้วเริ่ม session ใหม่ หากยังไม่ trust สั่ง agent อ่าน SKILL.md ในโปรเจกต์โดยตรงได้
 คู่มือ: https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#project-local-skills
 
-## ตรวจความครบของชุด
+## ตรวจความครบของชุดและคลังความรู้ LLM Wiki
 
 ```bash
 python -m pytest -q
 python scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน .agents/ หรือ docs/
 python scripts/verify_skill_bundle.py
+python skills/llm-wiki/scripts/lint_vault.py wiki
+python skills/llm-wiki/scripts/lint_vault.py docs/highlight/wiki
 ```
 
 Validator ต้องมี PyYAML, tests ของ contact sheet ต้องมี Pillow (บน Windows ใช้ `py -3.13`)

@@ -80,3 +80,5 @@ work/highlight/Laffy/
 work/laffy-2026-12/
 # Temporary release notes
 notes.txt
+# Local root Obsidian workspace state (tracked docs/highlight/wiki/.obsidian remains untouched)
+/.obsidian/

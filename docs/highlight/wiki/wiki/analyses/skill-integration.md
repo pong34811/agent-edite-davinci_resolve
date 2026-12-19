@@ -2,7 +2,7 @@
 title: "วิกิช่วย skill คัดคลิปอย่างไร"
 type: analysis
 created: 2026-10-04
-updated: 2026-10-04
+updated: 2026-12-20
 tags: [skills, workflow]
 sources: [raw/2026-10-04-user-project-brief.md, raw/2026-10-04-project-prompt.md, raw/2026-10-04-house-style.md]
 ---
@@ -32,7 +32,7 @@ sources: [raw/2026-10-04-user-project-brief.md, raw/2026-10-04-project-prompt.md
 
 เมื่ออยู่ใน runtime ที่ไม่อ่าน AGENTS.md อัตโนมัติ ให้เพิ่มคำสั่งเริ่มงาน:
 
-> อ่าน llm_wiki/AGENTS.md และ llm_wiki/wiki/index.md ใช้ความรู้เกี่ยวกับการคัดคลิป Vtuber ไทยร่วมกับ skill ที่มีจริง อ่าน prompt.md และ house-style ปัจจุบันก่อนทำงาน ใช้ฟุตเทจและค่าของงานล่าสุด แล้วบันทึก feedback ที่ใช้ซ้ำได้กลับวิกิ
+> อ่าน docs/highlight/wiki/AGENTS.md และ docs/highlight/wiki/wiki/index.md ใช้ความรู้เกี่ยวกับการคัดคลิป Vtuber ไทยร่วมกับ skill ที่มีจริง อ่าน prompt.md และ house-style ปัจจุบันก่อนทำงาน ใช้ฟุตเทจและค่าของงานล่าสุด แล้วบันทึก feedback ที่ใช้ซ้ำได้กลับวิกิ
 
 ## สิ่งที่ต้องตรวจสด
 
@@ -42,7 +42,9 @@ path วิดีโอ inventory, fps, สถานะ Resolve, จำนวน
 
 ## สถานะปัจจุบัน
 
-อัปเดต 2026-10-04: pipeline ถูกรันจริงหนึ่งงานแล้ว ([บันทึกรอบงาน](hoshi-2026-10-03-run.md)) และมี skill ชื่อ `long-video-highlight-clipping` กับ `livestream-highlight-clipping` ในโฟลเดอร์ skill ของ Hermes (นอก repo นี้; เอเจนต์เห็นและอ่านในรอบนั้น) ที่ระบุข้อควรระวังจากงานจริง เช่น ตัวแปรงานต้องอยู่ในตารางเดียวของ `prompt.md`, ถอดเสียงเฉพาะช่วงที่คัด, การติดตั้ง CUDA DLL บน Windows และการยืนยันผล subagent ด้วย schema test วิกิไม่แทน skill เหล่านั้น ต้องเปิด skill จริงทุกงาน ส่วนโค้ดของ pipeline อยู่ใน `work/` ของ repo (ดู [AGENTS.md](../../../../../AGENTS.md))
+อัปเดต 2026-12-20: หลังย้ายเข้ามาใน repo นี้ (2026-11-02) โค้ด pipeline อยู่ที่ `scripts/highlight/` สกิลอยู่ที่ `skills/` (`highlight`, `long-video-highlight-clipping`, `livestream-highlight-clipping`) และวิกินี้อยู่ที่ `docs/highlight/wiki/` โดยมีวิกิกลางระดับ repo อยู่ที่ `wiki/`
+
+สถานะเดิม (2026-10-04): pipeline ถูกรันจริงหนึ่งงานแล้ว ([บันทึกรอบงาน](hoshi-2026-10-03-run.md)) และมี skill ชื่อ `long-video-highlight-clipping` กับ `livestream-highlight-clipping` ในโฟลเดอร์ skill ของ Hermes (นอก repo นี้; เอเจนต์เห็นและอ่านในรอบนั้น) ที่ระบุข้อควรระวังจากงานจริง เช่น ตัวแปรงานต้องอยู่ในตารางเดียวของ `prompt.md`, ถอดเสียงเฉพาะช่วงที่คัด, การติดตั้ง CUDA DLL บน Windows และการยืนยันผล subagent ด้วย schema test วิกิไม่แทน skill เหล่านั้น ต้องเปิด skill จริงทุกงาน ส่วนโค้ดของ pipeline เดิมอยู่ใน `work/` ของ repo ต้นทาง (ดู [AGENTS.md](../../../../../AGENTS.md))
 
 สถานะเดิม (2026-10-04, ก่อนรันงานจริง): เพิ่มทางเชื่อมเชิงเอกสารและหน้าความรู้แล้ว ยังไม่ได้เปลี่ยน skill เดิม รันคัดคลิป สร้าง Timeline หรืออัปโหลดจากงานวิกิครั้งนั้น ยังไม่มีหลักฐานว่าการเพิ่มวิกิทำให้ผลคัดคลิปดีขึ้น ต้องประเมินจากงานจริง
 
