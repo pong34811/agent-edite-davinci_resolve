@@ -73,3 +73,10 @@ work/**/*.wav
 .claude/skills/
 # Per-day edit job folders stay on disk (already-tracked day folders remain tracked)
 work/day*/
+
+# One-off job folders not tracked in repo
+.planning/
+work/highlight/Laffy/
+work/laffy-2026-12/
+# Temporary release notes
+notes.txt
