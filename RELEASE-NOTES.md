@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.19.6 — แก้ checksum manifest ที่ stale และเรียกเช็ก scripting ครั้งเดียว
+
+### รายละเอียด
+- `scripts/resolve_recover.py`: ลบการเช็ก `scripting_responsive` ซ้ำในบรรทัดเดิม (เมื่อครั้งแรกไม่ตอบจะรออีกเต็มเวลาและใช้เวลากว่าเดิม ผลจากสองครั้งอาจต่างกัน) → เรียกครั้งเดียวต่อการรัน
+- v0.19.5 ติด `VERSION`/`RELEASE-NOTES.md`/`.gitignore` ใหม่แต่ไม่รีเฟรช `docs/skills-manifest.json` ทำให้ `verify_skill_bundle.py` และ `test_skill_bundle.py` เสร็จด้วย checksum mismatch (แม้ release note จะบอกว่าผ่าน) → รีเฟรช manifest และ report ให้ตรงกับไฟล์
+- หมายเหตุ: v0.19.5 ยังเป็น release ล่าสุดบน GitHub แต่ bundle test ของมันไม่ผ่าน; นี่คือ patch ที่แก้ให้ผ่านจริง
+
+### ตรวจแล้ว
+- `verify_skill_bundle.py`: ok, 0 error (โครงสร้าง 173 สกิล, ลิงก์, checksum)
+- `tests/test_skill_bundle.py`: ผ่านทั้ง 9 ชุดทดสอบ
+- pytest ชุดที่เกี่ยวข้องผ่าน (ดูผลเต็มใน release notes)
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `scripts/resolve_recover.py`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `VERSION` (0.19.5 → 0.19.6)
+- แก้ไข `RELEASE-NOTES.md`
+
 ## v0.19.5 — ponytail-review and skill bundle fix
 
 ### รายละเอียด

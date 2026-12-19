@@ -2191,7 +2191,7 @@
       "path": ".gitignore",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "5bd1ba1882daa8f95f2b15343f10ee94af763d65cfd65a4ada93994edaf9abc0"
+      "sha256": "036a847474f12f0202baee8b9a0fd94c2cf901911630c71feece1986e0163603"
     },
     {
       "path": "AGENTS.md",
@@ -2208,13 +2208,13 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "f0db5f562fac4b1270f432ac81337fbf627a11ac5e566695ebb38d04aec700cc",
+      "sha256": "7d5fcf6ada089e90392ffc1cf7f7f3bc1ffc2382aa1688c63a3b9f4474a5f362",
       "kind": "integration_or_validation"
     },
     {
       "path": "VERSION",
       "source": "project-authored",
-      "sha256": "4786d4381ff52753cf43936b08386634af4641a8ce0115d702d9c99b565707a8",
+      "sha256": "e347ee6b4814f37ae8f4b18f4143dc3cf4e43c54213160f590374680fd19d703",
       "kind": "integration_or_validation"
     },
     {
@@ -5386,7 +5386,7 @@
       "path": "scripts/resolve_recover.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "b2f6e6a7492dcfeb607036e803216cba92b615058a08742dde08de755bdc891d"
+      "sha256": "6703d1fdc2c4a624d3a5be1e7a83e0a914ca3ac9ce6e9bbfa284d7cb71dbce39"
     },
     {
       "path": "scripts/retune_vtuber_zoom.py",
@@ -14787,7 +14787,7 @@
     "supporting_skills": 156,
     "active_skills": 173
   },
-  "bundle_version": "0.19.2",
+  "bundle_version": "0.19.6",
   "excluded_repository_paths": [
     {
       "path": "scripts/scratch/chaiwithjai-review/**",

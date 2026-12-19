@@ -194,7 +194,7 @@ def main() -> int:
     a = ap.parse_args()
 
     running = resolve_running()
-    responsive = running and (scripting_responsive(a.probe_timeout) or scripting_responsive(a.probe_timeout))
+    responsive = running and scripting_responsive(a.probe_timeout)
     action = decide(running, responsive)
     lib = library_of(a.project)
     print(f"running={running} responsive={responsive} action={action} library={lib!r} "
