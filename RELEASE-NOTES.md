@@ -1,5 +1,60 @@
 # Changelog
 
+## v0.19.7 — ติดตั้ง LLM Wiki และเชื่อมโยง .md ทั้ง repo สำหรับ Obsidian
+
+### รายละเอียด
+- ติดตั้งคลังความรู้ LLM Wiki ระดับ repo ที่ `wiki/` ตามรูปแบบ 3 ชั้นของ Karpathy (`SCHEMA.md`, `index.md`, `log.md`, `raw/`, `entities/`, `concepts/`, `comparisons/`, `queries/`) พร้อมนำเข้าต้นฉบับ `karpathy-llm-wiki-pattern.md` และหน้าความรู้ตั้งต้น 10 หน้า
+- เพิ่ม `scripts/build_wiki_graph.py` สร้างหน้า Map of Content (MOC) 19 หน้าใน `wiki/maps/` เชื่อมไฟล์ `.md` ที่ track ทั้งหมดใน repo เข้ากับ Obsidian Graph View (ลดไฟล์ลอยจาก 880 → 0, รวมเป็น 1 connected component, 1,764 edges จาก 1,175 ไฟล์)
+- เชื่อมลิงก์ Markdown ตรงจากหน้า `wiki/{entities,concepts,comparisons}/*.md` ไปยังไฟล์ต้นฉบับใน repo (`AGENTS.md`, `docs/channels/*.md`, `skills/*/SKILL.md`, `scripts/INDEX.md`, `docs/highlight/wiki/`) และเพิ่ม `tests/test_build_wiki_graph.py`
+- อัปเกรด `skills/llm-wiki/scripts/lint_vault.py` (v2.2.0) รองรับทั้ง `SCHEMA.md` + `[[wikilinks]]` และ sub-vault `AGENTS.md` + relative links, เช็ก tag taxonomy, `sha256` drift และเตือนหมุน `log.md` พร้อมลดโค้ดซ้ำใน `scripts/highlight/tools/lint_vault.py` เป็น thin wrapper และเพิ่ม `tests/test_lint_vault.py`
+- อัปเดต `README.md` (ชี้เวอร์ชันไป `VERSION`, อัปเดตจำนวนสกิล 173, ตารางทีม 2026-11-28, ลิงก์ `wiki/`), แก้ path เก่าใน `docs/highlight/wiki/`, เพิ่มหมายเหตุ upstream ใน `docs/README.md` และเพิ่ม `/.obsidian/` ใน `.gitignore`
+
+### Skill ที่อัปเดต
+- `llm-wiki` (แก้ไข): `SKILL.md`, `scripts/lint_vault.py`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `.gitignore`
+- แก้ไข `README.md`
+- แก้ไข `docs/README.md`
+- แก้ไข `docs/highlight/wiki/README.md`
+- แก้ไข `docs/highlight/wiki/wiki/analyses/skill-integration.md`
+- แก้ไข `docs/highlight/wiki/wiki/log.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `scripts/INDEX.md`
+- เพิ่ม `scripts/build_wiki_graph.py`
+- แก้ไข `scripts/highlight/tools/lint_vault.py`
+- แก้ไข `skills/llm-wiki/SKILL.md`
+- แก้ไข `skills/llm-wiki/scripts/lint_vault.py`
+- เพิ่ม `tests/test_build_wiki_graph.py`
+- เพิ่ม `tests/test_lint_vault.py`
+- เพิ่ม `wiki/SCHEMA.md`
+- เพิ่ม `wiki/comparisons/llm-wiki-vs-rag.md`
+- เพิ่ม `wiki/comparisons/resolve-mcp-vs-python-api.md`
+- เพิ่ม `wiki/concepts/edit-only-safety.md`
+- เพิ่ม `wiki/concepts/llm-wiki-pattern.md`
+- เพิ่ม `wiki/concepts/thai-subtitle-rules.md`
+- เพิ่ม `wiki/concepts/track-architecture.md`
+- เพิ่ม `wiki/concepts/vtuber-zoom-focus.md`
+- เพิ่ม `wiki/entities/channels-directory.md`
+- เพิ่ม `wiki/entities/davinci-resolve-mcp.md`
+- เพิ่ม `wiki/entities/highlight-pipeline.md`
+- เพิ่ม `wiki/index.md`
+- เพิ่ม `wiki/log.md`
+- เพิ่ม `wiki/maps/docs-archive-moc.md`
+- เพิ่ม `wiki/maps/docs-moc.md`
+- เพิ่ม `wiki/maps/repo-overview-moc.md`
+- เพิ่ม `wiki/maps/skills-editing-moc.md`
+- เพิ่ม `wiki/maps/skills-hf-animation-moc.md`
+- เพิ่ม `wiki/maps/skills-hf-core-moc-1.md`
+- เพิ่ม `wiki/maps/skills-hf-core-moc-2.md`
+- เพิ่ม `wiki/maps/skills-hf-core-moc.md`
+- เพิ่ม `wiki/maps/skills-motion-video-moc-1.md`
+- เพิ่ม `wiki/maps/skills-motion-video-moc-2.md`
+- เพิ่ม `wiki/maps/skills-motion-video-moc.md`
+- เพิ่ม `wiki/maps/skills-resolve-moc.md`
+- ... และอีก 12 ไฟล์ (ดู `git diff --name-status` ของ tag นี้)
+
 ## v0.19.6 — แก้ checksum manifest ที่ stale และเรียกเช็ก scripting ครั้งเดียว
 
 ### รายละเอียด
