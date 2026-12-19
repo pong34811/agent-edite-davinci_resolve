@@ -206,11 +206,19 @@ def main() -> int:
         print(f"RECOVER_FAILED: library path still missing {still_missing}; ask the user to mount it")
         return 1
     if action == "kill_then_launch":
-        subprocess.run(["taskkill", "/IM", "Resolve.exe", "/F"], capture_output=True)
+        kill = subprocess.run(["taskkill", "/IM", "Resolve.exe", "/F"], capture_output=True,
+                              text=True, encoding="utf-8", errors="replace")
         for _ in range(30):
             if not resolve_running():
                 break
             time.sleep(2)
+        if resolve_running():
+            # An elevated (Run as administrator) Resolve refuses taskkill from a normal shell
+            # with "Access is denied"; relaunching then only re-focuses the hung instance.
+            print("RECOVER_FAILED: could not terminate the hung Resolve.exe "
+                  f"({(kill.stderr or kill.stdout).strip()!r}); ask the user to End task it "
+                  "in Task Manager, then rerun")
+            return 1
     r = launch_and_wait(a.launch_timeout) if action != "ok" else wait_for_scripting(a.launch_timeout)
     if r is None:
         print("RECOVER_FAILED: scripting never answered; ask the user to open Resolve")

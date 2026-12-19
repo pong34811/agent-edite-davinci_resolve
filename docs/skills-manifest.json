@@ -2327,7 +2327,7 @@
       "path": "docs/channels/hoshi-1489.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "50303156084c30fbdbbcbc787a5ad9440fe56944081c7d8f02fb93ecc918d3a4"
+      "sha256": "460ce36bfb1df6feb3e7680974460912b278c6c765fe62a945111256bcc00fe8"
     },
     {
       "path": "docs/channels/kael.md",
@@ -2345,7 +2345,7 @@
       "path": "docs/channels/katy404.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "b7f2f88f3e82d6fc396adc60a2c5ddb7687ff761ed86bfd3207b12e82999d4b4"
+      "sha256": "9eedf1c8ce6c0eba97b98e388af48a0b8a1360399f6b589a95043f1bb200d19d"
     },
     {
       "path": "docs/channels/laffy.md",
@@ -5386,7 +5386,7 @@
       "path": "scripts/resolve_recover.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "6dcb9f3a7310ffb14948cb3bb5204f4666a03851ad996349eed42b17e60f19e9"
+      "sha256": "b2f6e6a7492dcfeb607036e803216cba92b615058a08742dde08de755bdc891d"
     },
     {
       "path": "scripts/retune_vtuber_zoom.py",
@@ -14773,6 +14773,10 @@
     {
       "path": "skills/shorts/README.md",
       "reason": "ตัดรูป header ที่ไม่ได้ vendor (ไฟล์ภาพ)"
+    },
+    {
+      "path": "scripts/resolve_recover.py",
+      "reason": "taskkill ที่ล้มเหลว (Resolve รันแบบ admin) ให้หยุดและแจ้งแทนการเปิดซ้ำ"
     }
   ],
   "counts": {
