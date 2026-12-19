@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.19.4 — แก้ resolve_recover เมื่อ Resolve ค้างแบบ admin และบันทึกงาน Hoshi/KT404
+
+### รายละเอียด
+- resolve_recover.py: เมื่อ taskkill ปิด Resolve ไม่ได้ (Resolve รันแบบ administrator) จะหยุดพร้อมแจ้งให้ End task เอง แทนการเปิดซ้ำที่แค่โฟกัสตัวที่ค้าง
+- docs/channels: บันทึกปกคลิป Hoshi_1489 ชุด 2026-11 และ Bunny Girl ep17/ep18 ของ KT404; แก้ชื่อสคริปต์เป็น path เต็มให้ test channel profiles ผ่าน
+- ตรวจแล้ว: verify_skill_bundle.py ok 0 error; pytest 466 passed / 35 skipped; ponytail-review ไม่พบจุดต้องแก้เพิ่ม
+
+### Skill ที่อัปเดต
+- ไม่มี
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `docs/channels/hoshi-1489.md`
+- แก้ไข `docs/channels/katy404.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `scripts/resolve_recover.py`
+
 ## v0.19.3 — การ์ดคำสำคัญสไตล์ v2 ของช่อง Laffy และป้ายบท 9:16
 
 ### รายละเอียด
