@@ -1,5 +1,68 @@
 # Changelog
 
+## v0.20.1 — 更新多个技能版本
+
+### รายละเอียด
+- 更新 hyperframes 技能至 v0.10.55
+- 更新 ponytail 技能至 v5.4.0
+- 更新 last30days 技能至 v5.1.0
+- 更新 superpowers-using-superpowers 技能至 v7.0.0
+
+### Skill ที่อัปเดต
+- `hyperframes` (แก้ไข): `SKILL.md`, `assets/frame-presets/biennale-yellow/FRAME.md`, `references/film.md`, `references/format.md`, `references/motion.md`, `references/plugin-installation.md`, `references/review.md`, `references/runtimes.md`, `references/skill-lifecycle.md`, `references/sound.md`, `scripts/bake-basemap.test.mjs`, `scripts/lib/link-safe-write.mjs`, `scripts/lib/trusted-package.mjs`, `scripts/lib/windows-exe-search.test.mjs`, `scripts/plugin-cli.mjs`, `scripts/plugin-cli.test.mjs`
+- `hyperframes-cli` (แก้ไข): `SKILL.md`, `references/cloud.md`, `references/doctor-browser.md`, `references/init-and-scaffold.md`, `references/lint-validate-inspect.md`, `references/preview-render.md`, `references/upgrade-info-misc.md`
+- `hyperframes-registry` (แก้ไข): `references/contributing.md`, `references/templates.md`
+- `last30days` (แก้ไข): `SKILL.md`
+- `media-use` (แก้ไข): `SKILL.md`, `audio/references/tts.md`, `audio/scripts/lib/audio-carve.mjs`, `audio/scripts/lib/bgm.launch.test.mjs`, `audio/scripts/lib/bgm.test.mjs`, `audio/scripts/lib/heygen.mjs`, `audio/scripts/lib/heygen.test.mjs`, `audio/scripts/lib/project-path.mjs`, `audio/scripts/lib/project-path.test.mjs`, `audio/scripts/lyria-recipe.test.mjs`, `audio/scripts/wait-bgm.test.mjs`, `references/heygen.md`, `references/meta.md`, `references/mixing.md`, `references/setup-providers.md`, `scripts/lib/config-lock.mjs`, `scripts/lib/credit-limit.mjs`, `scripts/lib/link-safe-write.mjs`, `scripts/lib/received-env.mjs`, `scripts/lib/walk-budget.mjs`
+- `ponytail` (แก้ไข): `SKILL.md`
+- `remotion-to-hyperframes` (แก้ไข): `references/api-map.md`, `references/lottie.md`
+- `reverse-any-video` (แก้ไข): `references/start.md`
+- `style-sampling` (แก้ไข): `SKILL.md`, `references/remix.md`
+- `superpowers-using-superpowers` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `README.md`
+- เพิ่ม `check_skills.py`
+- ลบ `docs/related-skills/superpowers-brainstorming/SKILL.md`
+- ลบ `docs/related-skills/superpowers-brainstorming/scripts/frame-template.html`
+- ลบ `docs/related-skills/superpowers-brainstorming/scripts/helper.js`
+- ลบ `docs/related-skills/superpowers-brainstorming/scripts/server.cjs`
+- ลบ `docs/related-skills/superpowers-brainstorming/scripts/start-server.sh`
+- ลบ `docs/related-skills/superpowers-brainstorming/scripts/stop-server.sh`
+- ลบ `docs/related-skills/superpowers-brainstorming/spec-document-reviewer-prompt.md`
+- ลบ `docs/related-skills/superpowers-brainstorming/visual-companion.md`
+- ลบ `docs/related-skills/superpowers-dispatching-parallel-agents/SKILL.md`
+- ลบ `docs/related-skills/superpowers-executing-plans/SKILL.md`
+- ลบ `docs/related-skills/superpowers-executing-plans/scripts/task-done`
+- ลบ `docs/related-skills/superpowers-executing-plans/scripts/task-start`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/CREATION-LOG.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/SKILL.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/condition-based-waiting-example.ts`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/condition-based-waiting.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/defense-in-depth.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/find-polluter.sh`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/root-cause-tracing.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/test-academic.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/test-pressure-1.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/test-pressure-2.md`
+- ลบ `docs/related-skills/superpowers-systematic-debugging/test-pressure-3.md`
+- ลบ `docs/related-skills/superpowers-test-driven-development/SKILL.md`
+- ลบ `docs/related-skills/superpowers-test-driven-development/writing-good-tests.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/SKILL.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/references/antigravity-tools.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/references/claude-code-tools.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/references/codex-tools.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/references/gemini-tools.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/references/hermes-tools.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/references/muse-tools.md`
+- ลบ `docs/related-skills/superpowers-using-superpowers/references/pi-tools.md`
+- ลบ `docs/related-skills/superpowers-verification-before-completion/SKILL.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- เพิ่ม `out.txt`
+- แก้ไข `scripts/refresh_skill_manifest.py`
+- ... และอีก 56 ไฟล์ (ดู `git diff --name-status` ของ tag นี้)
+
 ## v0.20.0 — README ลิสต์สกิลทั้งหมดพร้อมเวอร์ชัน
 
 ### รายละเอียด
