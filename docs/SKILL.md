@@ -377,58 +377,9 @@ timeline into an Archive bin first, as the compound hook does: a granular write
 has no recovery version, and a refused-or-audited call is the whole of its
 safety. Use the compound server when you want the archive.
 
-### The advanced server (`davinci-resolve-advanced-mcp`)
-
-The same package ships an optional third surface: an offline Node server (18
-tools, typically registered as `davinci-resolve-advanced`) that edits Resolve
-**files** (`.drp`/`.drt`/`.drx`) and patches the project DB — no running Resolve
-required. Rule of thumb: drive a *live session* with the Python server; compute
-grades, QC, conform math, and file-level edits with the advanced server, then
-apply results through the live server. Full catalog: `resolve-advanced/README.md`.
-
-Operating rules an agent must know:
-
-- **Grade value space.** `drx` `generate`/`merge` default to `space:'ui'` —
-  params are Resolve PANEL units (lift/gamma/gain/offset panel numbers,
-  saturation 0–100 neutral 50). Pass `space:'drx'` only for raw internal floats
-  (e.g. re-encoding decoded values). Decoded values are ground truth only for
-  the calibrated native set — check the `valueFidelity` marker on `parse`
-  results; per-control status is `resolve-advanced/vendor/drx-parameters/CALIBRATION-STATUS.md`.
-- **Hue-axis curves.** Naive `[0,1]` point lists are canonicalized into the
-  verified bezier cage automatically. Pre-wrapped lists (x outside `[0,1]`) are
-  REFUSED unless `allowWrappedHueCage:true` (malformed cages can crash Resolve
-  19). If a `generate`/`merge` result carries a `warnings` array, the curve was
-  passed through raw and will render FLAT — tell the user, don't ship it silently.
-- **Node-graph relayout** (programmatic "Cleanup Node Graph"; the UI command
-  has no API). Single clip, live: `gallery_stills.grab_and_export` → advanced
-  `drx(action="relayout")` → `graph.reset_all_grades` → `safe_apply_drx` with
-  EXPLICIT item indices (the reset is required — a same-structure apply keeps
-  the old layout). Whole project, offline: `project_db(action="relayout_node_graphs")`
-  (closed project + quit/relaunch). Whole project or ANY SUBSET **without closing it**:
-  `project_manager.export_project` → advanced `drp(action="relayout_node_graphs")`
-  (scope by timeline/track/clip id/name/media/frames/clip position/group/version/node
-  count/node label; covers every LOCAL version of every clip, remote versions, group
-  pre/post and timeline graphs; dry-run first, read-back verified on write) →
-  `project_manager.import_project` as a sibling `<name>_CLEANED`, then re-export THAT
-  and dry-run again to prove the effect. BPA's "Node Graph Cleanup" job is this loop.
-  Layout is topology-aware (rank by RGB wiring, branches stacked into lanes at
-  `spacingY`, key links untouched); the lane pitch is NOT measured against native
-  Cleanup on a mixer graph yet — the x row is.
-- **project_db patches** require the project CLOSED in Resolve plus
-  `iConfirmProjectClosed:true`; every write auto-backs-up and read-back
-  verifies. Resolve caches open projects in memory: after patching, fully QUIT
-  and relaunch Resolve or the patch will not be visible.
-- **Guards are load-bearing.** Advanced tools refuse rather than fabricate
-  (silent-lie guards): a thrown "refused" error usually means wrong input space,
-  log-encoded frames, or missing media — read the message before retrying.
-  Optional native deps (`better-sqlite3`, `sharp`, ffmpeg) gate some actions;
-  call the advanced `capabilities` tool for live status and install hints.
-
-Per-domain depth for both servers lives in the kernels (`docs/kernels/`), each of
-which carries an "Advanced (offline) server" section where an offline counterpart
-exists. Portable skills in `skills/` (`resolve-color`, `resolve-edit`,
-`resolve-conform`, `resolve-delivery`, `resolve-media-analysis`) route
-craft ↔ live ↔ offline automatically when working in that domain.
+Per-domain depth lives in the kernels (`docs/kernels/`). Portable skills in `skills/`
+(`resolve-color`, `resolve-edit`, `resolve-conform`, `resolve-delivery`,
+`resolve-media-analysis`) route craft and live work in that domain.
 
 The compound server also registers MCP prompts. Use `davinci_resolve_workflow`
 as the compact operating brief, and use `analyze_media` as a slash-command style
@@ -1946,8 +1897,7 @@ Key actions:
 Color / Grade kernel actions (v2.11.0+) add safer grade inspection and
 boundary helpers: `grade_capabilities`, `probe_grade_item`,
 `probe_node_graph`, `safe_set_cdl`, `safe_copy_grade`, `safe_apply_drx`,
-`apply_trace_plan` (the live half of the advanced server's identity-matched
-`color_trace`), `safe_export_lut`, `grade_version_snapshot`, `grade_version_restore`,
+`apply_trace_plan` (applies a grade-transfer plan to live timeline items), `safe_export_lut`, `grade_version_snapshot`, `grade_version_restore`,
 `color_group_capabilities`, `gallery_capabilities`, and
 `grade_boundary_report`. See `docs/kernels/color-grade-kernel.md` for the live-tested
 support map, and `docs/guides/color-decision-guide.md` for the practical distinction
@@ -2012,7 +1962,7 @@ item 0, NOT the current clip — and grab a still/`.drx` backup first (`safe_app
 not snapshot). When the applied `.drx` has the same node structure/ids as the target's
 current graph, Resolve keeps the existing node-editor layout (positions in the `.drx` are
 silently ignored); to re-layout a graph programmatically, reset the grade first, then
-apply (see the advanced server's `drx` `relayout` and `api_truth`).
+apply (see `api_truth`). Export a still/`.drx` backup before the reset.
 
 **`color_group`** — Manage color groups.
 
@@ -2133,8 +2083,7 @@ Delivery targets (v2.67.0+) are named render intents — `list_delivery_targets`
 `resolve_delivery_target(target)`, `prepare_delivery_job(target, target_dir)`.
 Ask for `prores422hq_master`, `dnxhr_hqx_master`, `h264_1080p_web`, or a platform
 alias like `youtube` / `tiktok`, and one definition supplies both the Resolve
-render settings and the ffprobe QC spec the advanced server checks the output
-against. Format/codec resolve against the live matrix, so a target this machine
+render settings and an ffprobe QC spec for checking the output against. Format/codec resolve against the live matrix, so a target this machine
 or license cannot render fails with the available lists rather than silently
 rendering something else. `list_delivery_targets` with `check_availability: true`
 reports what this install can actually deliver.

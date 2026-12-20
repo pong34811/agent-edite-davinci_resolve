@@ -43,6 +43,31 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | เปิดงาน/ช่องใหม่ | `skills/new-channel-job-setup/SKILL.md` |
 | บันทึกบทเรียนหลังจบงาน (/learn) | `skills/project-learning/SKILL.md` |
 
+## MCP servers ที่ใช้ใน repo นี้
+
+ตรวจล่าสุด 2026-12-20 กฎการเลือกใช้อยู่ใน [AGENTS.md](AGENTS.md) หัวข้อ "Tool Inventory & Capabilities"
+
+| MCP server | ใช้ทำอะไร | แก้ Resolve ได้ | รุ่น | ที่อยู่ / การเชื่อมต่อ |
+|---|---|---|---|---|
+| `davinci-resolve` ([samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp)) | ตัวหลัก: โปรเจกต์ ไทม์ไลน์ สี เสียง Fusion และ render (37 เครื่องมือ) | ✓ | 11.6.0 | `D:\mcp-servers\davinci-resolve-mcp` (Python, stdio; ตรวจ path ของ OpenBot แยกจาก repo) |
+| `DaVinci Resolve` (Studio MCP ของ Blackmagic) | ค้น Scripting API และรันสคริปต์ในตัวโปรแกรม | ✓ | มากับ Resolve Studio 21.1 ขึ้นไป | `C:\Program Files\Blackmagic Design\DaVinci Resolve\ResolveMCP.exe` |
+| `hyperframes` | กราฟิกและเอฟเฟกต์จาก HTML เป็นวิดีโอ | — | บริการออนไลน์ | `https://mcp.heygen.com/mcp/hyperframes/` (ต้องลงชื่อเข้าใช้) |
+| `filmcraft` | ตัด แปลง และใส่เอฟเฟกต์ไฟล์วิดีโอด้วย FilmCraft ในเครื่อง (11 เครื่องมือ) | — | 1.1.6 | OpenBot ใช้ `D:\mcp-servers\filmcraft-mcp-server` |
+| `descript` | ถอดเสียงและตัดต่อผ่านข้อความใน Descript | — | บริการออนไลน์ | `https://api.descript.com/v2/mcp` (ต้องลงชื่อเข้าใช้) |
+| `computer_use` | ควบคุมแอปในเครื่องผ่าน OpenBot | — | มาพร้อม OpenBot | built-in; ไม่มีโฟลเดอร์ติดตั้ง MCP แยก |
+
+- **งานใน Resolve** ใช้ได้เฉพาะสองตัวแรก หรือ Python API ใน `scripts/` เท่านั้น ส่วน `hyperframes`, `filmcraft` และ `descript` ใช้เมื่อผู้ใช้สั่ง
+- **config ใน repo** (`.mcp.json` และ `.codex/config.toml`) มีเฉพาะ `davinci-resolve`; OpenBot, Hermes และโปรแกรม agent อื่นอาจมี config แยกซึ่งต้องตรวจหลังติดตั้ง
+- **ตำแหน่งแนะนำสำหรับ MCP ในเครื่อง** คือ `D:\mcp-servers\<ชื่อ-server>`. Resolve 11.6.0 และ FilmCraft อยู่ใต้รากนี้แล้ว; พบ FilmCraft สำเนาอีกชุดใน `C:\Users\warit\Tools\`. ตรวจ working tree และสำรองก่อนลบสำเนาใด
+- `davinci-resolve-advanced` ถูกถอดออกจาก repo และไม่ควรลงทะเบียนเป็น MCP แยกอีกต่อไป; โฟลเดอร์ชื่อ `resolve-advanced` ภายใน checkout ของ upstream Resolve MCP เป็นไฟล์ประกอบที่ server หลักต้องใช้ จึงต้องเก็บไว้
+
+### จัดการ `davinci-resolve`
+
+- ติดตั้งเครื่องใหม่: อ่าน [`davinci-mcp-install`](skills/davinci-mcp-install/SKILL.md) ก่อน เพื่อค้นหาตัวติดตั้งเดิมและตั้งค่า path โดยไม่เขียนทับงาน
+- ตรวจและอัปเดต: อ่าน [`davinci-mcp-update`](skills/davinci-mcp-update/SKILL.md); `python scripts/check_mcp_update.py` ตรวจได้อย่างเดียว และเพิ่ม `--apply` เพื่ออัปเดต checkout ที่สะอาด
+- เปิด session agent ใหม่หลังติดตั้งหรืออัปเดต แล้วตรวจ `resolve_control get_version`
+- ถ้าเปลี่ยนค่าผ่าน `openbot.save_mcp_server` ไม่ได้เพราะรายการมี keys ที่ป้องกันไว้ ให้แก้เฉพาะรายการ `Marketplace > Apps > davinci-resolve` ด้วยค่าในสกิลติดตั้ง; อย่าลบ checkout เก่าก่อน OpenBot ชี้ไปตัวใหม่
+
 ## ทีมและหน้าที่ (Davinci Team, 2026-11-28)
 
 | หน้าที่ | Agent | ไฟล์ role |
@@ -56,7 +81,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
 ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `.agents/roles/`
 
-## ชุด Skills — 173 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
+## ชุด Skills — 175 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
 
 อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json` (ดูจำนวนจริงล่าสุดใน `docs/validation-report.json`)
 
@@ -70,23 +95,23 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 |---|---|---|
 | [`house-style`](skills/house-style/SKILL.md) | 0.3.15 | กฎการตัดต่อและสไตล์ซับไทย |
 | [`resolve-session`](skills/resolve-session/SKILL.md) | 0.3.1 | ตรวจการเชื่อมต่อ เวอร์ชัน โปรเจกต์ และไทม์ไลน์ก่อนเริ่มงาน |
-| [`resolve-mcp`](skills/resolve-mcp/SKILL.md) | 0.5.1 | แผนที่เครื่องมือ Resolve แบบ live และ offline |
-| [`resolve-media-pool`](skills/resolve-media-pool/SKILL.md) | 0.3.0 | นำเข้าและจัดระเบียบสื่อ ตรวจและวางแผน relink |
-| [`resolve-media-analysis`](skills/resolve-media-analysis/SKILL.md) | 0.3.0 | วิเคราะห์ภาพ เสียง และเนื้อหาฟุตเทจก่อนตัด |
+| [`resolve-mcp`](skills/resolve-mcp/SKILL.md) | 0.5.3 | แผนที่เครื่องมือ Resolve และการตรวจ capability |
+| [`resolve-media-pool`](skills/resolve-media-pool/SKILL.md) | 0.3.1 | นำเข้าและจัดระเบียบสื่อ ตรวจและวางแผน relink |
+| [`resolve-media-analysis`](skills/resolve-media-analysis/SKILL.md) | 0.3.1 | วิเคราะห์ภาพ เสียง และเนื้อหาฟุตเทจก่อนตัด |
 | [`video-footage-review`](skills/video-footage-review/SKILL.md) | 0.3.0 | ตรวจฟุตเทจ ทำ cutlist และเลือกไฮไลต์ |
 | [`resolve-rough-cut`](skills/resolve-rough-cut/SKILL.md) | 0.3.0 | ประกอบ first pass / rough cut |
 | [`resolve-tighten-recording`](skills/resolve-tighten-recording/SKILL.md) | 0.3.0 | ตัด dead air จากคลิปยาว และสร้าง variant |
-| [`resolve-edit`](skills/resolve-edit/SKILL.md) | 0.3.1 | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
-| [`resolve-audio`](skills/resolve-audio/SKILL.md) | 0.3.3 | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
+| [`resolve-edit`](skills/resolve-edit/SKILL.md) | 0.3.2 | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
+| [`resolve-audio`](skills/resolve-audio/SKILL.md) | 0.3.4 | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
 | [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.5.17 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
 | [`thai-proofread`](skills/thai-proofread/SKILL.md) | 0.3.0 | ตรวจคำผิดและการสะกดภาษาไทยก่อนนำเข้าซับ |
 | [`resolve-video-enrichment`](skills/resolve-video-enrichment/SKILL.md) | 0.2.5 | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
-| [`resolve-fusion`](skills/resolve-fusion/SKILL.md) | 0.3.1 | Fusion composition / Transform / title / VFX |
-| [`resolve-color`](skills/resolve-color/SKILL.md) | 0.3.0 | ปรับสีและ matching แบบ frame-first |
-| [`resolve-conform`](skills/resolve-conform/SKILL.md) | 0.3.0 | Conform/interchange ตรวจ source range และ relink |
-| [`resolve-delivery`](skills/resolve-delivery/SKILL.md) | 0.3.3 | Render และตรวจไฟล์ส่งมอบตามสเปก |
+| [`resolve-fusion`](skills/resolve-fusion/SKILL.md) | 0.3.2 | Fusion composition / Transform / title / VFX |
+| [`resolve-color`](skills/resolve-color/SKILL.md) | 0.3.1 | ปรับสีและ matching แบบ frame-first |
+| [`resolve-conform`](skills/resolve-conform/SKILL.md) | 0.3.1 | Conform/interchange ตรวจ source range และ relink |
+| [`resolve-delivery`](skills/resolve-delivery/SKILL.md) | 0.3.4 | Render และตรวจไฟล์ส่งมอบตามสเปก |
 
-### ชุดเสริม — 156 ชุด
+### ชุดเสริม — 158 ชุด
 
 #### ไฮไลต์และคลิปแนวตั้ง — 8 ชุด
 
@@ -101,13 +126,15 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`talking-avatar-vertical-copy`](skills/talking-avatar-vertical-copy/SKILL.md) | 0.1.8 | ทำสำเนา 9:16 ของคลิป VTuber เดี่ยว |
 | [`shorts`](skills/shorts/SKILL.md) | — | แปลงวิดีโอยาวเป็นคลิปสั้นแบบโต้ตอบ ถอดเสียง เลือกช่วง ใส่แคปชัน |
 
-#### Resolve workflow — 16 ชุด
+#### Resolve workflow — 18 ชุด
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
+| [`davinci-mcp-install`](skills/davinci-mcp-install/SKILL.md) | 0.1.0 | ติดตั้งและเชื่อมต่อ DaVinci Resolve MCP บน Windows |
+| [`davinci-mcp-update`](skills/davinci-mcp-update/SKILL.md) | 0.1.0 | ตรวจและอัปเดต DaVinci Resolve MCP จาก upstream |
 | [`davinci-resolve-api`](skills/davinci-resolve-api/SKILL.md) | — | คู่มือเขียนสคริปต์ Resolve Studio ผ่าน Python API |
 | [`resolve-recon-readback`](skills/resolve-recon-readback/SKILL.md) | 0.1.5 | อ่านสถานะโปรเจกต์ผ่าน scripting API อย่างปลอดภัย |
-| [`resolve-clip-editing`](skills/resolve-clip-editing/SKILL.md) | 0.1.1 | ตัด trim และประกอบคลิปใน Resolve |
+| [`resolve-clip-editing`](skills/resolve-clip-editing/SKILL.md) | 0.1.2 | ตัด trim และประกอบคลิปใน Resolve |
 | [`resolve-smart-edit`](skills/resolve-smart-edit/SKILL.md) | 0.1.0 | ประกอบและตรวจรอยตัดใน Resolve Studio |
 | [`resolve-trim-to-length`](skills/resolve-trim-to-length/SKILL.md) | 0.1.0 | ย่อไทม์ไลน์ให้ได้ความยาวที่กำหนด |
 | [`resolve-batch-export`](skills/resolve-batch-export/SKILL.md) | 0.1.0 | export หลายไทม์ไลน์ด้วย preset เดียว |
@@ -157,7 +184,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`hyperframes`](skills/hyperframes/SKILL.md) | — | อ่านก่อนเสมอเมื่อทำวิดีโอด้วย HyperFrames |
+| [`hyperframes`](skills/hyperframes/SKILL.md) | 0.10.55 | อ่านก่อนเสมอเมื่อทำวิดีโอด้วย HyperFrames |
 | [`hyperframes-core`](skills/hyperframes-core/SKILL.md) | — | สัญญาโครงสร้าง composition และกฎ render |
 | [`hyperframes-cli`](skills/hyperframes-cli/SKILL.md) | — | คำสั่ง CLI: สร้าง ตรวจ preview render |
 | [`hyperframes-animation`](skills/hyperframes-animation/SKILL.md) | — | กฎแอนิเมชัน ฉาก transition และ runtime adapter |
@@ -266,7 +293,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.0 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
+| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.1 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
 | [`project-learning`](skills/project-learning/SKILL.md) | 0.3.0 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
 | [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
 | [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |
@@ -274,7 +301,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`agent-skill-repo-release`](skills/agent-skill-repo-release/SKILL.md) | 0.1.0 | ออกเวอร์ชัน tag และ release ของ repo สกิล |
 | [`hermes-mcp-setup`](skills/hermes-mcp-setup/SKILL.md) | 0.1.1 | เชื่อม MCP server กับ Hermes |
 | [`llm-wiki`](skills/llm-wiki/SKILL.md) | 2.2.0 | สร้างและค้นคลังความรู้ Markdown ที่เชื่อมกัน |
-| [`last30days`](skills/last30days/SKILL.md) | 4.3.2 | ค้นว่าคนพูดถึงหัวข้อหนึ่งอย่างไรใน 30 วันล่าสุด |
+| [`last30days`](skills/last30days/SKILL.md) | 5.1.0 | ค้นว่าคนพูดถึงหัวข้อหนึ่งอย่างไรใน 30 วันล่าสุด |
 | [`grill-me`](skills/grill-me/SKILL.md) | — | สัมภาษณ์เจาะลึกเพื่อลับแผนให้คม |
 | [`grilling`](skills/grilling/SKILL.md) | — | ซักถามแผน/ไอเดียอย่างหนัก |
 
@@ -282,7 +309,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`ponytail`](skills/ponytail/SKILL.md) | — | โหมดแก้ให้น้อยที่สุดแต่จบงาน |
+| [`ponytail`](skills/ponytail/SKILL.md) | 5.4.0 | โหมดแก้ให้น้อยที่สุดแต่จบงาน |
 | [`ponytail-review`](skills/ponytail-review/SKILL.md) | — | รีวิวการแก้ไขโค้ด |
 | [`ponytail-audit`](skills/ponytail-audit/SKILL.md) | — | ตรวจคุณภาพทั้ง repo |
 | [`ponytail-debt`](skills/ponytail-debt/SKILL.md) | — | รวมรายการทางลัดที่ค้างในโค้ด |

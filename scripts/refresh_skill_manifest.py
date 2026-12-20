@@ -17,7 +17,7 @@ from verify_skill_bundle import checksum_matches, git_ignored  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'docs/skills-manifest.json'
-DIRS = ('.agents', '.claude-plugin', '.codex-plugin', 'docs', 'hooks', 'resolve-advanced', 'scripts', 'skills', 'tests')
+DIRS = ('.agents', '.claude-plugin', '.codex-plugin', 'docs', 'hooks', 'scripts', 'skills', 'tests')
 TOP = ('.gitignore', 'AGENTS.md', 'README.md', 'RELEASE-NOTES.md', 'VERSION')
 NEW_KIND = {
     'scripts/': 'project_helper',
@@ -64,7 +64,9 @@ def sync_skill_declarations(manifest):
         metadata = yaml.safe_load(parts[1]) or {}
         if not metadata.get('name') or not metadata.get('description'):
             raise ValueError(f'Missing skill name/description: {relative}')
-        if skill_file.parent.name.startswith('superpowers-'):
+        if skill_file.parent.name in {'davinci-mcp-install', 'davinci-mcp-update'}:
+            source = 'project-authored'
+        elif skill_file.parent.name.startswith('superpowers-'):
             source = 'superpowers plugin v7.0.0 (commit 7df7bd9)'
         else:
             source = 'profile skill sync (commit 10370a1)'

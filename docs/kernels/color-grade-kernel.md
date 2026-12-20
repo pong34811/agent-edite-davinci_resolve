@@ -33,7 +33,7 @@ All actions are exposed through `timeline_item_color`.
 | `safe_set_cdl` | Validate and normalize CDL payloads before calling `SetCDL`; supports dry run. |
 | `safe_copy_grade` | Resolve target timeline item IDs before calling `CopyGrades`; supports dry run. |
 | `safe_apply_drx` | Validate DRX file existence and temp-path guard before calling `ApplyGradeFromDRX`. |
-| `apply_trace_plan` | Apply the advanced server's `color_trace` plan to the current timeline: resolve each entry to a live clip by (name, record start, duration), dry-run resolution table, one confirm_token for the batch, timeline archived first, then `ApplyGradeFromDRX` per clip; `version_name` adds a local version per clip so the previous grade survives. Unresolved entries are reported, never guessed; the full per-clip tables go to `report_path`, the response carries the summary, an `attention` list and the first `max_rows` rows. |
+| `apply_trace_plan` | Apply a grade-transfer plan to the current timeline: resolve each entry to a live clip by (name, record start, duration), dry-run the resolution table, then require the MCP confirmation token before applying; unresolved or ambiguous entries are reported, never guessed. |
 | `safe_export_lut` | Resolve LUT export type aliases and require temp output paths by default. |
 | `grade_version_snapshot` | Read current, local, and remote grade version names. |
 | `grade_version_restore` | Safely load a named local/remote version after verifying it exists. |
@@ -108,61 +108,6 @@ and non-display-referred values are refused rather than guessed at.
 - Stabilize, Smart Reframe, Magic Mask, and Magic Mask regeneration are exposed
   as callable methods but are not forced in the boundary report because they can
   be asynchronous, page dependent, and expensive.
-
-## Advanced (offline) server — the grading / QC catalog
-
-The live actions above drive a *running* Resolve. The companion advanced server
-(`davinci-resolve-advanced`, see `resolve-advanced/README.md`) *computes* grades
-offline from extracted frames and reads/writes `.drx`/`.drp` grades with **no
-Resolve running**. It emits an apply-ready `.drx`; **applying it is this kernel's
-job** (`safe_apply_drx` for one clip, `apply_trace_plan` for a whole `color_trace`
-plan). Node never drives Resolve.
-
-`drx` grading/QC actions (frame-stats → arithmetic → `.drx`, all local,
-deterministic, guarded — they refuse to fabricate a match rather than emit a
-silent no-op):
-
-| Action | Use when |
-| --- | --- |
-| `match_to_reference` | Match a clip toward an approved still (affine mean/std, skin-line gated, luma-preserving). |
-| `level_clips` | Level within-camera exposure/WB drift to a group hero. |
-| `skin_match` | Cross-camera skin-tone cohesion (skin-gated; throws on log/wrong-space frames). |
-| `shot_match` | B-roll cohesion (gray-world neutralize or hero match). |
-| `white_balance_match` | WB from a known-neutral patch / gray card. |
-| `contrast_normalize` | Match black/white points to a hero (affine gain+offset). |
-| `saturation_match` / `black_balance` | Saturation cohesion / neutralize a shadow cast. |
-| `cdl_io` | Import ASC CDL (`.cc`/`.ccc`/`.cdl`) → `.drx`. |
-| `grade_transfer` | Lossless Body copy — a `.drp` group / `.drx` look → apply-ready `.drx`. |
-| `lut_apply` | Attach a named `.cube` LUT to a node (round-trip asserted). |
-| `author_look` / `carry_look` | Version and carry an approved season/host look. |
-| `scope_read` / `intent_tags` / `gamut_legal` | Read frames: parade/vectorscope/clip%, shot-intent tags, broadcast-legal QC. |
-| `verify_grade` | Intended vs applied `.drx` → landed/drifted/missing/unverifiable. |
-
-Cross-server rules an agent must know:
-
-- **Value space.** `drx` `generate`/`merge` default to `space:'ui'` (Resolve
-  panel units; saturation 0–100, neutral 50). Pass `space:'drx'` only for raw
-  internal floats. Fidelity is ground-truth only for the calibrated set — check
-  the `valueFidelity` marker
-  (`resolve-advanced/vendor/drx-parameters/CALIBRATION-STATUS.md`).
-- **Hue-axis curves.** Naive `[0,1]` point lists auto-canonicalize into the
-  verified bezier cage; a `warnings` array in the result means the curve went
-  through raw and will render **FLAT** — surface it, don't ship silently.
-- **Apply targeting.** `safe_apply_drx` defaults to video track 1 / item 0 —
-  always pass `track_type`/`track_index`/`item_index` explicitly, and grab a
-  still/`.drx` backup first (`safe_apply_drx` does not snapshot).
-- **Relayout ("Cleanup Node Graph," no UI API).** Single clip, live: grab still →
-  `drx(action="relayout")` → `graph.reset_all_grades` → `safe_apply_drx` with
-  explicit indices (a same-structure apply keeps the OLD layout — the reset is
-  required). Whole project, offline: `project_db(action="relayout_node_graphs")`.
-  Any scope, open project: export → `drp(action="relayout_node_graphs")` (every
-  version of every clip + group/timeline graphs; dry-run, read-back verify) →
-  import as a sibling → re-export the sibling and dry-run again.
-- **Deps.** The grading catalog needs `sharp`; call the advanced `capabilities`
-  tool for live status and install hints.
-
-See the `resolve-color` skill (`skills/resolve-color/SKILL.md`) for the
-craft ↔ live ↔ offline routing and the frame-first rule.
 
 ## Live Probe
 

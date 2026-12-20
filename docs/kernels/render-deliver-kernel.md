@@ -33,9 +33,9 @@ All actions are under `render(action=...)`.
 A delivery target is a **named render intent** (`prores422hq_master`,
 `h264_1080p_web`, `dnxhr_hqx_master`, ...) defined once in
 `src/utils/delivery_targets.py` and projected two ways: onto Resolve
-`SetRenderSettings` keys, and onto the ffprobe-shaped spec the advanced server's
-`deliverable_qc` consumes. The render and the check that verifies it therefore
-come from one definition.
+`SetRenderSettings` keys, and into the `qc_spec` returned by `prepare_delivery_job`.
+Verify the actual rendered file with `render.verify_output`; measure programme
+loudness and true peak with `media_analysis measure_loudness`, and use FFprobe for other checks.
 
 - **Ids describe the deliverable; platform names are aliases.** `youtube`,
   `tiktok`, `reels` and friends point at spec-descriptive ids. When a platform
@@ -52,7 +52,7 @@ come from one definition.
 - **The QC spec asserts only what the render settings pin.** Bitrate is not
   encoded (Resolve exposes no bitrate key — only `VideoQuality`, whose type
   varies per codec), and image-sequence targets carry no QC spec at all because
-  `deliverable_qc` probes a single file.
+  `render.verify_output` checks one output file.
 - Users can add targets in `logs/delivery-targets.json` (override the path with
   `DAVINCI_RESOLVE_MCP_DELIVERY_TARGETS`). A malformed entry is skipped with a
   warning rather than taking out the shipped set.
@@ -105,38 +105,6 @@ come from one definition.
 - Import/export of render and burn-in preset files remains exposed through the
   existing `render_presets` tool, but the live kernel probe does not fabricate
   arbitrary preset files.
-
-## Advanced (offline) server — deliverable QC, media front-end, provenance
-
-The live actions above plan and drive renders in a *running* Resolve. The
-companion advanced server (`davinci-resolve-advanced`, see
-`resolve-advanced/README.md`) QCs the **finished render** and manages media/
-provenance with **no Resolve running**. It is report-only —
-**`gate: review`, never auto-pass-clear.**
-
-- **`deliverable`** — `deliverable_qc` (ffprobe a render vs its spec → pass/fail
-  **per field**), `loudness_qc` (ebur128 LUFS/true-peak/LRA),
-  `reframe_blanking_check`, `conform_completeness` (every intended shot present),
-  `re_delivery_diff`, `render_manifest` (build/reconcile), `expand_deliverable`
-  (texted/textless/stems/slate/leader entities).
-- **`media`** (front-end / AE) — `ingest_verify` (hash seal/verify/dupes),
-  `media_inventory` (fps/codec/colorspace/TC + card gaps), `sync` (picture↔sound
-  TC + drift/MOS), `relink_manifest`, `rename_plan` (**refuses camera
-  originals**) / `reel_normalize`, `turnover_package`, `project_hygiene`.
-- **`provenance`** (audit) — `grade_provenance` ("why is this graded this way"),
-  `gallery_lineage`, `cdl_export` / `cdl_diff` (round-trip asserted),
-  `revision_tracking`, `episode_report`.
-
-Rules an agent must know:
-
-- QC tools **refuse rather than fabricate** — a "refused" result means missing
-  file, wrong spec, or a metric it cannot honestly compute.
-- Deliverable gates never auto-clear; surface the per-field verdict to a human.
-- **Deps.** `deliverable`/`media` QC needs **ffmpeg + ffprobe on PATH** (GPL, not
-  bundled) — call the advanced `capabilities` tool for status + install hints.
-
-See the `resolve-delivery` skill (`skills/resolve-delivery/SKILL.md`) for the
-craft ↔ live ↔ offline routing.
 
 ## Live Evidence
 

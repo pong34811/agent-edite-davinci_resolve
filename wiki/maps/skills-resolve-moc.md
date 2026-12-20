@@ -14,6 +14,14 @@ confidence: high
 
 > สร้างอัตโนมัติโดย `scripts/build_wiki_graph.py` — ห้ามแก้รายการไฟล์ด้วยมือ ให้รันสคริปต์สร้างใหม่
 
+## davinci-mcp-install
+
+- [davinci-mcp-install/SKILL.md](../../skills/davinci-mcp-install/SKILL.md)
+
+## davinci-mcp-update
+
+- [davinci-mcp-update/SKILL.md](../../skills/davinci-mcp-update/SKILL.md)
+
 ## davinci-resolve-api
 
 - [davinci-resolve-api/SKILL.md](../../skills/davinci-resolve-api/SKILL.md)

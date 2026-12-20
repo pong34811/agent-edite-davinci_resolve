@@ -26,3 +26,9 @@ def test_version_fallbacks(tmp_path):
     assert skill_version(skill, 'superpowers plugin v7.0.0 (commit 7df7bd9)') == '7.0.0'
     (tmp_path / 'package.json').write_text('{"version": "1.2.3"}', encoding='utf-8')
     assert skill_version(skill) == '1.2.3'
+
+
+def test_nested_skill_version(tmp_path):
+    skill = tmp_path / 'SKILL.md'
+    skill.write_text('---\nmetadata:\n  version: "0.1.0"\n---\n', encoding='utf-8')
+    assert skill_version(skill) == '0.1.0'

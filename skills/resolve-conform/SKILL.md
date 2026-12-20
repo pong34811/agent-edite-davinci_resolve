@@ -1,7 +1,7 @@
 ---
 name: resolve-conform
-description: Conforming, relinking, and finishing prep in the DaVinci Resolve MCP. Apply when importing/relinking editorial, checking a conform against a reference, repairing reversed/retimed subclips, tracing grades across a re-conform, building relink plans, or QCing a conformed timeline frame-by-frame — live in a running Resolve OR offline against .drt/.drp files and the project DB. Routes to the live conform tools, the offline conform QC engine, and the online-editor craft skill.
-version: 0.3.0
+description: Conforming, relinking, and finishing prep in the DaVinci Resolve MCP. Apply when importing or relinking editorial, checking a conform, repairing subclips, building bounded relink plans, or reviewing a timeline in a running Resolve project. Routes to live conform tools and project craft guidance.
+version: 0.3.1
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -24,10 +24,6 @@ Bridges online-editing / finishing *craft* to this repo's *tools*.
 
   (the `timeline` conform/interchange boundary).
 
-- **Offline conform engine** — `resolve-advanced/README.md` → `conform`,
-
-  `color_trace`, `offline_ref`, `editorial`, `drt`, `project_db`.
-
 ## No Resolve? The work does not have to stop
 
 `timeline author_offline` writes an importable timeline (`drt` / `otio` / `edl`) from a
@@ -46,16 +42,12 @@ timecode-absolute, and an event without `media_start_tc_frame` imports as an *em
 
 timeline with no error at all.
 
-Default to `drt` (Resolve-native, project version 17 / Resolve 21.0 — older builds need
+Default to `drt` (Resolve-native, project version 17 / Resolve 21.0 — for older builds
+author `otio` or `edl`). Pick `otio` when the plan carries retimes; a `.drt` flattens them.
 
-`drt downgrade`). Pick `otio` when the plan carries retimes; a `.drt` flattens them.
+## Live MCP route
 
-## Two servers
-
-| Job | Server | Tools |
-|---|---|---|
-| Import / relink / compare a **running** conform | `davinci-resolve` (Python, live) | `timeline` (conform actions), `media_pool` (`safe_relink`, `safe_import_sequence`) |
-| Conform QC math, reverse-clip repair, lineage, grade tracing, `.drt`/`.drp`/DB edits with **no Resolve open** | `davinci-resolve-advanced` (Node) | `conform`, `color_trace`, `offline_ref`, `editorial`, `drt`, `project_db` |
+Use only the current `timeline` conform and `media_pool` relink/import actions exposed by the attached schema. If Resolve is disconnected, report that the live operation did not run, then offer `author_offline`.
 
 ## What this build cannot do (check before you offer it)
 
@@ -85,11 +77,7 @@ symbol with no gate returns `unknown`, which means probe it. Probe with
 
 `True` for every name, real or invented, so it can only say yes.
 
-The offline `conform` / `drt` / `project_db` routes are **not** gated this way —
 
-they operate on files, so a missing live surface is a reason to reach for them,
-
-not a dead end.
 
 ## Live conform essentials
 
@@ -117,108 +105,15 @@ not a dead end.
 
   `media_pool.safe_relink` with approved paths.
 
-## Offline conform engine (`conform` actions)
-
-The offline engine QCs a conform with **frame-oracle math, not filename
-
-matching** — it catches a clip that relinked to the wrong-but-similarly-named
-
-source. It also does:
-
-- **Reverse/retimed subclip repair** — reversed `source_start` =
-
-  `masterFrames − 1 − endoffset` (live-validated); DB-level repair.
-
-- **Sequence lineage store + diff** — hashed timeline snapshots, diff, rollback.
-- **Per-cut frame QC** — oracle-frame vs reference-render compare (scale-corrected;
-
-  red/yellow/cyan verdicts), the standard finishing QC. Each cut is judged at the
-
-  first frame CLEAR of its transition windows (inside one the reference is a blend,
-
-  or black for a fade); Resolve's own FCP7 export ingests with `-1` edges resolved
-
-  to junctions and its absent `pproTicksIn` tolerated (`<in>` is the source frame).
-
-- **Reference-render compare** — build a `REF_OFFLINE` verdict when a burn-in-free
-
-  reference exists.
-
-## Carrying grades across a re-conform
-
-Native ColorTrace keys on timecode/name/order inside one project and gives up on
-
-renames, reorders, retimes and stringouts. The MCP path is two calls:
-
-1. **Advanced server, no Resolve needed** — `color_trace plan` with
-
-   `sourceProjectName`/`sourceTimeline` (graded) and `targetProjectName`/`targetTimeline`
-
-   (the new cut), plus `emitDir` under the system temp dir. Projects in a **Postgres /
-
-   network / cloud library** have no `Project.db` to open: export each with
-
-   `project_manager safe_project_export` (`allow_non_mcp_name: true`, works without
-
-   loading the project) and pass `sourceDrp` / `targetDrp` instead. It matches on media
-
-   identity (pool id / file path / reel / file name + source-range overlap — a
-
-   stringout's graded sections resolve by overlap) and only falls back to names.
-
-   Read `summary.byMethod`, `ambiguous`, and each match's `confidence`; it writes a
-
-   lossless `.drx` per graded match and returns `planPath`.
-
-2. **Live server** — open the target project and timeline, then
-
-   `timeline_item_color apply_trace_plan` with `plan_path` and `dry_run: true` to
-
-   get the resolution table (every entry is `apply` or `skip` + reason). Re-call
-
-   without `dry_run` for a confirm_token, then with it to apply. `version_name`
-
-   adds a local version per clip first so the previous grade survives; the
-
-   timeline is archived to the Archive bin before anything is replaced.
-
-Say plainly what did not resolve: `live_item_not_found`, `ambiguous_live_item`
-
-and `below_min_confidence` entries are reported, never guessed. For a single look,
-
-the `resolve-color` skill's `drx grade_transfer` is the lighter tool. For "what
-
-changed between cuts," use `editorial.turnover_changelist` (see `resolve-edit`).
-
-## Offline-reference clips
-
-Offline-ref clips have **no scripting API** but do live inside `.drp`/`.drt` as
-
-`<OfflineClip>` entries — patch via `offline_ref` (plain-XML/DB path), not the
-
-live server.
-
 ## Gotchas that bite
 
-- **`.drt` version.** For DaVinci Resolve 19.1.3, set `DbPrjVer` 17 → 16 when
-
-  authoring a `.drt` or the import can fail.
-
-- **`project_db` patches** require the project **CLOSED** in Resolve plus
-
-  `iConfirmProjectClosed:true`; every write auto-backs-up and read-back verifies.
-
-  Resolve caches open projects in memory — after patching, **fully QUIT and
-
-  relaunch** Resolve or the change is invisible.
+- **`.drt` compatibility.** When importing a file produced by another workflow, confirm its project version matches the target Resolve build and verify the imported timeline structure.
 
 - **AAF** is an honest refuse in `editorial.parse_interchange`, not a silent
 
   empty result.
 
-- Optional native deps gate some actions (`better-sqlite3` for lineage/reverse/DB,
-
-  `sharp`/ffmpeg for frame compare) — call the advanced `capabilities` tool.
+- Check the attached tool schema for supported actions. Use FFmpeg/FFprobe only for a separately documented repo workflow; there is no standalone Advanced capability tool.
 
 ## Source-media safety (AGENTS.md)
 

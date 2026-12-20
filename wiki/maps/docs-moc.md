@@ -57,7 +57,6 @@ confidence: high
 - [docs/guides/headless-edit-loop.md](../../docs/guides/headless-edit-loop.md)
 - [docs/guides/media-analysis-guide.md](../../docs/guides/media-analysis-guide.md)
 - [docs/guides/multicam-setup-guide.md](../../docs/guides/multicam-setup-guide.md)
-- [docs/guides/native-drt-authoring.md](../../docs/guides/native-drt-authoring.md)
 - [docs/guides/resolve211-agent-guide.md](../../docs/guides/resolve211-agent-guide.md)
 - [docs/guides/video-style-script.md](../../docs/guides/video-style-script.md)
 

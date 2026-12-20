@@ -94,7 +94,7 @@ RESOLVE_KEYWORDS = (
 
 
 def list_markdown_files(root: pathlib.Path = ROOT) -> list[str]:
-    """Return sorted repo-relative paths for tracked .md files plus wiki/**/*.md."""
+    """Include existing tracked Markdown, pending skill additions and wiki pages."""
     tracked = subprocess.check_output(
         ["git", "ls-files", "*.md"],
         cwd=root,
@@ -106,7 +106,11 @@ def list_markdown_files(root: pathlib.Path = ROOT) -> list[str]:
         for p in sorted((root / "wiki").rglob("*.md"))
         if p.is_file()
     ]
-    return sorted(set(tracked + wiki_files))
+    pending_skills = subprocess.check_output(
+        ["git", "ls-files", "--others", "--exclude-standard", "skills/*/SKILL.md"],
+        cwd=root, text=True, encoding="utf-8",
+    ).splitlines()
+    return sorted({p for p in tracked + pending_skills + wiki_files if (root / p).is_file()})
 
 
 def rel_link(from_file: pathlib.Path, target_rel: str, root: pathlib.Path = ROOT) -> str:
@@ -134,7 +138,7 @@ def classify_skill(skill_name: str) -> str:
         "remotion-to-hyperframes",
     }:
         return "skills-hf-core"
-    if any(k in skill_name for k in RESOLVE_KEYWORDS):
+    if skill_name in {"davinci-mcp-install", "davinci-mcp-update"} or any(k in skill_name for k in RESOLVE_KEYWORDS):
         return "skills-resolve"
     return "skills-motion-video"
 
@@ -295,8 +299,6 @@ def build_maps(root: pathlib.Path = ROOT) -> dict[str, str]:
             repo_sections["Team Roles (.agents/)"].append(rel)
         elif parts[0] == "scripts":
             repo_sections["Scripts Docs (scripts/)"].append(rel)
-        elif parts[0] == "resolve-advanced":
-            repo_sections["Resolve Advanced"].append(rel)
         elif parts[0] == "patches":
             repo_sections["Patches"].append(rel)
         elif parts[0] == "backups":

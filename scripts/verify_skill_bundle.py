@@ -135,7 +135,7 @@ def validate():
         # Code-span paths in supporting reference documents are often examples,
         # not links. Check those only in SKILL.md entry points.
         if path.name == 'SKILL.md':
-            refs.update(re.findall(r'`((?:docs/|references/|resolve-advanced/|scripts/|\.agents/)[^`\s]+\.(?:md|py|txt|pyi))`', text))
+            refs.update(re.findall(r'`((?:docs/|references/|scripts/|\.agents/)[^`\s]+\.(?:md|py|txt|pyi))`', text))
         # Bare kernel filenames are deliberate table shorthand.
         if path.name == 'SKILL.md':
             refs.update(re.findall(r'`([a-z-]+-kernel\.md)`', text))
@@ -184,7 +184,7 @@ def validate():
     # The manifest is not its own checksum authority; reports are generated.
     excluded = {'docs/skills-manifest.json', 'docs/validation-report.json'}
     walked = [path for directory in ['.agents', '.claude-plugin', '.codex-plugin', 'docs', 'hooks',
-                                     'resolve-advanced', 'scripts', 'skills', 'tests']
+                                     'scripts', 'skills', 'tests']
               for path in (ROOT / directory).rglob('*') if path.is_file() and '__pycache__' not in path.parts]
     excluded |= git_ignored(ROOT, [path.relative_to(ROOT).as_posix() for path in walked])
     for path in walked:

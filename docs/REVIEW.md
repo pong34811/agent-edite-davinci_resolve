@@ -12,7 +12,7 @@
 |---|---|---|
 | สูง | Contact sheet เขียนทับไฟล์เดิมหรือ input frame ได้เมื่อเลือก output ผิด | ตรวจปลายทางทั้ง batch และสร้างไฟล์ด้วย exclusive mode; regression test ยืนยัน input ไม่เปลี่ยน |
 | กลาง | เฟรมที่หายจาก pending vision ถูกกรองออกแล้วทำให้ index/metadata เลื่อน | หยุดด้วย FileNotFoundError ก่อนสร้าง output; ห้าม renumber เฟรมที่เหลือ |
-| กลาง | Manifest ลบ record แล้ว checksum ของไฟล์นั้นถูกข้าม | ตรวจ inventory ของ `.agents/`, `docs/`, `resolve-advanced/`, `scripts/`, `tests/` และเอกสาร integration; tests ครอบคลุม record ที่หายและ inventory ว่าง |
+| กลาง | Manifest ลบ record แล้ว checksum ของไฟล์นั้นถูกข้าม | ตรวจ inventory ของ `.agents/`, `docs/`, `scripts/`, `tests/` และเอกสาร integration; tests ครอบคลุม record ที่หายและ inventory ว่าง |
 | กลาง | Core skills ตรวจเพียงจำนวน ไม่ตรวจชื่อ/เส้นทาง | เทียบชุดเส้นทางกับไฟล์จริงและตรวจชื่อจาก frontmatter |
 | กลาง | Archive paths/ชื่ออาจไม่มีจริงแต่ยังตรวจผ่าน | เทียบรายการกับ archive ที่อยู่จริงและตรวจชื่อ upstream; รองรับ namespace `superpowers-` โดยไม่เปลี่ยนต้นฉบับ |
 | กลาง | Manifest มีรายการไฟล์ซ้ำหรือยอดนับไม่ตรงได้ | ปฏิเสธ duplicate paths และตรวจ counts เทียบข้อมูลจริง |

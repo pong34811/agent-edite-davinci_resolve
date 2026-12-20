@@ -1,7 +1,7 @@
 ---
 name: resolve-edit
-description: Editing, cutting, trimming, pacing, and timeline restructuring in the DaVinci Resolve MCP. Apply when duplicating/moving clips, copying ranges, building variants, tightening or restructuring a cut, editing selects, or generating an editorial changelist/turnover — live in a running Resolve OR offline against .drt timeline files. Routes to the live edit tools, the offline editorial tools, and the project's editorial craft guidance.
-version: 0.3.1
+description: Editing, cutting, trimming, pacing, and timeline restructuring in the DaVinci Resolve MCP. Apply when duplicating or moving clips, copying ranges, building variants, tightening a cut, editing selects, or making a changelist in a running Resolve project. Routes to current edit tools and project craft guidance.
+version: 0.3.2
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -40,20 +40,12 @@ re-derive it here.
 
   edit-kernel boundary: duplicate/copy/move, range ops, item-state copy).
 
-- **Offline timeline / changelist** — `resolve-advanced/README.md` → `drt`
+## Live MCP route
 
-  (timeline file authoring) and `editorial` (interchange + turnover).
+Use `timeline`, `timeline_item`, `edit_engine`, and `timeline_markers` for supported actions on the open project. For offline decision-list planning, use `scripts/edit_workflow.py` as documented; it does not apply edits.
 
-## Two servers
+### Subtitle Track Editing & Conform QC
 
-| Job | Server | Tools |
-|---|---|---|
-| Restructure a **running** timeline | `davinci-resolve` (Python, live) | `timeline` (edit kernel), `timeline_item`, `edit_engine`, `timeline_markers` |
-| Author/diff a `.drt` **file**, parse/compare editorial interchange, or patch subtitle DB with **no Resolve open** | `davinci-resolve-advanced` (Node) | `drt`, `editorial`, `subtitle-db` |
-
-### Subtitle Track Editing & Conform QC (v4.10.3)
-
-- **Subtitle Database & Preset Engine**: The upstream server's subtitle database engine (subtitle-db.mjs) and subtitle track editing guide provide offline caption parsing and styling. Subtitle format objects are governed by format modules (subtitle-captions.js, subtitle-preset.js, subtitle-style.js). Live subtitle reads are guarded by property checks to ensure subtitle property setters cannot corrupt audio or video tracks.
 - **DRT Focus Track Injection**: When live generator insertion risks track-targeting or ripple bugs on complex timelines, export the timeline to DRT (`Timeline.Export(path, resolve.EXPORT_DRT, resolve.EXPORT_NONE)`), parse and inject the dedicated track via `scripts/drt_focus_track.py`, and import back into the Media Pool (`MediaPool.ImportTimelineFromFile(path)`). For many ranges on one track, or to rebuild clips whose heads were extended, use `scripts/drt_rebuild_focus_track.py`.
 - **Conform QC Suite**: The upstream server's conform-qc vendor suite provides synthetic edit fixtures and automated golden comparison for multi-track timeline integrity.
 
@@ -243,25 +235,6 @@ stammered restart. These work on the words instead and are complementary to
 - Needs `transcript_words`: run transcription, then strata backfill. Both
 
   actions say so rather than returning an empty plan.
-
-## Offline editorial (`editorial` actions)
-
-- `parse_interchange` — EDL / OTIO / XMEML (AAF = an honest refuse, not a fake).
-- `turnover_changelist` — moved / retimed / trimmed / replaced / new / gone between
-
-  two cuts PLUS the junction diff (transitions added / dropped / changed, fade
-
-  in/out, span deltas — carrier lines and BL fade legs never read as sources),
-
-  with timing silent-lie guards (it flags what it cannot verify).
-
-- `conform_manifest`, `marker_roundtrip`.
-
-Use these to answer "what changed between v3 and v4" or to hand a conform an
-
-accurate change list **without** opening either timeline in Resolve. For carrying
-
-a *conform* across a re-edit, see the `resolve-conform` skill.
 
 ## Trimming a timeline tail (no MCP trim setter)
 

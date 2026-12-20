@@ -1,7 +1,7 @@
 ---
 name: resolve-clip-editing
 description: Cut, trim, and assemble clips in DaVinci Resolve.
-version: 0.1.1
+version: 0.1.2
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -31,9 +31,7 @@ Distilled from this repo's own verified sources (`docs/kernels/`,
 
 ## Prerequisites
 
-- The `davinci-resolve` MCP (live, drives a running Resolve) and/or
-  `davinci-resolve-advanced` (offline: authors `.drp`/`.drt`/`.drx` and reasons
-  over interchange with **no Resolve open**). Node never drives Resolve.
+- The `davinci-resolve` MCP connected to a running Resolve.
 - The edit page for timeline/track operations:
   `resolve_control(action="open_page", params={"page": "edit"})`
 - In this repo: connect through `scripts/resolve_common.py`
@@ -60,7 +58,7 @@ Distilled from this repo's own verified sources (`docs/kernels/`,
 |---|---|
 | `references/resolve-timeline-model.md` | Frames, timebase, pages, clip IDs, track architecture |
 | `references/live-cut-operations.md` | Duplicate/move/range/copy-properties, append semantics, what the API cannot do |
-| `references/interchange-and-drt.md` | Format choice, round-trip traps, offline `.drt` authoring |
+| `references/interchange-and-drt.md` | Format choice, round-trip traps, verified interchange imports |
 | `references/assembly-and-tightening.md` | Rough cut, tighten, head/tail trim of a short take (ffmpeg scene+silence probe, SRT shift), trim-to-length, headless loop |
 | `references/editorial-craft.md` | Where to cut, coverage pre-flight, sound first, house style |
 | `references/verification-and-safety.md` | Read-back, render-is-truth, backups, batch pipeline |

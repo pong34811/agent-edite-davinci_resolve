@@ -1,7 +1,7 @@
 ---
 name: resolve-color
-description: Color grading and look work in the DaVinci Resolve MCP. Apply when grading, correcting, matching shots, developing looks, or applying/modifying LUTs, CDLs, DRX grades, or copied grades — live in a running Resolve OR offline against .drx/.drp files. Routes to the live Python color tools, the offline advanced grading/QC catalog, and the project's color craft guidance.
-version: 0.3.0
+description: Color grading and look work in the DaVinci Resolve MCP. Apply when grading, correcting, matching shots, developing looks, or applying LUTs, CDLs, DRX grades, or copied grades in a running Resolve project. Routes to the current color tools and project craft guidance.
+version: 0.3.1
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -14,7 +14,7 @@ metadata:
 
 Bridges color *craft* to this repo's *tools*. This skill does not duplicate the
 
-manuals — it tells you which one to open and the rules that cross both servers.
+manuals — it tells you which one to open and the rules that always apply.
 
 - **Craft / taste** — `docs/guides/color-decision-guide.md` (project-owned color
 
@@ -26,22 +26,9 @@ manuals — it tells you which one to open and the rules that cross both servers
 
   `timeline_item_color` boundary layer).
 
-- **Offline grade compute** — `resolve-advanced/README.md` → the `drx` grading/QC
+## Live Resolve route
 
-  catalog (the "Advanced (offline) server" section of the color kernel).
-
-## Two servers, one grade
-
-| Job | Server | Tools |
-|---|---|---|
-| Drive a **running** Resolve | `davinci-resolve` (Python, live) | `timeline_item_color`, `graph`, `gallery_stills`, `color_group` |
-| Compute a grade **offline** from frames, or read/write `.drx`/`.drp` grades with **no Resolve open** | `davinci-resolve-advanced` (Node) | `drx`, `drp`, `project_db`, `provenance` |
-
-**Division of labor:** the advanced server *computes* a grade and writes an
-
-apply-ready `.drx`; **applying** it is the live server's job
-
-(`timeline_item_color.safe_apply_drx`). Node never drives Resolve.
+Use `timeline_item_color`, `graph`, `gallery_stills`, and `color_group` for supported grade actions. Inspect the attached schema and build gates before offering a change.
 
 ## What this build cannot do (check before you offer it)
 
@@ -67,11 +54,7 @@ symbol with no gate returns `unknown`, which means probe it. Probe with
 
 `True` for every name, real or invented, so it can only say yes.
 
-The offline `drx` / `project_db` routes are **not** version-gated this way —
-
-they read and write files, so they work regardless of the build attached, and
-
-are the fallback when a live surface turns out to be missing.
+If a requested grade action is absent from the live schema, report the gap and check `scripts/INDEX.md` before proposing a separate script. Do not assume an offline fallback.
 
 ## The frame-first rule (non-negotiable — see AGENTS.md)
 
@@ -93,45 +76,10 @@ report which frames informed the change. Frames extracted for offline compute go
 
 to scratch/analysis locations only — **never touch source media** (AGENTS.md).
 
-## Offline grading / QC catalog (`drx` actions)
-
-Frame-stats → arithmetic → `.drx`. All local, deterministic, guarded (they
-
-**refuse** to fabricate a match rather than emit a silent no-op). Extraction and
-
-apply are the caller's job. Pick by intent:
-
-- **Match toward a reference still** — `match_to_reference` (affine mean/std,
-
-  skin-line gated, luma-preserving).
-
-- **Within-camera drift** — `level_clips` (exposure/WB to a group hero).
-- **Cross-camera skin cohesion** — `skin_match` (skin-gated; throws on
-
-  log/wrong-space frames).
-
-- **B-roll cohesion** — `shot_match` (gray-world neutralize or hero match).
-- **Known-neutral patch / gray card** — `white_balance_match`.
-- **Black/white points to a hero** — `contrast_normalize`.
-- **Saturation cohesion** — `saturation_match`. **Shadow cast** — `black_balance`.
-- **Import ASC CDL** (`.cc`/`.ccc`/`.cdl`) — `cdl_io`. **Copy a Body look** —
-
-  `grade_transfer`. **Attach a `.cube` LUT to a node** — `lut_apply`.
-
-- **Season/host look** — `author_look` / `carry_look`.
-- **Read frames** — `scope_read` (parade/vectorscope/black-balance/clip%),
-
-  `intent_tags` (low_key / motivated_warm, to exclude from neutralize),
-
-  `gamut_legal` (broadcast-legal, measurement only).
-
-- **Verify** — `verify_grade` (intended vs applied → landed/drifted/missing).
-
 ## Did the grade damage the image? (`media_analysis assess_grade`)
 
-`verify_grade` asks *did Resolve apply what I asked*. This asks *is the result
-
-any good* — a grade can land perfectly and still be flat, milky, crunchy or
+A readback shows that Resolve applied the grade. This asks *is the result any
+good* — a grade can land perfectly and still be flat, milky, crunchy or
 
 banded.
 
@@ -169,23 +117,11 @@ Returns `acceptable`, `flags` (each with a remedy), the raw measurements, and a
 
   tokens.
 
-## Cross-server gotchas that bite
+`media_analysis grade_loop` retries a look LUT at lower strength until every sampled
+frame clears, or returns `needs_human`. It does not touch the project; see
+`docs/guides/color-decision-guide.md`.
 
-- **Grade value space.** `drx` `generate`/`merge` default to `space:'ui'`
-
-  (Resolve PANEL units; saturation 0–100, neutral 50). Pass `space:'drx'` only
-
-  for raw internal floats. Decoded values are ground truth only for the
-
-  calibrated set — check the `valueFidelity` marker
-
-  (`resolve-advanced/vendor/drx-parameters/CALIBRATION-STATUS.md`).
-
-- **Hue-axis curves.** Naive `[0,1]` point lists are auto-canonicalized into the
-
-  verified bezier cage. If a result carries a `warnings` array, the curve went
-
-  through raw and will render **FLAT** — surface it, do not ship silently.
+## Live tool gotchas
 
 - **Apply targeting.** `safe_apply_drx` defaults to video track 1 / item 0 —
 
@@ -195,21 +131,7 @@ Returns `acceptable`, `flags` (each with a remedy), the raw measurements, and a
 
   the graph — no append mode.
 
-- **Relayout ("Cleanup Node Graph," no UI API).** Single clip, live: grab still →
-
-  `drx(action="relayout")` → `graph.reset_all_grades` → `safe_apply_drx` with
-
-  explicit indices (a same-structure apply keeps the OLD layout — the reset is
-
-  required). Whole project, offline: `project_db(action="relayout_node_graphs")`.
-
-- **Guards are load-bearing.** A thrown "refused" error usually means wrong input
-
-  space, log-encoded frames, or missing media — read it before retrying. The
-
-  grading catalog needs `sharp`; call the advanced `capabilities` tool for live
-
-  status + install hints.
+- **Guards are load-bearing.** Read a "refused" result and the current MCP schema before retrying; check exact value ranges, build support and missing inputs.
 
 ## Tool selection (MCP first)
 

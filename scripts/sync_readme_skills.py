@@ -22,6 +22,9 @@ def skill_version(path, source=''):
     meta = yaml.safe_load(re.match(r'---\r?\n(.*?)\r?\n---', text, re.S)[1])
     if meta.get('version'):
         return str(meta['version'])
+    metadata = meta.get('metadata')
+    if isinstance(metadata, dict) and metadata.get('version'):
+        return str(metadata['version'])
     package = path.parent / 'package.json'
     if package.is_file():
         version = json.loads(package.read_text(encoding='utf-8')).get('version')

@@ -51,9 +51,7 @@ ignored scratch folders such as `docs/_scratch/`.
 
 ## Portable Agent Skills
 
-Per-domain skills in `skills/` route craft ↔ live tools ↔ offline
-advanced tools automatically when an agent works in that domain. This is the
-canonical, client-neutral source. Codex discovers it directly; Claude Code loads
+Per-domain skills in `skills/` route craft to the current live MCP schema and supported project scripts. This is the canonical, client-neutral source. Codex discovers it directly; Claude Code loads
 `.claude/skills/` copies that are CONTENT-COMPLETE and byte-identical to the
 canonical files — Claude routes on the frontmatter description at selection
 time, so a pointer stub would degrade skill routing. Edit either copy, then run
@@ -91,9 +89,6 @@ Three more sit outside the domain routing:
 - `release-check` — `/release-check`
   walks a version bump using [docs/process/release-process.md](process/release-process.md)
   as the sole source; the skill wraps that doc, it does not duplicate it.
-
-The offline half of every one is the advanced server; see
-[Advanced Server](../resolve-advanced/README.md).
 
 ## Portable Hooks and Reviewers
 
@@ -166,7 +161,7 @@ four canonical policies are:
   `ffmpeg` writing into scratch) pass.
 - `.agents/hooks/agent_rules_drift_check.py` — after an edit to anything
   `generate.mjs` reads (`docs/SKILL.md`, `docs/kernels/README.md`,
-  `resolve-advanced/README.md`, and `generate.mjs` itself, which carries the
+  the canonical docs and `generate.mjs` itself, which carries the
   DOMAINS manifest inline) or to `AGENTS.md`, which it writes, runs
   `node scripts/agent-rules/generate.mjs --check` and surfaces the result. It
   distinguishes real drift from a generator that threw before it could look —

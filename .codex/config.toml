@@ -1,6 +1,6 @@
 [mcp_servers.davinci-resolve]
-command = 'C:\Users\warit\Desktop\davinci-resolve-mcp\venv\Scripts\python.exe'
-args = ['C:\Users\warit\Desktop\davinci-resolve-mcp\src\server.py']
+command = 'D:\mcp-servers\davinci-resolve-mcp\venv\Scripts\python.exe'
+args = ['D:\mcp-servers\davinci-resolve-mcp\src\server.py']
 
 [mcp_servers.davinci-resolve.env]
 RESOLVE_SCRIPT_API = 'C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Scripting'

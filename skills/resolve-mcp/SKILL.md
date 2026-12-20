@@ -1,7 +1,7 @@
 ---
 name: resolve-mcp
-description: Orientation and index for DaVinci Resolve MCP work — grading, editing, conforming, delivery, media analysis, and .drp/.drt/.drx file work, live in a running Resolve or offline with none open. Load this for a map of the domain skills, the live-vs-offline servers, and the cross-cutting safety rules. The per-domain skills (resolve-color / resolve-edit / resolve-conform / resolve-delivery / resolve-media-analysis) carry the depth and self-trigger on their own descriptions; use this as the map, or when a task spans several domains.
-version: 0.5.1
+description: Orientation and index for DaVinci Resolve MCP work — grading, editing, conforming, delivery, media analysis — plus MCP capability checks, installation and updates. Load this for a map of the domain skills and the cross-cutting safety rules. The per-domain skills (resolve-color / resolve-edit / resolve-conform / resolve-delivery / resolve-media-analysis) carry the depth and self-trigger on their own descriptions; use this as the map, or when a task spans several domains.
+version: 0.5.3
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -28,12 +28,12 @@ All DaVinci Resolve editing, cutting, timeline modification, grading, and render
 
 **Strictly forbidden**: GUI click automation, computer-use, keystroke emulation/macros, browser automation, or non-Resolve video editors.
 
-## Two servers — compute offline, apply live
+## Install and update
 
-- **Live** — `davinci-resolve` (Python): drives a *running* Resolve via the scripting API.
-- **Advanced / offline** — `davinci-resolve-advanced` (Node): authors `.drp`/`.drt`/`.drx` files and patches the project DB with **no Resolve open**.
-
-Rule of thumb: compute grades, QC, and conform math offline; apply the result live. Node never drives Resolve.
+- New install or stale client path: `davinci-mcp-install`.
+- Check and apply a clean upstream update: `davinci-mcp-update`.
+- Repo client paths live in `.mcp.json` and `.codex/config.toml`; other clients have independent settings.
+- If OpenBot refuses a change to its protected Marketplace entry, stop and report the exact paths the user needs to enter there. Never delete an old install while an active client still points to it.
 
 ## Domains
 
@@ -41,8 +41,8 @@ Rule of thumb: compute grades, QC, and conform math offline; apply the result li
 |---|---|---|---|
 | Grading, looks, shot match, LUT/CDL/DRX | `resolve-color` | `color-grade-kernel.md` | `/color_grade_workflow` |
 | Cutting, trimming, ranges, variants, changelist | `resolve-edit` | `timeline-edit-kernel.md` | `/timeline_edit_workflow` |
-| Conform, relink, finishing QC, grade tracing | `resolve-conform` | `timeline-conform-interchange-kernel.md` | `/conform_workflow` |
-| Render, deliverable QC, media/provenance | `resolve-delivery` | `render-deliver-kernel.md` | `/delivery_workflow` |
+| Conform, relink, interchange, finishing checks | `resolve-conform` | `timeline-conform-interchange-kernel.md` | `/conform_workflow` |
+| Render, delivery targets, output checks | `resolve-delivery` | `render-deliver-kernel.md` | `/delivery_workflow` |
 | Fusion comps (titles, MG, VFX) | `resolve-fusion` | `fusion-composition-kernel.md` | `/fusion_workflow` |
 | Audio / Fairlight (tracks, buses, loudness) | `resolve-audio` | `audio-fairlight-kernel.md` | `/audio_workflow` |
 | Media pool ingest / organize / multicam | `resolve-media-pool` | `media-pool-ingest-kernel.md` | `/media_pool_workflow` |
@@ -58,9 +58,7 @@ index rather than their own skill:
 
   databases, settings, presets: `project_manager` compound tool →
 
-  `docs/kernels/project-lifecycle-kernel.md`. Offline DB read/patch: advanced
-
-  `project_read` / `project_db` (project CLOSED + quit/relaunch). Create and
+  `docs/kernels/project-lifecycle-kernel.md`. Create and
 
   restore projects through the MCP tool (`create_project`, `import_project`)
 
@@ -91,19 +89,13 @@ index rather than their own skill:
 
   copy/move/scope: `timeline_markers` → `docs/kernels/review-annotation-kernel.md`.
 
-  Offline audit/lineage: advanced `provenance`.
+
 
 - **Extension authoring** — install/remove Fuse/DCTL/Lua-Python plugins:
 
   `script_plugin` → `docs/kernels/extension-authoring-kernel.md`,
 
   `docs/authoring/`.
-
-- **Pipeline (DB-as-truth)** — YAML-authored canonical project DB, staged runs
-
-  with gates + provenance + drift: advanced `pipeline` tool →
-
-  `resolve-advanced/README.md`.
 
 ## Read the build before you promise a capability
 
@@ -165,19 +157,16 @@ offer the call and let it fail.
 
   grade/look/LUT/CDL/DRX, and preserve a recoverable grade version.
 
-- **Guards refuse rather than fabricate** on the advanced server — read a
-
-  "refused" message before retrying (usually wrong value space, log-encoded
-
-  frames, missing media, or a missing optional dep; call the advanced
-
-  `capabilities` tool).
+- **Guards refuse rather than fabricate** — read a "refused" message before
+  retrying (usually log-encoded frames, missing media, or a missing optional
+  dependency).
+- **Read back every change**: a return value alone does not prove the operation worked.
 
 ## Deeper references
 
 - `AGENTS.md` — canonical brief + the `## Domain Routing` index (all platforms).
-- `docs/SKILL.md` — operating reference for both servers.
-- `docs/kernels/` — per-action depth. `resolve-advanced/README.md` — offline catalog.
+- `docs/SKILL.md` — operating reference for the MCP server.
+- `docs/kernels/` — per-action depth.
 - `references/target-resolution.md` — confirm which timeline/clip the user means before adding or editing, the native read-only probe, and common placement mistakes.
 
 ## Tool selection (MCP first)
@@ -231,19 +220,6 @@ limits, read `docs/guides/resolve211-agent-guide.md`.
 | | `lut` | LUT file inspection, export, and verification |
 | | `dctl` | DCTL template creation, verification, and encryption |
 
-### Historical capability notes (v4.10.4)
-
-1. **Advanced Subtitle Engine & Formatting**:
-   - The upstream server's subtitle database module (subtitle-db.mjs) and subtitle track editing guide provide dedicated subtitle parsing, styling, and track safety.
-   - Presets and caption styles are governed by subtitle format modules (subtitle-captions.js, subtitle-preset.js, subtitle-style.js).
-   - Subtitle property guards prevent inadvertent mutations to audio and video tracks during subtitle editing.
-2. **Conform QC Suite & Synthetic Oracles**:
-   - Automated verification against synthetic edit fixtures in conform-qc, enabling offline conform verification before rendering or live delivery.
-3. **Execution Lifecycle & Thread-Safe Dispatch**:
-   - Multi-threaded tool dispatching with schema null-default safeguards.
-   - Robust Windows child-process text encoding and stdin discipline.
-
 ### Official Resolve scripting MCP (second line, before a hand-written script)
 
 If the `davinci-resolve` tool has no matching action, check the official Resolve MCP before writing a file in `scripts/`: `get_whats_new` (features newer than your training), `search_scripting_api` / `get_scripting_api` (confirm the method exists on this build), then `run_script` for a one-off. Use `run_script_unsafe` only with explicit user approval. Record the result in the `MCP-GAP:` line.
-

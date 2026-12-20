@@ -302,6 +302,24 @@
       "history_sessions": 0
     },
     {
+      "name": "davinci-mcp-install",
+      "tier": "supporting",
+      "path": "skills/davinci-mcp-install/SKILL.md",
+      "source": "project-authored",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
+      "name": "davinci-mcp-update",
+      "tier": "supporting",
+      "path": "skills/davinci-mcp-update/SKILL.md",
+      "source": "project-authored",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
       "name": "davinci-resolve-api",
       "tier": "supporting",
       "path": "skills/davinci-resolve-api/SKILL.md",
@@ -2056,13 +2074,13 @@
       "path": "AGENTS.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "af381ec8a1fa7d03c6a97f9563bec003f776e2bb90ba874f7c8c91eae3cb9d93"
+      "sha256": "57d3333b56d1fe81f9ec5b06d71663ad5df0458670dd0564884e83a49a4bc427"
     },
     {
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "0da03bd54907e2211705612c68d8e129e49e80a557d20eceabd9919bcc71a0ad"
+      "sha256": "9a7e5fcde4be061e23c09aa4dbf79a0fe601b679635f6e0d07a8e691d84b5e52"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -2086,27 +2104,27 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "d0046b58b9c7e98bd37579a8de4bb123c57d1939f7b28e1b241d988941a4d7ae"
+      "sha256": "daa0d916373d6b316ab84a29049b13bc6d7aa409d2e7c7da10a9f4140eb9beb1"
     },
     {
       "path": "docs/README.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\README.md",
       "source_sha256": "c255d0727829846b697d281c23948566be4a8e386eec561d401a32fdc01e82e2",
       "kind": "mcp_reference",
-      "sha256": "4dfeb44e0f7184bf4cff221387b3667e03d2bbb08e489f475e1e9a58e39ccc00"
+      "sha256": "ed7ccffe8e8f7710b7e00933d2030494290d10939a05f57ef783c213451c5872"
     },
     {
       "path": "docs/REVIEW.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "d3afa1d7a117a8072ebbc780ee3522b305e26107fac221dbd6509f3a786adc16"
+      "sha256": "d108763c05a5ed3f13a05821be60ce67274bf456b9b8f665225bff100221ccdb"
     },
     {
       "path": "docs/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\SKILL.md",
       "source_sha256": "c324d0bd3dc0437292603277b7ea9f04592f3208c00fde72a3d790bef445a440",
       "kind": "mcp_reference",
-      "sha256": "19f815d7fde9025cfe350df64e20d3edb07ee2075450c3e4d4b6f95a771d9e6e"
+      "sha256": "f62f705b5b46d4a07d4b13c5583f5476496b0c44dc498288654df3aa9f4e2df3"
     },
     {
       "path": "docs/authoring/fuse-dctl-authoring.md",
@@ -2268,7 +2286,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\guides\\control-panel.md",
       "source_sha256": "d8d2e98ecf560a41a017a4d9f33cc9067e07d8b1a3c4fe004fc1e1e3b6da0454",
       "kind": "mcp_reference",
-      "sha256": "d8d2e98ecf560a41a017a4d9f33cc9067e07d8b1a3c4fe004fc1e1e3b6da0454"
+      "sha256": "bcf5e9b85f917646b72c14fe807553cad48f252e6cfbf42e59dd87e52754a49c"
     },
     {
       "path": "docs/guides/editorial-decision-guide.md",
@@ -2297,13 +2315,6 @@
       "source_sha256": "32bfb187c5dafdb78faaea304c11725c6836a6709b922c0763ad1b2227fb2917",
       "kind": "mcp_reference",
       "sha256": "8d9545ae19d38bb47b01f2bf9bb1fd873b0ddc9212b42f6f1c319e96df35a984"
-    },
-    {
-      "path": "docs/guides/native-drt-authoring.md",
-      "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\guides\\native-drt-authoring.md",
-      "source_sha256": "a0479171b1724c30e96160f19a45f9b39b598d4bcef148418454b435e210665e",
-      "kind": "mcp_reference",
-      "sha256": "a0479171b1724c30e96160f19a45f9b39b598d4bcef148418454b435e210665e"
     },
     {
       "path": "docs/guides/resolve211-agent-guide.md",
@@ -2552,21 +2563,21 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\README.md",
       "source_sha256": "56c8ee50d82d5b77a8b8966563d6887050859d9c2edd5ffef45d81cf1693761f",
       "kind": "mcp_reference",
-      "sha256": "d1213fa788001eafff035ee6f80a3e834ed2585d59bc73e46bd667be8dd8fab0"
+      "sha256": "31a6ae1bc3a4a1bc7fb016a83baff53b4b5dbd081242560acbd9672cf2b3cc14"
     },
     {
       "path": "docs/kernels/audio-fairlight-kernel.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\audio-fairlight-kernel.md",
       "source_sha256": "761b8436404dc776160bdd7cf9084a264af23a08ba2dbdecf7fb87f956e027a7",
       "kind": "mcp_reference",
-      "sha256": "f9da084bdc2207b4cdba25a3e3109b38658f65a544a98543fe15f22da552766d"
+      "sha256": "26097c2a2a7a85fcf04417e28be496917669295e78ae4ff1342882c7bdf116a4"
     },
     {
       "path": "docs/kernels/color-grade-kernel.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\color-grade-kernel.md",
       "source_sha256": "79da5bfe651bcc261cae1c3f1dc3c20e833e03b21b3596c37f08d08c5b1f4f7e",
       "kind": "mcp_reference",
-      "sha256": "2434ab145b06c0d22a3c4a0e3806dc33c3d9ec77ae58a0484db15c743ce64bce"
+      "sha256": "03bab401af22887de4c0281d92aab489ae7eaf1b9aba0622011a2f1c865e634e"
     },
     {
       "path": "docs/kernels/extension-authoring-kernel.md",
@@ -2580,14 +2591,14 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\fusion-composition-kernel.md",
       "source_sha256": "32c46d0aadb78dc0a3b05fd118a6861e0b6df057d906cdfed7ff866a889741d9",
       "kind": "mcp_reference",
-      "sha256": "be62e59aca6b9644119871728ad6556bb5b6dec5e724583c102fd31d344f5d34"
+      "sha256": "bbcd39ddce3137793c804ea8e86a63bd75314b31e0d549e18514e7d44f06802a"
     },
     {
       "path": "docs/kernels/media-pool-ingest-kernel.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\media-pool-ingest-kernel.md",
       "source_sha256": "49e2333501af2bec03fa77b0d4366b3c658687e9d4261ee28680e1b8a03f8393",
       "kind": "mcp_reference",
-      "sha256": "61c7dfdff608867f95228406065e1f883cd4ad891b18cceff1f37027a19550ae"
+      "sha256": "f2618f859e19b4a0bb96fdabbcf30714eb209da8b3cc97b202f0e3902c96e720"
     },
     {
       "path": "docs/kernels/project-lifecycle-kernel.md",
@@ -2601,7 +2612,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\render-deliver-kernel.md",
       "source_sha256": "eef7538aa174a8c78ac0b3c65fe3dd351cceb87be16b858e2b3de511a40e59f8",
       "kind": "mcp_reference",
-      "sha256": "12beccd5882d945ab6b1799053cec618c909b4e13a14826d0a7a385db5511551"
+      "sha256": "a6eccc0ef29fc490173c062f2621af99e98617a9efdaf02690fe426d77485a38"
     },
     {
       "path": "docs/kernels/review-annotation-kernel.md",
@@ -2615,14 +2626,14 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\timeline-conform-interchange-kernel.md",
       "source_sha256": "4e667fd6b01206f70d15c7b919447c525772ab156c880b2419cf2ec0d8da8996",
       "kind": "mcp_reference",
-      "sha256": "d95eea183085a1ac193e1ed1ff2f4667fdeb93613571fbce1c6615aeccccd3fe"
+      "sha256": "52e8c6df38632679c1b5ef5b30414185dab37df7d9e8153782a6e288b3983b39"
     },
     {
       "path": "docs/kernels/timeline-edit-kernel.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\timeline-edit-kernel.md",
       "source_sha256": "acf9d4c23bfd75ad337f10286e4b46bbd7d5386a024e2a4b3424d66a55cb32e9",
       "kind": "mcp_reference",
-      "sha256": "07c3ff1e7d01fafb0456b8836eb71a00e64b6bc6131e06729350bd5b4fa5dce1"
+      "sha256": "6e04da9654c6a0f940a12b4560ece33cad77a6eaf422b9c3bf7acad51ae4b429"
     },
     {
       "path": "docs/notes/codec-plugin-notes.md",
@@ -2682,7 +2693,7 @@
       "path": "docs/reference/api-limitations.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "c23f985d1efae0dd42889f79530f7325c128c178ae76d10ef206d5cebb4fb02e"
+      "sha256": "d6f4c9aa706670580c432fa089352957c45440ee6baa2645258f73149dd2b23a"
     },
     {
       "path": "docs/reference/evidence/complex-relink_gui-20260801.json",
@@ -4024,13 +4035,6 @@
       "sha256": "bb008f2a33d918ab36fbff66b321b9080a86314a01b96e0f5dda49e83f1b3089"
     },
     {
-      "path": "docs/upstream-licenses/advanced-LICENSE",
-      "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\resolve-advanced\\LICENSE",
-      "source_sha256": "7d064ba57dc21d994cc0139a1baba04284d5fabe9a05b5952d933e23b535ed53",
-      "kind": "license",
-      "sha256": "7d064ba57dc21d994cc0139a1baba04284d5fabe9a05b5952d933e23b535ed53"
-    },
-    {
       "path": "docs/upstream-licenses/claude-shorts-LICENSE",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4103,27 +4107,6 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "f464f342bd5c13fc7499d912de9725b6da45d23ce88109619f6f6e9fd8336fee"
-    },
-    {
-      "path": "resolve-advanced/README.md",
-      "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\resolve-advanced\\README.md",
-      "source_sha256": "294f68433d1b56ba491d4a497e0b565fa60d67430fb6c9acd62e5219cc65082d",
-      "kind": "mcp_reference",
-      "sha256": "294f68433d1b56ba491d4a497e0b565fa60d67430fb6c9acd62e5219cc65082d"
-    },
-    {
-      "path": "resolve-advanced/vendor/drx-parameters/CALIBRATION-STATUS.md",
-      "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\resolve-advanced\\vendor\\drx-parameters\\CALIBRATION-STATUS.md",
-      "source_sha256": "9bade7c7067b3eb51360bc48a15880ee65cd0fc28879400ab03c134dd766a2ee",
-      "kind": "mcp_reference",
-      "sha256": "9bade7c7067b3eb51360bc48a15880ee65cd0fc28879400ab03c134dd766a2ee"
-    },
-    {
-      "path": "resolve-advanced/vendor/drx-parameters/DRX-VALUE-SCALING.md",
-      "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\resolve-advanced\\vendor\\drx-parameters\\DRX-VALUE-SCALING.md",
-      "source_sha256": "c942d6dd81816e09e52c41f08ab80c76f5add3d610f9054cdc94c8512cc02f92",
-      "kind": "mcp_reference",
-      "sha256": "c942d6dd81816e09e52c41f08ab80c76f5add3d610f9054cdc94c8512cc02f92"
     },
     {
       "path": "scripts/INDEX.md",
@@ -4321,7 +4304,7 @@
       "path": "scripts/build_wiki_graph.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "179a5379afcff7e62f3e117525e921401ea7e249aea2b10e774fbcb561611492"
+      "sha256": "6a10b69f657dd97bbce4e5a84fb4d16691be7fcaf355b04b83530fd297191fe7"
     },
     {
       "path": "scripts/caption_lint.py",
@@ -4971,7 +4954,7 @@
       "path": "scripts/refresh_skill_manifest.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "48f8cf60b13305ddffdfe016e8ace9a438cd10e96437a91d74ed8b886f7bb28c"
+      "sha256": "7111a5be1e2dd32daee01e4c27526affae33a47dc9d77e56f05568ff924a37fb"
     },
     {
       "path": "scripts/release.py",
@@ -5103,7 +5086,7 @@
       "path": "scripts/sync_readme_skills.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "a02372b266263ca93b5c00fc6db9025846dd177eff27df333620cf904c1bed88"
+      "sha256": "bcc51f200c2e4e0027657e4be98dfb4a5ca54908bc97d3780d978a2b38691541"
     },
     {
       "path": "scripts/verify_review_resume.py",
@@ -5115,7 +5098,7 @@
       "path": "scripts/verify_skill_bundle.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "8f64cc21295b06f2c855801848b8581bc44a4eb65e0479fe01f87e72e1af0685"
+      "sha256": "2ff4d0b036ee33de6e842550ba24215d90c96968befde883717b9c86cb3fc924"
     },
     {
       "path": "scripts/verify_srt_on_timeline.py",
@@ -5277,13 +5260,13 @@
       "path": "skills/agent-edite-skills-catalog/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "ea7ea0293aecced3a55e5528373dc825f12c0af076ce26c6d331bf980315e45e"
+      "sha256": "08c13dc49f5af2f8b4972d88f3e5410c67a44818eb8e5ab9f09cfe4cb6dd1714"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/domain-resolve-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "f055baf49326c64537c4e5c35776803f0e6d6ec58f6df6cbe13f77cd52f69798"
+      "sha256": "7f5e6c09a98754fd141549d98188a545e07c9007119d8749b0149db2b8b294fc"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/governance-and-conventions.md",
@@ -5295,7 +5278,7 @@
       "path": "skills/agent-edite-skills-catalog/references/resolve-domain-depth.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "4c6e220d0a50ff5fb01bcc1eb4f034e38255111b6840bc7408c45bce53bb8d2e"
+      "sha256": "919f092b311edf77e5a71e7c14527ec6c0e8a9f3d18934da6e286642e849bcf6"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/skill-authoring-rules.md",
@@ -5626,6 +5609,18 @@
       "source": "project-authored",
       "kind": "editing_skill_reference",
       "sha256": "e141921009729e3a2a8c5ed782351bb0acfff5db1f941b0dc60cd3cae8f6940d"
+    },
+    {
+      "path": "skills/davinci-mcp-install/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "4a50e1494b82c75480bc23129b47fa6cd8d54ed7cefb112ecc1986e939a3608c"
+    },
+    {
+      "path": "skills/davinci-mcp-update/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "a09e3df8d733eccf21ccbe80c04edf0bb7c1be8e5179a9037c956df49afdbdc5"
     },
     {
       "path": "skills/davinci-resolve-api/SKILL.md",
@@ -11520,7 +11515,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-audio\\SKILL.md",
       "source_sha256": "3734a5f38e8c01063e37258bdb516676d5c2ec09096512075016e9767ea5e0fb",
       "kind": "editing_skill",
-      "sha256": "5ca78a752d30ecfc9423e46a15544f77e98431898373831696039eec21194649"
+      "sha256": "154afdc1a648db9a339d9ef693d684920d94297da61a4f1206f941c70115d2ca"
     },
     {
       "path": "skills/resolve-batch-export/SKILL.md",
@@ -11538,7 +11533,7 @@
       "path": "skills/resolve-clip-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "71d4d068da3014d648578fa99f9cfe5401d729888ab968b154e69fe997a03e8d"
+      "sha256": "4ebf9c3c43e56f56f8a7a68aa0fb99dd3b3c7158cd8308b8a8719c18e6913a15"
     },
     {
       "path": "skills/resolve-clip-editing/references/assembly-and-tightening.md",
@@ -11556,7 +11551,7 @@
       "path": "skills/resolve-clip-editing/references/interchange-and-drt.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "78430192503319cdebd6a476ec5685ae625d2a6252e1a9d2abc32cd9728ba851"
+      "sha256": "0079d157ebd121e1c2338fd5cccbe1bdbc9e5afc1ae04780f5c75f735aab7f6e"
     },
     {
       "path": "skills/resolve-clip-editing/references/live-cut-operations.md",
@@ -11574,35 +11569,35 @@
       "path": "skills/resolve-clip-editing/references/verification-and-safety.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "247d452c0d580d81f4d5151ab209ea8d1a4b2def6bc2de24c80c5022bd717125"
+      "sha256": "6028706e12538f8e1b41e2a78376d3e74fdeb604c38ff89bea8d12daedac0946"
     },
     {
       "path": "skills/resolve-color/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-color\\SKILL.md",
       "source_sha256": "5a14db0b06c97e63fc2f18c857f03ec8cc5f92e2d1f6ca8b1225c3ebcc374310",
       "kind": "editing_skill",
-      "sha256": "2de09db45c48cf50558de0b337d64caafe60b0c600340763d3831aa933e52085"
+      "sha256": "53188bd14e55881def529be78132b7d071106a9e77aabd5258b3a0d86c6d8ed3"
     },
     {
       "path": "skills/resolve-conform/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-conform\\SKILL.md",
       "source_sha256": "4b78ad0092111cbefa153be2b4a60e85cfde5f664be69bb0ddfe5c2429c3a0e0",
       "kind": "editing_skill",
-      "sha256": "aeb6439658c6d129e6c4ae98bab0cb51f2ea04b53b31bc773325b267e97e6d61"
+      "sha256": "b04f356649fae080e033f577d288290e34feef48fd4f7316e540d008c865a459"
     },
     {
       "path": "skills/resolve-delivery/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-delivery\\SKILL.md",
       "source_sha256": "ea471434a6acabd8430d58d3622d175b15ceb7f641070aec9b12cba8c95c3dd8",
       "kind": "editing_skill",
-      "sha256": "f6f4bcabdb8a93e87b23ffb1611c7bf006406585b89f235320e18f3bba2a270a"
+      "sha256": "4e535237fa2c8fe951fcff940d6ab394e1345bb51d1761b4ec92171334a58d37"
     },
     {
       "path": "skills/resolve-edit/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-edit\\SKILL.md",
       "source_sha256": "ebe03e21a12e3be91441231749a8cd328cb4e7beac6adaf7468b7b8aad847b63",
       "kind": "editing_skill",
-      "sha256": "96e4d511bc79872900a2c6129b30f5735a5a87916fe2fcc7f4f1a783475da2fb"
+      "sha256": "27e7476affb4dc0a54aa276b8093c92892fe1492cd46bfb7d320a5ca47133d9d"
     },
     {
       "path": "skills/resolve-folder-cover-batch/SKILL.md",
@@ -11615,7 +11610,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-fusion\\SKILL.md",
       "source_sha256": "ed18e1b025ef9b27afbc9115327df54bfc287c591d7948e8403390ec59280b4b",
       "kind": "editing_skill",
-      "sha256": "e64c377d3ff89c962e3d9df380b4bf29164efa3933e6c9162d01ba2dd863864f"
+      "sha256": "9aecc983db58396138095c3fdb9b227846f5d469ce052915ffb6fec8b5e7a9bb"
     },
     {
       "path": "skills/resolve-highlight-batch-production/SKILL.md",
@@ -11628,7 +11623,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-mcp\\SKILL.md",
       "source_sha256": "a575eba2344824bf6ad6e077d7873e547279cc655a93a0cc37a47139178aa8a6",
       "kind": "editing_skill",
-      "sha256": "092959a122350baa11f7960176d4e09fef91e5603d1c3989df2fe4a23de8135a"
+      "sha256": "ae4b0b986a38c676e6c6df379492fed99b594f40b2435aa93e9cf42f801b59f7"
     },
     {
       "path": "skills/resolve-mcp/references/target-resolution.md",
@@ -11642,14 +11637,14 @@
       "source_sha256": "98359bc82e20de38dcabb0d6ce330ed9209ff735d097fde5599d001ebf63e743",
       "kind": "editing_skill",
       "local_amendment": "Agent-neutral wording; mechanics unchanged.",
-      "sha256": "078a2ca10a39b8c4cac70b612fe63f0768ea52257697786d75bb1e30ad9f5815"
+      "sha256": "085d4f1443f0658fce3917c42d950d3d901ba21646c97ea621838c1b2bec7a4f"
     },
     {
       "path": "skills/resolve-media-pool/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-media-pool\\SKILL.md",
       "source_sha256": "2ede4db63c156a2899c85bae8ea11db7bf83f71e79246b49d00149f305f0f3f6",
       "kind": "editing_skill",
-      "sha256": "a5d9241a19fa9625c6bc83c2484348cfa02a27977553a6e43044b9bd214711e9"
+      "sha256": "5c807c30df535019ca50951ca8a15a6b5ba49bf44b9441e1e404418ee7af6342"
     },
     {
       "path": "skills/resolve-mitr-subtitle-presets/SKILL.md",
@@ -13966,7 +13961,7 @@
       "path": "tests/test_sync_readme_skills.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "620a770356d88304f9565fcff3d30f5ca0700709c73b996d8eeac355b1c9a843"
+      "sha256": "30214355178dccc23cd4668809f4185671051c2c85522144b6b5cb02c2b352a0"
     },
     {
       "path": "tests/test_validation_regressions.py",
@@ -14434,15 +14429,47 @@
     {
       "path": "scripts/resolve_recover.py",
       "reason": "taskkill ที่ล้มเหลว (Resolve รันแบบ admin) ให้หยุดและแจ้งแทนการเปิดซ้ำ"
+    },
+    {
+      "path": "skills/agent-edite-skills-catalog/SKILL.md",
+      "reason": "Refresh Resolve MCP catalog after removing retired Advanced routes"
+    },
+    {
+      "path": "skills/agent-edite-skills-catalog/references/domain-resolve-skills.md",
+      "reason": "Replace retired Resolve Advanced routing with current MCP map"
+    },
+    {
+      "path": "skills/agent-edite-skills-catalog/references/resolve-domain-depth.md",
+      "reason": "Document current Resolve MCP schema and capability boundaries"
+    },
+    {
+      "path": "docs/kernels/audio-fairlight-kernel.md",
+      "reason": "Remove unsupported Advanced loudness actions from current MCP reference"
+    },
+    {
+      "path": "docs/kernels/color-grade-kernel.md",
+      "reason": "Remove unsupported Advanced numeric QC actions from current MCP reference"
+    },
+    {
+      "path": "docs/guides/color-decision-guide.md",
+      "reason": "Clarify current grade review and numeric QC boundaries"
+    },
+    {
+      "path": "skills/resolve-media-analysis/SKILL.md",
+      "reason": "Remove unsupported Advanced grade analysis route"
+    },
+    {
+      "path": "README.md",
+      "reason": "Document installed MCP locations and sync the current skill versions"
     }
   ],
   "counts": {
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1986,
-    "supporting_skills": 156,
-    "active_skills": 173
+    "manifest_files": 1983,
+    "supporting_skills": 158,
+    "active_skills": 175
   },
   "bundle_version": "0.20.1",
   "excluded_repository_paths": [

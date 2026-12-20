@@ -1,7 +1,6 @@
 # Verification, safety, and the batch pipeline
 
-Source: `AGENTS.md`, `docs/guides/native-drt-authoring.md` (verification
-checklist), `docs/guides/headless-edit-loop.md`, `scripts/README.md` references,
+Source: `AGENTS.md`, `docs/guides/headless-edit-loop.md`, `scripts/README.md` references,
 `skills/resolve-*` safety sections.
 
 ## The one rule that covers everything

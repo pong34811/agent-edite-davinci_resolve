@@ -77,9 +77,10 @@ actions **above** the connection check, and every not-connected error carries an
   resolution?)` — write an importable timeline from a file-path clip plan.
   Targets, in preference order:
   - **`drt`** (default) — Resolve-native, carries track structure. Stamped at project
-    version 17 (Resolve 21.0); older builds need the advanced server's
-    `drt(action='downgrade')`. Verified map: 18.0.4 → 11, 19.1.x → 14, 21.0 → 17.
-  - **`otio`** — round-trips through this repo's own parser and carries gaps, per-clip
+    version 17 (Resolve 21.0); this
+    repo has no tool to stamp it down, so use `otio` or `edl` for older builds.
+    Verified map: 18.0.4 → 11, 19.1.x → 14, 21.0 → 17.
+  - **`otio`** — carries gaps, per-clip
     speed, and transitions. The target to pick when the plan has retimes.
   - **`edl`** — CMX3600: video cuts and M2 speed, nothing else.
 - `offline_fallback_capabilities()` — whether authoring is available here, and why not
@@ -102,9 +103,8 @@ Two warnings the result can carry, both for failures that are otherwise silent:
 - `retimes_flattened` — a `.drt` has no per-clip speed field, so retimes flatten to 100%
   forward. Every event that lost one is named; author OTIO to keep them.
 
-Authoring runs in Node against `resolve-advanced/server/author-interchange.mjs` rather
-than a second Python writer — two writers to keep in agreement means the one that drifts
-is always the copy nobody runs. Without Node it refuses and says so.
+Authoring runs in Node through a dependency folder inside the MCP **install**, not this
+repo. Keep that folder. Without Node the action refuses and says so.
 
 ## Boundaries
 
@@ -123,54 +123,6 @@ is always the copy nobody runs. Without Node it refuses and says so.
 - Export and import helpers require temp paths by default because they write
   interchange artifacts.
 
-## Advanced (offline) server — the conform QC engine
-
-The live actions above operate on a *running* Resolve. The companion advanced
-server (`davinci-resolve-advanced`, see `resolve-advanced/README.md`) does the
-finishing-grade conform work with **no Resolve running**, against `.drt`/`.drp`
-files and the project DB.
-
-- **`conform`** — offline conform/relink QC with **frame-oracle math, not
-  filename matching** (it catches a clip relinked to the wrong-but-similarly-named
-  source). Also: reverse/retimed subclip DB repair (reversed `source_start` =
-  `masterFrames − 1 − endoffset`, live-validated), sequence lineage store + diff +
-  rollback (hashed snapshots), and per-cut frame QC (oracle-frame vs
-  reference-render, scale-corrected, red/yellow/cyan verdicts; each cut is
-  compared clear of its transition windows, and Resolve's own FCP7 export
-  ingests with its `-1` edges resolved and its missing ticks tolerated).
-- **`color_trace`** — cross-project clip matching on media identity (pool id /
-  file path / reel / file name + source-range overlap; names last), from a
-  `Project.db` or an exported `.drp` (the Postgres/network-library route) → a trace
-  plan with a lossless `.drx` per graded match and a `plan.json`. The live half
-  is `timeline_item_color.apply_trace_plan` (dry-run resolution table → one
-  confirm_token → ApplyGradeFromDRX per resolved clip, timeline archived first).
-  Pairs with the color kernel's `drx grade_transfer` for single looks.
-- **`offline_ref`** — offline-reference clips have **no scripting API** but live
-  inside `.drp`/`.drt` as `<OfflineClip>` entries; patch them here.
-- **`editorial`** — `parse_interchange` (EDL/OTIO/XMEML natively; **AAF via pyaaf2**,
-  multi-layer Avid turnovers included — honest refuse only when pyaaf2 is absent),
-  `turnover_changelist` (moved/retimed/trimmed/replaced/new/gone plus transitions
-  added/dropped/changed with fade in/out, with timing guards),
-  `conform_manifest`, `marker_roundtrip`.
-- **`drt` / `project_db`** — timeline file authoring and DB patching.
-
-Gotchas the live path shares:
-
-- **XML import via the scripting API goes _offline_** (missing-media/generators
-  abort). Use `import_timeline_checked` with media **sanitize** (FCP7/FCPXML) so
-  the API imports with links intact, then exact-path relink. Restart a running MCP
-  server to pick up the sanitize fix.
-- **`.drt` version.** For DaVinci Resolve 19.1.3, set `DbPrjVer` 17 → 16 when
-  authoring a `.drt`.
-- **`project_db` patches** require the project **CLOSED** plus
-  `iConfirmProjectClosed:true`; writes auto-back-up and read-back verify. Resolve
-  caches open projects — **fully quit and relaunch** after patching.
-- **Deps.** `better-sqlite3` gates lineage/reverse/DB; `sharp`/ffmpeg gate frame
-  compare — call the advanced `capabilities` tool.
-
-See the `resolve-conform` skill (`skills/resolve-conform/SKILL.md`) for the
-craft ↔ live ↔ offline routing.
-
 ## Live Probe
 
 Run the live boundary probe with:
@@ -187,3 +139,10 @@ generated media.
 
 Use `--keep-open` only when you intentionally want to inspect the disposable
 project by hand.
+
+## Live import gotcha
+
+- **XML import via the scripting API goes _offline_** (missing-media/generators
+  abort). Use `import_timeline_checked` with media **sanitize** (FCP7/FCPXML) so
+  the API imports with links intact, then exact-path relink. Restart a running MCP
+  server to pick up the sanitize fix.

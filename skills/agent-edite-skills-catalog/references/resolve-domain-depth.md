@@ -1,9 +1,9 @@
-# Resolve domain depth — build gates, offline catalogs, gotchas
+# Resolve domain depth — build gates and gotchas
 
 Source: `skills/resolve-*/SKILL.md` (v0.3.0 family). Companion to
 `references/domain-resolve-skills.md`, which carries the routing table and the
-shared rules. Load this one when a domain task needs the specific gate list, the
-offline action catalog, or the gotcha that bites.
+shared rules. Load this one when a domain task needs the specific gate list or
+the gotcha that bites.
 
 ## The gate-reading ritual every domain skill repeats
 
@@ -15,11 +15,8 @@ offering a gated surface; `check_version_support` asks about one named symbol.
 - A symbol with no gate returns `unknown`, which means **probe it**.
 - Probe with `name in dir(obj)`, **never bare `hasattr`**: on a Resolve object
   `hasattr` returns `True` for every name, real or invented.
-- The offline `drx` / `project_db` / `conform` / `drt` / `media` routes are **not**
-  version-gated — they read and write files, so they work regardless of the build
-  attached, and are the fallback when a live surface turns out to be missing.
 
-## `resolve-color` — gates, catalog, gotchas
+## `resolve-color` — gates and gotchas
 
 Gated: `TimelineItem.ResetAllNodeColors` (20.2) — if absent, clear node colors one
 at a time via the `graph` node-color setter, or leave them.
@@ -33,29 +30,7 @@ after any temporary bypass, preserve a recoverable grade version, and report whi
 frames informed the change. Never grade from metadata, graph availability, or a
 style label alone unless the user explicitly asks for a blind/global pass.
 
-**Offline `drx` catalog** (frame-stats → arithmetic → `.drx`; all local,
-deterministic, and they **refuse** to fabricate a match rather than emit a silent
-no-op; extraction and apply are the caller's job):
-
-| Intent | Action |
-|---|---|
-| Match toward a reference still | `match_to_reference` (affine mean/std, skin-line gated, luma-preserving) |
-| Within-camera drift | `level_clips` (exposure/WB to a group hero) |
-| Cross-camera skin cohesion | `skin_match` (skin-gated; throws on log/wrong-space frames) |
-| B-roll cohesion | `shot_match` (gray-world neutralize or hero match) |
-| Known-neutral patch / gray card | `white_balance_match` |
-| Black/white points to a hero | `contrast_normalize` |
-| Saturation cohesion | `saturation_match` |
-| Shadow cast | `black_balance` |
-| Import ASC CDL (`.cc`/`.ccc`/`.cdl`) | `cdl_io` |
-| Copy a Body look | `grade_transfer` |
-| Attach a `.cube` LUT to a node | `lut_apply` |
-| Season/host look | `author_look` / `carry_look` |
-| Read frames | `scope_read` (parade/vectorscope/black-balance/clip%), `intent_tags` (low_key / motivated_warm, to exclude from neutralize), `gamut_legal` (broadcast-legal, measurement only) |
-| Verify | `verify_grade` (intended vs applied → landed/drifted/missing) |
-
-**Did the grade damage the image?** `verify_grade` asks *did Resolve apply what I
-asked*; `media_analysis(action='assess_grade', params={source_path, graded_path |
+**Did the grade damage the image?** A readback shows that Resolve applied the grade; `media_analysis(action='assess_grade', params={source_path, graded_path |
  lut_path, time_seconds, working_space})` asks *is the result any good* — a grade
 can land perfectly and still be flat, milky, crunchy or banded. Deterministic
 numpy on a decoded frame of the **real** result (a rendered file, or the source
@@ -66,25 +41,14 @@ interpolation and encode rounding are where banding is introduced. Returns
 `noisy`, `clipped`, `posterized`, `banding`. **Display-referred only** — ACEScct /
 S-Log3 / LogC are *refused*, not converted; convert first, then re-run.
 
-Cross-server gotchas:
+Gotcha:
 
-- **Grade value space** — `drx` `generate`/`merge` default to `space:'ui'`
-  (Resolve PANEL units; saturation 0–100, neutral 50). Pass `space:'drx'` only for
-  raw internal floats. Decoded values are ground truth only for the calibrated
-  set — check the `valueFidelity` marker.
-- **Hue-axis curves** — naive `[0,1]` point lists are auto-canonicalized into the
-  verified bezier cage. If a result carries a `warnings` array, the curve went
-  through raw and will render **FLAT** — surface it, do not ship silently.
 - **Apply targeting** — `safe_apply_drx` defaults to video track 1 / item 0;
   **always pass `track_type`/`track_index`/`item_index` explicitly**, and grab a
   still/`.drx` backup first (it does not snapshot). `ApplyGradeFromDRX`
   *replaces* the graph — no append mode.
-- **Relayout ("Cleanup Node Graph", no UI API)** — single clip live: grab still →
-  `drx(action="relayout")` → `graph.reset_all_grades` → `safe_apply_drx` with
-  explicit indices (a same-structure apply keeps the OLD layout, so the reset is
-  required). Whole project offline: `project_db(action="relayout_node_graphs")`.
 
-## `resolve-conform` — gates, engine, gotchas
+## `resolve-conform` — gates and gotchas
 
 | Surface | Needs | If absent |
 |---|---|---|
@@ -106,64 +70,28 @@ media: `detect_missing_media` → `build_relink_plan` (read-only, bounded; skips
 broad scans when the source volume is unmounted) → execute only via
 `media_pool.safe_relink` with approved paths.
 
-**Offline `conform` engine** QCs a conform with **frame-oracle math, not filename
-matching** — it catches a clip that relinked to the wrong-but-similarly-named
-source. It also does: reverse/retimed subclip repair (reversed `source_start` =
-`masterFrames − 1 − endoffset`, live-validated, DB-level repair); sequence lineage
-store + diff (hashed snapshots, rollback); per-cut frame QC (oracle-frame vs
-reference-render, scale-corrected, red/yellow/cyan verdicts — each cut judged at
-the first frame CLEAR of its transition windows, because inside one the reference
-is a blend or black for a fade); and reference-render compare (`REF_OFFLINE`
-verdict when a burn-in-free reference exists).
-
-**Carrying grades across a re-conform** — native ColorTrace keys on
-timecode/name/order inside one project and gives up on renames, reorders, retimes
-and stringouts. The MCP path is two calls:
-
-1. Advanced server, no Resolve needed: `color_trace plan` with
-   `sourceProjectName`/`sourceTimeline` (graded) and
-   `targetProjectName`/`targetTimeline` (the new cut), plus `emitDir` under the
-   system temp dir. Projects in a **Postgres / network / cloud library** have no
-   `Project.db`: export each with `project_manager safe_project_export`
-   (`allow_non_mcp_name: true`, works without loading the project) and pass
-   `sourceDrp` / `targetDrp` instead. It matches on media identity (pool id / file
-   path / reel / file name + source-range overlap) and only falls back to names.
-   Read `summary.byMethod`, `ambiguous`, and each match's `confidence`; it writes a
-   lossless `.drx` per graded match and returns `planPath`.
-2. Live server: open the target project and timeline, then
-   `timeline_item_color apply_trace_plan` with `plan_path` and `dry_run: true` for
-   the resolution table (every entry `apply` or `skip` + reason); re-call without
-   `dry_run` for a confirm_token, then with it to apply.
-
-Gotchas: for Resolve 19.1.3 set `DbPrjVer` 17 → 16 when authoring a `.drt` or the
-import can fail. `project_db` patches require the project **CLOSED** in Resolve
-plus `iConfirmProjectClosed:true`; every write auto-backs-up and read-back
-verifies, and Resolve caches open projects in memory — after patching, **fully
-QUIT and relaunch** Resolve or the change is invisible. AAF is an honest refuse in
-`editorial.parse_interchange`, not a silent empty result. Optional native deps gate
-some actions (`better-sqlite3` for lineage/reverse/DB, `sharp`/ffmpeg for frame
-compare) — call the advanced `capabilities` tool.
+**Resolve not reachable:** `timeline author_offline` writes an importable
+`drt` / `otio` / `edl` from a clip plan. The live operation still failed; say so.
 
 ## `resolve-delivery` — targets, render, QC
 
 **Delivery targets (the short path):** `list_delivery_targets` →
 `prepare_delivery_job(target, target_dir)`. Ask for `prores422hq_master`,
 `dnxhr_hqx_master`, `h264_1080p_web`, or an alias (`youtube`, `tiktok`, `avid`,
-`stems`). **One definition emits BOTH the Resolve render settings and the
-`deliverable_qc` spec** — QC the finished file against the returned `qc_spec`, do
-not hand-write a second spec.
+`stems`). **One definition emits BOTH the Resolve render settings and a matching `qc_spec`** — check the finished file against it, do not hand-write a
+second spec.
 
 - Format/codec resolve against the **live** matrix; an unsupported target fails
   with the available lists and never silently substitutes. Use
   `check_availability: true` to see what this install supports.
-- Image-sequence targets return `qc_spec: null` — `deliverable_qc` probes one file
-  and a sequence is many. Expected, not a gap.
+- Image-sequence targets return `qc_spec: null` — the spec describes one file and
+  a sequence is many. Expected, not a gap.
 - Bitrate is deliberately unset (Resolve has no bitrate key); pin quality yourself
   via `settings` if a spec demands it.
 - **Programme loudness is a separate projection** — a target names a standard via
   `overrides: {loudness_standard: "ebu_r128"}` and the resolve step returns a
-  `loudness_target` alongside `qc_spec`; hand `loudness_target.target` to advanced
-  `loudness_qc`. `render(action='list_loudness_standards')` lists them.
+  `loudness_target` alongside `qc_spec`; compare it with
+  `media_analysis measure_loudness` on the render. `render(action='list_loudness_standards')` lists them.
 
 Live render essentials: discover → validate → apply → queue:
 `probe_render_matrix` (formats/codecs/res) → `validate_render_settings` →
@@ -181,11 +109,8 @@ rather than replacing it, and a loaded preset carries more state than the keys y
 pass — an Audio Only preset plus an explicit `ExportVideo: true` is the classic
 way to ship a batch with the wrong output.
 
-QC tools **refuse rather than fabricate** — a "refused" result means missing file,
-wrong spec, or a metric it cannot honestly compute; read it, don't retry blind.
-`deliverable`/`media` QC needs **ffmpeg + ffprobe on PATH** (GPL, not bundled) —
-call the advanced `capabilities` tool for live status. Deliverable gates never
-auto-clear; surface the per-field verdict to a human.
+Verify the finished file with `render verify_output` before deleting the job. A
+completed job alone does not prove that a usable file was written.
 
 ## `resolve-audio` — rough mix first, then buses
 
@@ -223,33 +148,19 @@ auto-corrected** — report them.
 - The **AI Audio Assistant** (one-click auto-mix) is not scriptable on any build —
   no method exists on `Resolve`, `Project`, `Timeline` or `TimelineItem`.
 
-## `resolve-fusion` — author offline, apply live
+## `resolve-fusion` — probe first
 
-| Job | Server | Tools |
-|---|---|---|
-| Build/edit a comp on a **running** timeline item | `davinci-resolve` (live) | `fusion_comp` (`probe_fusion_comp`, `safe_add_tool`, `safe_set_inputs`, `safe_connect_tools`, `fusion_boundary_report`) |
-| Author a `.comp` from a spec/template with **no Resolve open** | `davinci-resolve-advanced` | `fusion` (`generate`, `generate_from_template`, `list_templates`, `to_api_calls`) |
+Use `fusion_comp`: `probe_fusion_comp` / `probe_fusion_tool` → `safe_add_tool` →
+`safe_set_inputs` → `safe_connect_tools` → `fusion_boundary_report`. Tool availability
+and input readability vary by Resolve/Fusion build, and some inputs coerce or are
+write-only. Bulk mutation needs timeline scope, not the active Fusion page. Depth stays
+in `docs/kernels/fusion-composition-kernel.md`.
 
-Flow: author/verify offline (`fusion generate` / `generate_from_template` → a
-`.comp`, or `to_api_calls` → the ordered tool/input/connection calls) → apply live
-(`safe_add_tool` → `safe_set_inputs` → `safe_connect_tools`; the `to_api_calls`
-output maps directly onto those). **Probe first** (`probe_fusion_comp` /
-`probe_fusion_tool`) — tool availability and input readability vary by
-Resolve/Fusion build, and some inputs coerce or are write-only. Bulk mutation needs
-timeline scope, not the active Fusion page. Depth stays in
-`docs/kernels/fusion-composition-kernel.md`.
-
-## `resolve-media-pool` — verify offline, import live
+## `resolve-media-pool` — import and organize
 
 Live tools: `media_pool` (`safe_import_media|sequence|folder`, `organize_clips`,
 `normalize_metadata`, `safe_relink|unlink`, `link_proxy_checked`, `set_clip_marks`,
-`setup_multicam_timeline`). Offline `media` (needs ffmpeg + ffprobe on PATH):
-`ingest_verify` (hash seal / verify / dupes-by-hash — chain of custody),
-`media_inventory` (fps / codec / colorspace / TC + card-gap report), `sync`
-(picture↔sound TC alignment + drift / MOS), `relink_manifest`, `rename_plan`
-(**refuses camera originals**), `reel_normalize`, `turnover_package`,
-`project_hygiene`. Rule of thumb: **verify + inventory the card offline before
-importing, then import and organize live.**
+`setup_multicam_timeline`).
 
 - Non-media files are not imported; the kernel never creates proxies, transcodes,
   or derivatives of source media.
@@ -263,8 +174,7 @@ importing, then import and organize live.**
   server yet — a media-pool entry that *is* a timeline cannot be turned back into
   a timeline object on older builds. Check `resolve_control
   check_version_support` rather than assuming.
-- **Never rename or derive camera originals** without explicit approval;
-  `rename_plan` refuses them by design.
+- **Never rename or derive camera originals** without explicit approval.
 
 ## `resolve-media-analysis` — read-only, and the gates are Resolve's own AI
 

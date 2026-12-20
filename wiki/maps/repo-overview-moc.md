@@ -40,12 +40,6 @@ confidence: high
 
 - [wiki/raw/articles/karpathy-llm-wiki-pattern.md](../raw/articles/karpathy-llm-wiki-pattern.md)
 
-## Resolve Advanced
-
-- [resolve-advanced/README.md](../../resolve-advanced/README.md)
-- [resolve-advanced/vendor/drx-parameters/CALIBRATION-STATUS.md](../../resolve-advanced/vendor/drx-parameters/CALIBRATION-STATUS.md)
-- [resolve-advanced/vendor/drx-parameters/DRX-VALUE-SCALING.md](../../resolve-advanced/vendor/drx-parameters/DRX-VALUE-SCALING.md)
-
 ## Root
 
 - [AGENTS.md](../../AGENTS.md)
