@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.20.0 — README ลิสต์สกิลทั้งหมดพร้อมเวอร์ชัน
+
+### รายละเอียด
+- README.md ลิสต์สกิลครบทั้ง 186 ตัวในตาราง พร้อมคอลัมน์เวอร์ชัน หน้าที่ภาษาไทย และลิงก์ไป SKILL.md ของแต่ละตัว
+- แบ่งเป็นชุดหลักงานตัดต่อ 17 ชุด, ชุดเสริม 156 ชุด (13 หมวด: ไฮไลต์, Resolve workflow, ช่อง/ปก/YouTube, ซับ/SFX, HyperFrames, Motion, Three.js, ทีม/ความรู้, Ponytail, Superpowers) และชุดอ้างอิง 13 ชุด
+- สกิล 137 ตัวมีเวอร์ชันของตัวเอง อีก 49 ตัวแสดงเป็น — เพราะต้นฉบับไม่ได้ระบุเวอร์ชันไว้ (ส่วนใหญ่เป็น HyperFrames, Three.js และ Ponytail)
+- เพิ่ม `scripts/sync_readme_skills.py` อัปเดตคอลัมน์เวอร์ชันใน README จาก SKILL.md โดยอัตโนมัติ (ถ้าไม่มี `version` จะใช้ `package.json` ของสกิล แล้วรุ่นของชุด Superpowers ที่นำเข้า) และเตือนเมื่อมีสกิลตกหล่น เกิน หรือซ้ำ
+- เพิ่ม `tests/test_sync_readme_skills.py` และบันทึกสคริปต์ใหม่ใน `scripts/INDEX.md`
+- ตรวจแล้ว: `verify_skill_bundle.py` ok ไม่มี error (173 สกิลที่เปิดใช้) และ pytest ชุดที่เกี่ยวข้องผ่าน 39 ข้อ
+
+### Skill ที่อัปเดต
+- ไม่มี
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `README.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `scripts/INDEX.md`
+- เพิ่ม `scripts/sync_readme_skills.py`
+- เพิ่ม `tests/test_sync_readme_skills.py`
+
 ## v0.19.7 — ติดตั้ง LLM Wiki และเชื่อมโยง .md ทั้ง repo สำหรับ Obsidian
 
 ### รายละเอียด
