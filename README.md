@@ -56,7 +56,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
 ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `.agents/roles/`
 
-## ชุด Skills — 173 ชุดที่เปิดใช้ + 13 ชุดอ้างอิง
+## ชุด Skills — 173 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
 
 อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json` (ดูจำนวนจริงล่าสุดใน `docs/validation-report.json`)
 
@@ -311,9 +311,10 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`superpowers-writing-skills`](skills/superpowers-writing-skills/SKILL.md) | 7.0.0 | เขียนและทดสอบสกิล |
 | [`superpowers-diagnosing-superpowers`](skills/superpowers-diagnosing-superpowers/SKILL.md) | 7.0.0 | หาสาเหตุเมื่อ session superpowers ผิดพลาด |
 
-### ชุดอ้างอิง — 13 ชุด
+### ชุดอ้างอิง — 6 ชุด
 
 อยู่ที่ `docs/related-skills/` เป็นเอกสารอ้างอิง ไม่เปิดเป็น skill อัตโนมัติ
+สำเนา Superpowers รุ่นเก่า (6.4.2) 7 ชุดถูกลบแล้ว เพราะซ้ำกับชุดที่เปิดใช้ `superpowers-*` รุ่น 7.0.0
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
@@ -323,13 +324,6 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`grounded-citations`](docs/related-skills/grounded-citations/SKILL.md) | 1.2.0 | ตอบโดยอ้างอิงแหล่งที่ตรวจได้ |
 | [`blocked-page-recovery`](docs/related-skills/blocked-page-recovery/SKILL.md) | 1.0.0 | จัดการหน้าเว็บที่ดึงไม่ได้ (403/429, paywall) |
 | [`systematic-debugging`](docs/related-skills/systematic-debugging/SKILL.md) | 1.1.0 | หาสาเหตุบั๊ก 4 ขั้น |
-| [`superpowers-using-superpowers`](docs/related-skills/superpowers-using-superpowers/SKILL.md) | 6.4.2 | วิธีหาและเรียกใช้สกิล |
-| [`superpowers-brainstorming`](docs/related-skills/superpowers-brainstorming/SKILL.md) | 6.4.2 | คุยความต้องการและออกแบบก่อนสร้าง |
-| [`superpowers-executing-plans`](docs/related-skills/superpowers-executing-plans/SKILL.md) | 6.4.2 | ทำตามแผนใน session เดียว |
-| [`superpowers-dispatching-parallel-agents`](docs/related-skills/superpowers-dispatching-parallel-agents/SKILL.md) | 6.4.2 | แบ่งงานอิสระให้หลาย agent |
-| [`superpowers-test-driven-development`](docs/related-skills/superpowers-test-driven-development/SKILL.md) | 6.4.2 | เขียน test ก่อนโค้ด |
-| [`superpowers-systematic-debugging`](docs/related-skills/superpowers-systematic-debugging/SKILL.md) | 6.4.2 | หาสาเหตุบั๊กเป็นขั้นก่อนแก้ |
-| [`superpowers-verification-before-completion`](docs/related-skills/superpowers-verification-before-completion/SKILL.md) | 6.4.2 | ตรวจหลักฐานก่อนบอกว่าเสร็จ |
 
 ## โปรไฟล์ช่อง
 

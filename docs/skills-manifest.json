@@ -114,147 +114,6 @@
       "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
     },
     {
-      "name": "superpowers-brainstorming",
-      "tier": "related_archive",
-      "path": "docs/related-skills/superpowers-brainstorming/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming",
-      "history_evidence": [
-        {
-          "session_id": "20260919_201029_570d61",
-          "message_id": 408,
-          "title": "ใส่ซับไตเติลภาษาไทยในคลิป 3 คำต่อบรรทัด"
-        },
-        {
-          "session_id": "20260921_222041_063ba5",
-          "message_id": 967,
-          "title": "Add SFX BGM and GIF paths to video"
-        },
-        {
-          "session_id": "20260922_124046_ae2a2c",
-          "message_id": 1014,
-          "title": "Brainstorm 2026-09 video project"
-        }
-      ],
-      "history_loads": 53,
-      "history_sessions": 16,
-      "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
-    },
-    {
-      "name": "superpowers-dispatching-parallel-agents",
-      "tier": "related_archive",
-      "path": "docs/related-skills/superpowers-dispatching-parallel-agents/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\dispatching-parallel-agents",
-      "history_evidence": [
-        {
-          "session_id": "20260922_124046_ae2a2c",
-          "message_id": 1258,
-          "title": "Brainstorm 2026-09 video project"
-        },
-        {
-          "session_id": "20260922_124046_ae2a2c",
-          "message_id": 1477,
-          "title": "Brainstorm 2026-09 video project"
-        }
-      ],
-      "history_loads": 2,
-      "history_sessions": 1,
-      "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
-    },
-    {
-      "name": "superpowers-executing-plans",
-      "tier": "related_archive",
-      "path": "docs/related-skills/superpowers-executing-plans/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\executing-plans",
-      "history_evidence": [
-        {
-          "session_id": "20260925_110842_ab8ee8",
-          "message_id": 13198,
-          "title": "อัปเดต Timeline ของ Subtitle track ตามตัวอย่างกินแต่เซเว่นทุกวัน-vdo"
-        }
-      ],
-      "history_loads": 1,
-      "history_sessions": 1,
-      "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
-    },
-    {
-      "name": "superpowers-systematic-debugging",
-      "tier": "related_archive",
-      "path": "docs/related-skills/superpowers-systematic-debugging/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging",
-      "history_evidence": [
-        {
-          "session_id": "20260922_191646_c0985a",
-          "message_id": 2729,
-          "title": "ทำซับภาษาไทยสำหรับคลิปสั้น"
-        },
-        {
-          "session_id": "20260922_191646_c0985a",
-          "message_id": 2822,
-          "title": "ทำซับภาษาไทยสำหรับคลิปสั้น"
-        },
-        {
-          "session_id": "20260922_191646_c0985a",
-          "message_id": 2898,
-          "title": "ทำซับภาษาไทยสำหรับคลิปสั้น"
-        }
-      ],
-      "history_loads": 4,
-      "history_sessions": 2,
-      "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
-    },
-    {
-      "name": "superpowers-test-driven-development",
-      "tier": "related_archive",
-      "path": "docs/related-skills/superpowers-test-driven-development/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\test-driven-development",
-      "history_evidence": [
-        {
-          "session_id": "20260922_124046_ae2a2c",
-          "message_id": 1113,
-          "title": "Brainstorm 2026-09 video project"
-        },
-        {
-          "session_id": "20260922_124046_ae2a2c",
-          "message_id": 1332,
-          "title": "Brainstorm 2026-09 video project"
-        }
-      ],
-      "history_loads": 2,
-      "history_sessions": 1,
-      "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
-    },
-    {
-      "name": "superpowers-using-superpowers",
-      "tier": "related_archive",
-      "path": "docs/related-skills/superpowers-using-superpowers/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers",
-      "history_evidence": [],
-      "history_loads": 0,
-      "history_sessions": 0,
-      "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
-    },
-    {
-      "name": "superpowers-verification-before-completion",
-      "tier": "related_archive",
-      "path": "docs/related-skills/superpowers-verification-before-completion/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\verification-before-completion",
-      "history_evidence": [
-        {
-          "session_id": "20260925_110842_ab8ee8",
-          "message_id": 13272,
-          "title": "อัปเดต Timeline ของ Subtitle track ตามตัวอย่างกินแต่เซเว่นทุกวัน-vdo"
-        },
-        {
-          "session_id": "20260930_105144_2e208a",
-          "message_id": 14318,
-          "title": "Continue work from previous context"
-        }
-      ],
-      "history_loads": 2,
-      "history_sessions": 2,
-      "note": "Support context; not automatically loaded as editing skills. Bootstrap included as a dependency."
-    },
-    {
       "name": "systematic-debugging",
       "tier": "related_archive",
       "path": "docs/related-skills/systematic-debugging/SKILL.md",
@@ -2203,7 +2062,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "9abbe7c11af53b3e0e37ccadac73d8b5665f0ac99b5cf0057df862477fcd450e"
+      "sha256": "0da03bd54907e2211705612c68d8e129e49e80a557d20eceabd9919bcc71a0ad"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -3116,244 +2975,6 @@
       "source_sha256": "d9d8d1394c630bd83329cd54cd8f18e0e3cd140debe31c3ccf5d9667f054de07",
       "kind": "related_skill_archive",
       "sha256": "d399b3f6a85ba7f14bf59e7954013142c3f3737119e5e4a5c3470d1a13db36b1"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\SKILL.md",
-      "source_sha256": "a32d2255354775aa124855aa7100cf276bea096fff4ebb3a0edf57be216e6c72",
-      "kind": "related_skill_archive",
-      "sha256": "8b883cc136d60e304dbc2cc3c2e024f5416bb9d805b4ea3c1aec5b5012da3442"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/scripts/frame-template.html",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\scripts\\frame-template.html",
-      "source_sha256": "7b9418e9939dded0cf8e6a5549a18162b7c7e5495deeefa83a12f3394b81395d",
-      "kind": "related_skill_archive",
-      "sha256": "7b9418e9939dded0cf8e6a5549a18162b7c7e5495deeefa83a12f3394b81395d"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/scripts/helper.js",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\scripts\\helper.js",
-      "source_sha256": "43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3",
-      "kind": "related_skill_archive",
-      "sha256": "78c3a22dd5e799623cab8908b0b03e764404efde2d2edc94a8814cf450a09e81"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/scripts/server.cjs",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\scripts\\server.cjs",
-      "source_sha256": "ee89af11506ac4933324c89a2cfb36b391fe611f82efb9eeb3b814e40825145f",
-      "kind": "related_skill_archive",
-      "sha256": "ee89af11506ac4933324c89a2cfb36b391fe611f82efb9eeb3b814e40825145f"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/scripts/start-server.sh",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\scripts\\start-server.sh",
-      "source_sha256": "a4e5ae84275bcaacd2f84345afeabe59cf7b00ba080e123da7cc1fb226f12847",
-      "kind": "related_skill_archive",
-      "sha256": "526f3fc34bbdc56d97532d84bf861a1113f9f08fec6479c3553c13ec627c2448"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/scripts/stop-server.sh",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\scripts\\stop-server.sh",
-      "source_sha256": "0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf",
-      "kind": "related_skill_archive",
-      "sha256": "6a2f3f3b7ca84fde8ef3c43825d392e1f12126b52a93b42c4d4940779bac884d"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/spec-document-reviewer-prompt.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\spec-document-reviewer-prompt.md",
-      "source_sha256": "95a0a195de9d984be2fffa95bab16fc8c563bc296a9cfc5e9c29cb3ece0d7457",
-      "kind": "related_skill_archive",
-      "sha256": "793f2546815a28f2712f0dcb926ab96dc4a60145fbea6f9a08d88287ec8e15bc"
-    },
-    {
-      "path": "docs/related-skills/superpowers-brainstorming/visual-companion.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\brainstorming\\visual-companion.md",
-      "source_sha256": "6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2",
-      "kind": "related_skill_archive",
-      "sha256": "95a58903eeac8e247f75335d46d5cbbe29e041e1731a15ff89aec82e96a7c989"
-    },
-    {
-      "path": "docs/related-skills/superpowers-dispatching-parallel-agents/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\dispatching-parallel-agents\\SKILL.md",
-      "source_sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
-      "kind": "related_skill_archive",
-      "sha256": "fc9875393a1dcd6b649bf22d9ff62f3a02080c0ce365932451bc73e63d87ddab"
-    },
-    {
-      "path": "docs/related-skills/superpowers-executing-plans/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\executing-plans\\SKILL.md",
-      "source_sha256": "f38e8f2ddcf079f65493adc713c1fed78421dfaf5f4dbf6b3a6b2b1d95466e71",
-      "kind": "related_skill_archive",
-      "sha256": "9e0cf3924324bd93d2e3d5cbd242d623579c80b3d7fc9c9bfcd4c8240e5595df"
-    },
-    {
-      "path": "docs/related-skills/superpowers-executing-plans/scripts/task-done",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\executing-plans\\scripts\\task-done",
-      "source_sha256": "5896ebbb8c2a942a523913de6975b2a6334a27d0b9bc128cedad83bd2737792a",
-      "kind": "related_skill_archive",
-      "sha256": "5896ebbb8c2a942a523913de6975b2a6334a27d0b9bc128cedad83bd2737792a"
-    },
-    {
-      "path": "docs/related-skills/superpowers-executing-plans/scripts/task-start",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\executing-plans\\scripts\\task-start",
-      "source_sha256": "5eb4db5457bfe9d201712fd7322896afd2f7f12b277b563900331b4e2ddfb114",
-      "kind": "related_skill_archive",
-      "sha256": "5eb4db5457bfe9d201712fd7322896afd2f7f12b277b563900331b4e2ddfb114"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/CREATION-LOG.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\CREATION-LOG.md",
-      "source_sha256": "c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789",
-      "kind": "related_skill_archive",
-      "sha256": "397f122f115f994372a1805e30071fc0ad86c0dc1e427fbf5b5f1b14143399f5"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\SKILL.md",
-      "source_sha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
-      "kind": "related_skill_archive",
-      "sha256": "23f249e47a3a4b06c3a5030e37aaf3ced12a54f406782766b384ed127d21eca4"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/condition-based-waiting-example.ts",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\condition-based-waiting-example.ts",
-      "source_sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e",
-      "kind": "related_skill_archive",
-      "sha256": "0602407671f97439acc9e3cc2fe27ad42a22eb0dbca62f56d610fb223daadb0f"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/condition-based-waiting.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\condition-based-waiting.md",
-      "source_sha256": "e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26",
-      "kind": "related_skill_archive",
-      "sha256": "02aa854bd9e761f275e1450d7136ba60f1a4d103fe94b552fdce822dd3c99506"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/defense-in-depth.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\defense-in-depth.md",
-      "source_sha256": "1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7",
-      "kind": "related_skill_archive",
-      "sha256": "9407efcbd028a5ec45edfdf6692b988716c0a7b34d1fb5e05d60146171d8041e"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/find-polluter.sh",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\find-polluter.sh",
-      "source_sha256": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c",
-      "kind": "related_skill_archive",
-      "sha256": "31aa8bbab625ffae398c357de90fe3f4cb8f6dd39b23101bf81ef6dd53638b7c"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/root-cause-tracing.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\root-cause-tracing.md",
-      "source_sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8",
-      "kind": "related_skill_archive",
-      "sha256": "f6359a35f1c695f789fac7b08d46ae0bb74f9a24123f9add96a7de053019b9bb"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/test-academic.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\test-academic.md",
-      "source_sha256": "fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486",
-      "kind": "related_skill_archive",
-      "sha256": "51e07c1c56052a6c46cde8e7d42d6612598ea076f128086fd85911f4d2d3e8dd"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/test-pressure-1.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\test-pressure-1.md",
-      "source_sha256": "0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a",
-      "kind": "related_skill_archive",
-      "sha256": "fbf04219c44460e76d96642d7dc16960a2390936e0a6937d0b133e013fa55afb"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/test-pressure-2.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\test-pressure-2.md",
-      "source_sha256": "b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016",
-      "kind": "related_skill_archive",
-      "sha256": "fc6b2594bed3f2a15ece75d0a211b55cb9a4668d85b9873f2bab5ee54ed31cbf"
-    },
-    {
-      "path": "docs/related-skills/superpowers-systematic-debugging/test-pressure-3.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\systematic-debugging\\test-pressure-3.md",
-      "source_sha256": "96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708",
-      "kind": "related_skill_archive",
-      "sha256": "69ed6a5a59dac92d58d284519991a46b90978bc40a229776dac0ffa3a6123bfe"
-    },
-    {
-      "path": "docs/related-skills/superpowers-test-driven-development/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\test-driven-development\\SKILL.md",
-      "source_sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
-      "kind": "related_skill_archive",
-      "sha256": "90fa0021a53360948fd1eb67799821d549ebef036ffad0ad5ceb7d8585abf159"
-    },
-    {
-      "path": "docs/related-skills/superpowers-test-driven-development/writing-good-tests.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\test-driven-development\\writing-good-tests.md",
-      "source_sha256": "51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1",
-      "kind": "related_skill_archive",
-      "sha256": "87f56d0a4236f804165149ec038787d20062afc9b37aa240a167c394b39d2065"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\SKILL.md",
-      "source_sha256": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
-      "kind": "related_skill_archive",
-      "sha256": "c460d4e164f6583dd980a65ac4d27c963de4fe13061a170c10e73eac8ab0b52e"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/references/antigravity-tools.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\references\\antigravity-tools.md",
-      "source_sha256": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
-      "kind": "related_skill_archive",
-      "sha256": "343af08abab2936a4063399ec0908a0d3a129f66a54a42ef1f14e9b9edc0b8fa"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/references/claude-code-tools.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\references\\claude-code-tools.md",
-      "source_sha256": "21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b",
-      "kind": "related_skill_archive",
-      "sha256": "fc455de197f1ca60fceeb620b8118815cae16b2b42900aff86036c1715b994b6"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/references/codex-tools.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\references\\codex-tools.md",
-      "source_sha256": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
-      "kind": "related_skill_archive",
-      "sha256": "51d2e878aac90809bfdd0358c974281e2fb88c7d46571e6310587d9df6cd55ea"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/references/gemini-tools.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\references\\gemini-tools.md",
-      "source_sha256": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
-      "kind": "related_skill_archive",
-      "sha256": "3e0e732356eaf1780da7cfd93773723a68ff1fe03dbc519aaac38cd7e9b62e87"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/references/hermes-tools.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\references\\hermes-tools.md",
-      "source_sha256": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
-      "kind": "related_skill_archive",
-      "sha256": "32c262e22da268ac1bc33f2b318e597e78539f10be170a7453dee07ff432f36b"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/references/muse-tools.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\references\\muse-tools.md",
-      "source_sha256": "5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3",
-      "kind": "related_skill_archive",
-      "sha256": "7fc9b703682c55b453b1ed56a498d99df2293242cdbd9b53af15f8982e513969"
-    },
-    {
-      "path": "docs/related-skills/superpowers-using-superpowers/references/pi-tools.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\using-superpowers\\references\\pi-tools.md",
-      "source_sha256": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
-      "kind": "related_skill_archive",
-      "sha256": "fb6db6991508e958b0117861b6107fb1cafcc752210c7cfe66def13f1e34d371"
-    },
-    {
-      "path": "docs/related-skills/superpowers-verification-before-completion/SKILL.md",
-      "source": "C:\\Users\\warit\\.codex\\plugins\\cache\\superpowers-dev\\superpowers\\6.4.2\\skills\\verification-before-completion\\SKILL.md",
-      "source_sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
-      "kind": "related_skill_archive",
-      "sha256": "8f15b9f67e566f286d531b7da77052f4009b5065fd8edfcb659c9f837eebb4a4"
     },
     {
       "path": "docs/related-skills/systematic-debugging/SKILL.md",
@@ -5350,7 +4971,7 @@
       "path": "scripts/refresh_skill_manifest.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "a0c87eac4d4f0d26d2d5b890031b4bd35a6d26b41d11f7200aa65b301c5df68b"
+      "sha256": "48f8cf60b13305ddffdfe016e8ace9a438cd10e96437a91d74ed8b886f7bb28c"
     },
     {
       "path": "scripts/release.py",
@@ -5494,7 +5115,7 @@
       "path": "scripts/verify_skill_bundle.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "9c66f2a41142f68ed29c7827f941d743d2038d8559336adc05c4ce51ae9be19f"
+      "sha256": "8f64cc21295b06f2c855801848b8581bc44a4eb65e0479fe01f87e72e1af0685"
     },
     {
       "path": "scripts/verify_srt_on_timeline.py",
@@ -7548,7 +7169,7 @@
       "path": "skills/hyperframes-cli/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "a1c6605f1eac6e0145082024543ea232de29ef3de9c6219d678236412dffdef7"
+      "sha256": "7bdfa9cb3f94dccd3b58138d7f02221970c69e0ff0a26418500068fe56d4ea1b"
     },
     {
       "path": "skills/hyperframes-cli/references/beats.md",
@@ -7560,7 +7181,7 @@
       "path": "skills/hyperframes-cli/references/cloud.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "cec59ae911a7f6e1fae3492d460115fc2683b427c3850f258465ec84e2e352ec"
+      "sha256": "edafa158eefbd83d1a331dbd1ae9023a126d6453643a68f995325da60a4f571b"
     },
     {
       "path": "skills/hyperframes-cli/references/cloudrun.md",
@@ -7584,7 +7205,7 @@
       "path": "skills/hyperframes-cli/references/doctor-browser.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "b794615b597ed85b1aec9575d1aea3e01eab561e743c80f31ecfc6a99e528c14"
+      "sha256": "b7fe93401b1230b3c5a44a7b9decfa9db3b89bf8a40ee443b301ae61539a8f61"
     },
     {
       "path": "skills/hyperframes-cli/references/feedback.md",
@@ -7596,7 +7217,7 @@
       "path": "skills/hyperframes-cli/references/init-and-scaffold.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f"
+      "sha256": "048510d3db967334210aa49eac79b19bbc9c6d96ec7ef98ad20b06d7cedc51f8"
     },
     {
       "path": "skills/hyperframes-cli/references/lambda.md",
@@ -7608,13 +7229,13 @@
       "path": "skills/hyperframes-cli/references/lint-validate-inspect.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "bb44272dcd91d4886892a9193d623009fff1c09b5b40ebb5fc349be022807064"
+      "sha256": "c3178e11791b2ee160e54091c3fc5c0336756aca24b080cf6e714c5259bfce6e"
     },
     {
       "path": "skills/hyperframes-cli/references/preview-render.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "b554678c7d2b3743dd4f18acf1b1cc3a6828a51dfbf6ed518bcfed4b861cb8e3"
+      "sha256": "40e8eac432a49b5b68cfd7f8c63050b366b67cd6a46401802bc76b8c09645f4a"
     },
     {
       "path": "skills/hyperframes-cli/references/unattended.md",
@@ -7626,7 +7247,7 @@
       "path": "skills/hyperframes-cli/references/upgrade-info-misc.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "68a5a0f52d20248cbee60cc3da14a0028e7bf6b6b13d6f2d06002552ef54b1c6"
+      "sha256": "dce20b0341c769b6337b05c18fe08108b52affe19a626a669e27cc74b7224f35"
     },
     {
       "path": "skills/hyperframes-core/SKILL.md",
@@ -8214,7 +7835,7 @@
       "path": "skills/hyperframes-registry/references/contributing.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "e48fd9cf6a3c53284d6ae95fd5137ce923493dab9bef8cbe9afeda91078b9e18"
+      "sha256": "8af0585345d69e97adcde2ed2dc1a9fb862a366428e23e1ddd0886b80180231e"
     },
     {
       "path": "skills/hyperframes-registry/references/demo-html-pattern.md",
@@ -8250,7 +7871,7 @@
       "path": "skills/hyperframes-registry/references/templates.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "8fa375cd8653b1be3c1d0794ad6fc4e4442110bf34c67bd5eb4bb374862f1855"
+      "sha256": "edd6db2379e0945fd6523b243c88c3238812608e6fa4f4413f2bc5c6f65f006b"
     },
     {
       "path": "skills/hyperframes-registry/references/wiring-blocks.md",
@@ -8268,13 +7889,13 @@
       "path": "skills/hyperframes/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "bb68ab14f214cf53a3c863863b7aca90d662417094a1180a33b6976cdf3c4506"
+      "sha256": "cffee25c69491dfa41a5258bde29a8b0ef84d6d5993c4faeb225a0a71c3b8807"
     },
     {
       "path": "skills/hyperframes/assets/frame-presets/biennale-yellow/FRAME.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "76d22cced9c152b0edb520543cf34c4ce772a312caa7211c40d4315b53c053cf"
+      "sha256": "2ce8978501afdc830ea2197395f627988641b9625fb316a40fab630b295f73b3"
     },
     {
       "path": "skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html",
@@ -8568,13 +8189,13 @@
       "path": "skills/hyperframes/references/film.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "3993a441d2fdff60bb8a50516c7ece78c7d3e0c21de03254967d1dedd2f677b9"
+      "sha256": "f0a0244cc7fd67ebcf33eb72a7fdcca2889a0e6ad899bdd5134e5a0737fb5488"
     },
     {
       "path": "skills/hyperframes/references/format.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "f61ac9f8dced54ccaf17e9e6f3b027bedd4d9ece2ec6dcba39823b06f53a332d"
+      "sha256": "c3cafcad49521066f5846af49528d98fdcdca2c01be39479f72a8ebdc94f75da"
     },
     {
       "path": "skills/hyperframes/references/look.md",
@@ -8586,7 +8207,7 @@
       "path": "skills/hyperframes/references/motion.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "860c0bec48a732c7b9721d3c459b4a616582ad84a29359bdb5777e58c2e2984e"
+      "sha256": "13b69e15235a44318a612f873fc5df802d38e6a751db7a8047e82350293c79af"
     },
     {
       "path": "skills/hyperframes/references/overlays.md",
@@ -8604,31 +8225,31 @@
       "path": "skills/hyperframes/references/plugin-installation.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "d03d3c5a5adf9db71a08e57d5be57ae02a77a9b7587ae97ce351b84dc257fe84"
+      "sha256": "09700a124449e000b8699648f033d15c6793c828dea352f86c4e1096724aeb2a"
     },
     {
       "path": "skills/hyperframes/references/review.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "36e6d73c08076aefbd7606a144623dfff1004bf337fb946ef17190b00329f4d1"
+      "sha256": "e28f667594a33475a0fbf0ee5f04d162e7078de38dcd8e16854622c0fb7e46d1"
     },
     {
       "path": "skills/hyperframes/references/runtimes.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "d8c400955d440cc3a01851b1f4db1fd732ae680222997394d310b13d70519ef4"
+      "sha256": "095a7295bc85eae70135d3a492a71fbc7d3a3de971aa3c7d9c4f0acaa3eea169"
     },
     {
       "path": "skills/hyperframes/references/skill-lifecycle.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "4477242d85ed01eaf7d989ce82d2d833e33fc5654f7164e5b8546597d98ee48c"
+      "sha256": "9a368222f36164b6ff265f5a2ab400b7347b803398609eed93885f249bc8d7bb"
     },
     {
       "path": "skills/hyperframes/references/sound.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "0e7cf882b5aef638ca66dc2989a1fba1b7ea61772d2307a3acb502090cb72e7c"
+      "sha256": "a11f8142784c160ca8f41539f823da95979aa1a59a5c3641dc9e8b6c82b6704a"
     },
     {
       "path": "skills/hyperframes/references/spec.md",
@@ -8706,13 +8327,13 @@
       "path": "skills/hyperframes/scripts/bake-basemap.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "2669b2978392a666d364aafb3eec9e11ecfe58d585ae9456e8450c732b01c22f"
+      "sha256": "f6b7058ece6cc5e72fcacfc77b2df5b15733bbfb8fd9862913579e4b886463fd"
     },
     {
       "path": "skills/hyperframes/scripts/lib/link-safe-write.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "a38b885bdbc38e3e52dadda408f8a50e07b4e6cae79db5f8a20c548ffaab1c3f"
+      "sha256": "9e66d32e1d13c6b72a5c6eb9a2b667a63b052546b1b46c75518e79ee94b9d793"
     },
     {
       "path": "skills/hyperframes/scripts/lib/link-safe-write.test.mjs",
@@ -8742,7 +8363,7 @@
       "path": "skills/hyperframes/scripts/lib/trusted-package.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "e9b373563ff773c6e9bd77bd655296f7a3ba34a0bb3ca1aa0451dddc6fb47a3b"
+      "sha256": "11e8595eae0a1b22a7a1b214f1d2bf3a9d78c49cc716f4b3f951e75c47dc066b"
     },
     {
       "path": "skills/hyperframes/scripts/lib/windows-exe-search.mjs",
@@ -8754,7 +8375,7 @@
       "path": "skills/hyperframes/scripts/lib/windows-exe-search.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "11b83c0772e2021fe775ed616ec15418dd155d9c2d377624d0dbc36d0a1db681"
+      "sha256": "44c45fa0b7f5e70b8a8d2678dcda2ea90a878189ffe8dbd8e3230b4524f08293"
     },
     {
       "path": "skills/hyperframes/scripts/literal-media-paths.test.mjs",
@@ -8778,13 +8399,13 @@
       "path": "skills/hyperframes/scripts/plugin-cli.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "f6431f8863183182aee497db1229f60f300a41839a0366056b230200343e28a1"
+      "sha256": "66bb9a63f4d3e613db278a61e8b5410ed4654f692e16fc7fa13635786dc26919"
     },
     {
       "path": "skills/hyperframes/scripts/plugin-cli.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "7d8601cbf7d26f2db166e98144472afad6dac968e001b336c437b5e12a307ede"
+      "sha256": "bcee4f4c604d009f319dc1457d1217d7a5c970cd430ae13513f9cf808a046bcd"
     },
     {
       "path": "skills/isometric-animation/README.md",
@@ -8988,7 +8609,7 @@
       "path": "skills/last30days/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "49244ed6ac7fa9e84edc52117c3c39f7fb029e60e6aec31a222793d8acf9ec91"
+      "sha256": "24f6bdf383a6e1b719e87cb1fb3a0e60494880cc2795828dfe534bccd2b256d4"
     },
     {
       "path": "skills/last30days/agents/openai.yaml",
@@ -10290,7 +9911,7 @@
       "path": "skills/media-use/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "1098684b3de92af4ffa42e60ade26f60f135f7fd0fd0741203a3bc8613dff9ce"
+      "sha256": "c000156054dfac90cf6f23ca79c30fd50f6392b39675d2a59bc35a9cb76203ad"
     },
     {
       "path": "skills/media-use/audio/assets/sfx/CREDITS.md",
@@ -10476,7 +10097,7 @@
       "path": "skills/media-use/audio/references/tts.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "bd504152956bc1596f97c4dfad25604f57797cabe035fa614fe3f33bec816bf4"
+      "sha256": "5f98d50c756f60dd834509772fc0fc6de1223acf860a07bb1316f2c3e12eb277"
     },
     {
       "path": "skills/media-use/audio/scripts/audio.mjs",
@@ -10548,7 +10169,7 @@
       "path": "skills/media-use/audio/scripts/lib/audio-carve.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "d51167cb25726334cc86187bbebebe9162b93982fd46c33f1332ecf0ed5543e3"
+      "sha256": "6ef78e6f23af31be0469328b3f4397ab1e24d7e444c8f453d016021b70cc37dd"
     },
     {
       "path": "skills/media-use/audio/scripts/lib/audio-meta.mjs",
@@ -10572,7 +10193,7 @@
       "path": "skills/media-use/audio/scripts/lib/bgm.launch.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "ef30a27bf51f81f72bfe982596525b0d08c500dadbf061aa267158338b6fe90c"
+      "sha256": "a8445f4631563c1728c8e94049bef86ef5ea3152b079d0cd151275b7042a5a60"
     },
     {
       "path": "skills/media-use/audio/scripts/lib/bgm.mjs",
@@ -10584,7 +10205,7 @@
       "path": "skills/media-use/audio/scripts/lib/bgm.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "c54f28e576d24a77e964b1162b0654f2f3d484b4e9d363f90bef7d73d2d3ca09"
+      "sha256": "c1d226f0891ad066745c3f6e44b9e101c89f9d06bebe45512250cac5e7530155"
     },
     {
       "path": "skills/media-use/audio/scripts/lib/concurrency.mjs",
@@ -10638,13 +10259,13 @@
       "path": "skills/media-use/audio/scripts/lib/heygen.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "42b0892155ed3aff443af46808dc9599fd5da514eedc6af85909d6985fa25d02"
+      "sha256": "11daa3c0531fbfb122457958a0d5cf439ba7037e1bad6ac9c1a11b4db8cc41a5"
     },
     {
       "path": "skills/media-use/audio/scripts/lib/heygen.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "6c8be657788958454f544fea22254e102b20a7d97a12bd813aaa4cd472aa41f8"
+      "sha256": "c0ee0d926b32329797c2d55d57bf040a0b683f5db92cca38a4e50c67444d511e"
     },
     {
       "path": "skills/media-use/audio/scripts/lib/main-module.mjs",
@@ -10680,13 +10301,13 @@
       "path": "skills/media-use/audio/scripts/lib/project-path.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "ce4962e06ee34c9588d4067ddabcfd640a9bea35bf155e1b25ee635cbb22f81a"
+      "sha256": "acdce1ebe4bc2d8c21eb69b7f3cea2d6f1b9c849021c51642bab5615b5a334fc"
     },
     {
       "path": "skills/media-use/audio/scripts/lib/project-path.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "61aeae52e51d95fe4a9caf646534b3670c54043bd3d8eb67a6b968ca1accc388"
+      "sha256": "d4462c6169182352c8827ef932371a9c59d39d8c0dc8275cdc440b36565e1396"
     },
     {
       "path": "skills/media-use/audio/scripts/lib/python.mjs",
@@ -10764,7 +10385,7 @@
       "path": "skills/media-use/audio/scripts/lyria-recipe.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "21f7aaef5d152e45c94428c4cc656af7042f5cd1ee37b0018ec6aed4f47ad2a8"
+      "sha256": "27594d5fb15781a98c2a98f4dab6fa5d5cbd5bb2ee8d1cad92b58797d1a973c0"
     },
     {
       "path": "skills/media-use/audio/scripts/media-input.test.mjs",
@@ -10800,7 +10421,7 @@
       "path": "skills/media-use/audio/scripts/wait-bgm.test.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "c15c8c30d770e3f1e8743d656c2b5bc20dd163e63abb93d7e09fe7f1c2138743"
+      "sha256": "38000fdd8a2e26534d5330ed6cb8023b7153b6d3ed9d844c131a73e82fe523c9"
     },
     {
       "path": "skills/media-use/luts/README.md",
@@ -10830,7 +10451,7 @@
       "path": "skills/media-use/references/heygen.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "0577a099f92778e7303bca5cc86129ed3d67ba46a8cf26ffe942d83b4372a7d7"
+      "sha256": "df534822ba1f3b40df1320c1aba6a855e2b13f855ba7545c56b852f7176b6b19"
     },
     {
       "path": "skills/media-use/references/local.md",
@@ -10860,13 +10481,13 @@
       "path": "skills/media-use/references/meta.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "9287b4f20171737cce6816153b0ee7cf4e7d0115def7e24c73caaf5ecbd669a6"
+      "sha256": "d4a72f37d7db10db5d481aad70541710f3a7292b3b8d1d70b495d863e7678779"
     },
     {
       "path": "skills/media-use/references/mixing.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "4c6b9387a4f936573de696da40c64700c3d591f56be73a18dff5ae2dbf1e4b92"
+      "sha256": "fc2a104b99fbb41e5c071e7a52e9265eacd265a7118feb120cee9077005e3dd4"
     },
     {
       "path": "skills/media-use/references/operations.md",
@@ -10884,7 +10505,7 @@
       "path": "skills/media-use/references/setup-providers.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "4530f9d6a3f5ee99697a3d267bc285b0ebe78329d65a12d8fdbdea36c6c86e58"
+      "sha256": "c322f7f6ade7e5e5ef1f6d31c0e9a47781b6f82648fdc83e145bb9100a5c3273"
     },
     {
       "path": "skills/media-use/references/telemetry-dashboard.md",
@@ -10926,13 +10547,13 @@
       "path": "skills/media-use/scripts/lib/config-lock.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "e3ae2a87939882950e2d51e90e914f29d7f3e0eb60f41396616caf1c133dd9cf"
+      "sha256": "d61752f4920447a350d878293b59e9aa2b9bc59631b0f2ea8796ff2091b06292"
     },
     {
       "path": "skills/media-use/scripts/lib/credit-limit.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "a3631bb426d64b73ac37c17ad63d10a01237a2810510762db5151634a17c047e"
+      "sha256": "99a43d9a4609c64d07ea5af39ad0a74c23f356b38baff78755a2145a77a13a8c"
     },
     {
       "path": "skills/media-use/scripts/lib/cutlist.mjs",
@@ -10962,7 +10583,7 @@
       "path": "skills/media-use/scripts/lib/link-safe-write.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "a38b885bdbc38e3e52dadda408f8a50e07b4e6cae79db5f8a20c548ffaab1c3f"
+      "sha256": "9e66d32e1d13c6b72a5c6eb9a2b667a63b052546b1b46c75518e79ee94b9d793"
     },
     {
       "path": "skills/media-use/scripts/lib/literal-media-input.mjs",
@@ -11010,7 +10631,7 @@
       "path": "skills/media-use/scripts/lib/received-env.mjs",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "dfa33ac7ae2f599ed9a8609bee783b898d9b2699d2f2a8ecd800b90aa5991df1"
+      "sha256": "894759c87b7c7e4d000d9cdbf5a1945e62c391e12cf926d3932370d18e74e953"
     },
     {
       "path": "skills/media-use/scripts/lib/recipe-store.mjs",
@@ -11047,6 +10668,12 @@
       "source": "project-authored",
       "kind": "editing_skill_reference",
       "sha256": "9352f9868c178c33963e91ac3b37c9b5171dc1dcee65af8c6481701d41df60e5"
+    },
+    {
+      "path": "skills/media-use/scripts/lib/walk-budget.mjs",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "c1464fbb5cc6cacac9ed691556feed48e4a8bd6e6bb094d6e791786bcc0d2d75"
     },
     {
       "path": "skills/media-use/scripts/lib/windows-exe-search.mjs",
@@ -11322,7 +10949,7 @@
       "path": "skills/ponytail/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "f18008471528f0adde90a560d053f85935eed5cee26c447b7177ad24472bcf32"
+      "sha256": "28844f00013c7f216e5994ce5c10c899939c0cb23e7816519aea41aa4ac5a85e"
     },
     {
       "path": "skills/pop-kinetic-chapter-gap/SKILL.md",
@@ -11766,7 +11393,7 @@
       "path": "skills/remotion-to-hyperframes/references/api-map.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "9f92de58615a32e45032e6d06edd1027bec3bc098a5f9f7cf67e76b24a4950f5"
+      "sha256": "4240f00b7d4bf3d16d048e4ad233767e112702af8be5008b3c1e697941e4fba4"
     },
     {
       "path": "skills/remotion-to-hyperframes/references/escape-hatch.md",
@@ -11796,7 +11423,7 @@
       "path": "skills/remotion-to-hyperframes/references/lottie.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "1f6b46fb926e07e2a2e629f902da0ec9385a4fdf956660013805f470f5bfafde"
+      "sha256": "4ecc2c472eb59f8245ddd43486c68f2d17bcb1c10b94d094aa47940367c75071"
     },
     {
       "path": "skills/remotion-to-hyperframes/references/media.md",
@@ -12277,7 +11904,7 @@
       "path": "skills/reverse-any-video/references/start.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "def248aace3b16bf1fa267dfcb21d60ecf434c5854d55edae2d71dc01661a4b2"
+      "sha256": "b48436c858edfa22e1301660507da4714b8fa8e58aec602c762b0794327bca8d"
     },
     {
       "path": "skills/sfx-library-manager/SKILL.md",
@@ -12733,13 +12360,13 @@
       "path": "skills/style-sampling/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"
+      "sha256": "f22ce7f38564ebc4cf6c847d5d55b81bceafca5e7757903abc30fd52b9a10b7b"
     },
     {
       "path": "skills/style-sampling/references/remix.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "ce71a361b932b4837a26c8cdc02b9f9c00485ec80a4bfc22d837f6119e1a7f62"
+      "sha256": "b48db5a270ae600adf4638dde259a5509206f523cd99f76d81f189803700472d"
     },
     {
       "path": "skills/subtitle-analyzer/SKILL.md",
@@ -13093,7 +12720,7 @@
       "path": "skills/superpowers-using-superpowers/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "c460d4e164f6583dd980a65ac4d27c963de4fe13061a170c10e73eac8ab0b52e"
+      "sha256": "3921d741622bafd90e4049bdfea262eb3ab2bba58aa7912993a3db98f6c7ba1f"
     },
     {
       "path": "skills/superpowers-using-superpowers/references/antigravity-tools.md",
@@ -14321,7 +13948,7 @@
       "path": "tests/test_skill_bundle.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "6d7c59b80a49f0349de97b4f5c18b634bef3d1672cb9a47641a2ea9dcc0f0cca"
+      "sha256": "156262a3ddebac55937c662b80adf8758a193c20cb727c153621a9d1e98b9a99"
     },
     {
       "path": "tests/test_subtitle_qc_and_baseline_invariants.py",
@@ -14811,9 +14438,9 @@
   ],
   "counts": {
     "editing_skills": 17,
-    "related_archive_skills": 13,
+    "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 2019,
+    "manifest_files": 1986,
     "supporting_skills": 156,
     "active_skills": 173
   },

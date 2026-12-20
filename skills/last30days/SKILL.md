@@ -1,7 +1,7 @@
 ---
 name: last30days
-version: "4.3.2"
-description: "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources."
+version: "5.1.0"
+description: "Research the last 30 days; doctor diagnoses broken sources."
 argument-hint: 'last30days nvidia earnings reaction | last30days AI video tools | last30days what users want in react'
 allowed-tools: Bash, Read, Write, AskUserQuestion, WebSearch
 homepage: https://github.com/mvanhorn/last30days-skill
@@ -50,6 +50,13 @@ metadata:
       - linkedin
       - hackernews
       - devto
+      - v2ex
+      - juejin
+      - bilibili
+      - douyin
+      - weibo
+      - zhihu
+      - fxmacrodata
       - polymarket
       - digg
       - bluesky
@@ -70,7 +77,7 @@ metadata:
 ---
 
 
-# last30days v4.3.2: Research Any Topic from the Last 30 Days
+# last30days v5.1.0: Research Any Topic from the Last 30 Days
 
 ## Skill contract
 

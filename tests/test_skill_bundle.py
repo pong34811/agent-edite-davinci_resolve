@@ -16,7 +16,7 @@ class SkillBundleTests(unittest.TestCase):
         self.assertEqual(result['errors'], [])
         self.assertTrue(result['ok'])
         self.assertEqual(result['core_skill_count'], 17)
-        self.assertEqual(result['related_archive_count'], 13)
+        self.assertEqual(result['related_archive_count'], 6)
 
     def test_manifest_declares_all_active_skills_and_narrow_exclusions(self):
         m = json.loads((ROOT/'docs/skills-manifest.json').read_text(encoding='utf-8'))

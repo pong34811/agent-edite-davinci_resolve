@@ -53,7 +53,7 @@ def kind_for(relative):
 def sync_skill_declarations(manifest):
     """Keep the curated core and supporting active skills distinct in the manifest."""
     existing = {record['path']: record for record in manifest.get('skills', [])
-                if record['tier'] not in ('editing', 'supporting') or (ROOT / record['path']).is_file()}
+                if (ROOT / record['path']).is_file()}
     for skill_file in sorted((ROOT / 'skills').glob('*/SKILL.md')):
         relative = skill_file.relative_to(ROOT).as_posix()
         if relative in existing:

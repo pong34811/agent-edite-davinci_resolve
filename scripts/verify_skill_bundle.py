@@ -14,7 +14,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_CORE_SKILLS = 17
-EXPECTED_ARCHIVE_SKILLS = 13
+EXPECTED_ARCHIVE_SKILLS = 6
 # The imported writing-skills reference contains hyperlinks in illustrative
 # sample packages for unrelated skills. These are not local dependencies of
 # this bundle; keep the narrow, source-specific allowlist visible in reports.
