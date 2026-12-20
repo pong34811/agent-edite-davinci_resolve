@@ -2067,13 +2067,13 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "0df32c71bcd050047ec83b2a3187a4c00d342e170068fa5f91b2779df1bee45e",
+      "sha256": "7c615b7836601e006aa77932a8c4c1fb7e3c24cbfde326707aa9d321c1830659",
       "kind": "integration_or_validation"
     },
     {
       "path": "VERSION",
       "source": "project-authored",
-      "sha256": "6bee108bf88dc12b5300d7b5c1b9c4ac55480b13a6f5df8f597de7b590c678f2",
+      "sha256": "2b0f64ce27515b874044c42dfbe5a37da885c9476b854ac9ab703ca5f9f4de1d",
       "kind": "integration_or_validation"
     },
     {
@@ -14444,7 +14444,7 @@
     "supporting_skills": 156,
     "active_skills": 173
   },
-  "bundle_version": "0.20.0",
+  "bundle_version": "0.20.1",
   "excluded_repository_paths": [
     {
       "path": "scripts/scratch/chaiwithjai-review/**",
