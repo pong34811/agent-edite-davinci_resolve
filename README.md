@@ -60,47 +60,276 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 
 อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json` (ดูจำนวนจริงล่าสุดใน `docs/validation-report.json`)
 
+คอลัมน์เวอร์ชันเป็นรุ่นของสกิลแต่ละตัว ไม่ใช่รุ่นของ repo อ่านจาก `version` ใน SKILL.md ถ้าไม่มีใช้ `package.json` ของสกิล
+หรือรุ่นของชุด Superpowers ที่นำเข้า ส่วน `—` คือสกิลไม่ได้ระบุเวอร์ชันไว้
+หลังเพิ่มสกิลหรือเปลี่ยนเวอร์ชัน ให้รัน `python scripts/sync_readme_skills.py`
+
 ### ชุดหลักงานตัดต่อ — 17 ชุด
 
-| Skill | หน้าที่ |
-|---|---|
-| `house-style` | กฎการตัดต่อและสไตล์ซับไทย |
-| `resolve-session` | ตรวจการเชื่อมต่อ เวอร์ชัน โปรเจกต์ และไทม์ไลน์ก่อนเริ่มงาน |
-| `resolve-mcp` | แผนที่เครื่องมือ Resolve แบบ live และ offline |
-| `resolve-media-pool` | นำเข้าและจัดระเบียบสื่อ ตรวจและวางแผน relink |
-| `resolve-media-analysis` | วิเคราะห์ภาพ เสียง และเนื้อหาฟุตเทจก่อนตัด |
-| `video-footage-review` | ตรวจฟุตเทจ ทำ cutlist และเลือกไฮไลต์ |
-| `resolve-rough-cut` | ประกอบ first pass / rough cut |
-| `resolve-tighten-recording` | ตัด dead air จากคลิปยาว และสร้าง variant |
-| `resolve-edit` | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
-| `resolve-audio` | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
-| `thai-subtitles-resolve` | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
-| `thai-proofread` | ตรวจคำผิดและการสะกดภาษาไทยก่อนนำเข้าซับ |
-| `resolve-video-enrichment` | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
-| `resolve-fusion` | Fusion composition / Transform / title / VFX |
-| `resolve-color` | ปรับสีและ matching แบบ frame-first |
-| `resolve-conform` | Conform/interchange ตรวจ source range และ relink |
-| `resolve-delivery` | Render และตรวจไฟล์ส่งมอบตามสเปก |
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`house-style`](skills/house-style/SKILL.md) | 0.3.15 | กฎการตัดต่อและสไตล์ซับไทย |
+| [`resolve-session`](skills/resolve-session/SKILL.md) | 0.3.1 | ตรวจการเชื่อมต่อ เวอร์ชัน โปรเจกต์ และไทม์ไลน์ก่อนเริ่มงาน |
+| [`resolve-mcp`](skills/resolve-mcp/SKILL.md) | 0.5.1 | แผนที่เครื่องมือ Resolve แบบ live และ offline |
+| [`resolve-media-pool`](skills/resolve-media-pool/SKILL.md) | 0.3.0 | นำเข้าและจัดระเบียบสื่อ ตรวจและวางแผน relink |
+| [`resolve-media-analysis`](skills/resolve-media-analysis/SKILL.md) | 0.3.0 | วิเคราะห์ภาพ เสียง และเนื้อหาฟุตเทจก่อนตัด |
+| [`video-footage-review`](skills/video-footage-review/SKILL.md) | 0.3.0 | ตรวจฟุตเทจ ทำ cutlist และเลือกไฮไลต์ |
+| [`resolve-rough-cut`](skills/resolve-rough-cut/SKILL.md) | 0.3.0 | ประกอบ first pass / rough cut |
+| [`resolve-tighten-recording`](skills/resolve-tighten-recording/SKILL.md) | 0.3.0 | ตัด dead air จากคลิปยาว และสร้าง variant |
+| [`resolve-edit`](skills/resolve-edit/SKILL.md) | 0.3.1 | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
+| [`resolve-audio`](skills/resolve-audio/SKILL.md) | 0.3.3 | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
+| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.5.17 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
+| [`thai-proofread`](skills/thai-proofread/SKILL.md) | 0.3.0 | ตรวจคำผิดและการสะกดภาษาไทยก่อนนำเข้าซับ |
+| [`resolve-video-enrichment`](skills/resolve-video-enrichment/SKILL.md) | 0.2.5 | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
+| [`resolve-fusion`](skills/resolve-fusion/SKILL.md) | 0.3.1 | Fusion composition / Transform / title / VFX |
+| [`resolve-color`](skills/resolve-color/SKILL.md) | 0.3.0 | ปรับสีและ matching แบบ frame-first |
+| [`resolve-conform`](skills/resolve-conform/SKILL.md) | 0.3.0 | Conform/interchange ตรวจ source range และ relink |
+| [`resolve-delivery`](skills/resolve-delivery/SKILL.md) | 0.3.3 | Render และตรวจไฟล์ส่งมอบตามสเปก |
 
 ### ชุดเสริม — 156 ชุด
 
-รายการครบทั้ง 156 ชุดดูได้ใน `skills/agent-edite-skills-catalog/SKILL.md` และ `docs/skills-manifest.json` (ตัวอย่างหมวดหลัก):
+#### ไฮไลต์และคลิปแนวตั้ง — 8 ชุด
 
-- **งานไฮไลต์และแนวตั้ง:** `resolve-highlight-batch-production`, `long-video-highlight-clipping`, `livestream-highlight-clipping`, `highlight`, `vertical-video-reframing`, `talking-avatar-vertical-copy`, `resolve-clip-editing`, `video-cut-review`, `resolve-smart-edit`, `resolve-trim-to-length`
-- **Resolve workflow:** `davinci-resolve-api`, `resolve-batch-export`, `resolve-folder-cover-batch`, `resolve-mitr-subtitle-presets`, `resolve-offline-media-repair`, `resolve-project-folder-targeting`, `resolve-project-media-storage`, `resolve-still-qc-capture`, `timeline-naming-convention`, `video-provider-smoke-qc`
-- **ช่อง/ปก/YouTube:** `katy404-minecraft-editing`, `katy404-canva-thumbnails`, `kt404-youtube-upload`, `vtuber-content-curriculum`, `vtuber-cover-batch-pipeline`, `vtuber-cover-source-video`, `vtuber-thumbnail-layout`, `vtuber-thumbnail-qc`, `youtube-content`, `youtube-downloader`
-- **ซับ / SFX / GIF:** `subtitle-analyzer`, `sfx-library-manager`, `sfx-story-analyzer`, `gif-search`
-- **HyperFrames (กราฟิก/โมชัน):** `hyperframes`, `hyperframes-animation`, `hyperframes-cli`, `hyperframes-core`, `hyperframes-creative`, `hyperframes-keyframes`, `hyperframes-registry`, `general-video`, `media-use`, `pop-kinetic-chapter-gap`
-- **ทีม/ความรู้/รีลีส:** `agent-edite-skills-catalog`, `project-learning`, `new-channel-job-setup`, `user-feedback-capture`, `agent-skill-repo-release`, `llm-wiki`, `last30days`, `grill-me`, `grilling`
-- **Ponytail (ทำแบบน้อยที่สุดที่ใช้ได้):** `ponytail`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`, `ponytail-review`
-- **Superpowers 7.0.0** (โฟลเดอร์ `superpowers-*`, ชื่อใน frontmatter ไม่มี prefix): `brainstorming`, `diagnosing-superpowers`, `dispatching-parallel-agents`, `executing-plans`, `finishing-a-development-branch`, `receiving-code-review`, `requesting-code-review`, `subagent-driven-development`, `systematic-debugging`, `test-driven-development`, `using-git-worktrees`, `using-superpowers`, `verification-before-completion`, `writing-plans`, `writing-skills`
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`highlight`](skills/highlight/SKILL.md) | 0.3.0 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
+| [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.1 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
+| [`livestream-highlight-clipping`](skills/livestream-highlight-clipping/SKILL.md) | — | ตัดไฮไลต์จากไลฟ์สตรีมเป็นไทม์ไลน์ |
+| [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.0 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
+| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.5 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
+| [`vertical-video-reframing`](skills/vertical-video-reframing/SKILL.md) | 0.3.1 | จัดเฟรมวิดีโอแนวนอนที่ตัดแล้วเป็นแนวตั้ง |
+| [`talking-avatar-vertical-copy`](skills/talking-avatar-vertical-copy/SKILL.md) | 0.1.8 | ทำสำเนา 9:16 ของคลิป VTuber เดี่ยว |
+| [`shorts`](skills/shorts/SKILL.md) | — | แปลงวิดีโอยาวเป็นคลิปสั้นแบบโต้ตอบ ถอดเสียง เลือกช่วง ใส่แคปชัน |
+
+#### Resolve workflow — 16 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`davinci-resolve-api`](skills/davinci-resolve-api/SKILL.md) | — | คู่มือเขียนสคริปต์ Resolve Studio ผ่าน Python API |
+| [`resolve-recon-readback`](skills/resolve-recon-readback/SKILL.md) | 0.1.5 | อ่านสถานะโปรเจกต์ผ่าน scripting API อย่างปลอดภัย |
+| [`resolve-clip-editing`](skills/resolve-clip-editing/SKILL.md) | 0.1.1 | ตัด trim และประกอบคลิปใน Resolve |
+| [`resolve-smart-edit`](skills/resolve-smart-edit/SKILL.md) | 0.1.0 | ประกอบและตรวจรอยตัดใน Resolve Studio |
+| [`resolve-trim-to-length`](skills/resolve-trim-to-length/SKILL.md) | 0.1.0 | ย่อไทม์ไลน์ให้ได้ความยาวที่กำหนด |
+| [`resolve-batch-export`](skills/resolve-batch-export/SKILL.md) | 0.1.0 | export หลายไทม์ไลน์ด้วย preset เดียว |
+| [`resolve-mitr-subtitle-presets`](skills/resolve-mitr-subtitle-presets/SKILL.md) | 0.2.4 | ใส่ preset ซับ Mitr ให้แทร็ก 16:9 และ 9:16 |
+| [`resolve-offline-media-repair`](skills/resolve-offline-media-repair/SKILL.md) | 0.1.0 | แก้ Media Offline ทั้งที่ไฟล์ยังอยู่ |
+| [`resolve-project-folder-targeting`](skills/resolve-project-folder-targeting/SKILL.md) | 0.2.0 | เลือก/สร้างโปรเจกต์และโฟลเดอร์ library ให้ถูกที่ |
+| [`resolve-project-media-storage`](skills/resolve-project-media-storage/SKILL.md) | 0.1.0 | เก็บไฟล์ประกอบไว้ข้างฟุตเทจ กัน Media Offline |
+| [`resolve-still-qc-capture`](skills/resolve-still-qc-capture/SKILL.md) | — | จับภาพนิ่งจากไทม์ไลน์เพื่อตรวจจุดเข้า/ออกคลิป |
+| [`timeline-naming-convention`](skills/timeline-naming-convention/SKILL.md) | 0.2.0 | กฎตั้งชื่อไทม์ไลน์ไฮไลต์ |
+| [`video-cut-review`](skills/video-cut-review/SKILL.md) | 0.1.0 | ตรวจไฟล์ render แล้วจดผ่าน/แก้พร้อม timecode |
+| [`video-provider-smoke-qc`](skills/video-provider-smoke-qc/SKILL.md) | — | ทดสอบผู้ให้บริการวิเคราะห์วิดีโอก่อนใช้ทำ QC |
+| [`ffmpeg-skill`](skills/ffmpeg-skill/SKILL.md) | 4.40.5 | ตัดต่อวิดีโอ/เสียงในเครื่องด้วย FFmpeg |
+| [`video-delivery-specs`](skills/video-delivery-specs/SKILL.md) | 0.1.0 | สเปกไฟล์ส่งมอบของ Reels, TikTok, YouTube, broadcast |
+
+#### ช่อง ปก และ YouTube — 16 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`katy404-minecraft-editing`](skills/katy404-minecraft-editing/SKILL.md) | 0.5.4 | ตัดต่อคลิป Minecraft ช่อง KATY404 |
+| [`katy404-series-workflow`](skills/katy404-series-workflow/SKILL.md) | 0.1.0 | ขั้นตอนตัด ตรวจ ส่งงานซีรีส์ปลูกข้าวรายวัน |
+| [`katy404-day41-workflow`](skills/katy404-day41-workflow/SKILL.md) | 0.1.0 | ขั้นตอนตัด ตรวจ ส่งงานเฉพาะ Day 41 |
+| [`katy404-bunny-girl-vertical`](skills/katy404-bunny-girl-vertical/SKILL.md) | 0.1.2 | ตัด Bunny Girl แนวตั้ง 9:16 |
+| [`katy404-canva-thumbnails`](skills/katy404-canva-thumbnails/SKILL.md) | — | ทำปกคลิปเกม Shorts และ LIVE สไตล์ KATY404 |
+| [`kt404-youtube-upload`](skills/kt404-youtube-upload/SKILL.md) | — | อัปโหลด/ตั้งเวลาวิดีโอขึ้น YouTube ด้วย uploader ในเครื่อง |
+| [`resolve-folder-cover-batch`](skills/resolve-folder-cover-batch/SKILL.md) | 1.0.0 | ทำปกทั้งโฟลเดอร์ Resolve |
+| [`vtuber-cover-batch-pipeline`](skills/vtuber-cover-batch-pipeline/SKILL.md) | — | ทำปกทั้งโปรเจกต์ Resolve |
+| [`vtuber-cover-source-video`](skills/vtuber-cover-source-video/SKILL.md) | 0.1.0 | สร้างปกจากวิดีโอ โดยใช้พื้นหลังที่ไม่มีตัวละคร |
+| [`vtuber-thai-cover-design`](skills/vtuber-thai-cover-design/SKILL.md) | 0.1.0 | กฎออกแบบปก VTuber ไทย |
+| [`vtuber-thumbnail-layout`](skills/vtuber-thumbnail-layout/SKILL.md) | 0.1.0 | กฎจัดวางปกแนวนอนและ Shorts |
+| [`vtuber-thumbnail-qc`](skills/vtuber-thumbnail-qc/SKILL.md) | 0.1.1 | ตรวจปก ให้คะแนน และลิสต์จุดแก้ |
+| [`vtuber-content-curriculum`](skills/vtuber-content-curriculum/SKILL.md) | 0.1.0 | หลักสูตรทำคอนเทนต์ VTuber ไทย |
+| [`youtube-content`](skills/youtube-content/SKILL.md) | 1.0.0 | แปลง transcript YouTube เป็นสรุป เธรด หรือบล็อก |
+| [`youtube-downloader`](skills/youtube-downloader/SKILL.md) | 1.2.0 | ดาวน์โหลดวิดีโอ/เพลย์ลิสต์ด้วย yt-dlp |
+| [`youtube-intro-outro`](skills/youtube-intro-outro/SKILL.md) | 0.1.0 | ทำ intro/outro และ bumper ของช่อง |
+
+#### ซับ SFX GIF และเสียงประกอบ — 5 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`subtitle-analyzer`](skills/subtitle-analyzer/SKILL.md) | — | วิเคราะห์ซับเพื่อหาจังหวะ แบ่งช่วง และแนะนำจุดตัด |
+| [`sfx-library-manager`](skills/sfx-library-manager/SKILL.md) | — | ค้น จัดหมวด และเทียบเสียงใน SFX library |
+| [`sfx-story-analyzer`](skills/sfx-story-analyzer/SKILL.md) | — | วาง SFX ตามจังหวะเรื่องจากแทร็กซับ |
+| [`gif-search`](skills/gif-search/SKILL.md) | 1.1.0 | ค้นและดาวน์โหลด GIF จาก Tenor |
+| [`soundtrack`](skills/soundtrack/SKILL.md) | 0.4.1 | สร้างเพลง/เสียงประกอบแอนิเมชันด้วยโค้ด |
+
+#### HyperFrames (วิดีโอจาก HTML) — 15 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`hyperframes`](skills/hyperframes/SKILL.md) | — | อ่านก่อนเสมอเมื่อทำวิดีโอด้วย HyperFrames |
+| [`hyperframes-core`](skills/hyperframes-core/SKILL.md) | — | สัญญาโครงสร้าง composition และกฎ render |
+| [`hyperframes-cli`](skills/hyperframes-cli/SKILL.md) | — | คำสั่ง CLI: สร้าง ตรวจ preview render |
+| [`hyperframes-animation`](skills/hyperframes-animation/SKILL.md) | — | กฎแอนิเมชัน ฉาก transition และ runtime adapter |
+| [`hyperframes-creative`](skills/hyperframes-creative/SKILL.md) | — | ทิศทางงานภาพ: สี ฟอนต์ บทพูด จังหวะ |
+| [`hyperframes-keyframes`](skills/hyperframes-keyframes/SKILL.md) | — | ซูม กล้อง reframe และ keyframe 2D/3D |
+| [`hyperframes-registry`](skills/hyperframes-registry/SKILL.md) | — | บล็อกและคอมโพเนนต์สำเร็จรูปราว 450 ชิ้น |
+| [`general-video`](skills/general-video/SKILL.md) | — | งาน HyperFrames ทั่วไปที่ไม่มี workflow เฉพาะ |
+| [`media-use`](skills/media-use/SKILL.md) | — | หา/สร้างเพลง เสียง ภาพ ไอคอน เสียงพากย์ |
+| [`figma`](skills/figma/SKILL.md) | — | นำงานจาก Figma เข้าวิดีโอ HyperFrames |
+| [`remotion-to-hyperframes`](skills/remotion-to-hyperframes/SKILL.md) | — | ย้ายโค้ดวิดีโอจาก Remotion และเครื่องมืออื่นมา HyperFrames |
+| [`reverse-any-video`](skills/reverse-any-video/SKILL.md) | — | สร้างวิดีโอเดิมใหม่เป็นโปรเจกต์ที่แก้ไขได้ |
+| [`slideshow`](skills/slideshow/SKILL.md) | — | สไลด์นำเสนอสดพร้อม presenter mode |
+| [`style-sampling`](skills/style-sampling/SKILL.md) | — | ทำตอนใหม่ตามสไตล์วิดีโอที่พิสูจน์แล้ว |
+| [`pop-kinetic-chapter-gap`](skills/pop-kinetic-chapter-gap/SKILL.md) | 0.2.0 | เว้นช่วงเงียบให้การ์ดคั่นบท แล้วสร้างฉบับแนวตั้งใหม่ |
+
+#### Motion: หลักการและงานลูกค้า — 9 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`animation-principles`](skills/animation-principles/SKILL.md) | 0.1.0 | หลักการเคลื่อนไหว easing และ timing |
+| [`motion-art-direction`](skills/motion-art-direction/SKILL.md) | 0.1.0 | กำหนดทิศทางศิลป์งานโมชัน |
+| [`shot-composition`](skills/shot-composition/SKILL.md) | 0.1.0 | จัดองค์ประกอบภาพและ grid |
+| [`color-motion`](skills/color-motion/SKILL.md) | 0.1.0 | ชุดสีและ gradient สำหรับงานเคลื่อนไหว |
+| [`beat-sync-editing`](skills/beat-sync-editing/SKILL.md) | 0.1.0 | ตัดตามจังหวะเพลง speed ramp และ J/L cut |
+| [`brand-motion-guidelines`](skills/brand-motion-guidelines/SKILL.md) | 0.1.0 | เขียนคู่มือโมชันของแบรนด์ |
+| [`creative-brief`](skills/creative-brief/SKILL.md) | 0.1.0 | เขียนบรีฟงานครีเอทีฟ |
+| [`client-revisions`](skills/client-revisions/SKILL.md) | 0.1.0 | กำหนดรอบแก้และคุมขอบเขตงานลูกค้า |
+| [`motion-pricing`](skills/motion-pricing/SKILL.md) | 0.1.0 | ประเมินราคางานโมชัน |
+
+#### Motion: รูปแบบวิดีโอ — 14 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`explainer-video`](skills/explainer-video/SKILL.md) | 0.1.0 | วิดีโออธิบาย |
+| [`launch-video`](skills/launch-video/SKILL.md) | 0.1.0 | วิดีโอเปิดตัวสินค้า/teaser |
+| [`promo-video`](skills/promo-video/SKILL.md) | 0.1.0 | วิดีโอโปรโมชัน/ลดราคา |
+| [`product-demo-video`](skills/product-demo-video/SKILL.md) | 0.1.0 | วิดีโอสาธิตสินค้า |
+| [`ad-creative-video`](skills/ad-creative-video/SKILL.md) | 0.1.0 | วิดีโอโฆษณาและทำหลายเวอร์ชันเป็นชุด |
+| [`short-form-video`](skills/short-form-video/SKILL.md) | 0.1.0 | เทมเพลต Reels, TikTok, Shorts |
+| [`presentation-video`](skills/presentation-video/SKILL.md) | 0.1.0 | แปลงสไลด์/pitch deck เป็นวิดีโอ |
+| [`testimonial-video`](skills/testimonial-video/SKILL.md) | 0.1.0 | วิดีโอรีวิวและคำชมลูกค้า |
+| [`wrapped-video`](skills/wrapped-video/SKILL.md) | 0.1.0 | วิดีโอสรุปปีแบบ Spotify Wrapped |
+| [`countdown-video`](skills/countdown-video/SKILL.md) | 0.1.0 | วิดีโอนับถอยหลัง |
+| [`photo-slideshow`](skills/photo-slideshow/SKILL.md) | 0.1.0 | สไลด์โชว์จากภาพถ่าย |
+| [`audiogram`](skills/audiogram/SKILL.md) | 0.1.0 | แปลงเสียง/พอดแคสต์เป็นวิดีโอ waveform |
+| [`talking-head`](skills/talking-head/SKILL.md) | 0.1.1 | สร้างวิดีโอคนพูดด้วย AI จากภาพและเสียงที่ได้รับอนุญาต |
+| [`talking-head-b-roll`](skills/talking-head-b-roll/SKILL.md) | — | เพิ่มกราฟิก b-roll ให้วิดีโอคนพูด |
+
+#### Motion: กราฟิกและเอฟเฟกต์ — 17 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`caption-animation`](skills/caption-animation/SKILL.md) | 0.1.0 | แคปชันเคลื่อนไหว/คาราโอเกะรายคำ |
+| [`kinetic-typography`](skills/kinetic-typography/SKILL.md) | 0.1.0 | ตัวหนังสือเคลื่อนไหว |
+| [`lower-thirds`](skills/lower-thirds/SKILL.md) | — | แถบชื่อและ overlay พื้นหลังโปร่งใส |
+| [`logo-animation`](skills/logo-animation/SKILL.md) | 0.1.0 | แอนิเมชันโลโก้ |
+| [`text-message-animation`](skills/text-message-animation/SKILL.md) | 0.1.0 | จำลองบทสนทนาแชต |
+| [`chart-animation`](skills/chart-animation/SKILL.md) | 0.1.0 | กราฟเคลื่อนไหวและ bar chart race |
+| [`diagram-animation`](skills/diagram-animation/SKILL.md) | 0.1.0 | แผนภาพ/flowchart เคลื่อนไหว |
+| [`animated-infographic`](skills/animated-infographic/SKILL.md) | 0.1.0 | อินโฟกราฟิกเคลื่อนไหว |
+| [`map-animation`](skills/map-animation/SKILL.md) | 0.1.0 | แผนที่และเส้นทางเคลื่อนไหว |
+| [`whiteboard-animation`](skills/whiteboard-animation/SKILL.md) | 0.1.0 | วาดกระดานไวท์บอร์ด |
+| [`isometric-animation`](skills/isometric-animation/SKILL.md) | 0.1.0 | ฉาก isometric 2.5D |
+| [`ascii-animation`](skills/ascii-animation/SKILL.md) | 0.1.0 | แอนิเมชัน ASCII |
+| [`generative-illustration`](skills/generative-illustration/SKILL.md) | 0.1.0 | ภาพประกอบเคลื่อนไหวจากโค้ด |
+| [`motion-background`](skills/motion-background/SKILL.md) | 0.1.0 | พื้นหลังเคลื่อนไหว |
+| [`particle-system`](skills/particle-system/SKILL.md) | 0.1.0 | อนุภาค เช่น หิมะ ควัน confetti |
+| [`glassmorphism`](skills/glassmorphism/SKILL.md) | 0.1.0 | เอฟเฟกต์กระจกฝ้า |
+| [`shader-glsl`](skills/shader-glsl/SKILL.md) | 0.1.0 | เขียน GLSL shader |
+
+#### Motion: เครื่องมือและเว็บ — 11 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`after-effects`](skills/after-effects/SKILL.md) | 0.1.0 | Adobe After Effects และ expression |
+| [`remotion-video`](skills/remotion-video/SKILL.md) | 0.1.0 | สร้างวิดีโอด้วย Remotion (React) |
+| [`manim`](skills/manim/SKILL.md) | 0.1.0 | แอนิเมชันคณิตศาสตร์ด้วย Manim |
+| [`javascript-animation`](skills/javascript-animation/SKILL.md) | 0.4.1 | วาดทุกเฟรมด้วย JavaScript |
+| [`lottie-animation`](skills/lottie-animation/SKILL.md) | 0.1.0 | ใช้งานไฟล์ Lottie |
+| [`svg-animation`](skills/svg-animation/SKILL.md) | 0.1.0 | แอนิเมชัน SVG และลากเส้น |
+| [`gsap-web`](skills/gsap-web/SKILL.md) | 0.1.0 | GSAP และ ScrollTrigger บนเว็บ |
+| [`micro-interaction`](skills/micro-interaction/SKILL.md) | 0.1.0 | hover, ปุ่ม, toggle และ UI เล็ก ๆ |
+| [`page-transition-animation`](skills/page-transition-animation/SKILL.md) | 0.1.0 | transition ระหว่างหน้าเว็บ |
+| [`60fps-animation`](skills/60fps-animation/SKILL.md) | 0.1.0 | แก้แอนิเมชันเว็บกระตุกให้ลื่น |
+| [`accessible-animation`](skills/accessible-animation/SKILL.md) | 0.1.0 | รองรับ prefers-reduced-motion |
+
+#### Three.js — 13 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`threejs-animation`](skills/threejs-animation/SKILL.md) | 0.1.0 | ฉาก 3D/WebGL เคลื่อนไหวบนเว็บ |
+| [`threejs-fundamentals`](skills/threejs-fundamentals/SKILL.md) | — | ตั้งฉาก กล้อง renderer และ loop |
+| [`threejs-geometry`](skills/threejs-geometry/SKILL.md) | — | สร้างรูปทรงและ instancing |
+| [`threejs-materials`](skills/threejs-materials/SKILL.md) | — | เลือกและตั้งค่าวัสดุ |
+| [`threejs-textures`](skills/threejs-textures/SKILL.md) | — | texture, UV และ render target |
+| [`threejs-lighting`](skills/threejs-lighting/SKILL.md) | — | แสง เงา และ environment |
+| [`threejs-loaders`](skills/threejs-loaders/SKILL.md) | — | โหลดโมเดล texture และ HDR |
+| [`threejs-asset-pipeline`](skills/threejs-asset-pipeline/SKILL.md) | — | ย่อและตรวจไฟล์ glTF |
+| [`threejs-interaction`](skills/threejs-interaction/SKILL.md) | — | คลิก ลาก และควบคุมกล้อง |
+| [`threejs-shaders`](skills/threejs-shaders/SKILL.md) | — | shader GLSL และ TSL |
+| [`threejs-postprocessing`](skills/threejs-postprocessing/SKILL.md) | — | bloom, DOF และเอฟเฟกต์จอ |
+| [`threejs-performance`](skills/threejs-performance/SKILL.md) | — | วัดและเร่งความเร็วฉาก |
+| [`threejs-react-three-fiber`](skills/threejs-react-three-fiber/SKILL.md) | — | Three.js ใน React |
+
+#### ทีม ความรู้ และรีลีส — 11 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.0 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
+| [`project-learning`](skills/project-learning/SKILL.md) | 0.3.0 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
+| [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
+| [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |
+| [`openbot-channel-task`](skills/openbot-channel-task/SKILL.md) | 1.1.0 | รายงานผลงานในห้องทีมตาม role |
+| [`agent-skill-repo-release`](skills/agent-skill-repo-release/SKILL.md) | 0.1.0 | ออกเวอร์ชัน tag และ release ของ repo สกิล |
+| [`hermes-mcp-setup`](skills/hermes-mcp-setup/SKILL.md) | 0.1.1 | เชื่อม MCP server กับ Hermes |
+| [`llm-wiki`](skills/llm-wiki/SKILL.md) | 2.2.0 | สร้างและค้นคลังความรู้ Markdown ที่เชื่อมกัน |
+| [`last30days`](skills/last30days/SKILL.md) | 4.3.2 | ค้นว่าคนพูดถึงหัวข้อหนึ่งอย่างไรใน 30 วันล่าสุด |
+| [`grill-me`](skills/grill-me/SKILL.md) | — | สัมภาษณ์เจาะลึกเพื่อลับแผนให้คม |
+| [`grilling`](skills/grilling/SKILL.md) | — | ซักถามแผน/ไอเดียอย่างหนัก |
+
+#### Ponytail (ทำน้อยที่สุดที่ใช้ได้จริง) — 6 ชุด
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`ponytail`](skills/ponytail/SKILL.md) | — | โหมดแก้ให้น้อยที่สุดแต่จบงาน |
+| [`ponytail-review`](skills/ponytail-review/SKILL.md) | — | รีวิวการแก้ไขโค้ด |
+| [`ponytail-audit`](skills/ponytail-audit/SKILL.md) | — | ตรวจคุณภาพทั้ง repo |
+| [`ponytail-debt`](skills/ponytail-debt/SKILL.md) | — | รวมรายการทางลัดที่ค้างในโค้ด |
+| [`ponytail-gain`](skills/ponytail-gain/SKILL.md) | — | แสดงผลประหยัดที่วัดจาก benchmark |
+| [`ponytail-help`](skills/ponytail-help/SKILL.md) | — | คู่มือย่อของ ponytail |
+
+#### Superpowers — 15 ชุด
+
+ชื่อที่ใช้เรียกใน frontmatter ไม่มี prefix `superpowers-`
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`superpowers-using-superpowers`](skills/superpowers-using-superpowers/SKILL.md) | 7.0.0 | วิธีหาและเรียกใช้สกิล |
+| [`superpowers-brainstorming`](skills/superpowers-brainstorming/SKILL.md) | 7.0.0 | คุยความต้องการและออกแบบก่อนสร้าง |
+| [`superpowers-writing-plans`](skills/superpowers-writing-plans/SKILL.md) | 7.0.0 | เขียนแผนงานหลายขั้น |
+| [`superpowers-executing-plans`](skills/superpowers-executing-plans/SKILL.md) | 7.0.0 | ทำตามแผนใน session เดียว |
+| [`superpowers-subagent-driven-development`](skills/superpowers-subagent-driven-development/SKILL.md) | 7.0.0 | ทำตามแผนด้วย subagent |
+| [`superpowers-dispatching-parallel-agents`](skills/superpowers-dispatching-parallel-agents/SKILL.md) | 7.0.0 | แบ่งงานอิสระให้หลาย agent ทำพร้อมกัน |
+| [`superpowers-test-driven-development`](skills/superpowers-test-driven-development/SKILL.md) | 7.0.0 | เขียน test ก่อนโค้ด |
+| [`superpowers-systematic-debugging`](skills/superpowers-systematic-debugging/SKILL.md) | 7.0.0 | หาสาเหตุบั๊กเป็นขั้นก่อนแก้ |
+| [`superpowers-verification-before-completion`](skills/superpowers-verification-before-completion/SKILL.md) | 7.0.0 | ตรวจหลักฐานก่อนบอกว่าเสร็จ |
+| [`superpowers-requesting-code-review`](skills/superpowers-requesting-code-review/SKILL.md) | 7.0.0 | ขอรีวิวโค้ด |
+| [`superpowers-receiving-code-review`](skills/superpowers-receiving-code-review/SKILL.md) | 7.0.0 | รับและตรวจสอบข้อเสนอจากรีวิว |
+| [`superpowers-using-git-worktrees`](skills/superpowers-using-git-worktrees/SKILL.md) | 7.0.0 | แยกพื้นที่ทำงานด้วย git worktree |
+| [`superpowers-finishing-a-development-branch`](skills/superpowers-finishing-a-development-branch/SKILL.md) | 7.0.0 | ปิดงานและรวม branch |
+| [`superpowers-writing-skills`](skills/superpowers-writing-skills/SKILL.md) | 7.0.0 | เขียนและทดสอบสกิล |
+| [`superpowers-diagnosing-superpowers`](skills/superpowers-diagnosing-superpowers/SKILL.md) | 7.0.0 | หาสาเหตุเมื่อ session superpowers ผิดพลาด |
 
 ### ชุดอ้างอิง — 13 ชุด
 
-อยู่ที่ `docs/related-skills/` เป็นเอกสารอ้างอิง ไม่เปิดเป็น skill อัตโนมัติ:
-`computer-use`, `songsee`, `codex`, `systematic-debugging`, `grounded-citations`, `blocked-page-recovery`
-และ Superpowers 7 ชุด (`brainstorming`, `test-driven-development`, `dispatching-parallel-agents`,
-`systematic-debugging`, `executing-plans`, `verification-before-completion`, `using-superpowers`)
+อยู่ที่ `docs/related-skills/` เป็นเอกสารอ้างอิง ไม่เปิดเป็น skill อัตโนมัติ
+
+| Skill | เวอร์ชัน | หน้าที่ |
+|---|---|---|
+| [`computer-use`](docs/related-skills/computer-use/SKILL.md) | 2.1.0 | ควบคุมโปรแกรมบนเดสก์ท็อป |
+| [`codex`](docs/related-skills/codex/SKILL.md) | 1.0.1 | มอบงานโค้ดให้ OpenAI Codex CLI |
+| [`songsee`](docs/related-skills/songsee/SKILL.md) | 1.0.0 | สร้าง spectrogram และวิเคราะห์ลักษณะเสียง |
+| [`grounded-citations`](docs/related-skills/grounded-citations/SKILL.md) | 1.2.0 | ตอบโดยอ้างอิงแหล่งที่ตรวจได้ |
+| [`blocked-page-recovery`](docs/related-skills/blocked-page-recovery/SKILL.md) | 1.0.0 | จัดการหน้าเว็บที่ดึงไม่ได้ (403/429, paywall) |
+| [`systematic-debugging`](docs/related-skills/systematic-debugging/SKILL.md) | 1.1.0 | หาสาเหตุบั๊ก 4 ขั้น |
+| [`superpowers-using-superpowers`](docs/related-skills/superpowers-using-superpowers/SKILL.md) | 6.4.2 | วิธีหาและเรียกใช้สกิล |
+| [`superpowers-brainstorming`](docs/related-skills/superpowers-brainstorming/SKILL.md) | 6.4.2 | คุยความต้องการและออกแบบก่อนสร้าง |
+| [`superpowers-executing-plans`](docs/related-skills/superpowers-executing-plans/SKILL.md) | 6.4.2 | ทำตามแผนใน session เดียว |
+| [`superpowers-dispatching-parallel-agents`](docs/related-skills/superpowers-dispatching-parallel-agents/SKILL.md) | 6.4.2 | แบ่งงานอิสระให้หลาย agent |
+| [`superpowers-test-driven-development`](docs/related-skills/superpowers-test-driven-development/SKILL.md) | 6.4.2 | เขียน test ก่อนโค้ด |
+| [`superpowers-systematic-debugging`](docs/related-skills/superpowers-systematic-debugging/SKILL.md) | 6.4.2 | หาสาเหตุบั๊กเป็นขั้นก่อนแก้ |
+| [`superpowers-verification-before-completion`](docs/related-skills/superpowers-verification-before-completion/SKILL.md) | 6.4.2 | ตรวจหลักฐานก่อนบอกว่าเสร็จ |
 
 ## โปรไฟล์ช่อง
 
@@ -177,6 +406,7 @@ hermes skills trust
 
 ```bash
 python -m pytest -q
+python scripts/sync_readme_skills.py       # อัปเดตเวอร์ชันสกิลใน README
 python scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน .agents/ หรือ docs/
 python scripts/verify_skill_bundle.py
 python skills/llm-wiki/scripts/lint_vault.py wiki

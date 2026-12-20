@@ -2203,7 +2203,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "e828c198433a23f7807382e444b18805f931a150386ea4a7f6eae212a16bfc95"
+      "sha256": "9abbe7c11af53b3e0e37ccadac73d8b5665f0ac99b5cf0057df862477fcd450e"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -4508,7 +4508,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "afbf0882be6fb24eea13f44c5b110cdf6f5980a4fcccb5d64948ac982f49746e"
+      "sha256": "d9a859a418b2928ed7b570a98a52208da27e61de8732ac37f996c8d9437a59c7"
     },
     {
       "path": "scripts/README.md",
@@ -5477,6 +5477,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "aa2aa3999e2d77daefd8f6024abd43fc53750e7f44488a8a0c08084cc79919de"
+    },
+    {
+      "path": "scripts/sync_readme_skills.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "a02372b266263ca93b5c00fc6db9025846dd177eff27df333620cf904c1bed88"
     },
     {
       "path": "scripts/verify_review_resume.py",
@@ -14330,6 +14336,12 @@
       "sha256": "7d53573c3960d191a848795b7943c8590140cf39ce44f39d5e56c7fae81524f7"
     },
     {
+      "path": "tests/test_sync_readme_skills.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "620a770356d88304f9565fcff3d30f5ca0700709c73b996d8eeac355b1c9a843"
+    },
+    {
       "path": "tests/test_validation_regressions.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14801,7 +14813,7 @@
     "editing_skills": 17,
     "related_archive_skills": 13,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 2017,
+    "manifest_files": 2019,
     "supporting_skills": 156,
     "active_skills": 173
   },
