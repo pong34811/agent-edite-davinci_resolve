@@ -1,5 +1,73 @@
 # Changelog
 
+## v0.21.0 — ลบ Resolve Advanced และเพิ่มสกิลติดตั้ง/อัปเดต DaVinci MCP
+
+### รายละเอียด
+- ลบ Resolve Advanced ออกจาก repo (โฟลเดอร์ `resolve-advanced/`, คู่มือ `native-drt-authoring.md` และไฟล์ license ที่ใช้เฉพาะตัวนี้)
+- กู้กฎและคำสั่งที่ยังใช้ได้ซึ่งถูกลบเกินกลับมา เช่น `measure_loudness`, `assess_grade`, ห้าม `SaveProject()` บน Untitled Project
+- เพิ่มสกิล `davinci-mcp-install` และ `davinci-mcp-update` (0.1.0) สำหรับติดตั้งและอัปเดต DaVinci MCP
+- ย้าย path ของ DaVinci MCP (v11.6.0) และ FilmCraft ไปที่ `D:\mcp-servers` ใน config, README และสกิล
+- อัปเดต README, wiki และรายการสกิลให้ตรงกับชุดสกิลปัจจุบัน
+- ตัวตรวจชุดสกิลผ่าน ไม่มี error; ยังไม่ได้ทดสอบกับ DaVinci Resolve ที่เปิดใช้งานจริง
+
+### Skill ที่อัปเดต
+- `agent-edite-skills-catalog` (แก้ไข): `SKILL.md`, `references/domain-resolve-skills.md`, `references/resolve-domain-depth.md`
+- `davinci-mcp-install` (ใหม่): `SKILL.md`
+- `davinci-mcp-update` (ใหม่): `SKILL.md`
+- `resolve-audio` (แก้ไข): `SKILL.md`
+- `resolve-clip-editing` (แก้ไข): `SKILL.md`, `references/interchange-and-drt.md`, `references/verification-and-safety.md`
+- `resolve-color` (แก้ไข): `SKILL.md`
+- `resolve-conform` (แก้ไข): `SKILL.md`
+- `resolve-delivery` (แก้ไข): `SKILL.md`
+- `resolve-edit` (แก้ไข): `SKILL.md`
+- `resolve-fusion` (แก้ไข): `SKILL.md`
+- `resolve-mcp` (แก้ไข): `SKILL.md`
+- `resolve-media-analysis` (แก้ไข): `SKILL.md`
+- `resolve-media-pool` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `.codex/config.toml`
+- แก้ไข `.mcp.json`
+- แก้ไข `AGENTS.md`
+- แก้ไข `README.md`
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/README.md`
+- แก้ไข `docs/REVIEW.md`
+- แก้ไข `docs/SKILL.md`
+- แก้ไข `docs/guides/control-panel.md`
+- ลบ `docs/guides/native-drt-authoring.md`
+- แก้ไข `docs/kernels/README.md`
+- แก้ไข `docs/kernels/audio-fairlight-kernel.md`
+- แก้ไข `docs/kernels/color-grade-kernel.md`
+- แก้ไข `docs/kernels/fusion-composition-kernel.md`
+- แก้ไข `docs/kernels/media-pool-ingest-kernel.md`
+- แก้ไข `docs/kernels/render-deliver-kernel.md`
+- แก้ไข `docs/kernels/timeline-conform-interchange-kernel.md`
+- แก้ไข `docs/kernels/timeline-edit-kernel.md`
+- แก้ไข `docs/reference/api-limitations.md`
+- แก้ไข `docs/skills-manifest.json`
+- ลบ `docs/upstream-licenses/advanced-LICENSE`
+- แก้ไข `docs/validation-report.json`
+- ลบ `resolve-advanced/README.md`
+- ลบ `resolve-advanced/vendor/drx-parameters/CALIBRATION-STATUS.md`
+- ลบ `resolve-advanced/vendor/drx-parameters/DRX-VALUE-SCALING.md`
+- แก้ไข `scripts/build_wiki_graph.py`
+- แก้ไข `scripts/refresh_skill_manifest.py`
+- แก้ไข `scripts/sync_readme_skills.py`
+- แก้ไข `scripts/verify_skill_bundle.py`
+- แก้ไข `skills/agent-edite-skills-catalog/SKILL.md`
+- แก้ไข `skills/agent-edite-skills-catalog/references/domain-resolve-skills.md`
+- แก้ไข `skills/agent-edite-skills-catalog/references/resolve-domain-depth.md`
+- เพิ่ม `skills/davinci-mcp-install/SKILL.md`
+- เพิ่ม `skills/davinci-mcp-update/SKILL.md`
+- แก้ไข `skills/resolve-audio/SKILL.md`
+- แก้ไข `skills/resolve-clip-editing/SKILL.md`
+- แก้ไข `skills/resolve-clip-editing/references/interchange-and-drt.md`
+- แก้ไข `skills/resolve-clip-editing/references/verification-and-safety.md`
+- แก้ไข `skills/resolve-color/SKILL.md`
+- แก้ไข `skills/resolve-conform/SKILL.md`
+- ... และอีก 10 ไฟล์ (ดู `git diff --name-status` ของ tag นี้)
+
 ## v0.20.1 — 更新多个技能版本
 
 ### รายละเอียด
