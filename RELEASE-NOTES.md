@@ -1,5 +1,72 @@
 # Changelog
 
+## v0.21.1 — สกิล reverse-engineer-anything และกฎเก็บไฟล์งานไว้ข้าง footage
+
+### รายละเอียด
+- เพิ่มสกิล reverse-engineer-anything พร้อมไฟล์อ้างอิงและสัญญาอนุญาตต้นทาง (docs/upstream-licenses/rea-LICENSE)
+- เพิ่ม MCP server `rea` (rea-agents@7.1.0) ใน .mcp.json และ .codex/config.toml
+- กำหนดกฎใหม่ให้เก็บไฟล์งานของโปรเจกต์ไว้ข้างไฟล์ footage ไม่เก็บใน repo พร้อมปรับสคริปต์ สกิล และเอกสารที่เกี่ยวข้อง
+- เพิ่มเทสต์ตรวจกฎตำแหน่งไฟล์งาน และอัปเดตแผนที่ wiki กับ manifest
+
+### Skill ที่อัปเดต
+- `highlight` (แก้ไข): `SKILL.md`
+- `katy404-bunny-girl-vertical` (แก้ไข): `SKILL.md`
+- `katy404-day41-workflow` (แก้ไข): `SKILL.md`
+- `katy404-series-workflow` (แก้ไข): `SKILL.md`
+- `livestream-highlight-clipping` (แก้ไข): `SKILL.md`
+- `long-video-highlight-clipping` (แก้ไข): `SKILL.md`
+- `new-channel-job-setup` (แก้ไข): `SKILL.md`
+- `pop-kinetic-chapter-gap` (แก้ไข): `SKILL.md`
+- `project-learning` (แก้ไข): `SKILL.md`
+- `resolve-batch-export` (แก้ไข): `SKILL.md`
+- `resolve-project-folder-targeting` (แก้ไข): `SKILL.md`
+- `resolve-project-media-storage` (แก้ไข): `SKILL.md`
+- `reverse-engineer-anything` (ใหม่): `SKILL.md`, `references/android-applications.md`, `references/connection-and-recovery.md`, `references/desktop-build.md`, `references/environments.md`, `references/evidence-workflows.md`, `references/javascript-applications.md`, `references/native-and-artifacts.md`, `references/runtime-observation.md`, `references/vb6-native-ocx.md`
+- `thai-vtuber-clip-team-pipeline` (แก้ไข): `SKILL.md`, `references/day42-team-retro.md`, `references/render-delivery.md`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `.codex/config.toml`
+- แก้ไข `.mcp.json`
+- แก้ไข `AGENTS.md`
+- แก้ไข `CLAUDE.md`
+- แก้ไข `README.md`
+- แก้ไข `docs/highlight/pipeline-plan.md`
+- แก้ไข `docs/highlight/prompt-template.md`
+- แก้ไข `docs/skills-manifest.json`
+- เพิ่ม `docs/upstream-licenses/rea-LICENSE`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `scripts/INDEX.md`
+- แก้ไข `scripts/consolidate_project_media.py`
+- แก้ไข `scripts/delete_archived_timelines.py`
+- แก้ไข `scripts/drt_clone_subtitle_style.py`
+- แก้ไข `scripts/highlight/config.py`
+- แก้ไข `scripts/load_subtitle_preset_auto.py`
+- แก้ไข `scripts/p2_export_final.py`
+- แก้ไข `scripts/patch_subtitle_preset_offline.py`
+- แก้ไข `skills/highlight/SKILL.md`
+- แก้ไข `skills/katy404-bunny-girl-vertical/SKILL.md`
+- แก้ไข `skills/katy404-day41-workflow/SKILL.md`
+- แก้ไข `skills/katy404-series-workflow/SKILL.md`
+- แก้ไข `skills/livestream-highlight-clipping/SKILL.md`
+- แก้ไข `skills/long-video-highlight-clipping/SKILL.md`
+- แก้ไข `skills/new-channel-job-setup/SKILL.md`
+- แก้ไข `skills/pop-kinetic-chapter-gap/SKILL.md`
+- แก้ไข `skills/project-learning/SKILL.md`
+- แก้ไข `skills/resolve-batch-export/SKILL.md`
+- แก้ไข `skills/resolve-project-folder-targeting/SKILL.md`
+- แก้ไข `skills/resolve-project-media-storage/SKILL.md`
+- เพิ่ม `skills/reverse-engineer-anything/SKILL.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/android-applications.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/connection-and-recovery.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/desktop-build.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/environments.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/evidence-workflows.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/javascript-applications.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/native-and-artifacts.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/runtime-observation.md`
+- เพิ่ม `skills/reverse-engineer-anything/references/vb6-native-ocx.md`
+- ... และอีก 5 ไฟล์ (ดู `git diff --name-status` ของ tag นี้)
+
 ## v0.21.0 — ลบ Resolve Advanced และเพิ่มสกิลติดตั้ง/อัปเดต DaVinci MCP
 
 ### รายละเอียด
