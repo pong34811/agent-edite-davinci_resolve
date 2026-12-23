@@ -1352,6 +1352,15 @@
       "history_sessions": 0
     },
     {
+      "name": "reverse-engineer-anything",
+      "tier": "supporting",
+      "path": "skills/reverse-engineer-anything/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
       "name": "sfx-library-manager",
       "tier": "supporting",
       "path": "skills/sfx-library-manager/SKILL.md",
@@ -2080,7 +2089,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "9a7e5fcde4be061e23c09aa4dbf79a0fe601b679635f6e0d07a8e691d84b5e52"
+      "sha256": "40936e3ba721dd0caf13104329203dafae2a844dbd75dfd2367db7039f4f7fff"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -4051,6 +4060,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "b6eaaaefcb0592110ab8116392e0cf417ad1f47beaf5e2f1d19f349adfb24ac9"
+    },
+    {
+      "path": "docs/upstream-licenses/rea-LICENSE",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b"
     },
     {
       "path": "docs/upstream-licenses/resolve-mcp-LICENSE",
@@ -11902,6 +11917,66 @@
       "sha256": "b48436c858edfa22e1301660507da4714b8fa8e58aec602c762b0794327bca8d"
     },
     {
+      "path": "skills/reverse-engineer-anything/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "e08b88e63fc5f46eb36e1499fc048372569df97690750574181792afbc99ba13"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/android-applications.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "faa7f9a4030e2398d3f0588acab7c9b32ae3d51c3f8c9c3a0df74b243530f4a7"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/connection-and-recovery.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "2a258ceec166ccabaf18f623c2c926d4cfee9f2024aaea77a17c8bedafb6e330"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/desktop-build.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "cebc42b6e07a55d6b66bf245f5910802a339f28476768f3e783fe4326c97a0e3"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/environments.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "6743d75ca06653199b5e6263f9a3d6c7ffd5b4fd7f89b5c352b81f4c44cd3d17"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/evidence-workflows.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "6118773da6bd101abaac3e96f6ecc427ef7887657039fbe68551a0f3a17158c3"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/javascript-applications.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "46e1ec451bb7d1a08c2d0607dd9d441914fcba540efe4ba8703c8e44f64811dd"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/native-and-artifacts.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "cf382b167c14c2bb932e04c479821733d52df3f8884ac6544d6978ea26356663"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/runtime-observation.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "4692b593e1f8b2472f14bde4ee3c0cd35869e67f55d3813b59e12abc1caf8b19"
+    },
+    {
+      "path": "skills/reverse-engineer-anything/references/vb6-native-ocx.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "d8d91338d4324d1a38b304c39f101473c894318c57b9a5699a0fe5436e34137b"
+    },
+    {
       "path": "skills/sfx-library-manager/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
@@ -14467,9 +14542,9 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1983,
-    "supporting_skills": 158,
-    "active_skills": 175
+    "manifest_files": 1994,
+    "supporting_skills": 159,
+    "active_skills": 176
   },
   "bundle_version": "0.21.0",
   "excluded_repository_paths": [

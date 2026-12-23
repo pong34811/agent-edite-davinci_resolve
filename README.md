@@ -55,9 +55,10 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | `filmcraft` | ตัด แปลง และใส่เอฟเฟกต์ไฟล์วิดีโอด้วย FilmCraft ในเครื่อง (11 เครื่องมือ) | — | 1.1.6 | OpenBot ใช้ `D:\mcp-servers\filmcraft-mcp-server` |
 | `descript` | ถอดเสียงและตัดต่อผ่านข้อความใน Descript | — | บริการออนไลน์ | `https://api.descript.com/v2/mcp` (ต้องลงชื่อเข้าใช้) |
 | `computer_use` | ควบคุมแอปในเครื่องผ่าน OpenBot | — | มาพร้อม OpenBot | built-in; ไม่มีโฟลเดอร์ติดตั้ง MCP แยก |
+| `rea` ([morluto/rea](https://github.com/morluto/rea)) | reverse engineering แอป เกม เว็บ และไฟล์ binary (285 เครื่องมือ) | — | 7.1.0 | `npx -y rea-agents@7.1.0 mcp` (ต้องมี Node.js; ไม่มีโฟลเดอร์ติดตั้ง) |
 
 - **งานใน Resolve** ใช้ได้เฉพาะสองตัวแรก หรือ Python API ใน `scripts/` เท่านั้น ส่วน `hyperframes`, `filmcraft` และ `descript` ใช้เมื่อผู้ใช้สั่ง
-- **config ใน repo** (`.mcp.json` และ `.codex/config.toml`) มีเฉพาะ `davinci-resolve`; OpenBot, Hermes และโปรแกรม agent อื่นอาจมี config แยกซึ่งต้องตรวจหลังติดตั้ง
+- **config ใน repo** (`.mcp.json` และ `.codex/config.toml`) มี `davinci-resolve` และ `rea`; OpenBot, Hermes และโปรแกรม agent อื่นอาจมี config แยกซึ่งต้องตรวจหลังติดตั้ง
 - **ตำแหน่งแนะนำสำหรับ MCP ในเครื่อง** คือ `D:\mcp-servers\<ชื่อ-server>`. Resolve 11.6.0 และ FilmCraft อยู่ใต้รากนี้แล้ว; พบ FilmCraft สำเนาอีกชุดใน `C:\Users\warit\Tools\`. ตรวจ working tree และสำรองก่อนลบสำเนาใด
 - `davinci-resolve-advanced` ถูกถอดออกจาก repo และไม่ควรลงทะเบียนเป็น MCP แยกอีกต่อไป; โฟลเดอร์ชื่อ `resolve-advanced` ภายใน checkout ของ upstream Resolve MCP เป็นไฟล์ประกอบที่ server หลักต้องใช้ จึงต้องเก็บไว้
 
@@ -81,7 +82,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
 ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `.agents/roles/`
 
-## ชุด Skills — 175 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
+## ชุด Skills — 176 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
 
 อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json` (ดูจำนวนจริงล่าสุดใน `docs/validation-report.json`)
 
@@ -111,7 +112,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`resolve-conform`](skills/resolve-conform/SKILL.md) | 0.3.1 | Conform/interchange ตรวจ source range และ relink |
 | [`resolve-delivery`](skills/resolve-delivery/SKILL.md) | 0.3.4 | Render และตรวจไฟล์ส่งมอบตามสเปก |
 
-### ชุดเสริม — 158 ชุด
+### ชุดเสริม — 159 ชุด
 
 #### ไฮไลต์และคลิปแนวตั้ง — 8 ชุด
 
@@ -289,7 +290,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`threejs-performance`](skills/threejs-performance/SKILL.md) | — | วัดและเร่งความเร็วฉาก |
 | [`threejs-react-three-fiber`](skills/threejs-react-three-fiber/SKILL.md) | — | Three.js ใน React |
 
-#### ทีม ความรู้ และรีลีส — 11 ชุด
+#### ทีม ความรู้ และรีลีส — 12 ชุด
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
@@ -304,6 +305,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`last30days`](skills/last30days/SKILL.md) | 5.1.0 | ค้นว่าคนพูดถึงหัวข้อหนึ่งอย่างไรใน 30 วันล่าสุด |
 | [`grill-me`](skills/grill-me/SKILL.md) | — | สัมภาษณ์เจาะลึกเพื่อลับแผนให้คม |
 | [`grilling`](skills/grilling/SKILL.md) | — | ซักถามแผน/ไอเดียอย่างหนัก |
+| [`reverse-engineer-anything`](skills/reverse-engineer-anything/SKILL.md) | 64 | ส่องการทำงานของแอป เกม หรือเว็บด้วย REA (ใช้คู่กับ MCP `rea`) |
 
 #### Ponytail (ทำน้อยที่สุดที่ใช้ได้จริง) — 6 ชุด
 
