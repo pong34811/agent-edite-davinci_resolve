@@ -24,7 +24,7 @@ User rule: every file of a job lives in the same folder tree as that job's foota
 - **Never create job files in this repository**: not in `.hermes/projects/`, `work/`, `exports/` or `scripts/scratch/`. `scripts/scratch/` holds code only; a scratch script takes its output folder as an argument pointing into `_work`.
 - **Source footage is never edited or deleted.** Creating `_work` and the kind subfolders beside it is allowed.
 - Footage folder unknown, offline or not writable: stop and ask. Do not fall back to the repository.
-- Some project-specific and one-off scripts (scope `p2`, `armigon`, `sakuyako`, `ครั้งเดียว` in `scripts/INDEX.md`) still write to `exports/` or `.hermes/`. Point their output constant at `_work` before running them again. Repo paths in `docs/channels/`, `work/` and older skill examples are history, not templates.
+- Some older scripts still hardcode an output folder under `exports/` or `.hermes/`, including several marked `ใช้ซ้ำ` in `scripts/INDEX.md` (the enrichment review chain) as well as the project-specific and one-off ones. Before running any script, check where it writes and point that constant or option at `_work`. Repo paths in `docs/channels/`, `work/` and older skill examples are history, not templates.
 
 ## Team roles (several agents on one project)
 
