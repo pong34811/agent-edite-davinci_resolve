@@ -4,7 +4,7 @@ import json, os, pathlib, shutil
 CODE_DIR = pathlib.Path(__file__).parent.resolve()
 if not os.environ.get("HIGHLIGHT_JOB"):
     raise RuntimeError("HIGHLIGHT_JOB is not set. Point it at the job.json of the job to run, "
-                       "e.g. work/highlight/<channel>/<job>/job.json (no default, so results never land in another channel's folder).")
+                       "e.g. <footage folder>/_work/<job>/job.json (no default, so results never land in another channel's folder).")
 JOB_FILE = pathlib.Path(os.environ["HIGHLIGHT_JOB"])
 _job = json.loads(JOB_FILE.read_text(encoding="utf-8"))
 

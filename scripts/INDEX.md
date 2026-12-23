@@ -6,6 +6,8 @@
 
 ทุก script ที่เขียนค่า: เชื่อมผ่าน `resolve_common.connect_resolve`, ครอบด้วย `preserved_state(resolve)`, อ่านกลับทุกการเขียน, ทำบนสำเนา/variant
 
+ไฟล์ผลลัพธ์และไฟล์สำรองของงานอยู่ใน `<footage folder>\_work\` ไม่ใช่ใน repo (ดู `AGENTS.md` หัวข้อ "Where job files go")
+
 ## 1. พื้นฐานและการตรวจก่อนเริ่ม
 
 | Script | ทำอะไร | ขอบเขต |
@@ -191,7 +193,7 @@
 
 ## 9. คัดไฮไลต์ไลฟ์สตรีม (mp4 เสียงไทย) — `scripts/highlight/`
 
-ย้ายมาจาก repo `agent-seacrh-virus-cut` (2026-11-02). รันจาก `scripts/highlight/` และตั้ง `HIGHLIGHT_JOB` เป็น path ของ `work/highlight/<channel>/<job>/job.json` ก่อนทุกคำสั่ง (ไม่มีค่าเริ่มต้น); เทสอยู่ใน `tests/highlight/`. skill: `highlight` (ทางเข้า) → `long-video-highlight-clipping`
+ย้ายมาจาก repo `agent-seacrh-virus-cut` (2026-11-02). รันจาก `scripts/highlight/` และตั้ง `HIGHLIGHT_JOB` เป็น path ของ `<footage folder>/_work/<job>/job.json` ก่อนทุกคำสั่ง (ไม่มีค่าเริ่มต้น); เทสอยู่ใน `tests/highlight/`. skill: `highlight` (ทางเข้า) → `long-video-highlight-clipping`
 
 | Script | ทำอะไร | ขอบเขต |
 |---|---|---|
@@ -213,6 +215,6 @@
 ## เมื่อต้องเพิ่ม script ใหม่
 
 1. ค้นตารางนี้และ `grep -r "<คำสำคัญ>" scripts/` ก่อน
-2. เขียนใน `scripts/scratch/<ชื่อ>.py` (gitignored, ไม่ต้องขออนุญาต)
+2. เขียนใน `scripts/scratch/<ชื่อ>.py` (gitignored, ไม่ต้องขออนุญาต, เก็บได้เฉพาะโค้ด; ผลลัพธ์ไปที่ `_work`)
 3. ถ้าจะใช้ซ้ำ ย้ายเข้า `scripts/`, ใช้ `resolve_common`, เพิ่ม test ถ้าแก้ state, เพิ่มแถวในตารางนี้
 4. รายงาน `MCP-GAP:` line ในคำตอบทุกครั้งที่เขียน script

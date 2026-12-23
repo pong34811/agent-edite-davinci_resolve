@@ -1,7 +1,7 @@
 ---
 name: project-learning
 description: Use at the start and end of any DaVinci Resolve editing task in this repo, and whenever you are about to write a new script. Finds the existing tool first, keeps throwaway scripts inside the repo, and records new rules, scripts and corrections so the next session (Claude Code, Codex or Hermes) starts smarter and faster.
-version: 0.3.0
+version: 0.3.1
 author: Warit (pong34811)
 license: MIT
 platforms: [windows]
@@ -31,7 +31,7 @@ For each editing assignment, consult `skills/resolve-video-enrichment/references
 1. Probe the MCP first (see `AGENTS.md` "Start of task checklist").
 2. Open `scripts/INDEX.md`; search by task, then `grep -ri "<keyword>" scripts/*.py`.
 3. A project-specific script (`p2`, `armigon`, `sakuyako`) may be adapted: copy it into `scripts/scratch/`, change the constants, keep the `resolve_common` plumbing.
-4. Nothing fits: print `MCP-GAP: <tool/action checked> -> <reason>` and write `scripts/scratch/<name>.py`. Never write to the Desktop, `%TEMP%`, the home directory or another repo.
+4. Nothing fits: print `MCP-GAP: <tool/action checked> -> <reason>` and write `scripts/scratch/<name>.py` (code only; its output goes to `<footage folder>/_work/`). Never write to the Desktop, `%TEMP%`, the home directory or another repo.
 
 ## Fast Resolve iteration
 
@@ -50,7 +50,7 @@ Answer each, in order, and act on every "yes":
 | Did the user correct taste (cut rhythm, subtitle wording, framing)? | Append to `skills/house-style/SKILL.md` using its capture protocol. |
 | Is there a rule that applies to every task? | Add it to `AGENTS.md`, one or two lines. Anything narrower goes to OPERATING-NOTES or a domain skill. |
 | Did you use a workflow, technique or tool sequence that worked (or failed) and is not yet in a skill? | Follow "Writing or updating a skill" below: update the existing skill that covers it; create a new folder in `skills/` only when none fits. |
-| Did project state change (which timelines are done, what is blocked)? | The agent's memory or `work/WORKLOG.md`; not AGENTS.md. |
+| Did project state change (which timelines are done, what is blocked)? | The agent's memory or `<footage folder>/_work/WORKLOG.md`; not AGENTS.md. |
 
 ## Writing or updating a skill
 

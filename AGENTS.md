@@ -12,7 +12,19 @@ Entry points: Claude Code reads `CLAUDE.md` (a thin pointer to this file); Codex
    For an editing assignment, also follow `skills/project-learning/SKILL.md`: research current guidance at the start per `skills/resolve-video-enrichment/references/post-edit-review.md`, and prepare its evidence-limited review after edit verification (skip rendering unless explicitly requested).
 2. Check the attached MCP tool catalog and run a read-only probe (`resolve_control get_version`; Studio MCP `get_resolve_status`). If the `davinci-resolve` MCP is disabled or unreachable, say so before falling back.
 3. Search `scripts/INDEX.md` and `grep -r` in `scripts/` for an existing tool. **Never create a tool outside this repository** (no new folders on the Desktop, no temp scripts under `%TEMP%` or the home directory).
-4. Only if nothing exists, print the `MCP-GAP:` line and write the script in `scripts/scratch/` (gitignored, no approval needed). Promote it to `scripts/` only when it is reusable: use `resolve_common`, add a test, add a row to `scripts/INDEX.md`.
+4. Only if nothing exists, print the `MCP-GAP:` line and write the script in `scripts/scratch/` (gitignored, code only, no approval needed; its output goes to `_work`, see "Where job files go"). Promote it to `scripts/` only when it is reusable: use `resolve_common`, add a test, add a row to `scripts/INDEX.md`.
+
+## Where job files go (mandatory)
+
+User rule: every file of a job lives in the same folder tree as that job's footage. **Before creating the first file of a job, read `skills/resolve-project-media-storage/SKILL.md`**; it owns the layout.
+
+- **Footage folder** = the folder that holds the job's source clips, wherever it really is (`G:\My Drive\Projects\<channel>\<job>\`, `Z:\armigon\<job>\`, ...). Read it from the live project or the user; do not guess it.
+- **Media a timeline uses** goes in kind subfolders: `<footage folder>\<kind>\` (`illustrations/`, `gif/`, `bgm/`, `sfx/`, `subtitles/`, ...), as the skill describes.
+- **Working files** go in `<footage folder>\_work\<job>\`: `job.json`, transcripts, analysis audio and frames, contact sheets, temporary renders, previews, `.drp`/`.drt` backups, readbacks, reports and work logs.
+- **Never create job files in this repository**: not in `.hermes/projects/`, `work/`, `exports/` or `scripts/scratch/`. `scripts/scratch/` holds code only; a scratch script takes its output folder as an argument pointing into `_work`.
+- **Source footage is never edited or deleted.** Creating `_work` and the kind subfolders beside it is allowed.
+- Footage folder unknown, offline or not writable: stop and ask. Do not fall back to the repository.
+- Some project-specific and one-off scripts (scope `p2`, `armigon`, `sakuyako`, `ครั้งเดียว` in `scripts/INDEX.md`) still write to `exports/` or `.hermes/`. Point their output constant at `_work` before running them again. Repo paths in `docs/channels/`, `work/` and older skill examples are history, not templates.
 
 ## Team roles (several agents on one project)
 
@@ -138,10 +150,10 @@ Direct API insertion (`InsertGeneratorIntoTimeline`) can misplace clips across t
 Merged from the `agent-seacrh-virus-cut` repo on 2026-11-02 (that folder is kept unchanged as history). For "find the interesting moments / cut highlights from these stream files":
 
 - Start from `highlight` (`skills/highlight/SKILL.md`: one-page map, `python pipeline.py status` prints the next step), then `long-video-highlight-clipping` (full funnel + pitfalls), then `new-channel-job-setup` for a new channel/folder, `timeline-naming-convention`, `resolve-project-folder-targeting`, `user-feedback-capture` after the user reviews clips, and `llm-wiki` when maintaining `docs/highlight/wiki/` (follow its own `AGENTS.md`; `raw/` and old log entries are immutable).
-- Job variables: one `work/highlight/<channel>/<job>/job.json` per job (template and Thai brief: `docs/highlight/prompt-template.md`). Set `HIGHLIGHT_JOB` to its absolute path; `scripts/highlight/config.py` raises without it. All job artifacts stay in that folder; `audio/ frames/ transcripts/ scores/ proxy/` are gitignored.
+- Job variables: one `<footage folder>\_work\<job>\job.json` per job (template and Thai brief: `docs/highlight/prompt-template.md`). Set `HIGHLIGHT_JOB` to its absolute path; `scripts/highlight/config.py` raises without it. All job artifacts stay in that folder, not in this repository.
 - Pipeline: from `scripts/highlight/`, `python pipeline.py status|inventory|features|shortlist|fulltext|readpacks|readbriefs|proposals|sheets|packets|briefs`, then `resolve_clips.py <probe.json>` and `build_timelines.py` / `build_timelines.py calls <start> <end>` for MCP payloads. Catalogue: `scripts/INDEX.md` section 9. Tests: `python -m pytest -q tests/highlight`.
 - Deps (own venv recommended): `numpy faster-whisper pillow pytest`; on Windows NVIDIA also `nvidia-cublas-cu12 nvidia-cudnn-cu12` (`gpu_env.setup()`). Run `tools/gpu_smoke.py` before `transcribe`.
-- Rules: footage folders are read-only; read inventory, fps and Resolve clip IDs live every job. Whisper Thai text is unverified: flag low-confidence clips. Verify reviewer subagents with the schema test, not their summaries. Timelines are assembly only (house-style). Never upload to YouTube unless asked.
+- Rules: never edit or delete source footage (the only thing this pipeline adds to a footage folder is `_work\`); read inventory, fps and Resolve clip IDs live every job. Whisper Thai text is unverified: flag low-confidence clips. Verify reviewer subagents with the schema test, not their summaries. Timelines are assembly only (house-style). Never upload to YouTube unless asked.
 
 ## Finish of task: record what you learned
 
@@ -151,7 +163,7 @@ Before reporting done:
 
 - Channel facts -> `docs/channels/`; a new failure rule -> `docs/OPERATING-NOTES.md`; reusable workflow/trap -> matching `skills/<domain>/SKILL.md`; user taste correction -> `house-style/SKILL.md`.
 - Skills live only in this repo's `skills/`, never only in a global folder (`~/.claude`, `~/.codex`, `~/.hermes`, `~/.agents`). Search existing skills first: if one covers the work, update it and bump its `version`; create a new skill only when none fits (project-learning, "Writing or updating a skill").
-- Reusable scripts belong in `scripts/`, use `resolve_common` for Resolve work, have tests, and appear in `scripts/INDEX.md`; one-offs remain in `scripts/scratch/`.
+- Reusable scripts belong in `scripts/`, use `resolve_common` for Resolve work, have tests, and appear in `scripts/INDEX.md`; one-off code remains in `scripts/scratch/` (code only).
 - Skip pytest in the live Resolve iteration loop; use a test timeline and read back the edits. For tracked skill, script, or docs changes, refresh the manifest first and run the targeted bundle check plus any affected code tests. Run the full suite before release or when changing shared validation, packaging, or test infrastructure.
 - For repo-level Python checks, inspect the root `.venv` before creating one and record whether it pre-existed. Reuse a suitable environment. From the repository root, remove a test-only `.venv` after checks only if this task created it; in PowerShell, verify the resolved target before deletion and confirm cleanup with `Test-Path` because `.venv` is ignored by Git:
   ```powershell
@@ -163,7 +175,7 @@ Before reporting done:
   ```
   Never remove a pre-existing or nested environment.
 - Read `git status` and stage only this task's intended files. Never stage footage, renders, `.drp`/`.drt`, `.env`, credentials, or unrelated pre-existing changes.
-- Write release notes in Thai as bullet points, include only verified changes/results, and save the bullets to a notes file under `scripts/scratch/`. Preview the default patch bump with `python scripts/release.py --title "<หัวข้อไทย>" --notes-file <ไฟล์>`; publish with the same command plus `--publish`. Use `--bump minor|major` only when the change warrants it. The helper updates `VERSION` and `RELEASE-NOTES.md`, commits those two paths only, creates a version tag, pushes `main` and the tag, and creates a GitHub Release. Verify the tag/release and report failures honestly; never force-push or move an existing tag.
+- Write release notes in Thai as bullet points, include only verified changes/results, and save the bullets to `notes.txt` at the repository root (gitignored; release notes are repository maintenance, not job files). Preview the default patch bump with `python scripts/release.py --title "<หัวข้อไทย>" --notes-file <ไฟล์>`; publish with the same command plus `--publish`. Use `--bump minor|major` only when the change warrants it. The helper updates `VERSION` and `RELEASE-NOTES.md`, commits those two paths only, creates a version tag, pushes `main` and the tag, and creates a GitHub Release. Verify the tag/release and report failures honestly; never force-push or move an existing tag.
 - Every release entry (RELEASE-NOTES.md and GitHub Release) has three parts, in order:
   1. `### รายละเอียด`: your Thai bullets, saying what changed and why, and the verified result.
   2. `### Skill ที่อัปเดต`: one line per skill under `skills/`, with ใหม่/แก้ไข/ลบ and the files touched inside it.

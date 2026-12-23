@@ -1,14 +1,14 @@
 ---
 name: resolve-batch-export
 description: Use when batch-exporting Resolve timelines with a preset.
-version: 0.1.0
+version: 0.1.1
 platforms: [windows]
 ---
 
 # Batch export Resolve timelines with the user's preset (+ cover frame)
 
 Repo implementation: `scripts/p2_export_final.py [--project NAME] [--covers DIR] [--out DIR] [--preset NAME] [--require-cover] [--apply] [--only a,b] [--limit N] [--verify]`
-(dry-run by default; one project per invocation, so loop a bash `for` over projects, each its own process, state in `exports/final-export/<project>/`; pure planning helpers are unit-tested in `tests/test_p2_export_final.py`).
+(dry-run by default; one project per invocation, so loop a bash `for` over projects, each its own process, state and `.drp` backup in `<render folder>/_work/final-export/<project>/`; pure planning helpers are unit-tested in `tests/test_p2_export_final.py`).
 Follow repo AGENTS.md (MCP first, state an `MCP-GAP:` line, connect via
 `scripts/resolve_common.connect_resolve`, `.drp` backup before `--apply`).
 Related: `resolve-delivery` (render/QC essentials), `resolve-trim-to-length`.

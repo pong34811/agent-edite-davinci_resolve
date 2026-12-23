@@ -51,7 +51,7 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 
 ### 1. Pre-Edit Inventory & Backup
 1. Probe MCP (`resolve_control get_version`). State `MCP-GAP:` (MCP lacks DRT subtitle preset patching, Fusion Transform writes, and non-archiving mutators) before running Python scripts via `scripts/resolve_common.py`.
-2. Export a verified `.drp` backup (`export_verified` from `scripts/backup_drp.py`) to a local scratch folder before any write.
+2. Export a verified `.drp` backup (`export_verified` from `scripts/backup_drp.py`) to `<footage folder>/_work/<job>/backups/` before any write.
 3. Read full track signatures `(name, start, end, left_offset, audio_volume)` of `Timeline 1` (16:9 master — **never modify**) and save V3 overlay ranges to `v3_layout.json`.
 4. Measure the VTuber's face horizontal center `CX` from 4 spread source frames using a 5% grid (never reuse another episode's `CX` blindly: e.g., ep10/ep13 used `0.53`, ep9 used `0.57`).
 

@@ -1,7 +1,7 @@
 ---
 name: katy404-day41-workflow
 description: "Day 41 Katy404 edit, review, and delivery workflow."
-version: 0.1.0
+version: 0.1.1
 author: Hermes Agent
 license: MIT
 metadata:
@@ -25,7 +25,7 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 - Checking frame count, black frames, and still extraction
 - Verifying Drive uploads byte-for-byte
 - Running revision rounds 1-3 (audio sync, subtitle timing, missing word)
-- Producing `work/day41v2_resolve/QC_REPORT.md`
+- Producing `<footage folder>/_work/day41v2_resolve/QC_REPORT.md`
 
 ## Prerequisites
 
@@ -33,13 +33,13 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 - Source `2026-11-30 22-20-55.mp4` (71.9 s, 2560×1440, 60 fps); `18-17-22.mp4` is gone from the folder
 - DaVinci Resolve MCP attached; scripting calls supported on this build
 - `scripts/resolve_common.py` and `scripts/resolve_preflight.py` available
-- Team brief written to `work/day41_v2/brief.md`
+- Team brief written to `<footage folder>/_work/day41_v2/brief.md`
 - One editor per timeline; original `Timeline 1` untouched
 
 ## How to Run
 
 1. Load with `skill_view(name="katy404-day41-workflow")`.
-2. Work in `work/day41_v2/`; brief and QC report live there.
+2. Work in `<footage folder>/_work/day41_v2/`; brief and QC report live there.
 3. Run every CLI/script through `terminal`; read back every modified target.
 4. Save via `ProjectManager.SaveProject()`; verify by readback.
 5. Do not render by default; finish at verified timeline state and wait for an explicit render command.
@@ -60,7 +60,7 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 | Render | 16:9 -13.88 LUFS, 9:16 -13.76 LUFS | `render.add_render_job` |
 | QC | frame count, black frames, stills | `ffprobe`, `ffmpeg`, `vision_analyze` |
 | Drive verify | byte-for-byte match | `drive_preview`, `ffprobe` hash |
-| Report | `work/day41v2_resolve/QC_REPORT.md` | write_file |
+| Report | `<footage folder>/_work/day41v2_resolve/QC_REPORT.md` | write_file |
 
 ## Procedure
 
@@ -69,7 +69,7 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 1. Verify source: `2026-11-30 22-20-55.mp4` (71.9 s, 2560×1440, 60 fps); confirm `18-17-22.mp4` is gone.
 1. Close the "Remote Audio not found" dialog in Resolve before saving.
 1. Export verified `.drp` backups of the 3 pre-edit states; read back and confirm each opens.
-1. Write the team brief to `work/day41_v2/brief.md` (cut list, zoom focus points, audio, subtitles, clip open/close points).
+1. Write the team brief to `<footage folder>/_work/day41_v2/brief.md` (cut list, zoom focus points, audio, subtitles, clip open/close points).
 1. Assign one editor per timeline; keep `Timeline 1` untouched.
 
 ### 2. Editing
@@ -110,7 +110,7 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 - `Timeline 1_9x16.mp4` — 1080×1920, 61.8 s
 - Both in the clip's Drive folder.
 - Earlier versions preserved (named `*_offsync`, `*_open3`) for rollback.
-- Report: `work/day41v2_resolve/QC_REPORT.md` with full QC detail.
+- Report: `<footage folder>/_work/day41v2_resolve/QC_REPORT.md` with full QC detail.
 
 ## Pitfalls
 

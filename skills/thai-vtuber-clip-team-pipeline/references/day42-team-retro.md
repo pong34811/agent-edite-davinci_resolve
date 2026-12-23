@@ -31,7 +31,7 @@ Source: the lead's per-member summary `scripts/scratch/Day42_สรุปงา�
 
 ## End-of-job summary template (plain Thai, user-facing)
 
-Write it to `scripts/scratch/DayNN_สรุปงานทีม.txt` as plain text: no `**`, no backticks.
+Write it to `<footage folder>/_work/dayNN/DayNN_สรุปงานทีม.txt` as plain text: no `**`, no backticks.
 
 ```
 สรุปงานตัดต่อคลิป "<ชื่อคลิป>" แยกทีละคน

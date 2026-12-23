@@ -1,7 +1,7 @@
 ---
 name: thai-vtuber-clip-team-pipeline
 description: Run a Thai VTuber clip job from brief to verified export.
-version: 0.1.5
+version: 0.1.6
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -65,7 +65,7 @@ Follow the numbered Procedure with `terminal` for commands, `read_file` for brie
 
 - On an `@everyone` request, `channel_assign` is refused for every member already answering it in their own task copy. To hand the editor the write turn and answer their blocking questions, use `channel_reply` on the editor's report message instead: one short message with the decisions (source file, scope, backup path, brief path, who renders), then end the turn. Do the non-editor parts yourself (backup, brief, render/loudness/QC).
 - Sequence dependent work with `channel_assign` `dependencies` (subtitles → render/QC) so the single-writer rule holds without the lead babysitting; give each its own Resolve write turn in the task text.
-- `channel_assign` `resources` accepts only `browser`, `none`, or `workspace:<absolute path>` — use a per-role folder such as `work/dayNN_resolve` so tasks on the same folder queue.
+- `channel_assign` `resources` accepts only `browser`, `none`, or `workspace:<absolute path>` — use a per-role folder such as `<footage folder>/_work/dayNN_resolve` so tasks on the same folder queue.
 - Each assignment must stand alone: backup path, brief path, input files, measured numbers, explicit prohibitions (no final render/upload/Timeline 1 edits), and the expected readback evidence.
 - When a teammate reports FAIL with a clear fix the lead can do safely (audio-only loudnorm, visual check), do it in the same turn instead of another assignment round.
 - Before agreeing that pending items are "done", check repo state (`git fetch && git status -sb`, validator) and report any mismatch plainly.

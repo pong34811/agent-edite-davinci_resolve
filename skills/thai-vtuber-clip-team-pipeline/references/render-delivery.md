@@ -45,7 +45,7 @@ Re-measure with `loudnorm=I=-13.5:TP=-1:print_format=json`; target `-14..-13 LUF
 - `ffprobe -v error -count_frames -show_entries stream=codec_name,width,height,avg_frame_rate,nb_read_frames,sample_rate -show_entries format=duration,size` — codec, exact resolution, 60 fps, frame count equal to the timeline's expected count, and audio `sample_rate=48000` (not `96000`). Resolve MP4s carry an extra `data` stream; `-map 0` fails, so map only `0:v:0`/`0:a:0` when remuxing.
 - `ffmpeg -i out.mp4 -vf "blackdetect=d=0.1:pic_th=0.98:pix_th=0.10,blackframe=amount=98:threshold=32" -an -f null NUL` — zero black frames.
 - Contact sheets from the rendered video frames (native stills omit burn-in subtitles): 16:9 `-vf "fps=1/6,scale=640:-1,tile=3x4"`; 9:16 `-vf "fps=1/6,scale=270:-1,tile=5x2"`. View them; check no black bars, subtitles clear of eyes/face, full head in zooms, no avatar remnant in the 9:16 game area.
-- Record `work/dayNN_resolve/QC_REPORT.md` with passed/failed/not-verified sections, MD5 values, and evidence paths. Flag ear-check items (ASR numerals, uncertain words) as not verified rather than guessing.
+- Record `<footage folder>/_work/dayNN_resolve/QC_REPORT.md` with passed/failed/not-verified sections, MD5 values, and evidence paths. Flag ear-check items (ASR numerals, uncertain words) as not verified rather than guessing.
 
 ## Delivery gate
 
