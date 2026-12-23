@@ -1,13 +1,13 @@
 ---
 name: highlight
 description: Entry point for finding the interesting moments in long livestream/VOD files (2-3 h mp4, Thai audio) and turning them into one Resolve timeline per clip. Use when the user runs /highlight, gives a footage folder and asks to find highlights, "หาช่วงน่าสนใจ", "ตัดไฮไลต์", or asks to resume a highlight job. Works the same in Claude Code, Codex and Hermes.
-version: 0.3.0
+version: 0.4.0
 ---
 
 # /highlight
 
 ```
- footage folder (read-only)                         work/highlight/<channel>/<job>/
+ footage folder (sources untouched)                 <footage folder>/_work/<job>/
  ───────────────────────────                        ──────────────────────────────
  inventory ─► features ─► shortlist ──────────────────────────┐   cheap: loudness, every second
                  │                                            │
@@ -23,10 +23,10 @@ Every stage caches to files, so the job can stop and resume in any agent. `pytho
 
 ## First use
 Also do the `AGENTS.md` start checklist: read `house-style` and `docs/OPERATING-NOTES.md`, read the channel profile in `docs/channels/`, and probe the MCP. The Resolve probe can wait until step 7.
-`WORK_DIR` below means the folder that holds `job.json`, which is `work/highlight/<channel>/<job>/`.
+`WORK_DIR` below means the folder that holds `job.json`, which is `<footage folder>/_work/<job>/` (see `resolve-project-media-storage`; never inside this repository). A job still under the repo's `work/highlight/` from before 2026-12-24 is resumed from a copy in `_work`; do not write to the old folder.
 ```bash
 cd scripts/highlight
-export HIGHLIGHT_JOB="C:/Users/<you>/Desktop/agent-edite-davinci_resolve/work/highlight/<channel>/<job>/job.json"   # absolute, forward slashes; every command needs it
+export HIGHLIGHT_JOB="G:/My Drive/Projects/<channel>/<job>/_work/<job>/job.json"   # absolute, forward slashes, quoted; every command needs it
 export PYTHONIOENCODING=utf-8                                                     # Thai file names on Windows
 python pipeline.py status
 ```
@@ -80,6 +80,6 @@ When you do it yourself, write exactly the JSON file the brief names, and nothin
 - Timelines only: no titles, captions or effects. Name them `{ชื่อคลิป}-{ชื่อเกม}-vdo`, with the game taken from the picture or from the user, never from the file name alone.
 - The moment must be visible on screen. Reject clips told only as a story over an empty screen, or opening on chat reading / a Discord line (KT404 2026-11-2 QC).
 - If ASR garbles names (champions, skills, NPCs), title from what is certain and flag it; never guess a name.
-- Footage folders are read-only. Approved `review/<id>.json` files are the user's decisions, so do not overwrite them without asking.
+- Never edit or delete source footage; `_work` beside it is the only thing this pipeline adds. Approved `review/<id>.json` files are the user's decisions, so do not overwrite them without asking.
 
 Details and traps for each stage are in `long-video-highlight-clipping`. Load it before step 8, or when a stage fails.

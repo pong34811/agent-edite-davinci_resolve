@@ -28,7 +28,7 @@
 
 ## Global Constraints
 
-- `INPUT_DIR` is READ-ONLY. All output under `WORK_DIR` (= `work\highlight\<CHANNEL>\<JOB>`); EVERY `work/` path in this plan means `WORK_DIR`. Gitignore `audio/ frames/ transcripts/ scores/ proxy/ .venv/` inside it.
+- Source files in `INPUT_DIR` are never edited or deleted. All output under `WORK_DIR` (= `<INPUT_DIR>\_work\<JOB>`, beside the footage, never in this repository); EVERY `work/` path in this plan means `WORK_DIR`.
 - Clip length `CLIP_MIN_S`..`CLIP_MAX_S` (default 30..180, target 45-120). Categories exactly those in `CATEGORIES` (default `gameplay`, `fun`, `meme`).
 - Timelines are assembly only: no titles, captions, music, effects, grading. Timeline fps and resolution = footage fps (from `inventory.json`; if files differ, ask the user) and `ASPECT`.
 - Final report to the user in Thai.

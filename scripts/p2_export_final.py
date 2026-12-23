@@ -5,7 +5,8 @@ a loop -> Resolve Python scripting API (same pattern as p2_render_vertical.py). 
 `LoadRenderPreset("H.264 Master")` is loaded before every job and only SelectAllFrames/TargetDir/CustomName are overridden.
 Vertical (`_9x16`) timelines are duplicated to a temporary `<name>__cover_tmp`, the matching `<name>.jpg` from the vdo
 folder is laid on a new top video track for COVER_FRAMES at the first frame (nothing is shifted), the copy is rendered and
-deleted once the job completes. Originals are never modified. `<name>_150s` variants replace their original (output keeps
+deleted once the job completes. Originals are never modified. Batch state (plan/jobs/done files, verify frames) and the .drp backup go to
+`<out>/_work/final-export/<project>/`, not into the repo. `<name>_150s` variants replace their original (output keeps
 the original name). Starts ONLY the jobs it creates (the project queue holds old jobs).
 
 Run from repo root (dry-run by default):
@@ -44,7 +45,7 @@ PROJECT = "aomimama-2026-09-p2"
 PRESET = "H.264 Master"
 COVER_FRAMES = 1
 GAP = 1.3
-OUT = ROOT / "exports" / "final-export"
+OUT = Path(VDO) / "_work" / "final-export"
 VARIANT = "_150s"
 TMP = "__cover_tmp"
 # Naming knobs (CLI: --vertical-suffix, --cover-pattern, --cover-bin). Defaults keep the p2/Aomi convention:
@@ -332,6 +333,10 @@ def verify(jobs_file, covers=VDO):
     return bad == 0
 
 
+def state_dir(render_dir, project):
+    return Path(render_dir) / "_work" / "final-export" / safe(project)
+
+
 def main():
     global VDO, PROJECT, PRESET, OUT, VERTICAL_SUFFIX, COVER_PATTERN, COVER_BIN
     argv = sys.argv[1:]
@@ -342,7 +347,7 @@ def main():
     VERTICAL_SUFFIX = _arg(argv, "--vertical-suffix", VERTICAL_SUFFIX)
     COVER_PATTERN = _arg(argv, "--cover-pattern", COVER_PATTERN)
     COVER_BIN = _arg(argv, "--cover-bin", COVER_BIN)
-    OUT = ROOT / "exports" / "final-export" / safe(PROJECT)
+    OUT = state_dir(VDO, PROJECT)
     if "--verify" in argv:
         sys.exit(0 if verify(OUT / "jobs.json", covers) else 1)
 
@@ -626,7 +631,7 @@ def _run(r, argv, covers):
         return
     assert PRESET in (p.GetRenderPresetList() or []), f"preset {PRESET} missing"
     OUT.mkdir(parents=True, exist_ok=True)
-    bk = ROOT / "backups" / f"{datetime.now():%Y%m%d-%H%M%S}-before-final-export-{safe(PROJECT)}.drp"
+    bk = OUT / f"{datetime.now():%Y%m%d-%H%M%S}-before-final-export-{safe(PROJECT)}.drp"
     if not bk.exists():
         print("backup bytes:", export_verified(pm, p, bk), flush=True)
 

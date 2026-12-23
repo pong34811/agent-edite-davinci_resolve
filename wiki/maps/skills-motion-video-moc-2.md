@@ -77,6 +77,19 @@ confidence: high
 - [skills/reverse-any-video/references/people.md](../../skills/reverse-any-video/references/people.md)
 - [skills/reverse-any-video/references/start.md](../../skills/reverse-any-video/references/start.md)
 
+## reverse-engineer-anything
+
+- [reverse-engineer-anything/SKILL.md](../../skills/reverse-engineer-anything/SKILL.md)
+- [skills/reverse-engineer-anything/references/android-applications.md](../../skills/reverse-engineer-anything/references/android-applications.md)
+- [skills/reverse-engineer-anything/references/connection-and-recovery.md](../../skills/reverse-engineer-anything/references/connection-and-recovery.md)
+- [skills/reverse-engineer-anything/references/desktop-build.md](../../skills/reverse-engineer-anything/references/desktop-build.md)
+- [skills/reverse-engineer-anything/references/environments.md](../../skills/reverse-engineer-anything/references/environments.md)
+- [skills/reverse-engineer-anything/references/evidence-workflows.md](../../skills/reverse-engineer-anything/references/evidence-workflows.md)
+- [skills/reverse-engineer-anything/references/javascript-applications.md](../../skills/reverse-engineer-anything/references/javascript-applications.md)
+- [skills/reverse-engineer-anything/references/native-and-artifacts.md](../../skills/reverse-engineer-anything/references/native-and-artifacts.md)
+- [skills/reverse-engineer-anything/references/runtime-observation.md](../../skills/reverse-engineer-anything/references/runtime-observation.md)
+- [skills/reverse-engineer-anything/references/vb6-native-ocx.md](../../skills/reverse-engineer-anything/references/vb6-native-ocx.md)
+
 ## shader-glsl
 
 - [skills/shader-glsl/README.md](../../skills/shader-glsl/README.md)

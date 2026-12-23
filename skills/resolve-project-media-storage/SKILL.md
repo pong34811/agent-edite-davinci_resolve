@@ -1,7 +1,7 @@
 ---
 name: resolve-project-media-storage
-description: Store edit assets beside footage to prevent Media Offline.
-version: 0.1.0
+description: Keep job files and edit assets beside the footage.
+version: 0.2.0
 author: Hermes
 platforms: [windows]
 metadata:
@@ -9,20 +9,39 @@ metadata:
     tags: [Resolve, Media, Relink, Assets]
 ---
 
-# Keep Edit Assets Beside the Footage
+# Keep Job Files Beside the Footage
 
 Every file a DaVinci Resolve timeline uses — illustrations/images, GIFs, BGM, SFX,
 subtitle files, generated overlays — lives in the SAME folder tree as the footage
 being edited, so the project never shows **Media Offline** after a cleanup or on
-another machine. This skill decides where an asset goes before import and
-consolidates an existing project. It does not edit timelines, transcode footage,
+another machine. Working files made along the way live in the same tree. This
+skill decides where every job file goes and consolidates an existing project. It does not edit timelines, transcode footage,
 or delete originals.
 
 Rule the user set (2026-11-22): "ใส่รูปภาพ bgm sfx ไฟล์งานที่ใช้งาน ให้เก็บไว้ที่เดียวกับ
 footage" — goal: ไฟล์งานไม่หายจากโปรเจกต์ DaVinci.
+Restated 2026-12-24: all project files, including working files, belong with the
+clip's footage, not in this repository.
+
+## Layout
+
+| What | Where |
+|---|---|
+| Media a timeline uses | `<footage folder>\<kind>\` (kinds in Quick Reference) |
+| Working files: `job.json`, transcripts, analysis audio/frames, contact sheets, temporary renders, previews, `.drp`/`.drt` backups, readbacks, reports, logs, caches | `<footage folder>\_work\<job>\` |
+| Code, tests, skills, docs | this repository |
+
+- The footage folder is wherever the source clips really are (`G:\`, `Z:\`, ...).
+  If they are spread over several folders or cannot be found, ask.
+- Never write job files to `.hermes/projects/`, `work/`, `exports/` or
+  `scripts/scratch/` (code only) in this repository.
+- Source footage is never edited or deleted; creating `_work` and kind folders
+  beside it is allowed.
+- Media that a timeline uses does not belong in `_work`; put it in a kind folder.
 
 ## When to Use
 
+- Starting any job: decide where its working files go before the first write
 - Adding images, GIFs, BGM, SFX, HyperFrames/emoji overlays or SRTs to a timeline
 - "ไฟล์หาย", "Media Offline", "เปิดเครื่องอื่นแล้วไฟล์หาย"
 - "เก็บไฟล์ไว้ที่เดียวกับฟุตเทจ", "ย้ายไฟล์ไป Google Drive"
@@ -57,7 +76,7 @@ never deleted.
   (srt vtt ass), `footage/`, `other/`.
 - Relink one batch via MCP: `media_pool safe_relink {clip_ids, folder_path, dry_run}`.
 - Allowed to stay outside: nothing that lives only on this machine — never the repo
-  `.hermes/`, `scripts/scratch/`, Desktop, `%TEMP%` or Hermes scratch.
+  `.hermes/`, `work/`, `exports/`, `scripts/scratch/`, Desktop, `%TEMP%` or Hermes scratch.
 
 ## Procedure
 
@@ -83,6 +102,8 @@ never deleted.
 
 ## Pitfalls
 
+- `_work` is not a throwaway folder: before deleting anything in it, check that no
+  Media Pool path points there (older jobs moved out of the repo can).
 - Files kept in the repo `.hermes/projects/...` or under a Desktop checkout went
   offline once the folder moved (Aomi-mama 2026-10: 17 emoji MOVs lost, rebuilt
   from Noto Emoji 3D and moved to `G:/My Drive/Projects/Aomi-mama/2026-10/illustrations/`).

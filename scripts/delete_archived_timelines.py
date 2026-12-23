@@ -5,7 +5,7 @@ video/audio clip ranges match. `--confirm` exports a verified .drp first, delete
 only archives whose main timeline exists, saves, and reads the timeline list back.
 Archives without a main timeline are always kept and reported.
 
-Usage: python scripts/delete_archived_timelines.py --project "<name>" [--confirm] [--backup-dir backups]
+Usage: python scripts/delete_archived_timelines.py --project "<name>" [--confirm --backup-dir "<footage folder>\\_work\\backups"]
 """
 from __future__ import annotations
 
@@ -52,8 +52,10 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=(__doc__ or "").splitlines()[0])
     ap.add_argument("--project", required=True)
     ap.add_argument("--confirm", action="store_true")
-    ap.add_argument("--backup-dir", type=Path, default=Path(__file__).resolve().parents[1] / "backups")
+    ap.add_argument("--backup-dir", type=Path, help="<footage folder>\\_work\\backups; required with --confirm")
     a = ap.parse_args()
+    if a.confirm and a.backup_dir is None:
+        ap.error("--confirm needs --backup-dir (a folder beside the footage, never this repository)")
     r = connect_resolve()
     if r is None:
         raise SystemExit("Resolve scripting unavailable (run scripts/resolve_recover.py)")
@@ -83,7 +85,7 @@ def main() -> int:
         p.SetCurrentTimeline(tls[main_name(cur.GetName())])
         time.sleep(0.5)
     stamp = time.strftime("%Y%m%d-%H%M%S")
-    print("drp bytes", export_verified(pm, p, a.backup_dir / f"{a.project}-before-delete-archives-{stamp}.drp"))
+    print("drp bytes", export_verified(pm, p, a.backup_dir.resolve() / f"{a.project}-before-delete-archives-{stamp}.drp"))
     mp = p.GetMediaPool()
     mp.DeleteTimelines([tls[arc] for arc, _ in pairs])
     time.sleep(1.5)

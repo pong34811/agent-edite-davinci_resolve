@@ -1,7 +1,7 @@
 ---
 name: katy404-series-workflow
 description: "Day-by-day rice series edit, review, and delivery."
-version: 0.1.0
+version: 0.1.1
 author: Hermes Agent
 license: MIT
 metadata:
@@ -24,7 +24,7 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 
 ## Prerequisites
 
-- Series setup: create a series folder `work/<series>/` (e.g., `work/rice-planting/`) and a `series.json` tracking progress
+- Series setup: create a series folder `<series footage folder>/_work/` (e.g., `G:/My Drive/Projects/Katy404/rice-planting/_work/`) and a `series.json` tracking progress
 - Day-specific source file (e.g., `2026-12-01 10-00-00.mp4`) in the project folder
 - Verified `.drp` backups for each day (3 pre-edit states: `pre_edit`, `pre_resync`, `pre_open`)
 - DaVinci Resolve MCP attached; scripting calls supported on this build
@@ -35,7 +35,7 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 ## How to Run
 
 1. Load with `skill_view(name="katy404-series-workflow")`.
-2. Work in `work/<series>/<day>/` for each day’s job.
+2. Work in `<series footage folder>/_work/<day>/` for each day’s job.
 3. Run every CLI/script through `terminal`; read back every modified target.
 4. Save via `ProjectManager.SaveProject()`; verify by readback.
 5. Do not render by default; finish at verified timeline state and wait for an explicit render command.
@@ -45,8 +45,8 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 
 | Step | Target | Tool |
 |---|---|---|
-| Series setup | `work/<series>/series.json` with day count, followers, goal (10K) | write_file |
-| Day folder | `work/<series>/<day>/` | mkdir |
+| Series setup | `<series footage folder>/_work/series.json` with day count, followers, goal (10K) | write_file |
+| Day folder | `<series footage folder>/_work/<day>/` | mkdir |
 | Day brief | `<day>/brief.md` with day number, source, cut list, zoom, audio, subtitles | write_file |
 | Source | Day-specific `<date> <time>.mp4` (e.g., 71.9s, 2560×1440, 60fps) | media pool import |
 | Backup | 3 pre-edit `.drp` files: `<day>_pre_edit`, `<day>_pre_resync`, `<day>_pre_open` | `backup_drp.py export_verified` × 3 |
@@ -65,14 +65,14 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 
 ### 1. Series Setup (one-time)
 
-1. Create `work/<series>/` for the series (e.g., `work/rice-planting/`).
-2. Create `work/<series>/series.json` with:
+1. Create `<series footage folder>/_work/` for the series (e.g., `G:/My Drive/Projects/Katy404/rice-planting/_work/`).
+2. Create `<series footage folder>/_work/series.json` with:
    - Series name
    - Goal: 10K followers
    - Day count: 0
    - Current follower count: (initial)
    - Start date
-3. Set up the day folder structure: `work/<series>/<day>/`.
+3. Set up the day folder structure: `<series footage folder>/_work/<day>/`.
 
 ### 2. Day Preparation
 

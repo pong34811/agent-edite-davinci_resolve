@@ -9,7 +9,7 @@ MCP-GAP: timeline_ai set_subtitle_preset copies only an animated preset (the tra
 Highlight); for a plain track style it refuses with "No animation preset" (MCP 4.18.5, Resolve 21.1.0.17, 2026-11-07).
 
     py -3.13 -m scripts.drt_clone_subtitle_style --timeline "Timeline 1_pop" --new "Timeline 1_pop_mitr" \
-        --styled .hermes/kt404-hl/batch/pilot_edit.drt --workdir .hermes/projects/<job>/substyle
+        --styled .hermes/kt404-hl/batch/pilot_edit.drt --workdir "<footage folder>/_work/<job>/substyle"
 """
 import argparse
 import copy

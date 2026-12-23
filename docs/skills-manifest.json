@@ -2083,13 +2083,13 @@
       "path": "AGENTS.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "57d3333b56d1fe81f9ec5b06d71663ad5df0458670dd0564884e83a49a4bc427"
+      "sha256": "b92cff5fe08e1cc0ece3f729bfe207a29b3c0dd9c0be3663a1605b1b9e987c64"
     },
     {
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "40936e3ba721dd0caf13104329203dafae2a844dbd75dfd2367db7039f4f7fff"
+      "sha256": "c1df7da554e3dbb3205bb3a19e5ddb041f9040767bb63899e58ac30494ab25ab"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -2341,13 +2341,13 @@
       "path": "docs/highlight/pipeline-plan.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "22701242ff988370f212628e0e3f3baf4f62541e7839e319578bf602eed64abf"
+      "sha256": "42dd830ef027d27bd3b403286d023dece2ff77abdffc4c3b37c7326f8ccae05a"
     },
     {
       "path": "docs/highlight/prompt-template.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "7b066aa7f4908f3be645c447fd0d2616c6e0e61ca1dacb6183df6c3b9ec336ab"
+      "sha256": "7bd207122cbe8781d2a976dae1c0d0d8b27d0276f5f3a50d237be721c04aa20c"
     },
     {
       "path": "docs/highlight/wiki/.obsidian/app.json",
@@ -4127,7 +4127,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "d9a859a418b2928ed7b570a98a52208da27e61de8732ac37f996c8d9437a59c7"
+      "sha256": "d727b172d1a6e9abbf969bee9567965dd00a5aab8c9b9df82d1c747331c695e2"
     },
     {
       "path": "scripts/README.md",
@@ -4361,7 +4361,7 @@
       "path": "scripts/consolidate_project_media.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "20c3108a8ab2d076503c65b7fe96d62f457c5d5ed629c9523406925c4639f16b"
+      "sha256": "b2d22889da34a7fd9444070eca29c4d4c7fbc3c3eac4c8be6957b0239e29d285"
     },
     {
       "path": "scripts/contact_sheet.py",
@@ -4381,7 +4381,7 @@
       "path": "scripts/delete_archived_timelines.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "14d82333377d1723f8d5671eb068695edd58a05942ac8de78c561cc08cf82e01"
+      "sha256": "056b33a0d64b4d482b766befc9f428b64b5fae21c41dca16d4a3870f1bc8f188"
     },
     {
       "path": "scripts/deploy_climbing_focus.py",
@@ -4399,7 +4399,7 @@
       "path": "scripts/drt_clone_subtitle_style.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "72b60e10481effe3ccff36581b4a64d1d10fdd685678f22fd6fd61d4d86263e2"
+      "sha256": "64f8f9dbfcf6c5d2c2a64a0cbbc1d561011c359f8f8441ed506d3a752e29133f"
     },
     {
       "path": "scripts/drt_focus_multi.py",
@@ -4537,7 +4537,7 @@
       "path": "scripts/highlight/config.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "405299f34c024d7e261f768327b89620c293f482d9f0d6330ca5b7c516254de1"
+      "sha256": "cc1ff104512c03adf01d6339d7125b24e801bb946508a6d24ede52f788e9485e"
     },
     {
       "path": "scripts/highlight/contact_sheet.py",
@@ -4717,7 +4717,7 @@
       "path": "scripts/load_subtitle_preset_auto.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "4cf1bbb86225b885c5ac7d82a285fb98d6b2d4db2fa2507dd0a57f59d8f42ca2"
+      "sha256": "7a76920103b50049aaa47b9b25d37d63b12b235e128e70e2145f3a1ecf0f2ebe"
     },
     {
       "path": "scripts/p2_9x16_build.py",
@@ -4831,7 +4831,7 @@
       "path": "scripts/p2_export_final.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "3338a48a29e6ea0f656be6897b118984ec98dd1a592419a974306042bca5392b"
+      "sha256": "f855ab93c2fd87c15c783ec0d16c8276fd18d2cb0811c8d42dc2b63bd310fcb7"
     },
     {
       "path": "scripts/p2_fix_captions.py",
@@ -4921,7 +4921,7 @@
       "path": "scripts/patch_subtitle_preset_offline.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "7e385f907a24835d1fb1b99f72e5bbcb88d8aebedc2c4d5834a0e0c61c08d449"
+      "sha256": "27c6a6b7ea4fa9b429485759f0f13b96a78e332ee4d28fb368058d094a740b0c"
     },
     {
       "path": "scripts/plan_p2_focus.py",
@@ -6427,7 +6427,7 @@
       "path": "skills/highlight/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "637fc739ee50b3a8566b7e3f18472481ace363dd8de5cbce0528e408e30a5737"
+      "sha256": "90ec4a5a6fc95e59e6b8470e7afd717b6d9e02c234ab8c99a9da1e612ae05f3f"
     },
     {
       "path": "skills/highlight/references/qc-retro-per-game.md",
@@ -8499,7 +8499,7 @@
       "path": "skills/katy404-bunny-girl-vertical/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "70ca4a469039a7b651723d50a47cc17e8782ada6cff9f64c781706dda058a2cf"
+      "sha256": "119728a06ff21962a9589671bc008347ac178963a081ef035974641d8c96ba41"
     },
     {
       "path": "skills/katy404-canva-thumbnails/SKILL.md",
@@ -8571,7 +8571,7 @@
       "path": "skills/katy404-day41-workflow/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "567ab895226b5a71d7ebb5229ea39ddf38153b78a4d19eb9407cf8461644a2db"
+      "sha256": "68b1f00e360e3d653ae34485346938349fa1387b2faf33003cd239e6b5d46630"
     },
     {
       "path": "skills/katy404-minecraft-editing/SKILL.md",
@@ -8583,7 +8583,7 @@
       "path": "skills/katy404-series-workflow/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "0b243d2643275658b097d4f09930f5b9d137250677eac998a17c39eab3b14500"
+      "sha256": "160ae20985010e7fcc7a20c3a8d82f68fc6727cf1a9a8feca6fed1e12935d75c"
     },
     {
       "path": "skills/kinetic-typography/README.md",
@@ -9771,7 +9771,7 @@
       "path": "skills/livestream-highlight-clipping/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "654d5bfad627155d0ae2a9dce708b3b8edde311761ca7cad6fd969404e80af2c"
+      "sha256": "7f767f74f603c9fdf2f54e9915350cfb1e0cc32cc811e5ed1a476b9c83cd949c"
     },
     {
       "path": "skills/llm-wiki/SKILL.md",
@@ -9807,7 +9807,7 @@
       "path": "skills/long-video-highlight-clipping/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "3ec29919e9ee86deb384e18f02e89608675a1627df5cfd20c4f5cf68074dff90"
+      "sha256": "0ad437004c4f2bdac354928cf07b2ec65f0a46ea59e9052731c988820406b92b"
     },
     {
       "path": "skills/long-video-highlight-clipping/templates/reviewer_brief.md",
@@ -10845,7 +10845,7 @@
       "path": "skills/new-channel-job-setup/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "9069e55ad90cbcd364360749096db000c65c5ace65d974e7d1ae470babb16b98"
+      "sha256": "1ec79783f12d53494b120f4b3809a77e8273eae9887832ff3dd043bf077f51f9"
     },
     {
       "path": "skills/openbot-channel-task/SKILL.md",
@@ -10965,7 +10965,7 @@
       "path": "skills/pop-kinetic-chapter-gap/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "46d55b26c4b4a24ab89cef9b7cc524b36b2866b2ff5c6ce3fbc345612a28f864"
+      "sha256": "36d41c19b91235b59e627d983e9155fd8939d6965d7623d7f6fbf3c481e5b986"
     },
     {
       "path": "skills/pop-kinetic-chapter-gap/references/vertical-graphics-vs-subtitles.md",
@@ -11025,7 +11025,7 @@
       "path": "skills/project-learning/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "80895a03f786dc2af8510fa05bac38b1d845861961676a637afb9e47695bc7b7"
+      "sha256": "5b00bf8a7e477f7a2f514c3011fbeb0403584d0c5e6872325add2b804a6cfedf"
     },
     {
       "path": "skills/promo-video/README.md",
@@ -11536,7 +11536,7 @@
       "path": "skills/resolve-batch-export/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "32305dd49b08f7c80e6171dd88f1684d44963c24abeacdff0c7250bdb39e8e4b"
+      "sha256": "38be844f3f4e2517dc57a49365386f46484b7b37d5a954bdeddd2496d5054c14"
     },
     {
       "path": "skills/resolve-batch-export/references/provenance-audit.md",
@@ -11683,13 +11683,13 @@
       "path": "skills/resolve-project-folder-targeting/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "082b356bb1f83ff57140ecbff899c7e69458b913c3eb747da8c9c1aa839ae775"
+      "sha256": "01d767729b249013d3f2be7614e0e06de9f57f7aab2f905b8ae89210a4019376"
     },
     {
       "path": "skills/resolve-project-media-storage/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "e26b0b7d6303e14f2a175f4bf2c0f53f35781582685bb690f6c43b422c907787"
+      "sha256": "eae99961551afce1fb395bde3451960bfee38d69c64769c64fe750b8dd8f27a2"
     },
     {
       "path": "skills/resolve-recon-readback/SKILL.md",
@@ -13104,13 +13104,13 @@
       "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "732350604af0a51da440a01f6311ca9887c0621351794d4d2f99d896f5570ae4"
+      "sha256": "76f021ba3b4852b92cc1f5d67bfb1e93853a2d1e2a53d08ba46399448def3903"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "fae226cdb5ff9ca3a30006466114997795e80eb122747e8b63e79aae4f660ff3"
+      "sha256": "dde1732afbd971ab678e2c40d5c29938c25ad152f4cdecb65ef46c022b926a9f"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/pending-items.md",
@@ -13122,7 +13122,7 @@
       "path": "skills/thai-vtuber-clip-team-pipeline/references/render-delivery.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "f763bb747412134f5a578590a201971b4e397e8bba5649aa53c56e47a2f392af"
+      "sha256": "48dae29ffcf17b931d8a3d2150d2b136863c6b66c90afe22cbac5fcb14816795"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/worked-example-day41.md",
@@ -13901,6 +13901,12 @@
       "sha256": "62d6ee6de88a577cf08df2e9d4ba4b31405ddf6fe26a4556982e0d01cca42dd7"
     },
     {
+      "path": "tests/test_job_files_beside_footage.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "f1ec5fbfe5e342a957f39c97803fba0facd26f3b05036eb07b8f37c2ba667a18"
+    },
+    {
       "path": "tests/test_lint_vault.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14542,7 +14548,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1994,
+    "manifest_files": 1995,
     "supporting_skills": 159,
     "active_skills": 176
   },

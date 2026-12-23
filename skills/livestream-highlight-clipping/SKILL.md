@@ -5,7 +5,7 @@ description: Use when cutting stream VOD highlights into timelines.
 
 # Livestream Highlight Clipping
 
-> **In this repo:** pipeline code is `scripts/highlight/` (was `work/*.py`), tests `tests/highlight/`, job folders `work/highlight/<channel>/<job>/` (`HIGHLIGHT_JOB` points at its `job.json`), job prompt template `docs/highlight/prompt-template.md`, wiki `docs/highlight/wiki/`. Older wording that says `work/`, `prompt.md` or `llm_wiki/` means these paths.
+> **In this repo:** pipeline code is `scripts/highlight/` (was `work/*.py`), tests `tests/highlight/`, job folders `<footage folder>/_work/<job>/`, outside this repository (`HIGHLIGHT_JOB` points at its `job.json`), job prompt template `docs/highlight/prompt-template.md`, wiki `docs/highlight/wiki/`. Older wording that says `work/`, `prompt.md` or `llm_wiki/` means these paths.
 
 Class of task: a folder of multi-hour stream VODs -> inventory -> 30s-3min highlight candidates (gameplay, fun, meme) -> one DaVinci Resolve timeline per clip. Funnel pipeline: cheap audio scoring, shortlist-only transcription, parallel review, then timelines. User communicates in Thai; write the final report in Thai. Deliverable is assembled timelines only (see `resolve-rough-cut`: no titles/captions/music/effects/grading unless asked).
 

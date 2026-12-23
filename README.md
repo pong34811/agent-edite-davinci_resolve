@@ -22,7 +22,7 @@ scripts/                เครื่องมือ Resolve/ffmpeg (ดู sc
 tests/                  pytest ของ scripts และกฎใน skills
 AGENTS.md  CLAUDE.md    กฎทำงาน (CLAUDE.md ชี้ไป AGENTS.md)
 RELEASE-NOTES.md VERSION ประวัติรุ่น
-work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไม่อยู่ใน git)
+work/ backups/ exports/ ข้อมูลงานเก่า; งานใหม่เก็บข้างฟุตเทจใน <footage>\_work
 ```
 
 `.agents/skills` เป็น junction ที่ชี้ไป `skills/` (ไม่อยู่ใน git) ให้ Codex/opencode/Antigravity ที่หา skill ใน
@@ -118,11 +118,11 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`highlight`](skills/highlight/SKILL.md) | 0.3.0 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
-| [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.1 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
+| [`highlight`](skills/highlight/SKILL.md) | 0.4.0 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
+| [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.2 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
 | [`livestream-highlight-clipping`](skills/livestream-highlight-clipping/SKILL.md) | — | ตัดไฮไลต์จากไลฟ์สตรีมเป็นไทม์ไลน์ |
 | [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.0 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
-| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.5 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
+| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.6 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
 | [`vertical-video-reframing`](skills/vertical-video-reframing/SKILL.md) | 0.3.1 | จัดเฟรมวิดีโอแนวนอนที่ตัดแล้วเป็นแนวตั้ง |
 | [`talking-avatar-vertical-copy`](skills/talking-avatar-vertical-copy/SKILL.md) | 0.1.8 | ทำสำเนา 9:16 ของคลิป VTuber เดี่ยว |
 | [`shorts`](skills/shorts/SKILL.md) | — | แปลงวิดีโอยาวเป็นคลิปสั้นแบบโต้ตอบ ถอดเสียง เลือกช่วง ใส่แคปชัน |
@@ -138,11 +138,11 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | [`resolve-clip-editing`](skills/resolve-clip-editing/SKILL.md) | 0.1.2 | ตัด trim และประกอบคลิปใน Resolve |
 | [`resolve-smart-edit`](skills/resolve-smart-edit/SKILL.md) | 0.1.0 | ประกอบและตรวจรอยตัดใน Resolve Studio |
 | [`resolve-trim-to-length`](skills/resolve-trim-to-length/SKILL.md) | 0.1.0 | ย่อไทม์ไลน์ให้ได้ความยาวที่กำหนด |
-| [`resolve-batch-export`](skills/resolve-batch-export/SKILL.md) | 0.1.0 | export หลายไทม์ไลน์ด้วย preset เดียว |
+| [`resolve-batch-export`](skills/resolve-batch-export/SKILL.md) | 0.1.1 | export หลายไทม์ไลน์ด้วย preset เดียว |
 | [`resolve-mitr-subtitle-presets`](skills/resolve-mitr-subtitle-presets/SKILL.md) | 0.2.4 | ใส่ preset ซับ Mitr ให้แทร็ก 16:9 และ 9:16 |
 | [`resolve-offline-media-repair`](skills/resolve-offline-media-repair/SKILL.md) | 0.1.0 | แก้ Media Offline ทั้งที่ไฟล์ยังอยู่ |
-| [`resolve-project-folder-targeting`](skills/resolve-project-folder-targeting/SKILL.md) | 0.2.0 | เลือก/สร้างโปรเจกต์และโฟลเดอร์ library ให้ถูกที่ |
-| [`resolve-project-media-storage`](skills/resolve-project-media-storage/SKILL.md) | 0.1.0 | เก็บไฟล์ประกอบไว้ข้างฟุตเทจ กัน Media Offline |
+| [`resolve-project-folder-targeting`](skills/resolve-project-folder-targeting/SKILL.md) | 0.2.1 | เลือก/สร้างโปรเจกต์และโฟลเดอร์ library ให้ถูกที่ |
+| [`resolve-project-media-storage`](skills/resolve-project-media-storage/SKILL.md) | 0.2.0 | เก็บไฟล์ประกอบไว้ข้างฟุตเทจ กัน Media Offline |
 | [`resolve-still-qc-capture`](skills/resolve-still-qc-capture/SKILL.md) | — | จับภาพนิ่งจากไทม์ไลน์เพื่อตรวจจุดเข้า/ออกคลิป |
 | [`timeline-naming-convention`](skills/timeline-naming-convention/SKILL.md) | 0.2.0 | กฎตั้งชื่อไทม์ไลน์ไฮไลต์ |
 | [`video-cut-review`](skills/video-cut-review/SKILL.md) | 0.1.0 | ตรวจไฟล์ render แล้วจดผ่าน/แก้พร้อม timecode |
@@ -155,8 +155,8 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
 | [`katy404-minecraft-editing`](skills/katy404-minecraft-editing/SKILL.md) | 0.5.4 | ตัดต่อคลิป Minecraft ช่อง KATY404 |
-| [`katy404-series-workflow`](skills/katy404-series-workflow/SKILL.md) | 0.1.0 | ขั้นตอนตัด ตรวจ ส่งงานซีรีส์ปลูกข้าวรายวัน |
-| [`katy404-day41-workflow`](skills/katy404-day41-workflow/SKILL.md) | 0.1.0 | ขั้นตอนตัด ตรวจ ส่งงานเฉพาะ Day 41 |
+| [`katy404-series-workflow`](skills/katy404-series-workflow/SKILL.md) | 0.1.1 | ขั้นตอนตัด ตรวจ ส่งงานซีรีส์ปลูกข้าวรายวัน |
+| [`katy404-day41-workflow`](skills/katy404-day41-workflow/SKILL.md) | 0.1.1 | ขั้นตอนตัด ตรวจ ส่งงานเฉพาะ Day 41 |
 | [`katy404-bunny-girl-vertical`](skills/katy404-bunny-girl-vertical/SKILL.md) | 0.1.2 | ตัด Bunny Girl แนวตั้ง 9:16 |
 | [`katy404-canva-thumbnails`](skills/katy404-canva-thumbnails/SKILL.md) | — | ทำปกคลิปเกม Shorts และ LIVE สไตล์ KATY404 |
 | [`kt404-youtube-upload`](skills/kt404-youtube-upload/SKILL.md) | — | อัปโหลด/ตั้งเวลาวิดีโอขึ้น YouTube ด้วย uploader ในเครื่อง |
@@ -295,7 +295,7 @@ work/ backups/ exports/ ข้อมูลงาน (ส่วนใหญ่ไ
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
 | [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.1 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
-| [`project-learning`](skills/project-learning/SKILL.md) | 0.3.0 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
+| [`project-learning`](skills/project-learning/SKILL.md) | 0.3.1 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
 | [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
 | [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |
 | [`openbot-channel-task`](skills/openbot-channel-task/SKILL.md) | 1.1.0 | รายงานผลงานในห้องทีมตาม role |

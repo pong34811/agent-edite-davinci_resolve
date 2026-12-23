@@ -1,12 +1,12 @@
 ---
 name: long-video-highlight-clipping
 description: Use when cutting highlights from long VODs into Resolve.
-version: 0.2.1
+version: 0.2.2
 ---
 
 # Long-video highlight clipping -> Resolve timelines
 
-> **In this repo:** pipeline code is `scripts/highlight/` (was `work/*.py`), tests `tests/highlight/`, job folders `work/highlight/<channel>/<job>/` (`HIGHLIGHT_JOB` points at its `job.json`), job prompt template `docs/highlight/prompt-template.md`, wiki `docs/highlight/wiki/`. Older wording that says `work/`, `prompt.md` or `llm_wiki/` means these paths.
+> **In this repo:** pipeline code is `scripts/highlight/` (was `work/*.py`), tests `tests/highlight/`, job folders `<footage folder>/_work/<job>/`, outside this repository (`HIGHLIGHT_JOB` points at its `job.json`), job prompt template `docs/highlight/prompt-template.md`, wiki `docs/highlight/wiki/`. Older wording that says `work/`, `prompt.md` or `llm_wiki/` means these paths.
 
 Start from the one-page `highlight` skill (map, steps, `pipeline.py status`); this file holds the details and traps.
 
@@ -18,10 +18,10 @@ Also load `resolve-rough-cut` (assembly traps, no titles/captions/effects), `res
 
 - Nothing channel- or folder-specific is hardcoded in plans or prompts. The input folder changes often and other channels exist. Put every changeable value (INPUT_DIR, CHANNEL, JOB, WORK_DIR, clip min/max seconds, categories, clips per video, aspect, language, approval mode) in ONE variables table at the top of a `prompt.md`; the plan and scripts read from it. Footage facts (count, codec, fps, duration, clip ids) are read live from ffprobe/Resolve, never copied into docs: they are stale on the next job.
 - Assign `source_id` as `v01..vNN` by sorted filename and store the mapping in `inventory.json`; never match substrings of filenames. Filenames contain Thai, full-width brackets and bars: glob with `pathlib`, pass paths to subprocess as list args (no shell).
-- Input folder is read-only; resolve `WORK_DIR` from the current variables table once and put all job artifacts there. If it already includes the channel and job, do not append them again.
+- Source files in the input folder are never edited or deleted; resolve `WORK_DIR` from the current variables table once and put all job artifacts there. If it already includes the channel and job, do not append them again.
 - Separate a prompt-update request from execution: change only the requested job variables until the user asks to run. When running an existing pipeline, reuse its implementation and test it against the new job rather than recreating the plan's already-implemented code tasks. Keep progress per job: a reusable plan's old completion ledger does not establish completion for new footage.
 - Bind `HIGHLIGHT_JOB` to the current job.json before every pipeline, test, helper, and reviewer subprocess; carry the exact export in delegated briefs because child environments need not inherit the parent's selection. Check that generated artifact paths point into the current `WORK_DIR` before accepting results.
-- Exclude derived media for every channel, not just the first channel used: verify ignore coverage for the current job's audio, frames, transcripts, scores and proxies before staging artifacts. A job-local `.gitignore` avoids channel-specific exclusions.
+- Keep derived media out of this repository: `WORK_DIR` is `<footage folder>/_work/<job>/`, so there is nothing to stage or ignore here.
 - Ask the user all open questions ONCE up front (one `clarify`: aspect, clips per video, approval pause, Resolve series-vs-new project); skip anything the user already stated.
 - Check the live Resolve state read-only first (`resolve_control runtime_mode`, `project_manager get_current/list/snapshot`, `media_pool probe_media_pool`). If the open project is named for the job and already holds the files, reuse it; do not recreate or re-import. If its name differs but its media paths match, offer reuse in the upfront questions instead of switching automatically. Record the user's chosen `RESOLVE_PROJECT` separately from `JOB`: a project name need not change the artifact directory. Include Playback frame rate confirmation in the same upfront form when the source rate is already known.
 - Deliverable is timelines only, one per approved clip, plus an approval checkpoint (default `ask`) before building them.

@@ -31,7 +31,7 @@ Retrofit a finished Pop Kinetic explainer (full-screen CHAPTER cards on V3, cont
 
 ## How to Run
 
-Copy the working example into a new scratch folder and change its constants; invoke everything through the `terminal` tool.
+Copy the working example into a new scratch folder, change its constants and point every output path at `<footage folder>/_work/<job>/` (the old examples predate that rule); invoke everything through the `terminal` tool.
 
 ```
 py -3.13 -m scripts.scratch.bunny_ep1_gap.inv                        # read-only inventory of the current timeline

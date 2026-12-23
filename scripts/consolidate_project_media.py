@@ -48,6 +48,11 @@ def subfolder_for(path: str, bin_path: str = "") -> str:
     return "other"
 
 
+def backup_dir_for(dest: str, override: Path | None) -> Path:
+    """The verified .drp is a job file: it sits beside the footage unless told otherwise."""
+    return override or Path(dest) / "_work" / "backups"
+
+
 def plan(clips, dest: str):
     """Return (moves, skipped). clips: dicts with name/id/file/bin."""
     dest_n = norm(dest)
@@ -81,7 +86,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--dest", required=True)
     ap.add_argument("--apply", action="store_true")
-    ap.add_argument("--backup-dir", type=Path, default=ROOT / ".hermes/artifacts/backups")
+    ap.add_argument("--backup-dir", type=Path, help="default: <dest>/_work/backups")
     a = ap.parse_args()
 
     resolve = require_resolve()
@@ -107,7 +112,7 @@ def main():
         raise SystemExit("refusing to apply: missing sources")
 
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
-    print("drp bytes", export_verified(pm, project, a.backup_dir / f"{project.GetName()}-before-consolidate-{stamp}.drp"))
+    print("drp bytes", export_verified(pm, project, backup_dir_for(a.dest, a.backup_dir) / f"{project.GetName()}-before-consolidate-{stamp}.drp"))
     for m in moves:
         target = Path(m["target"])
         target.parent.mkdir(parents=True, exist_ok=True)

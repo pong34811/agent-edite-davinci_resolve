@@ -5,7 +5,7 @@ reload the project (folder tree search) -> read back every cue (text + frames) a
 snapshot.  Only the named timeline's subtitle-track style row changes.
 
 Usage:
-    python -m scripts.load_subtitle_preset_auto --timeline "Timeline 1_9x16" [--timeline "Timeline 2_9x16" ...] --preset "Mitr-short-001" [--apply]
+    python -m scripts.load_subtitle_preset_auto --timeline "Timeline 1_9x16" [--timeline "Timeline 2_9x16" ...] --preset "Mitr-short-001" [--apply --backup-dir "<footage folder>/_work/backups"]
     (each --timeline is patched in the same single close/relaunch)
     (default: dry run, read-only; run from the repository root)
 """
@@ -62,7 +62,7 @@ def build_parser() -> argparse.ArgumentParser:
                     help="timeline name; repeat to patch several timelines with one Resolve restart")
     ap.add_argument("--preset", required=True)
     ap.add_argument("--user", default="guest")
-    ap.add_argument("--backup-dir", type=Path, default=Path("exports/_backups").resolve())
+    ap.add_argument("--backup-dir", type=Path, help="<footage folder>/_work/backups; required with --apply")
     ap.add_argument("--apply", action="store_true")
     return ap
 
@@ -70,6 +70,10 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv=None) -> int:
     ap = build_parser()
     a = ap.parse_args(argv)
+    if a.apply:
+        if a.backup_dir is None:
+            ap.error("--apply needs --backup-dir (a folder beside the footage, never this repository)")
+        a.backup_dir = a.backup_dir.resolve()
 
     r = connect_resolve()
     if r is None:
@@ -105,7 +109,7 @@ def main(argv=None) -> int:
     close_resolve()
     rc = 0
     for n in names:
-        out = subprocess.run(cmd(tids[n]) + ["--apply"], capture_output=True, text=True, encoding="utf-8")
+        out = subprocess.run(cmd(tids[n]) + ["--apply", "--backup-dir", str(a.backup_dir)], capture_output=True, text=True, encoding="utf-8")
         print(n, out.stdout, out.stderr)
         rc = rc or out.returncode
     # launch through Explorer: a Resolve started as a child of the agent's shell never answered scripting (2026-10-23)

@@ -1,7 +1,7 @@
 ---
 name: resolve-project-folder-targeting
 description: Use when creating or choosing a Resolve project/library folder for a highlight job, especially when the source footage folder and the Resolve folder share similar names.
-version: 0.2.0
+version: 0.2.1
 ---
 
 # Resolve project folder targeting
@@ -9,7 +9,7 @@ version: 0.2.0
 Three locations are distinct; never substitute one for another:
 - **Source footage**: read-only folder on disk (e.g. `G:/My Drive/Projects/<channel>/<YYYY-MM>`).
 - **Resolve destination**: library + folder in Project Manager (e.g. `<channel>/<YYYY-MM>`).
-- **WORK_DIR**: job artifacts in the repo (`work/highlight/<channel>/<job>/`).
+- **WORK_DIR**: job artifacts beside the footage (`<footage folder>/_work/<job>/`), never in the repo.
 
 Steps:
 1. Read-only first: `resolve_control runtime_mode`, `project_manager get_current`, `project_manager list`.

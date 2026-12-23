@@ -7,7 +7,7 @@ subtitle track back unchanged.  Default is a read-only dry run (works with Resol
 
 Usage:
     python -m scripts.patch_subtitle_preset_offline --project-db <Project.db> --user-db <User.db> \
-        --timeline-id <Sm2Timeline_id> --preset "Mitr-short-001" [--apply] [--backup-dir <abs dir>]
+        --timeline-id <Sm2Timeline_id> --preset "Mitr-short-001" [--apply --backup-dir "<footage folder>/_work/backups"]
 """
 from __future__ import annotations
 
@@ -57,9 +57,11 @@ def main() -> int:
     ap.add_argument("--user-db", type=Path, required=True)
     ap.add_argument("--timeline-id", required=True)
     ap.add_argument("--preset", required=True)
-    ap.add_argument("--backup-dir", type=Path, default=Path("exports/_backups/subtitle-preset").resolve())
+    ap.add_argument("--backup-dir", type=Path, help="<footage folder>/_work/backups; required with --apply")
     ap.add_argument("--apply", action="store_true")
     a = ap.parse_args()
+    if a.apply and a.backup_dir is None:
+        ap.error("--apply needs --backup-dir (a folder beside the footage, never this repository)")
 
     presets = read_presets(a.user_db)
     if a.preset not in presets:
@@ -80,7 +82,7 @@ def main() -> int:
     if resolve_running():
         raise SystemExit("Resolve.exe is running: close DaVinci Resolve completely, then re-run --apply")
     before = all_subtitle_styles(a.project_db)
-    bak = sqlite_backup(a.project_db, a.backup_dir)
+    bak = sqlite_backup(a.project_db, a.backup_dir.resolve())
     print("sqlite backup:", bak)
     if not plan[0]["already_matches"]:
         write_plan(a.project_db, plan, style)
