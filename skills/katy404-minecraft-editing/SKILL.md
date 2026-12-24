@@ -1,7 +1,7 @@
 ---
 name: katy404-minecraft-editing
 description: ใช้เมื่อตัดต่อคลิปเกม Minecraft ช่อง KATY404 (ซีรีส์ "ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม") ทั้ง 16:9 Clean Master และ 9:16 Shorts/TikTok ใน DaVinci Resolve — ครอบคลุมการจัดโครงสร้างแทร็ก, ค่า Geometry/Scale, Preset ซับไตเติล Mitr, การวาง Focus Zoom, กลยุทธ์การตัดต่อเพิ่มยอดวิว/Retention, และการแก้ Bug/Trap ทางเทคนิค (DRT XML In-offset, Live DRT Preset patch, Loudness -13.2 LUFS)
-version: 0.5.5
+version: 0.5.6
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -66,7 +66,7 @@ user-invocable: true
 |      เน้นเกมเพลย์กึ่งกลางจอ       |
 |                                   |
 +-----------------------------------+  y = 960 (รอยต่อกึ่งกลางจอ)
-|      Subtitle 1: mitr-short       |  y ต้องวัดใหม่จากเรนเดอร์ทดสอบ (ระดับอก/รอยต่อ) |
+|      Subtitle 1: mitr-short       |  ระดับอก/รอยต่อ (วิธีวัด y: `house-style`) |
 +-----------------------------------+
 |                                   |
 |      Video 3: VTuber Bottom       |
@@ -87,7 +87,7 @@ user-invocable: true
   4. `[3671..4032]` (61.18s – 67.20s)
   5. `[4962..5102]` (82.70s – 85.03s)
   6. `[5422..5755]` (90.37s – 95.92s)
-- **Subtitle 1**: 45 cues ใช้ Preset แนวตั้ง `mitr-short` เท่านั้น (ตำแหน่ง y ของ `mitr-short` ต้องวัดใหม่จากเรนเดอร์คลิปสั้น 1 ครั้งเมื่อได้รับอนุญาตให้เรนเดอร์ ห้ามใช้ตัวเลข y ~1000 ของ `Mitr-short-001` ตัวเก่าก่อน 2026-12-05)
+- **Subtitle 1**: 45 cues ใช้ Preset แนวตั้ง `mitr-short` เท่านั้น (วิธีวัด y: `house-style` "Saved subtitle font presets")
 - **Audio 1–3**: Dialogue, SFX 15 จุด, BGM -19 dB ตรงตาม master 16:9 ทุกประการ
 
 ---
@@ -134,12 +134,7 @@ user-invocable: true
 
 ---
 
-## 5. สคริปต์และชุดคำสั่งสำคัญใน Repository
-
-- `scripts/build_9x16_day30.py`: สคริปต์ประกอบ 9:16 อัตโนมัติแบบ one-off ของ Day 30 (V1/V3/V4 layout, focus zoom 6 จุด, patch `Mitr-short-001` ผ่าน DRT, verify ภาพนิ่ง) — ตัวสคริปต์ยังใช้ preset เก่า `Mitr-short-001`; ห้ามใช้เป็นต้นแบบสำหรับงาน 9:16 ใหม่ (ปัจจุบันใช้ `mitr-short`)
-- `tests/test_build_9x16_day30.py`: เทสต์สำหรับสคริปต์ 9:16 (merge ranges, layout math, timeline naming)
-- `scripts/drt_set_subtitle_preset.py`: ตัวแพตช์ Subtitle Preset เข้าไฟล์ DRT XML
-- `scripts/backup_drp.py`: ตัวสำรองโปรเจกต์ DRP ที่ตรวจสอบความถูกต้องแล้ว
+## 5. กับดักเพิ่มเติม (รายชื่อสคริปต์อยู่หัวข้อ 7)
 
 ### Trap 7: ไมค์เบามากในไฟล์ OBS ดิบ (day 31)
 - **ปัญหา**: ไฟล์ day 31 วัดได้ -34.7 LUFS (true peak -15.8 dBFS) ขณะที่ day 30 ได้ -30.8 LUFS; ถ้าใช้แค่ AudioVolume จะต้องเพิ่ม ~20 dB ซึ่งทำให้ peak ชน
@@ -149,7 +144,7 @@ user-invocable: true
 ### Trap 8: ซับไตเติลจาก Descript ไม่ตรงเสียงคลิป (Descript SRT Timing Drift — Day 37)
 - **ปัญหา**: Descript ส่งออกข้อความเป็น segment ยาว 4–10 วินาที (มีปลาย `4.000 s` แบบ placeholder) เมื่อแบ่งเป็นซับสั้นแล้วนำเข้า Resolve โดยไม่อิงเสียงจริงของไทม์ไลน์ที่ตัดแล้ว เกิดอาการเวลาคลาดเคลื่อนสะสม (`cue 07–08` ขึ้นเร็วกว่าเสียง `0.8–1.0 s`, `cue 25–26` ช้ากว่าเสียง `1.2–1.6 s`, `cue 44–55` ช้ากว่าเสียง `1.3–3.2 s`) โดยที่ `caption_lint.py` และ `verify_srt_on_timeline.py` ยังรายงาน 0 ข้อผิดพลาด
 - **วิธีแก้บังคับก่อนนำเข้าและก่อนเรนเดอร์**:
-  1. ดึง `16 kHz` mono WAV จากเสียงของไทม์ไลน์ที่ตัดแล้ว (`Timeline 1_edit` / `Timeline 1`) แล้วซิงก์ทุก cue ด้วย Thai CTC forced alignment (`airesearch/wav2vec2-large-xlsr-53-th`) + 10 ms RMS energy map
+  1. ดึง `16 kHz` mono WAV จากเสียงของไทม์ไลน์ที่ตัดแล้ว (`Timeline 1_edit` / `Timeline 1`) แล้วซิงก์ทุก cue ด้วย `scripts/ctc_align_srt.py` (Thai CTC forced alignment `airesearch/wav2vec2-large-xlsr-53-th` + 10 ms RMS energy map)
   2. แปลงตัวเลขและคำอังกฤษเป็นคำอ่านภาษาไทยก่อนจัดแนว CTC (เช่น `37` → `สามสิบเจ็ด`, `10,000` → `หนึ่งหมื่น`, `2,356` → `สองพันสามร้อยห้าสิบหก`, `Creeper` → `ครีปเปอร์`, `Third Person` → `เธิร์ดเพอร์สัน`) และล็อกช่วงร้องตกใจ/เสียงเกมดังทับด้วย 10 ms RMS + ASR
   3. ตรวจ `caption_lint.py` ผ่าน 0 ข้อผิดพลาด แล้วอัปเดตซับชุดเดียวกันลงทั้ง `Timeline 1` (`16:9`, `Mitr Font`) และ `Timeline 1_9x16` (`9:16`, `mitr-short` เท่านั้น) พร้อม spot-check เฟรม burn-in เทียบเวลาเสียงจริงช่วงต้น–กลาง–ท้ายคลิปเฉพาะเมื่อผู้ใช้สั่งเรนเดอร์ (ถ้าไม่สั่งเรนเดอร์ ให้รายงานว่ายังไม่ได้ตรวจซับบนภาพส่งออก)
 
@@ -163,7 +158,7 @@ user-invocable: true
   1. สำรองไฟล์ `.drp` ก่อน (เช่น `pre_promote.drp`) ผ่าน `scripts/backup_drp.py`
   2. ลบ Timeline ตัวดิบด้วย unique ID ผ่าน Python `MediaPool.DeleteTimelines` (ห้ามใช้ MCP `timeline.delete_timeline` เพราะจะสร้าง `_archived` ค้างในโปรเจกต์)
   3. เปลี่ยนชื่อ `Timeline 1_edit` → `Timeline 1`
-  4. ตรวจสอบ: 3,140 เฟรม, A1 OutputGain = 2.0
+  4. ตรวจสอบจำนวนเฟรมและค่าเสียงกับก่อนโปรโมต (Day 31: 3,140 เฟรม, A1 OutputGain = 2.0)
 - **เหตุผล**: MCP `delete_timeline` ทำให้เกิด timeline `_archived` ค้าง ใช้ Python API ตรงๆ สะดวกกว่าและสะอาดกว่า
 
 ### 6.2 การคำนวณ Geometry 9:16 สำหรับ Katy404 (Day 31)
@@ -179,7 +174,7 @@ user-invocable: true
 ### 6.3 ระยะปลอดภัยของซับไตเติล (บันทึก Day 31 ใต้ preset เก่า `Mitr-short-001`)
 - **ความละเอียด**: 1080x1920
 - **แถบซับ (ค่าเก่า)**: อยู่ที่ y ≈ 985-1090 ใต้ `Mitr-short-001` ก่อน 2026-12-05 — เป็นบันทึกประวัติเท่านั้น ห้ามนำตัวเลขนี้ไปใช้กับ `mitr-short`
-- **กฎปัจจุบัน**: วัดแถบซับจริงของ `mitr-short` ใหม่จากเรนเดอร์คลิปสั้น 1 ครั้งเมื่อได้รับอนุญาตให้เรนเดอร์ แล้วตั้งค่าสเกลและตำแหน่งของอวาตาร์โหมด Full (K_FULL) ให้ **ดวงตาอยู่ต่ำกว่าแถบซับที่วัดได้เสมอ** (ในบันทึก Day 31 ค่าเทียบคือ y = 1090)
+- **กฎปัจจุบัน**: วัดแถบซับจริงของ `mitr-short` ตาม `house-style` "Saved subtitle font presets" แล้วตั้งค่าสเกลและตำแหน่งของอวาตาร์โหมด Full (K_FULL) ให้ **ดวงตาอยู่ต่ำกว่าแถบซับที่วัดได้เสมอ** (ในบันทึก Day 31 ค่าเทียบคือ y = 1090)
 - **ตัวอย่าง**: K_FULL 3.3 → ดวงตาอยู่ที่ y ≈ 1129 (ปลอดภัย)
 - **หมายเหตุ**: K_FULL 4.0 เดิมทำให้ดวงตาสูงเกินไป ทับซับ → ปรับเป็น 3.3
 
@@ -188,12 +183,6 @@ user-invocable: true
 - **วิธีที่ถูกต้อง**: ใช้วิธี **diff ภาพเฟรมจากไฟล์วิดีโอที่เรนเดอร์จริง** เทียบกับ `expected canvas` เพื่อตรวจสอบตำแหน่งซับ
 - **เครื่องมือ**: `scripts/focus_frame_qc.py` หรือ `ffprobe` + pixel comparison
 - **หลักฐาน**: ต้องดูภาพเคลื่อนไหวจากไฟล์ render จริง ไม่ใช่ still image
-
-### 6.5 การอัปเดตเอกสารและทดสอบ Repo (Day 31)
-- เพิ่มบันทึกใน `docs/channels/katy404.md` และ `docs/OPERATING-NOTES.md`
-- รีเฟรช `docs/skills-manifest.json`
-- `pytest` ผ่าน 27 รายการ
-- **ยังไม่ได้ commit** และ **ไม่แตะไฟล์** `katy404-minecraft-editing/SKILL.md` ที่ถูกแก้ไขค้างไว้ (จะทำในครั้งนี้)
 
 ---
 
@@ -227,11 +216,7 @@ user-invocable: true
 - **ระดับเสียง (Audio 1)**: ยกเกน +11.5 dB จากต้นทาง -29.4 LUFS (เป้า -13 ถึง -14 LUFS; ยังไม่ได้วัดความดังหลังปรับจากไฟล์ render — ต้องวัดก่อนส่งมอบ)
 
 ### 8.2 Clean Timeline Promotion Workflow
-- **กติกาสำคัญ**: ห้ามใช้ MCP `timeline.delete_timeline` เพราะจะทิ้งไทม์ไลน์ `_archived` ตกค้างในโปรเจกต์
-- **ขั้นตอนที่ถูกต้อง**:
-  1. สำรองไฟล์ DRP: `day35_pre_promote_cleanup.drp` (ตรวจความสมบูรณ์ไฟล์)
-  2. ลบไทม์ไลน์ดิบเดิมออกด้วย Python API ตรง: `media_pool.DeleteTimelines([raw_timeline])`
-  3. เปลี่ยนชื่อไทม์ไลน์ตัดต่อ `Timeline 1_edit` เป็น `Timeline 1` ให้เป็นไทม์ไลน์หลักหนึ่งเดียว
+ทำตามข้อ 6.1 (สำรอง `.drp` ลบด้วย `MediaPool.DeleteTimelines` ตาม ID แล้วเปลี่ยนชื่อ)
 
 ### 8.3 กับดักพิกัดอวาตาร์ 9:16 (Day 35 Geometry & Centering Trap)
 - **ปัญหาที่พบ**: เมื่อใช้ค่า `AV_CENTRE = (1065.0, 540.0)` ที่คัดลอกมาจาก Day 30 ตัวละครเยื้องไปทางขวา ~118–133 พิกเซล (วัดด้วยสคริปต์ สคริปต์วัดของ opencode ใน `scripts/scratch/d35/`: V3 +117.6 px, V4 +127..+133 px; หลังแก้เหลือไม่เกิน 27 px) ทำให้ผู้ใช้ต้องทักว่า *"ตัวละคร ให้อยู่ตรงกลางให้หน่อย"* และซับไตเติลทับหน้าผาก/ดวงตา
@@ -245,15 +230,12 @@ user-invocable: true
   - `K_FULL = 3.3`: สเกล 3.91x, จัดกึ่งกลางหน้าจอพอดีที่ x = 540, ตาอยู่ที่ y ≈ 1194 (อยู่ใต้แถบซับไตเติล y ≈ 985-1090 พอดี ไม่โดนซับบังตา — แถบซับนี้วัดใต้ preset เก่า `Mitr-short-001` ของ Day 35 ห้ามคัดลอกไปใช้กับ `mitr-short`)
   - `SRC_BOTTOM = 720.0`: ยึดขอบล่างของอวาตาร์ชิดขอบล่างจอ canvas y = 1920 ไร้ขอบดำ 100%
 
-### 8.4 การลง Subtitle Preset โดยไม่รีสตาร์ท Resolve ผ่าน DRT Round-trip
-- ส่งออกไทม์ไลน์เป็น DRT ด้วย `timeline.Export(tmp_export, resolve.EXPORT_DRT, resolve.EXPORT_NONE)`
-- แพตช์ไบต์ Preset `mitr-short` ลงใน DRT ด้วย `patch_drt` (ในงาน Day 35 ใช้ `Mitr-short-001` ตัวเก่า)
-- สลับหน้าไปไทม์ไลน์เดิม ลบไทม์ไลน์ชั่วคราว แล้ว `media_pool.ImportTimelineFromFile(tmp_patched)`
-- ไทม์ไลน์ 9:16 จะได้สไตล์ฟอนต์ Mitr สำหรับแนวตั้งทันทีโดยไม่ต้องแก้ SQLite Database ออฟไลน์
+### 8.4 การลง Subtitle Preset โดยไม่รีสตาร์ท Resolve
+ทำตาม Trap 2 สลับไปไทม์ไลน์เดิมก่อนลบไทม์ไลน์ชั่วคราว
 
 ### 8.5 Automated Visual QC ด้วยภาพนิ่ง
-- สคริปต์สุ่มส่งออกภาพนิ่ง 6 เฟรม (100, 500, 1000, 1800, 2300, 3100) ไปยัง `exports/9x16-day35/verify/`
-- รันสคริปต์ตรวจสอบความสมดุลขอบซ้าย-ขวา (Margin Diff ≤ 30-70px), ตรวจสอบขอบดำทั้ง 6 ด้าน, และยืนยันว่าซับไตเติลไม่ทับบังตา
+- สคริปต์สุ่มส่งออกภาพนิ่ง 6 เฟรม (100, 500, 1000, 1800, 2300, 3100) ไปยัง `<footage folder>/_work/<job>/verify/`
+- รันสคริปต์ตรวจสอบความสมดุลขอบซ้าย-ขวา (Margin Diff ≤ 30-70px), ตรวจสอบขอบดำทั้ง 6 ด้าน, ภาพนิ่งไม่ติดซับ จึงยืนยันตำแหน่งซับไม่ได้ (ข้อ 6.4)
 
 ---
 
@@ -328,7 +310,7 @@ user-invocable: true
 ### 11.4 การจัดการซับไตเติลและการตรวจทาน
 - คัดกรองคิวซับจาก Transcript ดิบ 52 คิว ตัดช่วงนับเลข 1-2-3 และช่วงตายออก เหลือ 49 คิว
 - ความยาวซับคุมไม่เกิน 14 ตัวอักษร/คิว แสดงไม่เกิน 1.5 วิ ไม่เว้นวรรคคำไทย
-- ใช้ Preset `Mitr Font` (16:9) และ `mitr-short` (9:16; งาน Day 40 ใช้ `Mitr-short-001` ตัวเก่า) ซับอยู่ระดับปลอดภัย ไม่บังตา/ไม่ทับหน้าตัวละคร — ตำแหน่ง y ของ `mitr-short` ต้องวัดใหม่ ห้ามใช้ตัวเลขเก่า
+- ใช้ Preset `Mitr Font` (16:9) และ `mitr-short` (9:16; งาน Day 40 ใช้ `Mitr-short-001` ตัวเก่า) ซับอยู่ระดับปลอดภัย ไม่บังตา/ไม่ทับหน้าตัวละคร
 
 ---
 
