@@ -97,6 +97,7 @@ confidence: high
 
 - [thai-subtitles-resolve/SKILL.md](../../skills/thai-subtitles-resolve/SKILL.md)
 - [skills/thai-subtitles-resolve/references/ctc-retime-delivery.md](../../skills/thai-subtitles-resolve/references/ctc-retime-delivery.md)
+- [skills/thai-subtitles-resolve/references/local-whisper-route.md](../../skills/thai-subtitles-resolve/references/local-whisper-route.md)
 - [skills/thai-subtitles-resolve/references/native-caption-migration.md](../../skills/thai-subtitles-resolve/references/native-caption-migration.md)
 - [skills/thai-subtitles-resolve/references/srt-insertion-and-presets.md](../../skills/thai-subtitles-resolve/references/srt-insertion-and-presets.md)
 
