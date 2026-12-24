@@ -111,7 +111,7 @@ py -3.13 skills/llm-wiki/scripts/lint_vault.py docs/highlight/wiki
 
 ## Obsidian Setup (Optional)
 
-- เปิดโฟลเดอร์ root ของ repo (`D:\agent-edite-davinci_resolve`) หรือเฉพาะ `wiki/` เป็น vault ใน Obsidian
+- เปิดโฟลเดอร์ root ของ repo (`Z:\github\agent-edite-davinci_resolve`) หรือเฉพาะ `wiki/` เป็น vault ใน Obsidian
 - ตั้ง **Attachment folder path** เป็น `wiki/raw/assets`
 - ตั้งค่า **Wikilinks** ให้เปิดใช้งาน (ค่าเริ่มต้นเปิดอยู่)
 - ปลั๊กอินเสริมที่แนะนำ (ไม่บังคับ): **Dataview** (สร้างตารางจาก YAML frontmatter), **Marp** (ทำสไลด์จาก Markdown)

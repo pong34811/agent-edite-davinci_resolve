@@ -295,8 +295,8 @@ def build_maps(root: pathlib.Path = ROOT) -> dict[str, str]:
         parts = rel.split("/")
         if len(parts) == 1:
             repo_sections["Root"].append(rel)
-        elif parts[0] == ".agents":
-            repo_sections["Team Roles (.agents/)"].append(rel)
+        elif parts[0] == "roles":
+            repo_sections["Team Roles (roles/)"].append(rel)
         elif parts[0] == "scripts":
             repo_sections["Scripts Docs (scripts/)"].append(rel)
         elif parts[0] == "patches":

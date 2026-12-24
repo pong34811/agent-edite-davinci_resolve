@@ -12,28 +12,28 @@ WORKSPACE_DIR = Path(__file__).resolve().parents[1]
 if str(WORKSPACE_DIR) not in sys.path:
     sys.path.insert(0, str(WORKSPACE_DIR))
 
-BASELINE_PATH = WORKSPACE_DIR / ".agents" / "teamwork" / "explorer_survey_3" / "baseline_inventory.json"
-PLACEMENTS_PATH = Path(r"D:\agent-edite-davinci_resolve\.hermes\projects\armigon-name\placements.json")
-AUDIT_JSON_PATH = WORKSPACE_DIR / ".agents" / "teamwork" / "subtitle_qc_worker" / "audit_results.json"
+BASELINE_PATH = WORKSPACE_DIR / ".hermes" / "teamwork" / "explorer_survey_3" / "baseline_inventory.json"
+PLACEMENTS_PATH = WORKSPACE_DIR / ".hermes" / "projects" / "armigon-name" / "placements.json"
+AUDIT_JSON_PATH = WORKSPACE_DIR / ".hermes" / "teamwork" / "subtitle_qc_worker" / "audit_results.json"
 
 
 @pytest.fixture(scope="module")
 def baseline_data():
-    if not BASELINE_PATH.exists():  # local, gitignored audit evidence (.agents/teamwork, .hermes)
+    if not BASELINE_PATH.exists():  # local, gitignored audit evidence (.hermes)
         pytest.skip(f"Baseline inventory missing: {BASELINE_PATH}")
     return json.loads(BASELINE_PATH.read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="module")
 def placements_data():
-    if not PLACEMENTS_PATH.exists():  # local, gitignored audit evidence (.agents/teamwork, .hermes)
+    if not PLACEMENTS_PATH.exists():  # local, gitignored audit evidence (.hermes)
         pytest.skip(f"Placements file missing: {PLACEMENTS_PATH}")
     return json.loads(PLACEMENTS_PATH.read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="module")
 def audit_results():
-    if not AUDIT_JSON_PATH.exists():  # local, gitignored audit evidence (.agents/teamwork, .hermes)
+    if not AUDIT_JSON_PATH.exists():  # local, gitignored audit evidence (.hermes)
         pytest.skip(f"Audit results file missing: {AUDIT_JSON_PATH}")
     return json.loads(AUDIT_JSON_PATH.read_text(encoding="utf-8"))
 

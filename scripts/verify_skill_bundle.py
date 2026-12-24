@@ -135,7 +135,7 @@ def validate():
         # Code-span paths in supporting reference documents are often examples,
         # not links. Check those only in SKILL.md entry points.
         if path.name == 'SKILL.md':
-            refs.update(re.findall(r'`((?:docs/|references/|scripts/|\.agents/)[^`\s]+\.(?:md|py|txt|pyi))`', text))
+            refs.update(re.findall(r'`((?:docs/|references/|scripts/|roles/)[^`\s]+\.(?:md|py|txt|pyi))`', text))
         # Bare kernel filenames are deliberate table shorthand.
         if path.name == 'SKILL.md':
             refs.update(re.findall(r'`([a-z-]+-kernel\.md)`', text))
@@ -183,7 +183,7 @@ def validate():
 
     # The manifest is not its own checksum authority; reports are generated.
     excluded = {'docs/skills-manifest.json', 'docs/validation-report.json'}
-    walked = [path for directory in ['.agents', '.claude-plugin', '.codex-plugin', 'docs', 'hooks',
+    walked = [path for directory in ['roles', '.claude-plugin', '.codex-plugin', 'docs', 'hooks',
                                      'scripts', 'skills', 'tests']
               for path in (ROOT / directory).rglob('*') if path.is_file() and '__pycache__' not in path.parts]
     excluded |= git_ignored(ROOT, [path.relative_to(ROOT).as_posix() for path in walked])
@@ -197,7 +197,7 @@ def validate():
                 errors.append('Manifest file also excluded from bundle: ' + relative)
         elif relative not in listed_files:
             errors.append('Unlisted bundle file: ' + relative)
-    for relative in ['.gitignore', 'AGENTS.md', 'README.md']:
+    for relative in ['.gitignore', 'AGENTS.md', 'opencode.json', 'README.md']:
         if relative not in listed_files:
             errors.append('Unlisted bundle file: ' + relative)
     for record in manifest['files']:

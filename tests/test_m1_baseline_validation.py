@@ -28,7 +28,7 @@ if WORKSPACE_DIR not in sys.path:
     sys.path.insert(0, WORKSPACE_DIR)
 
 BASELINE_JSON_PATH = os.path.join(
-    WORKSPACE_DIR, ".agents", "teamwork", "worker_m1", "baseline_30_timelines.json"
+    WORKSPACE_DIR, ".hermes", "teamwork", "worker_m1", "baseline_30_timelines.json"
 )
 EXPECTED_BACKUP_PATH = r"G:\My Drive\Projects\Katy404\2026-09-29\KT404_2026-09-29_pre_9x16_conversion_2026-10-01.drp"
 EXPECTED_PROJECT_NAME = "KT404_2026-09-29"

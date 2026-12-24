@@ -15,7 +15,7 @@
 - Created: `concepts/llm-wiki-pattern.md`, `comparisons/llm-wiki-vs-rag.md`
 
 ## [2026-12-20] create | Seeded repo-grounded knowledge pages
-- Sources: `../AGENTS.md`, `../skills/house-style/SKILL.md`, `../docs/channels/README.md`, `../.agents/roles/README.md`, `../skills/highlight/SKILL.md`, `../scripts/INDEX.md`
+- Sources: `../AGENTS.md`, `../skills/house-style/SKILL.md`, `../docs/channels/README.md`, `../roles/README.md`, `../skills/highlight/SKILL.md`, `../scripts/INDEX.md`
 - Created: `entities/channels-directory.md`, `entities/davinci-resolve-mcp.md`, `entities/highlight-pipeline.md`, `concepts/track-architecture.md`, `concepts/thai-subtitle-rules.md`, `concepts/vtuber-zoom-focus.md`, `concepts/edit-only-safety.md`, `comparisons/resolve-mcp-vs-python-api.md`
 - Note: Verified against local repo files on 2026-12-20; no live DaVinci Resolve runtime checks performed.
 

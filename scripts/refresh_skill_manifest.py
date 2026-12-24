@@ -17,8 +17,8 @@ from verify_skill_bundle import checksum_matches, git_ignored  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'docs/skills-manifest.json'
-DIRS = ('.agents', '.claude-plugin', '.codex-plugin', 'docs', 'hooks', 'scripts', 'skills', 'tests')
-TOP = ('.gitignore', 'AGENTS.md', 'README.md', 'RELEASE-NOTES.md', 'VERSION')
+DIRS = ('roles', '.claude-plugin', '.codex-plugin', 'docs', 'hooks', 'scripts', 'skills', 'tests')
+TOP = ('.gitignore', 'AGENTS.md', 'opencode.json', 'README.md', 'RELEASE-NOTES.md', 'VERSION')
 NEW_KIND = {
     'scripts/': 'project_helper',
     'tests/': 'integration_or_validation',

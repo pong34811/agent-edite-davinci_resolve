@@ -1,7 +1,7 @@
 ---
 name: project-learning
 description: Use at the start and end of any DaVinci Resolve editing task in this repo, and whenever you are about to write a new script. Finds the existing tool first, keeps throwaway scripts inside the repo, and records new rules, scripts and corrections so the next session (Claude Code, Codex or Hermes) starts smarter and faster.
-version: 0.3.1
+version: 0.3.2
 author: Warit (pong34811)
 license: MIT
 platforms: [windows]
@@ -63,7 +63,7 @@ Answer each, in order, and act on every "yes":
 
 ## Cleaning up files
 
-Gitignored folders are not proof of junk: tests, scripts, channel profiles and live Resolve timelines can read them. Before deleting any path, run `git grep -n -F "<path>"` over `tests/ scripts/ docs/ .agents/` and check Resolve media for it; gitignored files cannot be recovered after `rm`. Deleting `.agents/teamwork/` on 2026-11-07 removed the audit evidence two Armigon QC tests read (they now skip when it is absent).
+Gitignored folders are not proof of junk: tests, scripts, channel profiles and live Resolve timelines can read them. Before deleting any path, run `git grep -n -F "<path>"` over `tests/ scripts/ docs/ roles/` and check Resolve media for it; gitignored files cannot be recovered after `rm`. Deleting the former teamwork folder on 2026-11-07 removed the audit evidence two Armigon QC tests read (they now skip when it is absent).
 
 ## Finish
 

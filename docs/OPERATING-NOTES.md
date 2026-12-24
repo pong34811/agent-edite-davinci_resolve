@@ -253,9 +253,9 @@ listening QC and DRP restore are separate verdicts.
 
 `docs/skills-manifest.json` records original paths, source SHA-256s, copied files, local amendments, and bounded historical usage anchors. Only the current default Hermes history was examined. A load in a session mentioning Resolve is evidence of loading, not proof that the skill was used on every clip or completed an edit. No footage, render, SRT deliverable, project DB, secret, or entire conversation transcript was copied.
 
-The current portable `.agents` source was chosen over older worktree versions. Distinct historical versions are retained under `docs/skill-variants/`; the old house-style variant lacks the newer Thai rules. A Codex-specific media-analysis wording variant was archived; the active local copy is agent-neutral.
+The current portable `skills/` source was chosen over older worktree versions. Distinct historical versions are retained under `docs/skill-variants/`; the old house-style variant lacks the newer Thai rules. A Codex-specific media-analysis wording variant was archived; the active local copy is agent-neutral.
 
-The bundle validator checks file coverage under `.agents/`, `docs/`,
+The bundle validator checks file coverage under `roles/`, `docs/`,
 `scripts/`, and `tests/`, plus the declared integration
 documents. It excludes its manifest, generated validation report and Python
 bytecode caches. `work/PLAN.md`, `work/WORKLOG.md`, `reference/` and `.mcp.json` are

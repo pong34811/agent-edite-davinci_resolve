@@ -85,7 +85,7 @@ class ValidationRegressionTests(unittest.TestCase):
         self.assertIn('Duplicate manifest file paths', result['errors'])
 
     def test_unlisted_review_role_is_rejected(self):
-        omitted = '.agents/roles/cut-reviewer.md'
+        omitted = 'roles/cut-reviewer.md'
         self.manifest['files'] = [r for r in self.manifest['files'] if r['path'] != omitted]
         self.manifest['counts']['manifest_files'] = len(self.manifest['files'])
         self.write_manifest()

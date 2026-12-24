@@ -1,5 +1,9 @@
 # agent-edite-davinci_resolve — Editing Agent Rules
 
+## Local skills
+
+List `skills/*/SKILL.md` from the repository root and read `skills/<name>/SKILL.md` before using a skill. Codex, Antigravity and any client without automatic discovery must open these files directly. Prefer this checkout over global or cached copies. OpenCode uses `skills.paths` in `opencode.json`.
+
 This repository packages the user's existing DaVinci Resolve editing skills. It is not the MCP server implementation and does not contain footage or a Resolve project database.
 
 ## Start of task checklist (Claude Code, Codex, Hermes)
@@ -28,7 +32,7 @@ User rule: every file of a job lives in the same folder tree as that job's foota
 
 ## Team roles (several agents on one project)
 
-When more than one agent works on a job, each takes one role from `.agents/roles/README.md` (producer-lead, resolve-editor, render-qc, thai-content, floating-helper) and follows its file. Only the agent holding the Resolve write turn changes Resolve; everyone else reads only. By default, complete editing on the timeline without invoking `render-qc` for video rendering; run render/deliver steps only when the user explicitly requests rendering.
+When more than one agent works on a job, each takes one role from `roles/README.md` (producer-lead, resolve-editor, render-qc, thai-content, floating-helper) and follows its file. Only the agent holding the Resolve write turn changes Resolve; everyone else reads only. By default, complete editing on the timeline without invoking `render-qc` for video rendering; run render/deliver steps only when the user explicitly requests rendering.
 
 ## Before editing
 

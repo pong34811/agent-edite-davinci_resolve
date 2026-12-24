@@ -11,10 +11,9 @@
 
 ```
 skills/                 skill ทั้งหมด (<ชื่อ>/SKILL.md + references/ scripts/)
-.claude-plugin/         plugin.json + marketplace.json สำหรับ Claude Code
+.claude-plugin/         plugin.json + marketplace.json สำหรับ Claude Code และ Codex
 .codex-plugin/          plugin.json สำหรับ Codex (ชี้ ./skills/)
-.agents/plugins/        marketplace.json สำหรับ Codex
-.agents/roles/          role ของทีม
+roles/                  role ของทีม
 hooks/                  SessionStart hook ส่ง skills catalog ให้ agent
 docs/                   คู่มือ, ช่อง, kernels, plans (docs/superpowers/), highlight wiki (docs/highlight/wiki/)
 wiki/                   คลังความรู้ LLM Wiki ระดับ repo (SCHEMA.md, index.md, log.md, raw/, entities/, concepts/, comparisons/, queries/)
@@ -25,8 +24,7 @@ RELEASE-NOTES.md VERSION ประวัติรุ่น
 work/ backups/ exports/ ข้อมูลงานเก่า; งานใหม่เก็บข้างฟุตเทจใน <footage>\_work
 ```
 
-`.agents/skills` เป็น junction ที่ชี้ไป `skills/` (ไม่อยู่ใน git) ให้ Codex/opencode/Antigravity ที่หา skill ใน
-`.agents/skills` ยังเจอเหมือนเดิม เครื่องใหม่/clone ใหม่ให้รัน `py -3.13 scripts/link_agent_skills.py` หนึ่งครั้ง
+ใช้ `skills/` ที่เดียว OpenCode อ่านจาก `opencode.json` ส่วน Codex และ Antigravity ให้เปิด `skills/<ชื่อ>/SKILL.md` ตาม `AGENTS.md` โดยตรง
 
 ## เริ่มต้นตรงไหน
 
@@ -37,7 +35,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | คลังความรู้เฉพาะงานคัดไฮไลต์ VTuber ไทย | [docs/highlight/wiki/wiki/index.md](docs/highlight/wiki/wiki/index.md) |
 | ข้อผิดพลาดที่เคยเจอและกฎกันซ้ำ | [docs/OPERATING-NOTES.md](docs/OPERATING-NOTES.md) |
 | ค่าเฉพาะของแต่ละช่อง (ฟอนต์ซับ, เรขาคณิตอวตาร์, ชื่อ timeline) | [docs/channels/README.md](docs/channels/README.md) |
-| แบ่งงานในทีมหลาย agent | [.agents/roles/README.md](.agents/roles/README.md) |
+| แบ่งงานในทีมหลาย agent | [roles/README.md](roles/README.md) |
 | หาว่า skill ไหนรับงานไหน | `skills/agent-edite-skills-catalog/SKILL.md` |
 | งานไฮไลต์หลายคลิปจากไลฟ์ยาว (16:9 + 9:16) | `skills/resolve-highlight-batch-production/SKILL.md` |
 | เปิดงาน/ช่องใหม่ | `skills/new-channel-job-setup/SKILL.md` |
@@ -80,7 +78,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | Cut reviewer (read-only) | Learning Coach | `cut-reviewer.md` |
 
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
-ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `.agents/roles/`
+ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `roles/`
 
 ## ชุด Skills — 176 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
 
@@ -121,8 +119,8 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`highlight`](skills/highlight/SKILL.md) | 0.4.0 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
 | [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.2 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
 | [`livestream-highlight-clipping`](skills/livestream-highlight-clipping/SKILL.md) | — | ตัดไฮไลต์จากไลฟ์สตรีมเป็นไทม์ไลน์ |
-| [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.0 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
-| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.6 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
+| [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.1 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
+| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.7 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
 | [`vertical-video-reframing`](skills/vertical-video-reframing/SKILL.md) | 0.3.1 | จัดเฟรมวิดีโอแนวนอนที่ตัดแล้วเป็นแนวตั้ง |
 | [`talking-avatar-vertical-copy`](skills/talking-avatar-vertical-copy/SKILL.md) | 0.1.8 | ทำสำเนา 9:16 ของคลิป VTuber เดี่ยว |
 | [`shorts`](skills/shorts/SKILL.md) | — | แปลงวิดีโอยาวเป็นคลิปสั้นแบบโต้ตอบ ถอดเสียง เลือกช่วง ใส่แคปชัน |
@@ -295,10 +293,10 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
 | [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.1 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
-| [`project-learning`](skills/project-learning/SKILL.md) | 0.3.1 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
+| [`project-learning`](skills/project-learning/SKILL.md) | 0.3.2 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
 | [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
 | [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |
-| [`openbot-channel-task`](skills/openbot-channel-task/SKILL.md) | 1.1.0 | รายงานผลงานในห้องทีมตาม role |
+| [`openbot-channel-task`](skills/openbot-channel-task/SKILL.md) | 1.1.1 | รายงานผลงานในห้องทีมตาม role |
 | [`agent-skill-repo-release`](skills/agent-skill-repo-release/SKILL.md) | 0.1.0 | ออกเวอร์ชัน tag และ release ของ repo สกิล |
 | [`hermes-mcp-setup`](skills/hermes-mcp-setup/SKILL.md) | 0.1.1 | เชื่อม MCP server กับ Hermes |
 | [`llm-wiki`](skills/llm-wiki/SKILL.md) | 2.2.0 | สร้างและค้นคลังความรู้ Markdown ที่เชื่อมกัน |
@@ -430,7 +428,7 @@ hermes skills trust
 ```bash
 python -m pytest -q
 python scripts/sync_readme_skills.py       # อัปเดตเวอร์ชันสกิลใน README
-python scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน .agents/ หรือ docs/
+python scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน roles/ หรือ docs/
 python scripts/verify_skill_bundle.py
 python skills/llm-wiki/scripts/lint_vault.py wiki
 python skills/llm-wiki/scripts/lint_vault.py docs/highlight/wiki

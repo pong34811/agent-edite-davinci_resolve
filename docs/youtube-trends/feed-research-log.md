@@ -1,7 +1,7 @@
 # บันทึกวิจัย YouTube Feed & Discovery (16:9 และ Shorts)
 
 ไฟล์นี้เก็บผลรอบวิจัยจาก routine "เรียนรู้ YouTube Feed & Discovery (16:9 & Shorts)"
-- นิยามเมตริกยึดตาม `.agents/skills/resolve-video-enrichment/references/youtube-packaging-and-feedback.md` และ `post-edit-review.md`
+- นิยามเมตริกยึดตาม `skills/resolve-video-enrichment/references/youtube-packaging-and-feedback.md` และ `post-edit-review.md`
 - ทุกคำอธิบายว่า "ทำไมคลิปถึงไปได้ดี" เป็น `hypothesis` ยอดวิวสาธารณะไม่ใช่หลักฐานของ CTR, retention หรือผลของการตัดต่อ
 - ห้ามใส่ข้อมูล analytics ของช่อง ฟุตเทจ หรือ transcript ส่วนตัวในไฟล์นี้
 

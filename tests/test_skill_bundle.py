@@ -24,7 +24,9 @@ class SkillBundleTests(unittest.TestCase):
         self.assertIn('thai-proofread', editing)
         self.assertEqual(len(editing), 17)
         rules = m['excluded_repository_paths']
-        self.assertTrue(any(r['path'] == '.agents/teamwork/**' for r in rules))
+        self.assertIn('roles/README.md', {f['path'] for f in m['files']})
+        config = json.loads((ROOT / 'opencode.json').read_text(encoding='utf-8'))
+        self.assertIn('./skills', config['skills']['paths'])
         for rule in rules:
             self.assertTrue(rule['reason'].strip())
             self.assertFalse(fnmatch.fnmatchcase('scripts/apply_video_style.py', rule['path']))

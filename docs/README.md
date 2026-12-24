@@ -183,7 +183,7 @@ For the two whole-grade actions, its adapter adds a warning while the MCP
 server's confirmation-token gate remains authoritative. Hard denials, including
 missing frame evidence and source-media writes, block in both clients.
 
-Three canonical reviewer roles live in `.agents/roles/`, with native Codex
+In the upstream MCP repository, three canonical reviewer roles live in `.agents/roles/`, with native Codex
 definitions under `.codex/agents/` and Claude adapters under `.claude/agents/`:
 
 - `cut-reviewer` — screens an assembled timeline from its frames and reports on
@@ -196,7 +196,7 @@ definitions under `.codex/agents/` and Claude adapters under `.claude/agents/`:
   which files are stale relative to their source, without fixing them.
 
 Team roles for multi-agent jobs (one Resolve writer at a time) are indexed in
-`.agents/roles/README.md`: `producer-lead`, `resolve-editor`, `render-qc`,
+`roles/README.md`: `producer-lead`, `resolve-editor`, `render-qc`,
 `thai-content`, `floating-helper`.
 
 ## Authoring References

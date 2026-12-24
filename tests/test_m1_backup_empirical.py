@@ -34,7 +34,7 @@ EXPECTED_DBID = "7c38045b-c9ae-426c-8b4c-2e2d726d88ff"
 EXPECTED_PROJECT_NAME = "KT404_2026-09-29"
 MIN_BYTE_SIZE = 500 * 1024  # 500 KB threshold
 EXPECTED_TIMELINE_COUNT = 30
-BASELINE_PATH = r"C:\Users\warit\Desktop\agent-edite-davinci_resolve\.agents\teamwork\worker_m1\baseline_30_timelines.json"
+BASELINE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".hermes", "teamwork", "worker_m1", "baseline_30_timelines.json")
 
 def run_tests():
     print("=" * 70)

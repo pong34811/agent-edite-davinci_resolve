@@ -20,7 +20,6 @@ footage/
 reference/
 /scratch/
 exports/
-.agents/teamwork/
 .hermes/
 .pytest_cache/
 *.tmp
@@ -51,8 +50,6 @@ work/highlight/**/*.log
 # Subtitle audit jobs: extracted audio, renders, .drp backups and receipts stay on disk only
 work/subtitle-audit/
 scripts/highlight/.venv/
-# local junction to skills/ (scripts/link_agent_skills.py)
-/.agents/skills
 
 # KT404 2026-11 job: images and presigned upload URLs stay on disk only
 work/highlight/Katy404/2026-11/**/*.jpg

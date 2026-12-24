@@ -55,16 +55,16 @@ confidence: high
 - [scripts/highlight/templates/reader_brief.md](../../scripts/highlight/templates/reader_brief.md)
 - [scripts/highlight/templates/reviewer_brief.md](../../scripts/highlight/templates/reviewer_brief.md)
 
-## Team Roles (.agents/)
+## Team Roles (roles/)
 
-- [.agents/roles/README.md](../../.agents/roles/README.md)
-- [.agents/roles/cut-reviewer.md](../../.agents/roles/cut-reviewer.md)
-- [.agents/roles/floating-helper.md](../../.agents/roles/floating-helper.md)
-- [.agents/roles/grade-match-verifier.md](../../.agents/roles/grade-match-verifier.md)
-- [.agents/roles/producer-lead.md](../../.agents/roles/producer-lead.md)
-- [.agents/roles/render-qc.md](../../.agents/roles/render-qc.md)
-- [.agents/roles/resolve-editor.md](../../.agents/roles/resolve-editor.md)
-- [.agents/roles/thai-content.md](../../.agents/roles/thai-content.md)
+- [roles/README.md](../../roles/README.md)
+- [roles/cut-reviewer.md](../../roles/cut-reviewer.md)
+- [roles/floating-helper.md](../../roles/floating-helper.md)
+- [roles/grade-match-verifier.md](../../roles/grade-match-verifier.md)
+- [roles/producer-lead.md](../../roles/producer-lead.md)
+- [roles/render-qc.md](../../roles/render-qc.md)
+- [roles/resolve-editor.md](../../roles/resolve-editor.md)
+- [roles/thai-content.md](../../roles/thai-content.md)
 
 ## หน้าที่เกี่ยวข้อง
 

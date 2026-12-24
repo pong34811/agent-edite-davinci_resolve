@@ -1,7 +1,7 @@
 ---
 name: resolve-highlight-batch-production
 description: Use when running 16:9->9:16 highlight batches in Resolve.
-version: 0.1.0
+version: 0.1.1
 author: Warit (pong34811), Antigravity
 license: MIT
 platforms: [windows]
@@ -19,7 +19,7 @@ End-to-end production playbook verified on `KT404 Highlights 2026-11` (`14` stre
 
 - Converting a batch of approved highlight timelines from raw `16:9` assemblies into finished `16:9` + `9:16` multi-track deliverables in DaVinci Resolve Studio (`21.1+`).
 - Replacing `9:16` V3 `VTuber Zoom (off)` 16:9 Adjustment Clips with real full-screen portrait VTuber punch-ins while preserving `Mitr-short-001`, `V1`/`V2`/`V4`, and audio tracks.
-- Coordinating multi-agent prep vs single-writer Resolve execution (see `.agents/roles/README.md`).
+- Coordinating multi-agent prep vs single-writer Resolve execution (see `roles/README.md`).
 
 ## Prerequisites & Safety Gates
 

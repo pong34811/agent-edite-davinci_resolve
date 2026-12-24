@@ -4,13 +4,13 @@ created: 2026-12-20
 updated: 2026-12-20
 type: concept
 tags: [safety, backup, drt, team, workflow]
-sources: [../AGENTS.md, ../.agents/roles/README.md]
+sources: [../AGENTS.md, ../roles/README.md]
 confidence: high
 ---
 
 # Edit-Only Safety & Recovery
 
-มาตรฐานความปลอดภัยหลักของ repo นี้ เพื่อป้องกันงานเสีย ไฟล์ทับกัน หรือการ render โดยไม่ได้สั่ง (อ้างอิง `../AGENTS.md` และ `../.agents/roles/README.md`)
+มาตรฐานความปลอดภัยหลักของ repo นี้ เพื่อป้องกันงานเสีย ไฟล์ทับกัน หรือการ render โดยไม่ได้สั่ง (อ้างอิง `../AGENTS.md` และ `../../roles/README.md`)
 
 ## กฎหลัก
 
@@ -22,14 +22,14 @@ confidence: high
 
 ## กฎทีมหลายเอเจนต์
 
-- **One Resolve writer at a time:** มีเอเจนต์ถือสิทธิ์เขียน Resolve ได้ทีละคนเท่านั้น (Producer/Lead เป็นผู้มอบสิทธิ์) เอเจนต์อื่นอ่านอย่างเดียว ^[../.agents/roles/README.md]
-- **One owner per `@everyone` job:** ต้องแบ่งเจ้าของงานและ output path ให้ชัดในรอบแรกเพื่อกันงานซ้ำ ^[../.agents/roles/README.md]
-- **"Done" = path + count + check:** งานตัดต่อต้องยืนยันหลัง `SaveProject()` ด้วยชื่อ timeline, ความยาวจริง และจำนวน item ต่อ track ^[../.agents/roles/README.md]
+- **One Resolve writer at a time:** มีเอเจนต์ถือสิทธิ์เขียน Resolve ได้ทีละคนเท่านั้น (Producer/Lead เป็นผู้มอบสิทธิ์) เอเจนต์อื่นอ่านอย่างเดียว ^[../../roles/README.md]
+- **One owner per `@everyone` job:** ต้องแบ่งเจ้าของงานและ output path ให้ชัดในรอบแรกเพื่อกันงานซ้ำ ^[../../roles/README.md]
+- **"Done" = path + count + check:** งานตัดต่อต้องยืนยันหลัง `SaveProject()` ด้วยชื่อ timeline, ความยาวจริง และจำนวน item ต่อ track ^[../../roles/README.md]
 
 ## ห้ามเด็ดขาด
 
 - ห้ามใช้ GUI automation (`pyautogui`, `pynput`, `win32gui`, keystroke macros) หรือ browser automation ควบคุม Resolve ใช้เฉพาะ [[davinci-resolve-mcp]] และ Python scripting API ที่ผ่าน `scripts/resolve_common.py`
-- อ้างอิงหลัก: [AGENTS.md](../../AGENTS.md), [.agents/roles/README.md](../../.agents/roles/README.md), [docs/OPERATING-NOTES.md](../../docs/OPERATING-NOTES.md)
+- อ้างอิงหลัก: [AGENTS.md](../../AGENTS.md), [roles/README.md](../../roles/README.md), [docs/OPERATING-NOTES.md](../../docs/OPERATING-NOTES.md)
 
 ## หน้าที่เกี่ยวข้อง
 

@@ -9,21 +9,21 @@ from pathlib import Path
 import pytest
 
 WORKSPACE_DIR = Path(__file__).resolve().parents[1]
-BASELINE_PATH = WORKSPACE_DIR / ".agents" / "teamwork" / "explorer_survey_3" / "baseline_inventory.json"
-RESULTS_PATH = WORKSPACE_DIR / ".agents" / "teamwork" / "audio_qc_worker" / "audio_qc_results.json"
-NAME_V3_PATH = Path(r"D:\agent-edite-davinci_resolve\.hermes\projects\armigon-name\name_v3.mov")
+BASELINE_PATH = WORKSPACE_DIR / ".hermes" / "teamwork" / "explorer_survey_3" / "baseline_inventory.json"
+RESULTS_PATH = WORKSPACE_DIR / ".hermes" / "teamwork" / "audio_qc_worker" / "audio_qc_results.json"
+NAME_V3_PATH = WORKSPACE_DIR / ".hermes" / "projects" / "armigon-name" / "name_v3.mov"
 
 
 @pytest.fixture(scope="module")
 def audio_results():
-    if not RESULTS_PATH.exists():  # local, gitignored audit evidence (.agents/teamwork, .hermes)
+    if not RESULTS_PATH.exists():  # local, gitignored audit evidence (.hermes)
         pytest.skip(f"Audio QC results file missing: {RESULTS_PATH}")
     return json.loads(RESULTS_PATH.read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="module")
 def baseline_data():
-    if not BASELINE_PATH.exists():  # local, gitignored audit evidence (.agents/teamwork, .hermes)
+    if not BASELINE_PATH.exists():  # local, gitignored audit evidence (.hermes)
         pytest.skip(f"Baseline inventory file missing: {BASELINE_PATH}")
     return json.loads(BASELINE_PATH.read_text(encoding="utf-8"))
 
