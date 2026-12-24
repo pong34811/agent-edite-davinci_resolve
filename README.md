@@ -92,7 +92,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`house-style`](skills/house-style/SKILL.md) | 0.3.16 | กฎการตัดต่อและสไตล์ซับไทย |
+| [`house-style`](skills/house-style/SKILL.md) | 0.3.17 | กฎการตัดต่อและสไตล์ซับไทย |
 | [`resolve-session`](skills/resolve-session/SKILL.md) | 0.3.1 | ตรวจการเชื่อมต่อ เวอร์ชัน โปรเจกต์ และไทม์ไลน์ก่อนเริ่มงาน |
 | [`resolve-mcp`](skills/resolve-mcp/SKILL.md) | 0.5.3 | แผนที่เครื่องมือ Resolve และการตรวจ capability |
 | [`resolve-media-pool`](skills/resolve-media-pool/SKILL.md) | 0.3.1 | นำเข้าและจัดระเบียบสื่อ ตรวจและวางแผน relink |
@@ -102,7 +102,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`resolve-tighten-recording`](skills/resolve-tighten-recording/SKILL.md) | 0.3.0 | ตัด dead air จากคลิปยาว และสร้าง variant |
 | [`resolve-edit`](skills/resolve-edit/SKILL.md) | 0.3.2 | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
 | [`resolve-audio`](skills/resolve-audio/SKILL.md) | 0.3.4 | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
-| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.5.19 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
+| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.6.0 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
 | [`thai-proofread`](skills/thai-proofread/SKILL.md) | 0.3.0 | ตรวจคำผิดและการสะกดภาษาไทยก่อนนำเข้าซับ |
 | [`resolve-video-enrichment`](skills/resolve-video-enrichment/SKILL.md) | 0.2.6 | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
 | [`resolve-fusion`](skills/resolve-fusion/SKILL.md) | 0.3.2 | Fusion composition / Transform / title / VFX |
@@ -119,8 +119,8 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`highlight`](skills/highlight/SKILL.md) | 0.4.1 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
 | [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.3 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
 | [`livestream-highlight-clipping`](skills/livestream-highlight-clipping/SKILL.md) | 0.1.1 | ตัดไฮไลต์จากไลฟ์สตรีมเป็นไทม์ไลน์ |
-| [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.2 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
-| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.10 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
+| [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.3 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
+| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.11 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
 | [`vertical-video-reframing`](skills/vertical-video-reframing/SKILL.md) | 0.3.2 | จัดเฟรมวิดีโอแนวนอนที่ตัดแล้วเป็นแนวตั้ง |
 | [`talking-avatar-vertical-copy`](skills/talking-avatar-vertical-copy/SKILL.md) | 0.1.9 | ทำสำเนา 9:16 ของคลิป VTuber เดี่ยว |
 | [`shorts`](skills/shorts/SKILL.md) | 0.1.1 | แปลงวิดีโอยาวเป็นคลิปสั้นแบบโต้ตอบ ถอดเสียง เลือกช่วง ใส่แคปชัน |
@@ -291,7 +291,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.3 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
+| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.4 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
 | [`project-learning`](skills/project-learning/SKILL.md) | 0.3.2 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
 | [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
 | [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |

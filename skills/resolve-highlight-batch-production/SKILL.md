@@ -1,17 +1,17 @@
 ---
 name: resolve-highlight-batch-production
 description: Use when running 16:9->9:16 highlight batches in Resolve.
-version: 0.1.2
+version: 0.1.3
 author: Warit (pong34811), Antigravity
 license: MIT
 platforms: [windows]
 metadata:
   hermes:
-    tags: [DaVinci-Resolve, Highlight, Batch, Vertical, VTuber, Descript, Subtitles]
+    tags: [DaVinci-Resolve, Highlight, Batch, Vertical, VTuber, Whisper, Subtitles]
 user-invocable: true
 ---
 
-# Livestream Highlight Batch Production (16:9 → Descript → 9:16 + V4 Full-Screen Zoom)
+# Livestream Highlight Batch Production (16:9 → Thai Subtitles → 9:16 + V4 Full-Screen Zoom)
 
 End-to-end production playbook verified on `KT404 Highlights 2026-11` (`14` streams, `56` clips, `112` timelines = `56` horizontal `16:9` + `56` vertical `9:16` @ `1080x1920 60fps`). Connects existing domain skills (`long-video-highlight-clipping`, `resolve-video-enrichment`, `vertical-video-reframing`, `resolve-mitr-subtitle-presets`, `thai-subtitles-resolve`) without duplicating their rules.
 
@@ -39,8 +39,10 @@ End-to-end production playbook verified on `KT404 Highlights 2026-11` (`14` stre
 - **Peak control**: Simulate mix offline with `ffmpeg` (`ebur128=peak=true`) and apply uniform per-clip offset so true peak stays `<= -1 dBTP` (API has no Fairlight Main bus Limiter; report final LUFS gap transparently).
 - Promote `<name>_edit` to `{hook}-{Game}-vdo` cleanly with one `MediaPool.DeleteTimelines([...])` call (avoids MCP `_archived` copies).
 
-### Stage 3: Descript Thai Subtitles & Safe Track Swap
-- Export audio-only AAC (`ffmpeg -vn -ac 1 -ar 16000 -> aac 96k`) for local analysis, and batch-import to Descript (`language="auto"`) **only after the user explicitly orders uploading audio to Descript for this job** (`AGENTS.md`); without that order do not upload — use the local ASR/timing route and mark the text unverified, or stop and ask. Split exported SRT back per clip, and keep **only audio-evidenced Thai speech** (`house-style`: drop unverified/foreign hallucinations rather than guessing).
+### Stage 3: Local Whisper Thai Subtitles & Safe Track Swap
+- Per clip, follow "Default transcript route" in `thai-subtitles-resolve` (user order 2026-12-24): FFmpeg 16 kHz mono WAV of the cut clip → `asr_words_th.py --model large-v3` → text and timing check with `ctc_align_srt.py` → `caption_lint.py`. Pilot one clip per game first; game audio over the voice needs the "Hard clips" route there. Run clips one after another, not in parallel, on one GPU.
+- Keep **only audio-evidenced Thai speech** (`house-style`: drop unverified/foreign hallucinations rather than guessing). List unresolved cues with clip name and time for the user to hear.
+- Descript only when the user explicitly orders the upload for this job (`AGENTS.md`): audio-only AAC, `language="auto"`, then split the exported SRT back per clip and run the same `ctc_align_srt.py` check. (The verified KT404 2026-11 batch used Descript text.)
 - Map candidate IDs to timelines **by exact timeline name**, never by list index (`swap_subs` DRT round-trips append timelines to the end and shift `timeline_ids.json` indices).
 - Pre-escape `ListMgt::LmVersionTable` (`::`) before XML parsing and restore before DRT serialization.
 - Never run two `swap_subs` processes concurrently.

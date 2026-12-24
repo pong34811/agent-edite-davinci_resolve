@@ -113,6 +113,15 @@ mp.AppendToTimeline([{"mediaPoolItem": items[0]}])
 
 (most guides, and this repo's own `api_truth`, said it is not scriptable).
 
+### Default transcript route (user order 2026-12-24)
+
+Local Whisper + FFmpeg replaces Descript, which is now only for jobs where the user asks for it:
+FFmpeg 16 kHz mono WAV of the cut audio → `scripts/asr_words_th.py --model large-v3` →
+`scripts/words_to_short_srt.py` → check words and timing with `scripts/ctc_align_srt.py` →
+re-transcribe flagged ranges (`--window`) → fix text and cue breaks → `ctc_align_srt.py --out` →
+`scripts/caption_lint.py` → import. Unresolved words go to the user with their time. Troubleshooting:
+`skills/thai-subtitles-resolve/references/local-whisper-route.md`.
+
 ### Verified end-to-end route (Resolve Studio 21.1.0.17, 60 fps, 16:9)
 
 ffmpeg decode → `scripts/asr_words_th.py` (faster-whisper `large-v3` on the RAW

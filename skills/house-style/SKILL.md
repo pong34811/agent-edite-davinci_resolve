@@ -1,7 +1,7 @@
 ---
 name: house-style
 description: The editorial and finishing preferences this project's work is judged against — cut rhythm, shot selection, delivery conventions, and the corrections that have already been given. Load before assembling, restructuring, or refining any cut so the same note does not have to be given twice.
-version: 0.3.16
+version: 0.3.17
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -111,24 +111,25 @@ For preserve-text-and-timing migrations, flag legacy house-style exceptions
 
 instead of dropping words, shortening holds, or splitting cues automatically.
 
-Take Thai subtitle text from a Descript transcript, not local Whisper, on every
-clip length. The user rejected Whisper text on a long stream (Aomi-mama,
-2026-11-07) and stopped a local Whisper pass on a 2-minute Bunny Girl episode
-in favour of Descript (ep6, 2026-11-08). The trap is assuming a short clean read
-is safe for local ASR; use the silence map only for timing.
-Local Whisper may serve as a word-TIMING reference to align Descript text (never as caption text): the
-user approved it for the Laffy intro sync check (2026-11-15) after Resolve auto-captions returned nothing.
+Take Thai subtitle text from local Whisper (`large-v3`) on FFmpeg-extracted audio, and check
+the words against the sound before any cue reaches a timeline. Use Descript only for a job
+where the user asks for it. Why: on 2026-12-24 the user ordered "ใช้ whisper + FFmpeg เเทน",
+which supersedes the Descript-first rule of 2026-11-08. The check is not optional: the user
+rejected unchecked Whisper text on a long stream as "ไม่ตรงกับเสียง" (Aomi-mama, 2026-11-07)
+and stopped a local pass on a 2-minute Bunny Girl episode (ep6, 2026-11-08). The trap is
+trusting Whisper's own confidence: it drops names and still scores the line as near certain.
+Steps and troubleshooting: `thai-subtitles-resolve`, "Default transcript route".
 
-Before placing or burn-in rendering a Descript-derived Thai SRT, verify cue timing against the cut timeline's 16 kHz audio using Thai CTC forced alignment plus a 10 ms RMS energy check (expanding numerals and Latin words to spoken Thai for alignment); do not treat `caption_lint.py`, SRT-to-timeline readback, or cue-window pixel presence as proof of speech sync. Why: Descript exports coarse 4–10 s segments (including 4.000 s placeholders), so character-split cues on Katy404 Day 37 drifted 0.8–3.2 s off the voice while passing lint and cue-window burn-in checks. The trap: assuming accurate Descript text implies accurate per-cue timing.
+Before placing or burn-in rendering any machine-made Thai SRT (Whisper or Descript), verify cue text and timing against the cut timeline's 16 kHz audio with `scripts/ctc_align_srt.py` (Thai CTC forced alignment plus a 10 ms RMS energy check, numerals and Latin words expanded to spoken Thai); do not treat `caption_lint.py`, SRT-to-timeline readback, or cue-window pixel presence as proof of speech sync. Why: Descript exports coarse 4–10 s segments (including 4.000 s placeholders), so character-split cues on Katy404 Day 37 drifted 0.8–3.2 s off the voice while passing lint and cue-window burn-in checks, and Whisper cue starts ran up to 1.0 s off on Bunny Girl ep12. The trap: assuming accurate text implies accurate per-cue timing.
 
 When the user authorizes skipping unclear speech, leave those intervals without
 captions: omit unknown, conflicting or weakly supported words rather than guessing,
 retaining a doubtful old cue, or inserting a literal “ไม่ชัด” placeholder. Keep the
-source audio/video and pauses unchanged, and keep only supported Descript wording.
+source audio/video and pauses unchanged, and keep only wording the evidence supports.
 Why: the user explicitly chose “ไม่รู้ ไม่ชัด ไม่ต้องใส่ข้อความ ให้ข้ามได้เลย” for
 the Aomi-mama subtitle audit (2026-11-22). The trap is treating “all timelines” as
 permission to fill every spoken interval with speculative ASR or to keep asking for
-new external providers after the user has chosen Descript and allowed omissions.
+new external providers after the user has allowed omissions.
 Report the deliberate caption gaps; do not call them complete dialogue coverage.
 
 When one SFX pushes a test render's peak above -0.5 dBFS, lower only that SFX

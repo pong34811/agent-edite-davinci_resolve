@@ -1,7 +1,7 @@
 ---
 name: agent-edite-skills-catalog
 description: Inventory, read, and route this repo's project skills.
-version: 0.1.3
+version: 0.1.4
 author: Hermes
 license: MIT
 metadata:

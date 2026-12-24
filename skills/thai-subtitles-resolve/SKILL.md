@@ -1,7 +1,7 @@
 ---
 name: thai-subtitles-resolve
-description: Insert, style, and CTC-sync Thai subtitles in Resolve.
-version: 0.5.19
+description: Transcribe locally, insert, style, and CTC-sync Thai subtitles in Resolve.
+version: 0.6.0
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -78,6 +78,30 @@ If a script fails after append, re-read the live track before retrying: the
 subtitles may already be present. `SetCurrentTimeline` belongs to `Project`,
 not `ProjectManager`.
 
+## Default transcript route: local Whisper + FFmpeg (user order 2026-12-24)
+
+Use this for every new Thai transcript. The user ordered it in place of Descript ("ใช้ whisper + FFmpeg เเทน"), which
+supersedes the 2026-11-07/08 "use Descript" decisions below. Descript is only for a job where the user asks for it by
+name; trouble on this route is never a reason to upload. Commands, the troubleshooting table and the measured trial
+are in `references/local-whisper-route.md`: read it before the first run.
+
+1. **Extract** a 16 kHz mono WAV of the CUT timeline's audio with FFmpeg into `<footage folder>\_work\<job>\`.
+   FFmpeg only decodes here; source footage and deliverables are not rewritten.
+2. **Transcribe** with `scripts/asr_words_th.py --model large-v3 --compute-type int8_float16` (`py -3.13`; want about
+   4 GB of free GPU memory). The script's default model is still turbo, so always pass `--model large-v3`.
+3. **Draft cues** with `scripts/words_to_short_srt.py`, then **check text against sound** with
+   `scripts/ctc_align_srt.py`. It flags wrong words, words Whisper dropped, and drift. A good `avg_logprob` proves
+   nothing: Whisper lost "Bunny Girl" twice on lines scored -0.08.
+4. **Re-transcribe only the flagged ranges** (`--window START END`, repeatable, `--beam-size 8 --no-vad`) and correct
+   the text where the evidence agrees. Remove foreign-language insertions. Anything still unclear goes to the user as
+   cue + time + candidates; do not guess.
+5. **Fix cue breaks** by phrase (the splitter can cut `ทุก|คน`), at most 14 Thai characters. Do this before the final
+   retime: the aligner then times each finished cue, with no sharing by character count.
+6. **Retime** with `scripts/ctc_align_srt.py --out final.srt` (CTC + 10 ms RMS), run `scripts/caption_lint.py`, and
+   import only `final.srt`. Read back with `scripts/verify_srt_on_timeline.py`.
+
+Report the flags you accepted and why, and say whether anyone listened. Lint and readback do not prove the words.
+
 ## Verified end-to-end route (Resolve Studio 21.1.0.17, 60 fps, 16:9)
 
 Worked for a 72 s gameplay clip: ffmpeg decode -> `scripts/asr_words_th.py` (faster-whisper
@@ -100,9 +124,12 @@ Worked for a 72 s gameplay clip: ffmpeg decode -> `scripts/asr_words_th.py` (fas
 - Preset names are exact: `Mitr Font` exists, `Mitr-Font` does not. Ask, never substitute.
 - **Never estimate cue timestamps**: Guessing cue starts without word-level timestamps or speech-onset alignment causes `0.3–1.0 s` early/late drift. Always derive cue starts from word-level ASR (or forced alignment + RMS onset) on the **cut** timeline audio, and verify spoken phrasing (e.g. `ทุกคน` vs `ทุกๆคน`, `ให้ผมด้วย` vs `ให้ผมเลย`, trailing particles like `แล้วนะครับ`) before final delivery.
 
-## Long free-talk clips: use Descript, not local Whisper (2026-11-07, Aomi-mama flood day 1, 18:45 @ 60 fps)
+## History: long free-talk clip where unchecked Whisper text was rejected (2026-11-07, Aomi-mama flood day 1, 18:45 @ 60 fps)
 
-Gate (AGENTS.md wins): uploading audio to Descript needs the user's explicit request for that job. The routes below are the approved transcript source once that order exists; without it, do not upload — use local ASR for timing/draft, mark the text unverified, or stop and ask.
+Superseded as the default on 2026-12-24 (see "Default transcript route"). Kept because it is the reason for the text
+check: here Whisper text went to the timeline without one. For a job where the user orders Descript, the steps below still apply.
+
+Gate (AGENTS.md wins): uploading audio to Descript needs the user's explicit request for that job. Without it, do not upload: use the default local route above.
 
 - REJECTED: `asr_words_th.py --model large-v3` -> `words_to_short_srt.py` gave 604 lint-clean cues that read
   back with 0 mismatches, yet the user stopped it: "ไม่ตรงกับเสียง". Whisper's Thai words were wrong and it
@@ -122,12 +149,14 @@ Gate (AGENTS.md wins): uploading audio to Descript needs the user's explicit req
   MCP `timeline delete_track` auto-creates `<timeline>_archived_v01`; report it, delete only on request.
 - Local GPU ASR was very slow here (large-v3 1 h 40 min; cached `nectec/Pathumma-whisper-th-large-v3`
   converted with `ctranslate2.converters.transformers` stopped after 2 h) because Resolve and other jobs
-  shared the GPU. `words_to_short_srt.py` stays for word-timed ASR JSON, not as the default route.
+  shared the GPU. Check free GPU memory first (`references/local-whisper-route.md`, Troubleshooting).
 
-## Short explainer clips: Descript text too (2026-11-08, Katy404 Bunny Girl ep6, 123.5 s)
+## History: Descript on a short explainer clip (2026-11-08, Katy404 Bunny Girl ep6, 123.5 s)
 
-- The user stopped a local large-v3 pass mid-run ("ใช้ descript แทน") on a 2-minute clean read, so Descript is the
-default Thai transcript for this project regardless of clip length (subject to the upload gate above: explicit user order per job). Same route: `import_media` direct upload of the
+Superseded as the default on 2026-12-24; applies only when the user orders Descript for the job.
+
+- The user stopped a local large-v3 pass mid-run ("ใช้ descript แทน") on a 2-minute clean read, so Descript was the
+default Thai transcript from then until 2026-12-24. Route used: `import_media` direct upload of the
   16 kHz mono WAV (`language: th`, 4 MB, PUT 200, import done in ~40 s) -> `export_transcript format=srt
   include_speaker_labels=off` (18 segments, accurate Thai; it wrote the channel name as `เคทิ`, fix to `เคที่`).
 - Descript gives no word times, and Pop Kinetic slams/chapter cuts need phrase starts. Map each segment's text onto
@@ -162,7 +191,7 @@ default Thai transcript for this project regardless of clip length (subject to t
   inside continuous speech, cues >= 10 frames) fixes most starts, but a pause between two equal-syllable phrases is
   ambiguous on audio alone: take the user's ear as a pin (`PINS`). Apply new times by DRT (Start/Duration +
   `_patch_fields_blob`), import as the same name, compare every non-subtitle item, render one frame in the pause and
-  one on the word. Local faster-whisper (even `small`) hung > 5 min while Resolve held the GPU: do not rely on it.
+  one on the word. Local faster-whisper (even `small`) hung > 5 min while Resolve held the GPU: check free GPU memory first, or use `--device cpu`.
 
 ## Sync check after a Descript build (2026-11-15, Laffy intro, 146.9 s @ 30 fps)
 
@@ -242,9 +271,12 @@ Descript text; record kept-uncertain cues in the channel doc.
 
 Compare the dialogue-reference waveform to the rendered audio in windows at the start, middle, and end. If the lag is effectively zero, correct individual cues against phrase edges and word-timing evidence rather than shifting the whole track. Check the actual burn-in separately: Resolve cue readback confirms placement, not speech sync.
 
-## Mandatory pre-import CTC sync gate for Descript SRTs (2026-11-25, Katy404 Day 37)
+## Mandatory pre-import CTC sync gate for every machine-made SRT (2026-11-25, Katy404 Day 37; Whisper added 2026-12-24)
 
-Descript exports coarse 4–10 s segments (with `4.000 s` placeholder ends), so cues split by character count can drift `0.8–3.2 s` off the live voice even when `caption_lint.py` reports 0 problems, `verify_srt_on_timeline.py` matches 100%, and burn-in QC sees pixels inside every cue's own window. Before importing any Descript-derived SRT into `16:9` or cloning it to `9:16`:
+Run `scripts/ctc_align_srt.py` for this gate, on Whisper and Descript SRTs alike. Whisper word times start early after
+pauses (draft starts were off by up to 1.0 s on ep12), so a Whisper SRT is not "already synced".
+
+Descript exports coarse 4–10 s segments (with `4.000 s` placeholder ends), so cues split by character count can drift `0.8–3.2 s` off the live voice even when `caption_lint.py` reports 0 problems, `verify_srt_on_timeline.py` matches 100%, and burn-in QC sees pixels inside every cue's own window. Before importing any Whisper- or Descript-derived SRT into `16:9` or cloning it to `9:16`:
 
 1. Extract a `16 kHz` mono WAV from the **cut timeline's** audio (after head/tail trims and any A1 splits) and compute a 10 ms RMS envelope alongside `airesearch/wav2vec2-large-xlsr-53-th` CTC log-probabilities (`20 ms` frames).
 2. Expand numerals, Latin terms, and live spoken contractions to spoken Thai before forced alignment (e.g. `37` -> `สามสิบเจ็ด`, `10,000` -> `หนึ่งหมื่น`, `2,356` -> `สองพันสามร้อยห้าสิบหก`, `Creeper` -> `ครีปเปอร์`, `Third Person` -> `เธิร์ดเพอร์สัน`, `เพื่อนๆ` -> `เพื่อนเพื่อน`, or `แล้วนะครับ` -> `แล้ว` when the audio drops the particle).

@@ -2024,7 +2024,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "ec286839e3b3151adb5bddfc6796f2f81953d8a4ea5ab07e0e845698cbbb1446"
+      "sha256": "25845f05f7141fabaad6c95a6acc80de1de4ac5ca14ef6d181e81f202631e0bb"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -2048,7 +2048,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "e3c0a0357a0266caffb0ab2432df22580a38f490799536e245e15b20102804fe"
+      "sha256": "775caebe2c218980259688b387b98bb2ea2dc7f4365cb95d2a013395436a6d2d"
     },
     {
       "path": "docs/README.md",
@@ -2172,7 +2172,7 @@
       "path": "docs/channels/laffy.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "11e5555bcabf0230caf4f83096864ac07b9db2ef7a312ef249f868a70a8138c3"
+      "sha256": "9f3a721e08e3dd6827cb9e987c7ae72440c3e788d116937b1bf02434ad62546a"
     },
     {
       "path": "docs/channels/sakuyako-cheris.md",
@@ -4106,7 +4106,7 @@
       "path": "roles/resolve-editor.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "fb893beaade48a148da7857d8234c358956ad2c54471b8108888ab522c7bbe49"
+      "sha256": "f3f38afbb7305bb48007dc0cd7e7d49eb0b15c85ebca5200370ea2b6805b781f"
     },
     {
       "path": "roles/thai-content.md",
@@ -4118,7 +4118,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "ce3adc76c2b8f84ef3001d112bdbce42d882cd33f9cabf20fef8f6318640d70c"
+      "sha256": "c30be334b6d072e0ad6cf4e508d9826832a810d7b8c94fa4834ef6feea2637fe"
     },
     {
       "path": "scripts/README.md",
@@ -4250,7 +4250,7 @@
       "path": "scripts/asr_words_th.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "2d92d5fc6cfe090b3cd7a9dbdaee74de31a4a49b5965f10858606a8865a1ddbf"
+      "sha256": "4093686c3ef407e1031112aea041505192d51438fe4428ceee530fc24dded508"
     },
     {
       "path": "scripts/backup_drp.py",
@@ -4373,6 +4373,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "a84b360e4c5e5acda22e56086b418d1a6e2e6c103ff570d141b977cf29386a31"
+    },
+    {
+      "path": "scripts/ctc_align_srt.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "cfcd595cb89aac94814ea455ae9f3455ae5a5fe4e699ea1fb91802741e13fff0"
     },
     {
       "path": "scripts/delete_archived_timelines.py",
@@ -5266,7 +5272,7 @@
       "path": "skills/agent-edite-skills-catalog/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "bba284c63cb897420e79acefdb18ed2d3307968a2d027ba33be06663b0c5247f"
+      "sha256": "bda75a9d61287b968a667cb60f3aa74e4064dbfd006a6c2c94f3c39036f05787"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/domain-resolve-skills.md",
@@ -5302,13 +5308,13 @@
       "path": "skills/agent-edite-skills-catalog/references/task-recipe-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "367c3fdf1b125b6068c6a6675073b1a4fa5a256f6e2e076e3c01b0b3f226f4c0"
+      "sha256": "6d6e3a067f2c4dc6c4157ec5393feb896c81d2171cb97dfcbd2d6841107ad0fc"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/thai-vtuber-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "38c9fa58a08d8407531492e0158b268e09f858161840f3d87ded62844370141e"
+      "sha256": "c1e9d19509bb40da89fb4d03c95a642334a976b62d17dfe407fefaf0ab94e9dd"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/utility-tool-skills.md",
@@ -6432,7 +6438,7 @@
       "source_sha256": "2262cbf0ed33e48aaebc893f62b067574012d33fb7afe9f34151407e0f486d92",
       "kind": "editing_skill",
       "local_amendment": "Native Subtitle-only workflow; migration targets, protected legacy timelines, preserved text/timing, and user-owned style scope.",
-      "sha256": "c7910a109f5bd819b075cef4a94dc7dc91fe4a79fe6d82b6007a1232189467e8"
+      "sha256": "cedf56e852eb871fe2c7072e150a92d3a80295c3c4be2d73539834eb6796040a"
     },
     {
       "path": "skills/hyperframes-animation/SKILL.md",
@@ -11616,7 +11622,7 @@
       "path": "skills/resolve-highlight-batch-production/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "b8073bce75324bf472663143399309817631e893dc7ffa65ef6b49f33c4db20a"
+      "sha256": "830e07d66a60e1373167507eaa083a0fb3498339651524ae1c3f28c041a5a7fc"
     },
     {
       "path": "skills/resolve-mcp/SKILL.md",
@@ -13065,13 +13071,19 @@
       "source_sha256": "13a8673442d604f220e61c0681bfcf5a370be131cd623295e1313385a2a8a49b",
       "kind": "editing_skill",
       "local_amendment": "House-style 1.5s cue cap; bare SRT payload; conservative structural mutation pacing; native-only migration reference; current-state readback and explicit style/SQL scope.",
-      "sha256": "ebb2e20e67272055779877eff8d62ecb9a5589cbdb460439ba777bde1a5b240d"
+      "sha256": "ef0e2bc1046eb637bb1adaea0ec5f4337d1d8568e70f184c13f7dfeea2ee54bf"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/ctc-retime-delivery.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
       "sha256": "0e8410222098364099fb164b71b815b22d17cb0e11e071714037ea52c52418c6"
+    },
+    {
+      "path": "skills/thai-subtitles-resolve/references/local-whisper-route.md",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "f48ad06da6062f5285165c009b10d333fda592bc44017863f818172704d3c993"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/native-caption-migration.md",
@@ -13089,7 +13101,7 @@
       "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "fc706625a97aa7c6d40b5eaacd78a3ae9aa2de5c7e6e1efdae71465f8ccfb7eb"
+      "sha256": "a49e682aae70b22f02824236b1f45a50d7972dd69cf185853bfa15001fd89536"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md",
@@ -13691,7 +13703,7 @@
       "path": "tests/test_asr_words_th.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "849cfde6a228cdd2d1b43e19a5dc624582e961b7574009a42cfeb18f58fb9837"
+      "sha256": "26386c2a343c6932f947a772fef3c7074a116bd4e8ecc31771a97781e140fbdf"
     },
     {
       "path": "tests/test_audio_qc_and_headroom.py",
@@ -13794,6 +13806,12 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "c492d5c9a51c76467d6f06d8d593bf68f6a4c956d257fb82c1700ea8e0972667"
+    },
+    {
+      "path": "tests/test_ctc_align_srt.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "165c474232454d82ae4fffec83785403ebc6a50d21dedad85147d3a13df7fc0c"
     },
     {
       "path": "tests/test_delete_archived_timelines.py",
@@ -14559,7 +14577,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1995,
+    "manifest_files": 1998,
     "supporting_skills": 158,
     "active_skills": 175
   },

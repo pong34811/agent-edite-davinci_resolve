@@ -97,7 +97,7 @@
 - Fusion monster (2026-11-28) ปกแรกของช่อง: ตัวละครจาก `G:\My Drive\Projects\Laffy\00_Channel_Kit` (PNG alpha 3840x2160; ผมขาวไม่ใส่แว่นตรงกับฟุตเทจ = ไฟล์ 1–2, 12–13), ฉากหลังภาพการ์ดของงานขยาย+เบลอโทนม่วง, hook ตัวเหลือง Mitr ขอบดำ + ป้ายเหลือง, การ์ดจริงเอียงข้างตัว. ไฟล์ `<งาน>\cover\<ชื่อ timeline>.jpg` + manifest.json; HTML ต้นทางใน `cover\work\` (headless Chrome). รอผู้ใช้อนุมัติสไตล์
 
 ## ซับ เสียง และ enrichment
-- ซับ: ใช้ Descript (`language: auto`) แล้วแบ่ง cue ด้วยมือ ตามกฎ house-style ไม่เกิน 14 ตัวอักษร ไม่เกิน 1.5 วิ
+- ซับ (งานเดิมถึง 2026-11 ใช้ Descript `language: auto`; superseded 2026-12-24 ผู้ใช้สั่งใช้ Whisper + FFmpeg ในเครื่องแทน ดู `thai-subtitles-resolve`): แบ่ง cue ด้วยมือ ตามกฎ house-style ไม่เกิน 14 ตัวอักษร ไม่เกิน 1.5 วิ
   - ใช้ชื่อการ์ดภาษาอังกฤษ (Underworld Goddess, I:P Masquerena, Kaiju) และเขียนตัวเลขเป็นตัวเลข
 - เสียงพูดดัง (-14.2 LUFS, peak -1.1 dBFS) BGM -22 dB, SFX -3 ถึง -6 dB, เสียง boom ยาวต้อง -24 dB (ที่ -12 render peak -0.01 dBFS)
 - ไฟล์ส่งงาน: `004/render/laffy004_Underworld_Goddess_v5.mp4` (2026-11-13, ซับปรับเวลาตามเสียงแล้ว; H.264 1920x1080 30 fps, ซับ burn-in, -14.2 LUFS, peak -0.7 dBFS) ส่วน v4 คือเวอร์ชันซับเวลาเก่า
