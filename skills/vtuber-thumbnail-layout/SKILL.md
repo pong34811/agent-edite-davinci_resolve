@@ -1,7 +1,7 @@
 ---
 name: vtuber-thumbnail-layout
 description: "VTuber thumbnail layout rules for landscape and Shorts."
-version: 0.1.1
+version: 0.1.2
 author: Hermes
 platforms: [windows, linux, macos]
 metadata:
@@ -11,7 +11,7 @@ metadata:
 
 # VTuber Thumbnail Layout
 
-Canonical rules for VTuber YouTube thumbnail composition in 16:9 landscape and 9:16 Shorts: safe zones, avatar placement, model expression, text hierarchy, and storytelling elements. Source: Davinci Thumbnails knowledge base plus engine specs (src/engine/layout.py, graphics.py, compositor.py).
+Canonical rules for VTuber YouTube thumbnail composition in 16:9 landscape and 9:16 Shorts: safe zones, avatar placement, model expression, text hierarchy, and storytelling elements. The numbers in `references/` are the spec; the `src/engine/*` files they cite belong to an older project and are not in this repo.
 
 ## When to Use
 
@@ -64,5 +64,5 @@ Canonical rules for VTuber YouTube thumbnail composition in 16:9 landscape and 9
 
 ## Verification
 
-- อ่าน `references/landscape-layout.md` และ `references/portrait-layout.md` แล้วพิกัดตรงกับ `src/engine/layout.py`
+- พิกัดบนปกจริงอยู่ในโซนของ `references/landscape-layout.md` หรือ `references/portrait-layout.md`
 - โหลด `skill_view(name="vtuber-thumbnail-qc")` แล้ว QC ปกทุกใบหลังจัดวาง

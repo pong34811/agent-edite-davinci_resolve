@@ -1,7 +1,7 @@
 ---
 name: resolve-delivery
 description: Delivery and rendering in the DaVinci Resolve MCP. Apply when preparing render jobs, validating settings, checking finished outputs, or planning deliverables in a running Resolve project. Routes to the current render schema and delivery guidance.
-version: 0.3.4
+version: 0.3.5
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -14,11 +14,7 @@ metadata:
 
 Bridges delivery *craft* to this repo's *tools*.
 
-- **Craft / specs** — the global `deliverables-knowledge`, `post-supervisor`, and
-
-  `quality-control` / `qc-domain` skills (distributor specs, mastering, QC
-
-  discipline). Use for *what the spec should be*, not tool mechanics.
+- **Craft / specs** — `video-delivery-specs`. Use for *what the spec should be*, not tool mechanics.
 
 - **Live tool mechanics** — `docs/kernels/render-deliver-kernel.md` (the `render`
 
