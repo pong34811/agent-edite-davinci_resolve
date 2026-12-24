@@ -92,19 +92,19 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`house-style`](skills/house-style/SKILL.md) | 0.3.15 | กฎการตัดต่อและสไตล์ซับไทย |
+| [`house-style`](skills/house-style/SKILL.md) | 0.3.16 | กฎการตัดต่อและสไตล์ซับไทย |
 | [`resolve-session`](skills/resolve-session/SKILL.md) | 0.3.1 | ตรวจการเชื่อมต่อ เวอร์ชัน โปรเจกต์ และไทม์ไลน์ก่อนเริ่มงาน |
 | [`resolve-mcp`](skills/resolve-mcp/SKILL.md) | 0.5.3 | แผนที่เครื่องมือ Resolve และการตรวจ capability |
 | [`resolve-media-pool`](skills/resolve-media-pool/SKILL.md) | 0.3.1 | นำเข้าและจัดระเบียบสื่อ ตรวจและวางแผน relink |
 | [`resolve-media-analysis`](skills/resolve-media-analysis/SKILL.md) | 0.3.1 | วิเคราะห์ภาพ เสียง และเนื้อหาฟุตเทจก่อนตัด |
-| [`video-footage-review`](skills/video-footage-review/SKILL.md) | 0.3.0 | ตรวจฟุตเทจ ทำ cutlist และเลือกไฮไลต์ |
-| [`resolve-rough-cut`](skills/resolve-rough-cut/SKILL.md) | 0.3.0 | ประกอบ first pass / rough cut |
+| [`video-footage-review`](skills/video-footage-review/SKILL.md) | 0.3.1 | ตรวจฟุตเทจ ทำ cutlist และเลือกไฮไลต์ |
+| [`resolve-rough-cut`](skills/resolve-rough-cut/SKILL.md) | 0.3.1 | ประกอบ first pass / rough cut |
 | [`resolve-tighten-recording`](skills/resolve-tighten-recording/SKILL.md) | 0.3.0 | ตัด dead air จากคลิปยาว และสร้าง variant |
 | [`resolve-edit`](skills/resolve-edit/SKILL.md) | 0.3.2 | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
 | [`resolve-audio`](skills/resolve-audio/SKILL.md) | 0.3.4 | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
-| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.5.17 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
+| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.5.19 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
 | [`thai-proofread`](skills/thai-proofread/SKILL.md) | 0.3.0 | ตรวจคำผิดและการสะกดภาษาไทยก่อนนำเข้าซับ |
-| [`resolve-video-enrichment`](skills/resolve-video-enrichment/SKILL.md) | 0.2.5 | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
+| [`resolve-video-enrichment`](skills/resolve-video-enrichment/SKILL.md) | 0.2.6 | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
 | [`resolve-fusion`](skills/resolve-fusion/SKILL.md) | 0.3.2 | Fusion composition / Transform / title / VFX |
 | [`resolve-color`](skills/resolve-color/SKILL.md) | 0.3.1 | ปรับสีและ matching แบบ frame-first |
 | [`resolve-conform`](skills/resolve-conform/SKILL.md) | 0.3.1 | Conform/interchange ตรวจ source range และ relink |
@@ -116,14 +116,14 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`highlight`](skills/highlight/SKILL.md) | 0.4.0 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
-| [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.2 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
-| [`livestream-highlight-clipping`](skills/livestream-highlight-clipping/SKILL.md) | — | ตัดไฮไลต์จากไลฟ์สตรีมเป็นไทม์ไลน์ |
-| [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.1 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
-| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.7 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
-| [`vertical-video-reframing`](skills/vertical-video-reframing/SKILL.md) | 0.3.1 | จัดเฟรมวิดีโอแนวนอนที่ตัดแล้วเป็นแนวตั้ง |
-| [`talking-avatar-vertical-copy`](skills/talking-avatar-vertical-copy/SKILL.md) | 0.1.8 | ทำสำเนา 9:16 ของคลิป VTuber เดี่ยว |
-| [`shorts`](skills/shorts/SKILL.md) | — | แปลงวิดีโอยาวเป็นคลิปสั้นแบบโต้ตอบ ถอดเสียง เลือกช่วง ใส่แคปชัน |
+| [`highlight`](skills/highlight/SKILL.md) | 0.4.1 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
+| [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.3 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
+| [`livestream-highlight-clipping`](skills/livestream-highlight-clipping/SKILL.md) | 0.1.1 | ตัดไฮไลต์จากไลฟ์สตรีมเป็นไทม์ไลน์ |
+| [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.2 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
+| [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.10 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
+| [`vertical-video-reframing`](skills/vertical-video-reframing/SKILL.md) | 0.3.2 | จัดเฟรมวิดีโอแนวนอนที่ตัดแล้วเป็นแนวตั้ง |
+| [`talking-avatar-vertical-copy`](skills/talking-avatar-vertical-copy/SKILL.md) | 0.1.9 | ทำสำเนา 9:16 ของคลิป VTuber เดี่ยว |
+| [`shorts`](skills/shorts/SKILL.md) | 0.1.1 | แปลงวิดีโอยาวเป็นคลิปสั้นแบบโต้ตอบ ถอดเสียง เลือกช่วง ใส่แคปชัน |
 
 #### Resolve workflow — 18 ชุด
 
@@ -133,11 +133,11 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`davinci-mcp-update`](skills/davinci-mcp-update/SKILL.md) | 0.1.0 | ตรวจและอัปเดต DaVinci Resolve MCP จาก upstream |
 | [`davinci-resolve-api`](skills/davinci-resolve-api/SKILL.md) | — | คู่มือเขียนสคริปต์ Resolve Studio ผ่าน Python API |
 | [`resolve-recon-readback`](skills/resolve-recon-readback/SKILL.md) | 0.1.5 | อ่านสถานะโปรเจกต์ผ่าน scripting API อย่างปลอดภัย |
-| [`resolve-clip-editing`](skills/resolve-clip-editing/SKILL.md) | 0.1.2 | ตัด trim และประกอบคลิปใน Resolve |
+| [`resolve-clip-editing`](skills/resolve-clip-editing/SKILL.md) | 0.1.3 | ตัด trim และประกอบคลิปใน Resolve |
 | [`resolve-smart-edit`](skills/resolve-smart-edit/SKILL.md) | 0.1.0 | ประกอบและตรวจรอยตัดใน Resolve Studio |
 | [`resolve-trim-to-length`](skills/resolve-trim-to-length/SKILL.md) | 0.1.0 | ย่อไทม์ไลน์ให้ได้ความยาวที่กำหนด |
 | [`resolve-batch-export`](skills/resolve-batch-export/SKILL.md) | 0.1.1 | export หลายไทม์ไลน์ด้วย preset เดียว |
-| [`resolve-mitr-subtitle-presets`](skills/resolve-mitr-subtitle-presets/SKILL.md) | 0.2.4 | ใส่ preset ซับ Mitr ให้แทร็ก 16:9 และ 9:16 |
+| [`resolve-mitr-subtitle-presets`](skills/resolve-mitr-subtitle-presets/SKILL.md) | 0.2.5 | ใส่ preset ซับ Mitr ให้แทร็ก 16:9 และ 9:16 |
 | [`resolve-offline-media-repair`](skills/resolve-offline-media-repair/SKILL.md) | 0.1.0 | แก้ Media Offline ทั้งที่ไฟล์ยังอยู่ |
 | [`resolve-project-folder-targeting`](skills/resolve-project-folder-targeting/SKILL.md) | 0.2.1 | เลือก/สร้างโปรเจกต์และโฟลเดอร์ library ให้ถูกที่ |
 | [`resolve-project-media-storage`](skills/resolve-project-media-storage/SKILL.md) | 0.2.0 | เก็บไฟล์ประกอบไว้ข้างฟุตเทจ กัน Media Offline |
@@ -152,10 +152,10 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`katy404-minecraft-editing`](skills/katy404-minecraft-editing/SKILL.md) | 0.5.4 | ตัดต่อคลิป Minecraft ช่อง KATY404 |
+| [`katy404-minecraft-editing`](skills/katy404-minecraft-editing/SKILL.md) | 0.5.5 | ตัดต่อคลิป Minecraft ช่อง KATY404 |
 | [`katy404-series-workflow`](skills/katy404-series-workflow/SKILL.md) | 0.1.1 | ขั้นตอนตัด ตรวจ ส่งงานซีรีส์ปลูกข้าวรายวัน |
 | [`katy404-day41-workflow`](skills/katy404-day41-workflow/SKILL.md) | 0.1.1 | ขั้นตอนตัด ตรวจ ส่งงานเฉพาะ Day 41 |
-| [`katy404-bunny-girl-vertical`](skills/katy404-bunny-girl-vertical/SKILL.md) | 0.1.2 | ตัด Bunny Girl แนวตั้ง 9:16 |
+| [`katy404-bunny-girl-vertical`](skills/katy404-bunny-girl-vertical/SKILL.md) | 0.1.3 | ตัด Bunny Girl แนวตั้ง 9:16 |
 | [`katy404-canva-thumbnails`](skills/katy404-canva-thumbnails/SKILL.md) | — | ทำปกคลิปเกม Shorts และ LIVE สไตล์ KATY404 |
 | [`kt404-youtube-upload`](skills/kt404-youtube-upload/SKILL.md) | — | อัปโหลด/ตั้งเวลาวิดีโอขึ้น YouTube ด้วย uploader ในเครื่อง |
 | [`vtuber-cover-pairs`](skills/vtuber-cover-pairs/SKILL.md) | 1.0.0 | ประกอบปกคู่ 16:9 และ 9:16 เป็นชุดจากภาพนิ่ง |
@@ -164,8 +164,8 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`vtuber-thumbnail-layout`](skills/vtuber-thumbnail-layout/SKILL.md) | 0.1.1 | กฎจัดวางปกแนวนอนและ Shorts |
 | [`vtuber-thumbnail-qc`](skills/vtuber-thumbnail-qc/SKILL.md) | 0.1.2 | ตรวจปก ให้คะแนน และลิสต์จุดแก้ |
 | [`vtuber-content-curriculum`](skills/vtuber-content-curriculum/SKILL.md) | 0.1.0 | หลักสูตรทำคอนเทนต์ VTuber ไทย |
-| [`youtube-content`](skills/youtube-content/SKILL.md) | 1.0.0 | แปลง transcript YouTube เป็นสรุป เธรด หรือบล็อก |
-| [`youtube-downloader`](skills/youtube-downloader/SKILL.md) | 1.2.0 | ดาวน์โหลดวิดีโอ/เพลย์ลิสต์ด้วย yt-dlp |
+| [`youtube-content`](skills/youtube-content/SKILL.md) | 1.0.1 | แปลง transcript YouTube เป็นสรุป เธรด หรือบล็อก |
+| [`youtube-downloader`](skills/youtube-downloader/SKILL.md) | 1.2.1 | ดาวน์โหลดวิดีโอ/เพลย์ลิสต์ด้วย yt-dlp |
 | [`youtube-intro-outro`](skills/youtube-intro-outro/SKILL.md) | 0.1.0 | ทำ intro/outro และ bumper ของช่อง |
 
 #### ซับ SFX GIF และเสียงประกอบ — 5 ชุด
@@ -173,9 +173,9 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
 | [`subtitle-analyzer`](skills/subtitle-analyzer/SKILL.md) | — | วิเคราะห์ซับเพื่อหาจังหวะ แบ่งช่วง และแนะนำจุดตัด |
-| [`sfx-library-manager`](skills/sfx-library-manager/SKILL.md) | — | ค้น จัดหมวด และเทียบเสียงใน SFX library |
-| [`sfx-story-analyzer`](skills/sfx-story-analyzer/SKILL.md) | — | วาง SFX ตามจังหวะเรื่องจากแทร็กซับ |
-| [`gif-search`](skills/gif-search/SKILL.md) | 1.1.0 | ค้นและดาวน์โหลด GIF จาก Tenor |
+| [`sfx-library-manager`](skills/sfx-library-manager/SKILL.md) | 0.1.1 | ค้น จัดหมวด และเทียบเสียงใน SFX library |
+| [`sfx-story-analyzer`](skills/sfx-story-analyzer/SKILL.md) | 0.1.1 | วาง SFX ตามจังหวะเรื่องจากแทร็กซับ |
+| [`gif-search`](skills/gif-search/SKILL.md) | 1.1.1 | ค้นและดาวน์โหลด GIF จาก Tenor |
 | [`soundtrack`](skills/soundtrack/SKILL.md) | 0.4.1 | สร้างเพลง/เสียงประกอบแอนิเมชันด้วยโค้ด |
 
 #### HyperFrames (วิดีโอจาก HTML) — 15 ชุด
@@ -196,7 +196,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`reverse-any-video`](skills/reverse-any-video/SKILL.md) | — | สร้างวิดีโอเดิมใหม่เป็นโปรเจกต์ที่แก้ไขได้ |
 | [`slideshow`](skills/slideshow/SKILL.md) | — | สไลด์นำเสนอสดพร้อม presenter mode |
 | [`style-sampling`](skills/style-sampling/SKILL.md) | — | ทำตอนใหม่ตามสไตล์วิดีโอที่พิสูจน์แล้ว |
-| [`pop-kinetic-chapter-gap`](skills/pop-kinetic-chapter-gap/SKILL.md) | 0.2.0 | เว้นช่วงเงียบให้การ์ดคั่นบท แล้วสร้างฉบับแนวตั้งใหม่ |
+| [`pop-kinetic-chapter-gap`](skills/pop-kinetic-chapter-gap/SKILL.md) | 0.2.1 | เว้นช่วงเงียบให้การ์ดคั่นบท แล้วสร้างฉบับแนวตั้งใหม่ |
 
 #### Motion: หลักการและงานลูกค้า — 9 ชุด
 
@@ -291,14 +291,14 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.2 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
+| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.3 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
 | [`project-learning`](skills/project-learning/SKILL.md) | 0.3.2 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
 | [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
 | [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |
 | [`openbot-channel-task`](skills/openbot-channel-task/SKILL.md) | 1.1.1 | รายงานผลงานในห้องทีมตาม role |
 | [`agent-skill-repo-release`](skills/agent-skill-repo-release/SKILL.md) | 0.1.0 | ออกเวอร์ชัน tag และ release ของ repo สกิล |
 | [`hermes-mcp-setup`](skills/hermes-mcp-setup/SKILL.md) | 0.1.1 | เชื่อม MCP server กับ Hermes |
-| [`llm-wiki`](skills/llm-wiki/SKILL.md) | 2.2.0 | สร้างและค้นคลังความรู้ Markdown ที่เชื่อมกัน |
+| [`llm-wiki`](skills/llm-wiki/SKILL.md) | 2.2.1 | สร้างและค้นคลังความรู้ Markdown ที่เชื่อมกัน |
 | [`last30days`](skills/last30days/SKILL.md) | 5.1.0 | ค้นว่าคนพูดถึงหัวข้อหนึ่งอย่างไรใน 30 วันล่าสุด |
 | [`grill-me`](skills/grill-me/SKILL.md) | — | สัมภาษณ์เจาะลึกเพื่อลับแผนให้คม |
 | [`grilling`](skills/grilling/SKILL.md) | — | ซักถามแผน/ไอเดียอย่างหนัก |
