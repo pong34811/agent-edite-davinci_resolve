@@ -61,7 +61,7 @@
 - **Open loops:** Set up a question early, answer it later
 - **Visual variety:** Change framing, add overlays, vary shot size
 - **Caption timing:** Sync captions to speech rhythm for readability
-- **Pacing承诺:** Deliver on the hook's promise within 15-30 seconds
+- **Pacing promise:** Deliver on the hook's promise within 15-30 seconds
 
 **For Shorts specifically:**
 - Hook must be immediate — no intro, no branding

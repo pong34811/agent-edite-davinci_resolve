@@ -62,4 +62,4 @@ Subtitle 1: Native Thai Subtitles (top)
 - Use DRT transfer for safe track injection
 - Verify all original tracks after any modification
 - Render with H.264 Master preset
-- Loudness: I=-14 LUFS, two-pass loudnorm
+- Loudness: I=-14 LUFS, set in Resolve/Fairlight and measured with FFmpeg

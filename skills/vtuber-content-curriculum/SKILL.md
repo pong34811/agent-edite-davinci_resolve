@@ -1,7 +1,7 @@
 ---
 name: vtuber-content-curriculum
 description: Thai VTuber content creation curriculum.
-version: 0.1.0
+version: 0.1.1
 author: Hermes
 license: MIT
 metadata:
@@ -22,8 +22,8 @@ A 24-topic learning curriculum for agents editing Thai VTuber content. Covers co
 
 ## How to Run
 
-1. Load with `skill_view(name="vtuber-content-curriculum")`.
-2. Load the relevant topic reference with `skill_view(name="vtuber-content-curriculum", file_path="references/<file>.md")`.
+1. Read this `SKILL.md`.
+2. Read the relevant topic file in `references/`.
 3. Apply the guidance to the current task; do not treat reading as authorization to edit.
 
 ## Quick Reference
@@ -40,7 +40,7 @@ A 24-topic learning curriculum for agents editing Thai VTuber content. Covers co
 ## Procedure
 
 1. Identify which curriculum topics apply to the current task.
-2. Load the relevant reference file(s) with `skill_view`.
+2. Load the relevant reference file(s).
 3. Apply the principles to the specific content, channel, and audience.
 4. For editing tasks, also load `resolve-video-enrichment` and `house-style`.
 5. Report what was applied and what remains unverified.

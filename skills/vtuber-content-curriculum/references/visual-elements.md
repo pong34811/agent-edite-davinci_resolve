@@ -66,5 +66,5 @@
 **Technical:**
 - Thumbnail size: 1280x720 (16:9) for long-form
 - Thumbnail size: 1080x1920 (9:16) for Shorts
-- Export from Resolve viewer, not ExportCurrentFrameAsStill (may omit subtitles)
+- Take the background frame from the source file with FFmpeg; `ExportCurrentFrameAsStill` may omit subtitles and GUI capture is prohibited
 - Use `vtuber-thumbnail-layout` and `vtuber-thumbnail-qc` skills for detailed guidance

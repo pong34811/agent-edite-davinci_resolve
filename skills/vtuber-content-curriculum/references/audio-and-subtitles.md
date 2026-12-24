@@ -92,5 +92,5 @@
 **Technical notes:**
 - AudioVolume in dB on Resolve scripting API
 - Use actual property reads, not guesses — Volume/Gain/Level may return False
-- Two-pass loudnorm for accurate normalization
+- Set levels in Resolve/Fairlight; use FFmpeg only to measure, never to write the deliverable
 - Preserve natural laughter and emotional variation — don't over-compress

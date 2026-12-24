@@ -38,7 +38,7 @@
 
 **Agent workflow for Resolve editing:**
 ```
-Task → resolve_preflight.py → MCP (davinci-resolve v4.10.3)
+Task → resolve_preflight.py → MCP (davinci-resolve)
   ↓ MCP-GAP: (logged reason)
   ↓ Python script via scripts/resolve_common.py
   ↓ Must use: preserved_state(), read-back verify, backup_drp.py
