@@ -1,7 +1,7 @@
 ---
 name: resolve-recon-readback
 description: Read Resolve project state via the scripting API safely.
-version: 0.1.5
+version: 0.1.6
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -70,13 +70,13 @@ When a duplicate is meant to leave audio untouched, read the original and copy's
   first.** Where the repo authorises it (agent-edite: `scripts/resolve_recover.py
   --project "<name>"`), run that rather than killing Resolve by hand; otherwise
   ask the user to quit and reopen. A hang on a Drive-backed library often means
-  the drive itself stopped answering (any `ls` of it hangs too): the recover
-  script then stops with the library missing, and the user must restart Google
-  Drive before anything else works. Probe the drive with `os.path.isdir` in a
+  the drive itself stopped answering (any `ls` of it hangs too). The recover
+  script starts Google Drive when the library path is missing; when the path is
+  there but hangs, the user must restart Drive before anything else works. Probe the drive with `os.path.isdir` in a
   daemon thread joined with a timeout, writing the result to a file: `ls` and
   even `timeout N ls` block uninterruptibly on a stuck drive, and a Resolve
   stuck on it cannot be killed until the drive answers. Reopen only Resolve
-  yourself; never quit or relaunch Google Drive (the user does that). Killing
+  yourself; never quit a running Google Drive (the user does that). Killing
   your own hung script does not restore scripting.
 - **Plan batches from a read-only inventory, not an activation walk.** Read what
   the plan needs (track items, Fusion Transform inputs) once without

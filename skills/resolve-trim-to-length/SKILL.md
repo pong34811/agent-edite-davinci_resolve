@@ -1,7 +1,7 @@
 ---
 name: resolve-trim-to-length
 description: Use when shortening Resolve timelines to a target length.
-version: 0.1.0
+version: 0.1.1
 platforms: [windows]
 ---
 
@@ -27,4 +27,4 @@ recipe is DuplicateTimeline -> DeleteClips -> AppendToTimeline with a reduced
 - `GetSourceStartFrame/EndFrame` are in the SOURCE clip's fps, not the timeline's (30 fps source on a 60 fps timeline is half). Scale the reduction by `(se-ss)/(e-s)` or the clip lands short.
 - Re-append drops grades, Fusion comps and links not copied; tell the user to eyeball the variant. No render/visual QC was done unless you do it.
 - Do not trust a verify script that counts trimmed items as tail items; compare against the clipped expectation.
-- Scratch scripts must live under the Hermes scratch dir by native path (`C:/Users/<user>/AppData/Local/hermes/cache/scratch`); bash `$TMPDIR` is not a native-Python path.
+- Scratch scripts live in the repo's `scripts/scratch/`; pass native paths, because bash `$TMPDIR` is not a native-Python path.

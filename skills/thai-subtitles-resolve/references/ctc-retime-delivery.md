@@ -5,6 +5,11 @@ Evidence: `docs/channels/laffy.md`, `scripts/scratch/laffy_intro/` (gitignored),
 `edit\v2\sync\` artifacts. Load this when a Whisper- or Descript-timed Thai
 subtitle track must be verified against the audio and re-delivered.
 
+> Steps 1-3 are now one repo script, `scripts/ctc_align_srt.py` (commands:
+> `local-whisper-route.md`). The scratch scripts named below exist only on the PC
+> that ran the Laffy job; keep steps 1-3 as the record of the method and its
+> constants. Steps 4-6 still apply. Render (step 5) only when the user ordered it.
+
 ## Gate: a Whisper-timed track is NOT verified
 
 - Second CTC run on the intro found 35/151 starts off by > 0.2 s: worst 1.3 s
@@ -103,8 +108,7 @@ The source `_edit` timeline is never modified.
 - Channel doc (`docs/channels/<channel>.md`): new timeline name/id, cue count,
   text fixes with timestamps, merged cue, render name + specs, backup path,
   scripts used, and the kept-uncertain items.
-- Bump `thai-subtitles-resolve` version, refresh the skill manifest, run the
-  bundle check, write Thai release notes, publish via `scripts/release.py`.
+- Anything reusable you learned: follow `project-learning`.
 
 ## Pitfalls
 

@@ -216,8 +216,8 @@ as `p2_trim_bad_gif_tail.py`.
 
 Traps: **re-append drops grades, Fusion comps and links** not copied — tell the
 user to eyeball the variant; do not trust a verify script that counts trimmed items
-as tail items; scratch scripts must use a native path
-(`C:/Users/<user>/AppData/Local/hermes/cache/scratch`), not bash `$TMPDIR`.
+as tail items; scratch scripts live in `scripts/scratch/` and take native paths, not bash
+`$TMPDIR`.
 
 ## Build a cut from scratch through the API
 

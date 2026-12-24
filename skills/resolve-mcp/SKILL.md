@@ -1,7 +1,7 @@
 ---
 name: resolve-mcp
 description: Orientation and index for DaVinci Resolve MCP work — grading, editing, conforming, delivery, media analysis — plus MCP capability checks, installation and updates. Load this for a map of the domain skills and the cross-cutting safety rules. The per-domain skills (resolve-color / resolve-edit / resolve-conform / resolve-delivery / resolve-media-analysis) carry the depth and self-trigger on their own descriptions; use this as the map, or when a task spans several domains.
-version: 0.5.3
+version: 0.5.4
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -20,13 +20,9 @@ Open the one that matches, or use this when a task spans several domains. This
 
 skill does not auto-load the others; it points at them.
 
-## Allowed Channels: Resolve MCP and Resolve Python API ONLY
+## Allowed channels
 
-All DaVinci Resolve editing, cutting, timeline modification, grading, and rendering must go through exactly two authorized channels:
-1. **DaVinci Resolve MCP Servers** (`davinci-resolve` live server / `DaVinci Resolve Studio` built-in MCP)
-2. **Resolve Python Scripting API** (`scripts/resolve_common.py:connect_resolve`)
-
-**Strictly forbidden**: GUI click automation, computer-use, keystroke emulation/macros, browser automation, or non-Resolve video editors.
+Only the Resolve MCP servers and the Resolve Python API. The full list of what is allowed and forbidden is `AGENTS.md` "Allowed tools".
 
 ## Install and update
 
@@ -60,7 +56,7 @@ index rather than their own skill:
 
   `docs/kernels/project-lifecycle-kernel.md`. Create and
 
-  restore projects through the MCP tool (`create_project`, `import_project`)
+  restore projects through the MCP tool (`create`, `import_project`)
 
   — never through Resolve's own "Save Current Project" dialog: a save-as copy
 
@@ -80,7 +76,7 @@ index rather than their own skill:
   after launching Resolve): calling save without a name triggers the native
   GUI modal "Save Current Project", blocking all API and MCP calls until a human
   clicks Cancel. Always navigate to `<channel>/<YYYY-MM>` via `project_manager_folders`,
-  check if the project exists, and call `create_project` (or Python
+  check if the project exists, and call `project_manager create` (or Python
   `pm.CreateProject(name, media_location_path)`) before saving.
   Note that `timelinePlaybackFrameRate` cannot be set via API on 21.1.0.17
   (reads 24 fps); ask the user to adjust it in Project Settings → Master Settings.
@@ -173,52 +169,9 @@ offer the call and let it fail.
 
 Before any script, check the davinci-resolve MCP catalog; write a Resolve Python scripting-API script only after a stated `MCP-GAP:` line shows the MCP lacks the tool/action. Follow `AGENTS.md` "Tool selection" and run `python scripts/resolve_preflight.py --need <tool[.action]>`.
 
-### Compound tool domains (catalog checked on MCP 4.13.1)
+### Compound tool domains
 
-The attached community catalog contained 37 compound tools on 2026-10-15.
-This table groups tools; discover exact actions and parameters from the attached
-schema each session. For Resolve 21.1 additions, source precedence and validation
-limits, read `docs/guides/resolve211-agent-guide.md`.
-
-| Domain | MCP Tools | Key Actions & Responsibilities |
-|---|---|---|
-| **Session & Meta (5)** | `resolve_control` | `get_version`, `check_version_support`, `api_truth`, `report_issue`, `open_page`, `quit` |
-| | `setup` | Client environment checks and automated setup |
-| | `knowledge` | Built-in post-production craft guidance and manuals (`topics`, `get`, `search`) |
-| | `layout_presets` | Save, load, list, export, import, delete UI layout presets |
-| | `script_plugin` | Lua and Python script plugin installation and management |
-| **Projects & Settings (5)** | `project_manager` | CRUD on projects (`create`, `load`, `save`, `close`, `delete`, `export_project`, `import_project`, `snapshot`) |
-| | `project_manager_folders` | Create, open, delete project manager folders |
-| | `project_manager_cloud` | Cloud project libraries and collaboration |
-| | `project_manager_database` | Disk/PostgreSQL database management and switching |
-| | `project_settings` | Get/set project-level settings and preset defaults |
-| **Media & Analysis (6)** | `media_storage` | Mounted volume inspection, folder walk, and import |
-| | `media_pool` | Root/current folder navigation, import media, create timelines |
-| | `folder` | Media pool subfolder CRUD and clip organization |
-| | `media_pool_item` | Metadata, clip properties, proxy linking, audio mapping |
-| | `media_pool_item_markers` | Clip-level markers and cues |
-| | `media_analysis` | Audio loudness measurement, dialogue mix plans, and offline video/still QC |
-| **Timeline & Edit (6)** | `timeline` | Active timeline properties, track count, export DRT/EDL/OTIO, duplicate |
-| | `timeline_frame` | Playhead positioning, timecode reads, and frame grabs |
-| | `timeline_markers` | Timeline-level markers, scene cut detection, review reports |
-| | `timeline_versioning` | Timeline version management and snapshotting |
-| | `timeline_ai` | AI-assisted scene detection and audio transcription |
-| | `edit_engine` | Compound editing plans, silence ripple, selects, dialogue-driven cuts |
-| **Timeline Items (5)** | `timeline_item` | Transform, crop, pan, tilt, composite modes, speed, Fusion comp count |
-| | `timeline_item_markers` | Item-level markers and annotations |
-| | `timeline_item_fusion` | Direct Fusion comp access on timeline clips |
-| | `timeline_item_color` | Grade versions, CDL, PowerGrade apply, node graph |
-| | `timeline_item_takes` | Multitake and take selection management |
-| **Color & Look (4)** | `graph` | Node graph inspection, LUT assignment, CDL application |
-| | `color_group` | Color group assignments and group-level grades |
-| | `gallery` | Still album management and DRX grade import/export |
-| | `gallery_stills` | Grabbing, exporting, and deleting gallery stills |
-| **Fusion (2)** | `fusion_comp` | Add tools, connect inputs, set parameters, keyframes, modifiers |
-| | `fuse_plugin` | Custom Fuse plugin management and loading |
-| **Delivery & Assets (5)** | `render` | Add render jobs, start/stop rendering, query job status |
-| | `render_presets` | Load and manage delivery presets and burn-in data |
-| | `lut` | LUT file inspection, export, and verification |
-| | `dctl` | DCTL template creation, verification, and encryption |
+The tool and action table is `AGENTS.md` "Tool Inventory & Capabilities"; the attached schema of the session always wins. For Resolve 21.1 additions read `docs/guides/resolve211-agent-guide.md`.
 
 ### Official Resolve scripting MCP (second line, before a hand-written script)
 

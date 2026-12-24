@@ -204,6 +204,8 @@ timeline's own DRT as the style source) and compare every non-subtitle item. Det
 
 ## Retime by CTC forced alignment, not Whisper word times (2026-11-20, Laffy เหตุผลที่มาเป็นวี, 240.4 s @ 30 fps)
 
+Record of why. To do it today run `scripts/ctc_align_srt.py`; the scratch scripts below were never kept in the repo.
+
 Measured against 71 speech onsets (10 ms energy, >= 0.25 s silence before): faster-whisper large-v3 Thai word
 times lead the voice by 0.36 s median (p10 -0.74, p90 +0.22) and leave holes (one 8 s token at 136-144.6 s,
 nothing at 84-89 s); a Whisper-anchored build still had 70/251 cues off by > 0.2 s (max 1.3 s). CTC forced
