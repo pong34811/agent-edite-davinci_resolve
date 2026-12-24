@@ -103,7 +103,7 @@ For any task touching DaVinci Resolve, follow this exact sequence:
 4. **Mandatory Documentation Line before script writing:**
    `MCP-GAP: <tool/action checked> -> <result/reason for script fallback>`
 5. Script location and standards:
-   - Place all scripts in `scripts/`.
+   - New script: `scripts/scratch/` first, promoted to `scripts/` only when reusable (checklist step 4).
    - Always connect using `scripts/resolve_common.py:connect_resolve`.
    - Wrap state mutations in `preserved_state(resolve)`.
    - Read back and verify every modification.
@@ -184,7 +184,7 @@ Before reporting done:
   1. `### รายละเอียด`: your Thai bullets, saying what changed and why, and the verified result.
   2. `### Skill ที่อัปเดต`: one line per skill under `skills/`, with ใหม่/แก้ไข/ลบ and the files touched inside it.
   3. `### ไฟล์ที่เปลี่ยน`: every file changed since the previous tag, marked เพิ่ม/แก้ไข/ลบ/เปลี่ยนชื่อ, capped at 40 lines.
-  `release.py` generates parts 2 and 3 from `git diff --name-status <previous tag> HEAD`. Do not type them into the notes file. Commit and push the task's content commit before running `--publish`: the helper needs a clean tree with `HEAD == origin/main`, and it reads the diff from `HEAD`. A local-only `.mcp.json` blocks the clean check, so stash just that path around the release. Check the dry-run preview: if part 2 or 3 lists files that are not this task's, say so in the bullets instead of hiding them.
+  `release.py` generates parts 2 and 3 from `git diff --name-status <previous tag> HEAD`. Do not type them into the notes file. Commit and push the task's content commit before running `--publish`: the helper needs a clean tree with `HEAD == origin/main`, and it reads the diff from `HEAD`. A local-only `.mcp.json` blocks the clean check: copy it outside the repository, `git checkout -- .mcp.json`, release, then copy it back. Never `git stash` it; all worktrees share one stash list. Check the dry-run preview: if part 2 or 3 lists files that are not this task's, say so in the bullets instead of hiding them.
 - Include the release URL/version and Thai bullet summary in the final report. If auth, network, tests, or push prevent release, state the exact blocker; never claim a release that was not verified.
 
 ## Verification and handoff
