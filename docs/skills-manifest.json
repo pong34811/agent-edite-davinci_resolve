@@ -13877,7 +13877,7 @@
       "path": "tests/test_edit_workflow.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "f7ca05f5ef67c7a2876dbe1bbb413a90592c7b2495e65f82f7636446cb3fbaf0"
+      "sha256": "8869a1a51bbfef46e01aaf24a076ef6f7b2d2f8a776575a3de5a08dc252824ea"
     },
     {
       "path": "tests/test_emoji_pop_overlay.py",
