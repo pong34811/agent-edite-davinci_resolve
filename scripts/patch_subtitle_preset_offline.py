@@ -7,7 +7,7 @@ subtitle track back unchanged.  Default is a read-only dry run (works with Resol
 
 Usage:
     python -m scripts.patch_subtitle_preset_offline --project-db <Project.db> --user-db <User.db> \
-        --timeline-id <Sm2Timeline_id> --preset "Mitr-short-001" [--apply --backup-dir "<footage folder>/_work/backups"]
+        --timeline-id <Sm2Timeline_id> --preset "mitr-short" [--apply --backup-dir "<footage folder>/_work/backups"]
 """
 from __future__ import annotations
 

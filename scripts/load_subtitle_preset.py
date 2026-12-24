@@ -17,7 +17,7 @@ cannot verify that Resolve has fully exited and released the database.
 Usage::
 
     python scripts/load_subtitle_preset.py --list
-    python scripts/load_subtitle_preset.py --preset "Mitr-short-001"            # dry run, current timeline
+    python scripts/load_subtitle_preset.py --preset "mitr-short"                # dry run, current timeline
     # --apply currently reports the safety block and makes no database changes.
 """
 from __future__ import annotations

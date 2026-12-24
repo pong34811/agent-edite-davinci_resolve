@@ -1,7 +1,7 @@
 ---
 name: pop-kinetic-chapter-gap
 description: Give chapter cards a silent gap; rebuild the vertical cut.
-version: 0.2.0
+version: 0.2.1
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -64,7 +64,7 @@ py -3.13 -m pytest -q tests/test_wipe_gap_plan.py
 6. `gap_edit baseline` (state + DRT + `.drp` backup via `backup_drp.export_verified`), `patch` (split V1/A1 at cuts, shift items by `item_shift`, cues by `subtitle_shift`, whoosh to `whoosh_record`, drop wiped V3 items, add `video_fillers`, extend the last BGM tail by `G*len(cuts)`), then `apply` (import as a NEW timeline, rename by ID, restore gains, append the gap overlays at `wipe_ranges`). Completion: `verify` prints 0 problems and `extra == planned`.
 7. Render the test (`render_full`, burn-in subs), run `qc_render.py`, and inspect the wipe sheet with `vision_analyze`. Completion: no subtitle on any card, gaps ≈ -32 dB vs speech ≈ -16 dB, no black frames, loudness unchanged.
 8. Restore page/timeline/playhead by hand (see Pitfalls), save, then promote only on the user's word: `promote.py` backs up, deletes the old timeline by ID, renames the variant, re-reads every track.
-9. For the 9:16: `GAP_VARIANT=v` repeats steps 1-7 on the vertical timeline with `build_pop_vertical_gap.py` and `render_gap.py --v`. After import, render one frame WITH a subtitle and compare its position to the old render; if the `Mitr-short-001` position is gone, run `py -3.13 -m scripts.drt_clone_subtitle_style --timeline <variant> --new <variant>_mitr --styled .hermes/projects/bunny-girl-ep3/vertical/v916.drt --workdir <dir>` and promote that one.
+9. For the 9:16: `GAP_VARIANT=v` repeats steps 1-7 on the vertical timeline with `build_pop_vertical_gap.py` and `render_gap.py --v`. After import, when rendering is authorized, render one frame WITH a subtitle and compare its position to the old render; if the `mitr-short` position is gone, reapply `mitr-short` through the approved preset route (`scripts/drt_set_subtitle_preset.py` from `User.db`, or the gated `load_subtitle_preset_auto.py`). Do **not** clone the subtitle style from `.hermes/projects/bunny-girl-ep3/vertical/v916.drt`: it is the legacy `Mitr-short-001` style (pre-2026-12-05) — ห้ามโคลน. Without an authorized render, report the subtitle position as not checked on the exported picture.
 10. Centring only (no timing change): edit the vertical CSS, regenerate, check layout with `snap_v.py chNN:<local seconds>` before rendering (alpha-column centre within ~30 px of 540), render all nine chapters as `chNN_c.mov` (`GAP_SUFFIX=_c`, three parallel `terminal` jobs of three ids), then `swap_v3_centre.py`. Completion: V3 items at the same ranges with the new names, every other track read back unchanged.
 
 ## Existing-media fallback when the generator is unavailable
@@ -88,13 +88,13 @@ with `_patch_fields_blob(blob, old_start, new_start)` as well as its Start.
 ## Pitfalls
 
 - A cue that starts a few frames before its word can sit on the card's exit even after the gap; that is why card start and cut are chosen separately (ep1 CHAPTER 04/05, 9 frames).
-- A DRT round-trip of a 9:16 timeline can drop a `Mitr-short-001` style applied by the `Project.db` patch: subs jumped from y ~1020 to y ~330 over the head. The 16:9 `Mitr Font` survived. Always burn-in one subtitle frame after import; a swap without DRT keeps the style.
+- A DRT round-trip of a 9:16 timeline can drop a subtitle style applied by the `Project.db` patch: under the old `Mitr-short-001` (pre-2026-12-05) subs jumped from y ~1020 to y ~330 over the head. The 16:9 `Mitr Font` survived. After import, burn-in one subtitle frame when rendering is authorized (otherwise report subtitle picture QC as not checked); a swap without DRT keeps the style. Re-measure the live `mitr-short` band — do not reuse the old y numbers.
 - `bunny_ep4/render_full.py` leaves the Deliver page and the rendered timeline active; restore page/timeline/playhead and delete only its own `final-tmp-<ts>` preset.
 - `GetProperty` sometimes omits default-off audio keys (`AudioVoiceIsolation*`, `AudioDialogueLeveler*`); treat None/False/0 as equal when diffing, and compare floats with a tolerance (DRT keeps 15 digits).
 - HyperFrames rounds a composition up to a whole frame (1135 planned -> 1136 rendered); place `endFrame` at the planned count.
 - Never overwrite placed media; new renders get a suffix. Keep the old timeline until the user says to delete it, and back up first.
 - `pick_cut` returns None when there is no pause: do not cut mid-word; report it instead.
-- A generator's documented subtitle zone can be wrong (ep1 said y 1500-1620; real cues y ~1250-1340). Measure subs from a burn-in frame and graphics with `measure_overlay_zone.py` before placing anything.
+- A generator's documented subtitle zone can be wrong (ep1 said y 1500-1620; real cues y ~1250-1340 under the old `Mitr-short-001` preset). Measure the live `mitr-short` band from a burn-in frame (when rendering is authorized) and graphics with `measure_overlay_zone.py` before placing anything; do not reuse the ep1 numbers.
 - Resolve 21.1 can close itself on multi-file `ImportMedia`: import one file per run and use a resumable swap (`swap_v3_suffix.py`, see the reference).
 - Downscaling the 16:9 Pop Kinetic layout into 9:16 reads too small; redesign at 100% for 1080x1920 instead.
 

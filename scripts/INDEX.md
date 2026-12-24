@@ -120,7 +120,7 @@
 | `build_9x16_day22.py` | สร้าง `<name>_9x16` โปรเจค Katy404 Minecraft day 22 (60 fps, อวาตาร์ขวาล่าง) | ครั้งเดียว |
 | `build_9x16_day24.py` | เหมือนกันสำหรับ day 24 | ครั้งเดียว |
 | `build_9x16_day29.py` | เหมือนกันสำหรับ day 29 | ครั้งเดียว |
-| `build_9x16_day30.py` | เหมือนกันสำหรับ day 30 (V1/V3/V4, Subtitle Mitr-short-001) | ครั้งเดียว |
+| `build_9x16_day30.py` | เหมือนกันสำหรับ day 30 (V1/V3/V4; ตัวสคริปต์ยังใช้ Subtitle `Mitr-short-001` แบบเก่า — one-off ของ Day 30 ห้ามใช้เป็นต้นแบบ preset ปัจจุบัน ซึ่งคือ `mitr-short`) | ครั้งเดียว |
 | `sakuyako_update_vertical_masters.py` | โปรโมตตัวแปรแนวตั้งที่ใส่ cover แล้วเป็น master | sakuyako |
 
 ## 5. Enrichment: BGM / SFX / GIF

@@ -5,7 +5,7 @@ reload the project (folder tree search) -> read back every cue (text + frames) a
 snapshot.  Only the named timeline's subtitle-track style row changes.
 
 Usage:
-    python -m scripts.load_subtitle_preset_auto --timeline "Timeline 1_9x16" [--timeline "Timeline 2_9x16" ...] --preset "Mitr-short-001" [--apply --backup-dir "<footage folder>/_work/backups"]
+    python -m scripts.load_subtitle_preset_auto --timeline "Timeline 1_9x16" [--timeline "Timeline 2_9x16" ...] --preset "mitr-short" [--apply --backup-dir "<footage folder>/_work/backups"]
     (each --timeline is patched in the same single close/relaunch)
     (default: dry run, read-only; run from the repository root)
 """

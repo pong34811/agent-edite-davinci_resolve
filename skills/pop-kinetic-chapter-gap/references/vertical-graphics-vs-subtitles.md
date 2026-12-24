@@ -1,7 +1,7 @@
 # 9:16 Pop Kinetic graphics vs Thai subtitles (Bunny Girl ep1, 2026-12-01..02)
 
 Follow-up after the gap rebuild: the user asked to drop the slam words, then the vertical
-graphics collided with `Mitr-short-001` cues and were too small. Sources: `.hermes/projects/bunny-girl-ep1-gap/SUMMARY.md`,
+graphics collided with `Mitr-short-001` cues (preset เก่าก่อน 2026-12-05; ep1 วัดใต้ preset นี้ — ปัจจุบันใช้ `mitr-short` และต้องวัดแถบซับใหม่) and were too small. Sources: `.hermes/projects/bunny-girl-ep1-gap/SUMMARY.md`,
 `docs/channels/katy404.md`, Davinci Team channel history. Scripts are one-offs in `scripts/scratch/bunny_ep1_gap/`.
 
 ## Variant ladder (each a NEW file suffix, V3 swapped in place)
@@ -49,7 +49,7 @@ verify -> delete old V3 clips + track, rename -> read back every other track. Af
 | Problem | Cause | Fix |
 |---|---|---|
 | Speech starts before the wipe ends | no gap | 96-frame silent gap before each wipe, cut inside a measured pause |
-| Subs jump onto the head (y ~330) after DRT | DRT drops the DB-patched preset position | `drt_clone_subtitle_style` from `bunny-girl-ep3/vertical/v916.drt` |
+| Subs jump onto the head (y ~330) after DRT | DRT drops the DB-patched preset position | Reapply `mitr-short` via the approved preset route. Warning: `bunny-girl-ep3/vertical/v916.drt` is the legacy `Mitr-short-001` style — do not clone it for new timelines |
 | Graphics over Thai subs | generator zone wrong | move under the subs; measure from burn-in |
 | Graphics too small | 16:9 layout downscaled | native 9:16 redesign at 100% |
 | Resolve closes on import | 21.1 batch ImportMedia | one file per run + resumable swap script |
@@ -59,7 +59,7 @@ verify -> delete old V3 clips + track, rename -> read back every other track. Af
 | Subtitle preset will not load via UI | — | `load_subtitle_preset_auto --apply` (user-approved) |
 | Render fails overwriting media in the Media Pool | file in use | new filename every render |
 
-## Team split that worked (Davinci Team channel)
+## Team split that worked (Davinci Team channel, historical ep1 job — current assignments are in `roles/README.md`)
 
 - One Resolve writer only (Hermes-claude): exports, slam removal, moves, rescale, redesign.
 - Read-only helpers: antigravity (image-to-text transcription correct; found the overlap cause),

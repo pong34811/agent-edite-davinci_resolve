@@ -30,7 +30,7 @@ subtitle track must be verified against the audio and re-delivered.
 
 - Greedy CTC decode per cue -> `ctc_greedy.json`; list cues where the decode
   differs from the Descript text.
-- Score candidates with `local_ctc.py jobs.json` where jobs =
+- Score candidates with `local_ctc.py jobs.json` (one-off Laffy scratch helper in a gitignored folder, not present in a fresh checkout — recreate from this interface if needed) where jobs =
   `[[start_s, end_s, ["text1", "text2", ...]], ...]`. The intro copy is
   jobs-file ONLY (its docstring still shows `START END "text"`; the code reads
   `sys.argv[1]` as JSON). Model loads once; prints greedy decode, mean

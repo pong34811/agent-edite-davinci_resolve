@@ -1,7 +1,7 @@
 ---
 name: vertical-video-reframing
 description: Use when reframing edited landscape video to portrait.
-version: 0.3.1
+version: 0.3.2
 ---
 
 # Reframe an existing cut for portrait delivery
@@ -44,7 +44,7 @@ This is a **reframing** workflow, not the raw-footage assembly covered by `resol
   deviates from house-style `short`, so offer it as a proposal until the user
   approves it for that channel.
   The measuring script `overlay_place.py` lives in skill
-  `talking-avatar-vertical-copy`.
+  `talking-avatar-vertical-copy` at `skills/talking-avatar-vertical-copy/scripts/overlay_place.py` (not repo `scripts/`).
 - **Single talking avatar, no gameplay** (a VTuber in a room): use skill
   `talking-avatar-vertical-copy` (fill height, overlays in the chest band).
 - **Full-frame 16:9 clips letterbox in a 9:16 timeline.** Budget a per-clip crop
@@ -70,18 +70,18 @@ This is a **reframing** workflow, not the raw-footage assembly covered by `resol
 - **Measure the subject from that stream day's source frame.** Decode one frame, mask the avatar (hair/face colour mask with PIL), take the bbox centre as the centre you feed `place()`. Reusing a previous day's centre moved the day-35 avatar ~150 px off-centre and put the subtitle band over the eyes.
 - **Read back, then look at pixels.** After writing, re-read Zoom/Pan/Tilt/Crop through MCP and check them against the model; then scan exported stills for black frame borders and re-check protected tracks' `(name, start, end, enabled)` tuples. Values that read back correct but still show black mean the crop/window math is wrong, not the write.
 
-## Full-screen V3 VTuber Zoom without Adjustment-Clip/DRT traps (verified 2026-11-25)
+## Full-screen V4 VTuber Zoom without Adjustment-Clip/DRT traps (verified 2026-11-25)
 
-When adding or fixing `V3` `"VTuber Zoom"` punch-ins on stacked `9:16` timelines (`V1` top game, `V2` bottom avatar, `Mitr-short-001` at `y ≈ 974–1090`), replace `16:9` Adjustment Clips with **raw uncropped source clip segments** on `V3` (`CropTop=0`, `AppendToTimeline`, `trackIndex=3`) matching the original `16:9` V2 ranges:
+Track numbers below follow the current `AGENTS.md` 9:16 layout (`V1` Game Top, `V2` REACTIONS, `V3` VTuber Bottom, `V4` VTuber Zoom). The 2026-11-25 verification ran on the older KT404 highlight layout (V2 bottom avatar / V3 zoom); the method is identical, only the track index differs. When adding or fixing `V4` `"VTuber Zoom"` punch-ins on stacked `9:16` timelines (subtitle preset `mitr-short`; re-measure its live band from one authorized short test render — the old `Mitr-short-001` band `y ≈ 974–1090` predates 2026-12-05 and must not be reused), replace `16:9` Adjustment Clips with **raw uncropped source clip segments** on `V4` (`CropTop=0`, `AppendToTimeline`, `trackIndex=4`) matching the original `16:9` V2 ranges:
 
-- **Why not scale `V2` via a `V3` Adjustment Clip Fusion Transform**: `Pivot=(0.5,0), Center=(0.5,0.5)` lifts the bottom panel into a half-screen black void; scaling `V2` when `CropTop > 0` also crops avatar width down tightly. Raw `V3` source segments fill `1080x1920` cleanly and align source bottom (`1080`) to canvas bottom (`1920`) so **eyes sit below `Mitr-short-001`** (`y > 1090`) while hair/ahoge, mic, hands, and shoulders remain unclipped.
+- **Why not scale `V3` via a `V4` Adjustment Clip Fusion Transform**: `Pivot=(0.5,0), Center=(0.5,0.5)` lifts the bottom panel into a half-screen black void; scaling `V3` when `CropTop > 0` also crops avatar width down tightly. Raw `V4` source segments fill `1080x1920` cleanly and align source bottom (`1080`) to canvas bottom (`1920`) so **eyes sit below the live `mitr-short` band** (measure the band first; the old `y > 1090` rule came from the `Mitr-short-001` band) while hair/ahoge, mic, hands, and shoulders remain unclipped.
 - **Split zoom ranges across multi-segment `V1` cuts:** When the `16:9` timeline has multiple cut segments `(s0, s1, lo)` (e.g. silence cuts), a single `16:9` zoom range `[a, b)` can span one or more `V1` cut boundaries. Never append `[a, b)` as one contiguous source span on the vertical full-screen avatar track (`V3`/`V4`): split `[a, b)` at every `V1` segment into `x0 = max(a, s0) .. x1 = min(b, s1)` with `src_in = lo + (x0 - s0)` and append each piece in order (Katy404 Day 44: 15 `V1` segments, 6 zoom ranges → 8 vertical pieces).
-- **No DRT round-trip**: Removing/appending `V3` via Python avoids DRT export/import, preserving `Mitr-short-001` (`EffectFiltersBA`) and zero `_archived` timelines (whereas MCP `delete_clips` / `set_track_enable` auto-archive copies).
+- **No DRT round-trip**: Removing/appending `V4` via Python avoids DRT export/import, preserving `mitr-short` (`EffectFiltersBA`) and zero `_archived` timelines (whereas MCP `delete_clips` / `set_track_enable` auto-archive copies).
 - **Mandatory guards on Resolve `21.1.0.17`**:
-  1. Call `r.OpenPage("edit")` before `tl.DeleteClips` and confirm `items(tl, "video", 3) == []` via readback retry.
-  2. Assert `item.GetFusionCompCount() == 0` on placed V3 source clips so stale/competing Fusion Transforms cannot double-scale frames.
-  3. On disabled (`Flags=2`) tracks, `SetTrackEnable("video", 3, True)` may read back `False` until reload or offline `Project.db` `Flags=0` update + reopen.
-  4. Verify item/property integrity across large batches (`50+` timelines) from inactive timelines in one pass (avoiding ~24 GB RAM / ~45s switch lag) and activate representative multi-game samples for `GetIsTrackEnabled` + burn-in `H.264 Master` render QC.
+  1. Call `r.OpenPage("edit")` before `tl.DeleteClips` and confirm `items(tl, "video", 4) == []` via readback retry.
+  2. Assert `item.GetFusionCompCount() == 0` on placed V4 source clips so stale/competing Fusion Transforms cannot double-scale frames.
+  3. On disabled (`Flags=2`) tracks, `SetTrackEnable("video", 4, True)` may read back `False` until reload or offline `Project.db` `Flags=0` update + reopen.
+  4. Verify item/property integrity across large batches (`50+` timelines) from inactive timelines in one pass (avoiding ~24 GB RAM / ~45s switch lag) and activate representative multi-game samples for `GetIsTrackEnabled`; burn-in `H.264 Master` render QC only when rendering is explicitly authorized, otherwise report picture QC as not checked.
 
 ## Decision boundaries
 

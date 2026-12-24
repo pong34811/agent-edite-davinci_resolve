@@ -1,7 +1,7 @@
 ---
 name: talking-avatar-vertical-copy
 description: "Use when making a 9:16 copy of a solo VTuber Resolve clip."
-version: 0.1.8
+version: 0.1.9
 author: Hermes
 platforms: [windows]
 metadata:
@@ -19,7 +19,7 @@ Turns a 16:9 Resolve timeline whose V1 is **one avatar talking in a room (no gam
 
 ## Prerequisites
 - Resolve running with the project open; repo `AGENTS.md` start checklist done (MCP first; print the `MCP-GAP:` line before falling back to Python).
-- `ffmpeg`/`ffprobe` on PATH, Pillow in the Python that runs `scripts/overlay_place.py`.
+- `ffmpeg`/`ffprobe` on PATH, Pillow in the Python that runs `skills/talking-avatar-vertical-copy/scripts/overlay_place.py` (the script lives in this skill, not in repo `scripts/`).
 
 ## Quick Reference
 | Item | Value |
@@ -28,14 +28,14 @@ Turns a 16:9 Resolve timeline whose V1 is **one avatar talking in a room (no gam
 | V1 fill-height zoom | `ZoomX=ZoomY=1920/607.5=3.1605`, Pan 0, Tilt 0 (shows source x 0.34–0.66) |
 | Base scale of a 1920x1080 clip | `0.5625*Zoom`; Pan/Tilt are timeline pixels, +Pan right, +Tilt up |
 | Overlay slot | centre y ~1180 of 1920 (under the chin, above burn-in subtitles); card panel height ~620, wide strip width ~1040 |
-| Overlay values | `short` preset by default; chest-band proposal from `python scripts/overlay_place.py OVERLAY.mov --target-cy 1180 --target-h 620` (or `--target-w 1040`) |
+| Overlay values | `short` preset by default; chest-band proposal from `python skills/talking-avatar-vertical-copy/scripts/overlay_place.py OVERLAY.mov --target-cy 1180 --target-h 620` (or `--target-w 1040`) |
 | Duplicate | `orig.DuplicateTimeline("<name>_9x16")` (a **Timeline** method, not MediaPool) |
 
 ## Procedure
 1. **Inventory (read-only).** Timelines with ID, start/end, resolution, fps; per track `(name, start, end, GetLeftOffset())`; V1/V3 file paths, current Zoom/Pan/Tilt. Stop if `<name>_9x16` exists.
 2. **Look at V1.** Extract 5 spread frames to scratch, `vision_analyze` the sheet for the head/face extents (not shoulders).
 3. **Fill the height.** Use Zoom 3.1605 when the **head, hair ornaments and visible hands** fall inside source x 0.34–0.66. Cropped shoulders/arms are expected. Lower the zoom only if the head or hands would be cut; never answer with a black band (house rule: full frame, no bands).
-4. **Measure every overlay** with `scripts/overlay_place.py` (invoke through the `terminal` tool). It prints the alpha box over the whole clip and the Zoom/Pan/Tilt for the slot.
+4. **Measure every overlay** with `skills/talking-avatar-vertical-copy/scripts/overlay_place.py` (invoke through the `terminal` tool). It prints the alpha box over the whole clip and the Zoom/Pan/Tilt for the slot.
 5. **Full-frame cutaway stills (Zoom 1 filling the 16:9) get the cover zoom instead** (house-style exception, Laffy 2026-11-15); every other overlay goes to house-style `short`. **Set overlays to house-style `short`** (`scripts/video_presets.json["short"]`: Zoom 0.42, Pan 0, Tilt 655.26 since 2026-11-14; read the JSON, do not hard-code) on every V3 item; it is the user's binding 9:16 rule and wins over any computed slot.
    - If an overlay's measured box is < 50% of the canvas width (a side panel on a full canvas), `short` leaves the graphic ~150 px wide and off-centre. Still apply `short`, then put the `overlay_place.py` chest-band values in the handoff as a proposal and apply them only after the user approves them for that channel.
    - A channel profile in `docs/channels/` that records approved chest-band values counts as that approval.
@@ -49,16 +49,16 @@ Turns a 16:9 Resolve timeline whose V1 is **one avatar talking in a room (no gam
 - `import p2_9x16_build` for RASTER fails outside `python -m` (it imports `scripts.p2_9x16_common`); copy the list.
 - `SetProperty` returns False for strings and right after timeline changes; pass floats and re-read before retrying.
 - `focus_qc_frames` rejects an fps that differs from the timeline, and its render has no audio: it proves picture and subtitle placement only.
-- The subtitle track keeps its 16:9 style; check burn-in width per cue and report if the channel has no 9:16 preset.
+- The subtitle track keeps its 16:9 style unless the 9:16 preset is applied: use `mitr-short` for the copy (see the DRT round-trip pitfall below) and check burn-in width per cue.
 - **Measure the face column on this episode's source before setting the V1 Pan.** At V1 fill only 31.6% of the source width is visible, so a cx carried over from an earlier episode can push the avatar to one side. Grab 4–5 source frames with a 5% grid, read the face centre, set `Pan = -(cx - 0.5)*1080*V1_ZOOM`, then check a rendered sheet with a centre line. Bunny Girl ep12 (2026-11-22): the ep10 cx 0.57 left the face at ~37% of the width and the user asked for it centred; cx 0.53 put face and chest on the centre line.
 - **Inspector Adjustment Clips on V2 (no Fusion comp):** copying the 16:9 zoom 1:1 crops the hair, because at V1 fill only 31.6% of the source width is visible. Compute a hair cap per range, `cap = (WIN_W/2) / max(sx - (hairL - 0.02), (hairR + 0.02) - sx)` with `WIN_W = 1080/(1920*0.5625*V1_ZOOM)`, then scale the push-in `Z_v = min(1 + (Z_h - 1)*k, cap)` with k chosen so the biggest punch reaches the cap (user picked this over min(Z_h, cap), which flattens every punch onto one level). Keep each range's source centre: `Tilt_v = (sy - 0.5)*Z_v*1920`, `Pan_v = (V1_cx - sx)*Z_v/WIN_W*1080`, and clamp `sy` to `0.5/Z_v .. 1 - 0.5/Z_v` against black bands. Laffy Yu-Gi-Oh (2026-11-15): 1.28/1.54/2.03 became 1.06/1.12/1.23, with the hair whole in every QC still; the one-off build script lives in the gitignored scratch folder `laffy_yugioh`.
 - **Text+ captions on a video track** keep their Fusion `Size` relative to frame width, so on the 1080-wide copy they render at 56% of the 16:9 size (Laffy Mitr Size 0.07 at y 0.88). They are not a Subtitle track, so a subtitle preset does not reach them. Report the size and ask before changing the user's Text+. When the user asks to enlarge them (Laffy, 2026-11-15), set the TextPlus tool `Size` in each item's Fusion comp of the copy only: 0.07 -> 0.12 (1.71x, close to the 1/0.5625 that restores the 16:9 pixel size) kept the longest Thai cue at ~2/3 of the width. Check first that `Size` has no connected spline; the original's comps stay separate after `DuplicateTimeline` (read back 0.07 on all 61).
 - **Fusion Transform Adjustment Clips on V2** (Laffy intro, 2026-11-20): keep `Size`, re-aim `Center` in 9:16 frame
   coordinates: `Cx = 0.5 - (frame_x - 0.5)*Size` with `frame_x = 0.5 + (src_x - V1_CX)/WIN_W`, `Cy = 0.5 + (src_y - 0.5)*Size`
-  (Fusion y is up). Pick `src_y` from the SUBTITLE, not the 16:9 window: with `Mitr-short-001` (y ~940-1056) the 16:9
-  centre put the cue over the eyes; aiming at source y 0.53 put the chin at ~897. Burn-in render a zoomed range first.
+  (Fusion y is up). Pick `src_y` from the SUBTITLE, not the 16:9 window: under the old `Mitr-short-001` band (y ~940-1056, pre-2026-12-05) the 16:9
+  centre put the cue over the eyes; aiming at source y 0.53 put the chin at ~897. Re-measure the live `mitr-short` band first (one authorized short burn-in render), then aim from that band; do not reuse the y ~940-1056 numbers.
 - **Side cards rebuilt as a native 1080x1920 HyperFrames reel** beat `short` for HyperFrames cards (user-approved for
-  Laffy): `short` shrank a 460 px side card to ~110 px. Under `Mitr-short-001` the only room is y ~1075+, past the
+  Laffy): `short` shrank a 460 px side card to ~110 px. Under the old `Mitr-short-001` band the only room was y ~1075+ (measured pre-2026-12-05; re-measure the live `mitr-short` band before applying this), past the
   Shorts/TikTok safe bottom (~1250, HyperFrames `outside_safe_zone`). Laffy's final choice was the TOP of the frame
   instead (cy 215, y 35-395, above the hair at ~434, outside every zoom range): offer the top first next time.
 - **Subtitles from a 16:9 Subtitle track get a 9:16 preset by DRT round trip**: export the master DRT,

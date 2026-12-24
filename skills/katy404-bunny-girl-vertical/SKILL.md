@@ -1,7 +1,7 @@
 ---
 name: katy404-bunny-girl-vertical
 description: Use when building Katy404 Bunny Girl 9:16 vertical cuts in Resolve.
-version: 0.1.2
+version: 0.1.3
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -89,7 +89,7 @@ Build a 9:16 vertical timeline (`Timeline 1_9x16`) from a promoted 16:9 Bunny Gi
 
 ### 6. Verification & Non-Rendering QC
 1. Export 3+ stills across hook/middle/outro with `ExportCurrentFrameAsStill` (absolute paths) and build a contact sheet to inspect card centering, avatar framing, headroom, and ear-tip clearance (note: top CARD zone can slightly touch tall bunny-ear tips as in ep7/ep10 — check and report).
-2. **Subtitle clearance caveat**: `ExportCurrentFrameAsStill` omits native `Subtitle 1` cues. Do not claim INFO/CARD clearance from `Mitr-short-001` or final loudness until an explicitly authorized burn-in subtitle frame/render and audio check are run.
+2. **Subtitle clearance caveat**: `ExportCurrentFrameAsStill` omits native `Subtitle 1` cues. Do not claim INFO/CARD clearance from `mitr-short` or final loudness until an explicitly authorized burn-in subtitle frame/render and audio check are run.
 3. Leave no render jobs queued (`No rendering by default`).
 
 ### 7. New 9:16 graphics as one native reel (user asks for new graphics)
@@ -107,11 +107,11 @@ ep11 one-off scripts (git-ignored scratch folder `bunny_ep11/`, so they exist on
 - **Rendering ProRes overlays to Google Drive freezes Resolve**: Writing large `.mov` files directly into `G:/My Drive/...` while Resolve holds the project open can drop Google Drive and trigger `"Critical Error Saving Project"`. Always render to local `vrender/` first and copy after `ffprobe`; if a freeze happens, copy `Project.db` and run `sqlite3` `pragma integrity_check` before deciding next steps.
 - **`scriptapp('Resolve')` returns `None` after script relaunch**: Calling `Resolve.exe` directly or leaving a half-closed instance breaks external scripting even when `External scripting = Local`. Check logs for the last save, back up `Project.db`, close gracefully with `(Get-Process Resolve).CloseMainWindow()` waiting for `"Main thread exited successfully"`, and relaunch via the Start Menu shortcut (`explorer.exe "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Blackmagic Design\DaVinci Resolve\DaVinci Resolve.lnk"`) rather than repeatedly asking the user.
 - **`AudioVolume` reads `None` after restart/crash**: Guard track signature comparisons with `round(float(v), 2) if v is not None else None` so readback verification does not crash with `TypeError: float() argument must be a string or a real number, not 'NoneType'`.
-- **DRT round-trip drops DB-patched 9:16 subtitle positions**: If a burn-in check shows `Mitr-short-001` jumped to the top (`y ~330`), restore style with `scripts/drt_clone_subtitle_style.py` from a verified 9:16 styled DRT (e.g. ep3 `v916.drt`).
+- **DRT round-trip drops DB-patched 9:16 subtitle positions**: If a burn-in check shows the subtitle style jumped to the top (`y ~330`; recorded under the old `Mitr-short-001`), reapply the current `mitr-short` preset through the approved preset route (`scripts/drt_set_subtitle_preset.py` from `User.db`, or the gated `load_subtitle_preset_auto.py`). Do **not** clone the subtitle style from ep3 `v916.drt`: that file carries the legacy `Mitr-short-001` style (pre-2026-12-05) and cloning it would restore the wrong preset.
 - **Never overwrite placed Media Pool files**: Always use a new suffix (`_v2`, `_avatar`, `_avatar2`) and keep old items or remove old clips cleanly after swap.
 
 ## Verification
 
 - `Timeline 1` (16:9 master) matches baseline signature 100% (untouched).
 - `Timeline 1_9x16` is `1080x1920 @ 60 fps`, V1/V2/A1–A3/`Subtitle 1` match master timing, `Subtitle 1` carries `mitr-short`, V3 items match `v3_layout.json` record ranges and durations, and `ProjectManager.SaveProject()` succeeds.
-- QC stills confirm card centering, high-res circular avatar sharpness, and zero unintended black bands; open items (`Mitr-short-001` burn-in overlap check, top-card ear overlap, audio/loudness check) are explicitly reported as deferred unless rendered on user request.
+- QC stills confirm card centering, high-res circular avatar sharpness, and zero unintended black bands; open items (`mitr-short` burn-in overlap check, top-card ear overlap, audio/loudness check) are explicitly reported as deferred unless rendered on user request.

@@ -1,7 +1,7 @@
 ---
 name: thai-subtitles-resolve
 description: Insert, style, and CTC-sync Thai subtitles in Resolve.
-version: 0.5.17
+version: 0.5.18
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -102,6 +102,8 @@ Worked for a 72 s gameplay clip: ffmpeg decode -> `scripts/asr_words_th.py` (fas
 
 ## Long free-talk clips: use Descript, not local Whisper (2026-11-07, Aomi-mama flood day 1, 18:45 @ 60 fps)
 
+Gate (AGENTS.md wins): uploading audio to Descript needs the user's explicit request for that job. The routes below are the approved transcript source once that order exists; without it, do not upload — use local ASR for timing/draft, mark the text unverified, or stop and ask.
+
 - REJECTED: `asr_words_th.py --model large-v3` -> `words_to_short_srt.py` gave 604 lint-clean cues that read
   back with 0 mismatches, yet the user stopped it: "ไม่ตรงกับเสียง". Whisper's Thai words were wrong and it
   appended English translations ("So, if no one says that it's a birthday"). A frame readback proves the
@@ -125,7 +127,7 @@ Worked for a 72 s gameplay clip: ffmpeg decode -> `scripts/asr_words_th.py` (fas
 ## Short explainer clips: Descript text too (2026-11-08, Katy404 Bunny Girl ep6, 123.5 s)
 
 - The user stopped a local large-v3 pass mid-run ("ใช้ descript แทน") on a 2-minute clean read, so Descript is the
-  default Thai transcript for this project regardless of clip length. Same route: `import_media` direct upload of the
+default Thai transcript for this project regardless of clip length (subject to the upload gate above: explicit user order per job). Same route: `import_media` direct upload of the
   16 kHz mono WAV (`language: th`, 4 MB, PUT 200, import done in ~40 s) -> `export_transcript format=srt
   include_speaker_labels=off` (18 segments, accurate Thai; it wrote the channel name as `เคทิ`, fix to `เคที่`).
 - Descript gives no word times, and Pop Kinetic slams/chapter cuts need phrase starts. Map each segment's text onto
@@ -195,6 +197,8 @@ each suspect with `local_ctc.py` candidates: it settled `บ้าง`->`มั�
 (-8.3 vs -10.9), and kept names and meaning where the greedy decode mishears (`มีชื่อว่า` vs `ไม่เชื่อว่า`
 scored -4.2 vs -4.0: a near-tie is not evidence; keep the Descript text). The intro scripts take a jobs
 file (`scripts/scratch/laffy_intro/local_ctc.py jobs.json`) so the model loads once for many checks.
+That scratch helper is a one-off from the Laffy job in a gitignored folder and is not present in a
+fresh checkout; recreate it from this jobs-file interface (see `references/ctc-retime-delivery.md`) if needed.
 
 Delivery gates (verified on the intro run; full procedure in
 `references/ctc-retime-delivery.md`): retime into a NEW `<variant>_v2` timeline, never the
@@ -202,7 +206,7 @@ master — verified DRP snapshot first (`before_subs_v2.drp`), DRT clone of the 
 styled subtitle track, import with `importSourceClips: False`, then read back EVERY video/audio
 item (range, LeftOffset, AudioVolume, V2 Fusion transform) plus the exact cue list before
 saving. Merge flash cues (< 8 f) into the neighbour only when the combined text stays <= 14
-chars (`น่ะ` 7 f -> `สัมผัสมันเฉยๆน่ะ`, 151 -> 150 cues). Deliverable QC: burn-in render, ffprobe
+chars (`น่ะ` 7 f -> `สัมผัสมันเฉยๆน่ะ`, 151 -> 150 cues). Deliverable QC (burn-in render only when the user authorized rendering; otherwise report exported-picture QC as not checked): burn-in render, ffprobe
 frame count equal to the source (4407), loudness unchanged (-14.4 LUFS, `ebur128=peak=true`),
 and 6 sample stills via `scripts/render_subtitle_stills.py` (native stills omit subtitles)
 inspected for correct, non-overlapping, on-frame captions. Near-tie CTC scores keep the

@@ -1,7 +1,7 @@
 ---
 name: resolve-clip-editing
 description: Cut, trim, and assemble clips in DaVinci Resolve.
-version: 0.1.2
+version: 0.1.3
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -128,7 +128,7 @@ resolve_control(action="api_truth", params={"topic": "timeline"})
   than trusting either from memory.
 - **`SaveProject()` on the never-saved `Untitled Project` blocks the whole
   application** and needs a force-kill. Check the project name first.
-- **Scripting writes returning `None` while reads work usually means a modal dialog is open** (e.g. "Remote Audio not found"). Enumerate Resolve's windows via computer_use, dismiss the "Message" window's OK, and retry before concluding the bridge is broken or asking for a restart.
+- **Scripting writes returning `None` while reads work usually means a modal dialog is open** (e.g. "Remote Audio not found"). Do not use GUI/computer-use automation to dismiss it (`AGENTS.md` prohibits screenshot/GUI control of Resolve): stop, report that a dialog is likely blocking scripting, and ask the user to close it, then retry before concluding the bridge is broken. See `docs/OPERATING-NOTES.md`.
 - **A repeated `timelineName` silently stops working** — the second import
   returns `None` with no error.
 - Generated probe reports and analysis artifacts are scratch, not committed files.

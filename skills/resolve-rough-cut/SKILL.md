@@ -1,7 +1,7 @@
 ---
 name: resolve-rough-cut
 description: Assembling a short-form social rough cut from raw behind-the-scenes or vlog footage in the DaVinci Resolve MCP. Apply when asked for a rough cut, first cut, assembly, or "make me a timeline" from a folder of footage — day-in-the-life, BTS, process, or product-shoot material destined for Reels, TikTok, or Shorts. Covers ingest, shot finding at scale, vertical timeline setup, and gapless assembly.
-version: 0.3.0
+version: 0.3.1
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -34,7 +34,7 @@ graphics is work that gets thrown away — and see the Fusion trap below for why
 
 it also silently fails.
 
-Render an mp4 only to preview the cut, and say that is what it is.
+Do not render by default (`AGENTS.md`): finish at the verified timeline state. Render an mp4 preview only when the user explicitly asks for a render, and say that is what it is; without that order, report the cut as not checked on an exported file.
 
 ## Workflow
 

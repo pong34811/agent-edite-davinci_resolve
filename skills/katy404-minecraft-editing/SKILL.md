@@ -1,7 +1,7 @@
 ---
 name: katy404-minecraft-editing
 description: ใช้เมื่อตัดต่อคลิปเกม Minecraft ช่อง KATY404 (ซีรีส์ "ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม") ทั้ง 16:9 Clean Master และ 9:16 Shorts/TikTok ใน DaVinci Resolve — ครอบคลุมการจัดโครงสร้างแทร็ก, ค่า Geometry/Scale, Preset ซับไตเติล Mitr, การวาง Focus Zoom, กลยุทธ์การตัดต่อเพิ่มยอดวิว/Retention, และการแก้ Bug/Trap ทางเทคนิค (DRT XML In-offset, Live DRT Preset patch, Loudness -13.2 LUFS)
-version: 0.5.4
+version: 0.5.5
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -66,7 +66,7 @@ user-invocable: true
 |      เน้นเกมเพลย์กึ่งกลางจอ       |
 |                                   |
 +-----------------------------------+  y = 960 (รอยต่อกึ่งกลางจอ)
-|      Subtitle 1: Mitr-short-001   |  y ~ 1000 px (ระดับอก/รอยต่อ)
+|      Subtitle 1: mitr-short       |  y ต้องวัดใหม่จากเรนเดอร์ทดสอบ (ระดับอก/รอยต่อ) |
 +-----------------------------------+
 |                                   |
 |      Video 3: VTuber Bottom       |
@@ -87,7 +87,7 @@ user-invocable: true
   4. `[3671..4032]` (61.18s – 67.20s)
   5. `[4962..5102]` (82.70s – 85.03s)
   6. `[5422..5755]` (90.37s – 95.92s)
-- **Subtitle 1**: 45 cues ใช้ Preset แนวตั้ง `Mitr-short-001` (วางตำแหน่ง y ~1000 px ลอยระดับอก/รอยต่อจอ อ่านง่าย ไม่ทับหน้าตัวละคร)
+- **Subtitle 1**: 45 cues ใช้ Preset แนวตั้ง `mitr-short` เท่านั้น (ตำแหน่ง y ของ `mitr-short` ต้องวัดใหม่จากเรนเดอร์คลิปสั้น 1 ครั้งเมื่อได้รับอนุญาตให้เรนเดอร์ ห้ามใช้ตัวเลข y ~1000 ของ `Mitr-short-001` ตัวเก่าก่อน 2026-12-05)
 - **Audio 1–3**: Dialogue, SFX 15 จุด, BGM -19 dB ตรงตาม master 16:9 ทุกประการ
 
 ---
@@ -136,7 +136,7 @@ user-invocable: true
 
 ## 5. สคริปต์และชุดคำสั่งสำคัญใน Repository
 
-- `scripts/build_9x16_day30.py`: สคริปต์ประกอบ 9:16 อัตโนมัติ (V1/V3/V4 layout, focus zoom 6 จุด, patch Mitr-short-001 ผ่าน DRT, verify ภาพนิ่ง)
+- `scripts/build_9x16_day30.py`: สคริปต์ประกอบ 9:16 อัตโนมัติแบบ one-off ของ Day 30 (V1/V3/V4 layout, focus zoom 6 จุด, patch `Mitr-short-001` ผ่าน DRT, verify ภาพนิ่ง) — ตัวสคริปต์ยังใช้ preset เก่า `Mitr-short-001`; ห้ามใช้เป็นต้นแบบสำหรับงาน 9:16 ใหม่ (ปัจจุบันใช้ `mitr-short`)
 - `tests/test_build_9x16_day30.py`: เทสต์สำหรับสคริปต์ 9:16 (merge ranges, layout math, timeline naming)
 - `scripts/drt_set_subtitle_preset.py`: ตัวแพตช์ Subtitle Preset เข้าไฟล์ DRT XML
 - `scripts/backup_drp.py`: ตัวสำรองโปรเจกต์ DRP ที่ตรวจสอบความถูกต้องแล้ว
@@ -151,7 +151,7 @@ user-invocable: true
 - **วิธีแก้บังคับก่อนนำเข้าและก่อนเรนเดอร์**:
   1. ดึง `16 kHz` mono WAV จากเสียงของไทม์ไลน์ที่ตัดแล้ว (`Timeline 1_edit` / `Timeline 1`) แล้วซิงก์ทุก cue ด้วย Thai CTC forced alignment (`airesearch/wav2vec2-large-xlsr-53-th`) + 10 ms RMS energy map
   2. แปลงตัวเลขและคำอังกฤษเป็นคำอ่านภาษาไทยก่อนจัดแนว CTC (เช่น `37` → `สามสิบเจ็ด`, `10,000` → `หนึ่งหมื่น`, `2,356` → `สองพันสามร้อยห้าสิบหก`, `Creeper` → `ครีปเปอร์`, `Third Person` → `เธิร์ดเพอร์สัน`) และล็อกช่วงร้องตกใจ/เสียงเกมดังทับด้วย 10 ms RMS + ASR
-  3. ตรวจ `caption_lint.py` ผ่าน 0 ข้อผิดพลาด แล้วอัปเดตซับชุดเดียวกันลงทั้ง `Timeline 1` (`16:9`, `Mitr Font`) และ `Timeline 1_9x16` (`9:16`, `Mitr-short-001`) พร้อม spot-check เฟรม burn-in เทียบเวลาเสียงจริงช่วงต้น–กลาง–ท้ายคลิป
+  3. ตรวจ `caption_lint.py` ผ่าน 0 ข้อผิดพลาด แล้วอัปเดตซับชุดเดียวกันลงทั้ง `Timeline 1` (`16:9`, `Mitr Font`) และ `Timeline 1_9x16` (`9:16`, `mitr-short` เท่านั้น) พร้อม spot-check เฟรม burn-in เทียบเวลาเสียงจริงช่วงต้น–กลาง–ท้ายคลิปเฉพาะเมื่อผู้ใช้สั่งเรนเดอร์ (ถ้าไม่สั่งเรนเดอร์ ให้รายงานว่ายังไม่ได้ตรวจซับบนภาพส่งออก)
 
 ---
 
@@ -174,12 +174,12 @@ user-invocable: true
   - `K_FULL`: 3.3 (ปรับลดจาก 4.0 เพื่อหลบซับ)
   - `GAME_WIN`: (230, 90, 860, 650)
 - **QC**: ผ่าน 6/6 เฟรม และเรนเดอร์ส่งมอบ `วันที่ 31_9x16_test_2026-11-18.mp4` (-12.3 LUFS)
-- **สคริปต์**: เก็บไว้ที่ `scripts/scratch/d31/`
+- **สคริปต์**: เก็บไว้ที่ `scripts/scratch/d31/` (one-off ของ Day 31 อยู่ในโฟลเดอร์ gitignored จึงไม่มีใน checkout ใหม่; อ้างถึงโดยหน้าที่ ไม่ใช่ไฟล์ที่รันซ้ำได้ทันที)
 
-### 6.3 ระยะปลอดภัยของซับไตเติล (Mitr-short-001)
+### 6.3 ระยะปลอดภัยของซับไตเติล (บันทึก Day 31 ใต้ preset เก่า `Mitr-short-001`)
 - **ความละเอียด**: 1080x1920
-- **แถบซับ**: อยู่ที่ y ≈ 985-1090
-- **กฎ**: ตั้งค่าสเกลและตำแหน่งของอวาตาร์โหมด Full (K_FULL) ให้ **ดวงตาอยู่ต่ำกว่า y = 1090 เสมอ**
+- **แถบซับ (ค่าเก่า)**: อยู่ที่ y ≈ 985-1090 ใต้ `Mitr-short-001` ก่อน 2026-12-05 — เป็นบันทึกประวัติเท่านั้น ห้ามนำตัวเลขนี้ไปใช้กับ `mitr-short`
+- **กฎปัจจุบัน**: วัดแถบซับจริงของ `mitr-short` ใหม่จากเรนเดอร์คลิปสั้น 1 ครั้งเมื่อได้รับอนุญาตให้เรนเดอร์ แล้วตั้งค่าสเกลและตำแหน่งของอวาตาร์โหมด Full (K_FULL) ให้ **ดวงตาอยู่ต่ำกว่าแถบซับที่วัดได้เสมอ** (ในบันทึก Day 31 ค่าเทียบคือ y = 1090)
 - **ตัวอย่าง**: K_FULL 3.3 → ดวงตาอยู่ที่ y ≈ 1129 (ปลอดภัย)
 - **หมายเหตุ**: K_FULL 4.0 เดิมทำให้ดวงตาสูงเกินไป ทับซับ → ปรับเป็น 3.3
 
@@ -199,8 +199,8 @@ user-invocable: true
 
 ## 7. สคริปต์และชุดคำสั่งสำคัญใน Repository (อัปเดต Day 31)
 
-- `scripts/build_9x16_day30.py`: สคริปต์ประกอบ 9:16 อัตโนมัติ (V1/V3/V4 layout, focus zoom 6 จุด, patch Mitr-short-001 ผ่าน DRT, verify ภาพนิ่ง)
-- `scripts/scratch/d31/`: สคริปต์ Day 31 geometry measurement และ 9:16 build
+- `scripts/build_9x16_day30.py`: สคริปต์ประกอบ 9:16 อัตโนมัติแบบ one-off ของ Day 30 (V1/V3/V4 layout, focus zoom 6 จุด, patch `Mitr-short-001` ผ่าน DRT, verify ภาพนิ่ง) — ตัวสคริปต์ยังใช้ preset เก่า `Mitr-short-001`; ห้ามใช้เป็นต้นแบบสำหรับงาน 9:16 ใหม่ (ปัจจุบันใช้ `mitr-short`)
+- `scripts/scratch/d31/`: สคริปต์ Day 31 geometry measurement และ 9:16 build (one-off ในโฟลเดอร์ gitignored ไม่มีใน checkout ใหม่)
 - `scripts/scratch/d35/`: สคริปต์ Day 35 16:9 master, DRT subtitle patch, avatar centering calibration และ 9:16 build
 - `tests/test_build_9x16_day30.py`: เทสต์สำหรับสคริปต์ 9:16 (merge ranges, layout math, timeline naming)
 - `scripts/drt_set_subtitle_preset.py`: ตัวแพตช์ Subtitle Preset เข้าไฟล์ DRT XML
@@ -242,12 +242,12 @@ user-invocable: true
   - `GAME_WIN = (300.0, 90.0, 930.0, 650.0)`
   - `AV_CENTRE = (1103.0, 540.0)`
   - `K_STACK = 3.06`: หน้าต่าง 353x314 px (`x = [926.5, 1279.5]`), Headroom เหนือ ahoge ~7%, `CropRight = 0.45 >= 0` (ไม่เกิด Crop ติดลบ)
-  - `K_FULL = 3.3`: สเกล 3.91x, จัดกึ่งกลางหน้าจอพอดีที่ x = 540, ตาอยู่ที่ y ≈ 1194 (อยู่ใต้แถบซับไตเติล y ≈ 985-1090 พอดี ไม่โดนซับบังตา)
+  - `K_FULL = 3.3`: สเกล 3.91x, จัดกึ่งกลางหน้าจอพอดีที่ x = 540, ตาอยู่ที่ y ≈ 1194 (อยู่ใต้แถบซับไตเติล y ≈ 985-1090 พอดี ไม่โดนซับบังตา — แถบซับนี้วัดใต้ preset เก่า `Mitr-short-001` ของ Day 35 ห้ามคัดลอกไปใช้กับ `mitr-short`)
   - `SRC_BOTTOM = 720.0`: ยึดขอบล่างของอวาตาร์ชิดขอบล่างจอ canvas y = 1920 ไร้ขอบดำ 100%
 
 ### 8.4 การลง Subtitle Preset โดยไม่รีสตาร์ท Resolve ผ่าน DRT Round-trip
 - ส่งออกไทม์ไลน์เป็น DRT ด้วย `timeline.Export(tmp_export, resolve.EXPORT_DRT, resolve.EXPORT_NONE)`
-- แพตช์ไบต์ Preset `Mitr-short-001` ลงใน DRT ด้วย `patch_drt`
+- แพตช์ไบต์ Preset `mitr-short` ลงใน DRT ด้วย `patch_drt` (ในงาน Day 35 ใช้ `Mitr-short-001` ตัวเก่า)
 - สลับหน้าไปไทม์ไลน์เดิม ลบไทม์ไลน์ชั่วคราว แล้ว `media_pool.ImportTimelineFromFile(tmp_patched)`
 - ไทม์ไลน์ 9:16 จะได้สไตล์ฟอนต์ Mitr สำหรับแนวตั้งทันทีโดยไม่ต้องแก้ SQLite Database ออฟไลน์
 
@@ -283,10 +283,10 @@ user-invocable: true
 - ผู้ใช้มักตัดหัว/ท้ายไฟล์ OBS ดิบใน `Timeline 1` ไว้แล้ว (day 38: source 354..4006 = 5.90–66.77 วิ) และไฟล์ `Timeline 1_Subtitle 1.srt` ในโฟลเดอร์ day อิงเวลาไทม์ไลน์ ไม่ใช่เวลา source
 - ก่อนเสนอ cut plan ให้อ่าน `GetLeftOffset()` และความยาวของ V1 ใน `Timeline 1` ก่อน ห้ามวางแผนจากไฟล์ดิบอย่างเดียว และห้ามเลื่อนเวลาซับโดยไม่เทียบกับไทม์ไลน์
 
-### 10.2 ซับแนวตั้ง `Mitr-short-001` ล้นขอบ 1080 px
+### 10.2 ซับแนวตั้งล้นขอบ 1080 px (บันทึก Day 38 ใต้ preset เก่า `Mitr-short-001`)
 - ประโยคยาว (`...จนกว่าจะถึง 10,000 ซับ`, `ฝากกดไลก์และกดติดตาม`) ถูกตัดซ้าย/ขวา ทั้งที่ QC ภาพนิ่ง 4 เฟรมผ่าน
-- กฎ: แยก cue แนวตั้งให้ไม่เกิน ~14 ตัวอักษรหลักต่อบรรทัด (day 38: 34 → 48 cues) ห้ามย่อฟอนต์ให้ต่างจาก cue อื่น
-- QC: ดูแถบซับจากไฟล์ render จริงทุก 1 วินาทีตลอดคลิป (เช่น `ffmpeg -vf "fps=1,crop=1080:200:0:860,tile"`) ไม่ใช่สุ่มไม่กี่เฟรม
+- กฎ: แยก cue แนวตั้งให้ไม่เกิน ~14 ตัวอักษรหลักต่อบรรทัด (day 38: 34 → 48 cues) ห้ามย่อฟอนต์ให้ต่างจาก cue อื่น กฎนี้ยังใช้กับ `mitr-short` แต่ต้องวัดความกว้างจริงของ cue ใต้ `mitr-short` ใหม่ ห้ามคัดลอกตัวเลขความกว้างจาก preset เก่า
+- QC: ดูแถบซับจากไฟล์ render จริงทุก 1 วินาทีตลอดคลิป (เช่น `ffmpeg -vf "fps=1,crop=1080:200:0:860,tile"`) ไม่ใช่สุ่มไม่กี่เฟรม — เฉพาะเมื่อผู้ใช้สั่งเรนเดอร์
 
 ### 10.3 จัดอวาตาร์ให้อยู่กลางตั้งแต่รอบแรก
 - ผู้ใช้ขอให้ตัวละครอยู่ตรงกลางซ้ำใน day 35, 36 และ 38 → ถือเป็นค่าเริ่มต้น: วัด `AV_CX` ของวันนั้นแล้วจัด V3/V4 ให้หน้าอยู่ที่ x ≈ 540 ก่อนรายงานว่าเสร็จ
@@ -318,7 +318,8 @@ user-invocable: true
 
 ### 11.3 ทางออกปัญหาเสียงเกิน True Peak (The Scripting Limiter Gap)
 - **ปัญหา**: ฟุตเทจ OBS เสียงเบามาก (-31.2 LUFS, TP -10.5 dBTP) เมื่อเปิด Dialogue Leveler และยกเกน A1 +12.5 dB ถึง +15.0 dB เพื่อดัน Integrated Loudness ให้แตะเป้า -13 ถึง -14 LUFS จะทำให้ True Peak พุ่งเกิน 0 dBFS (+0.52 dBTP) และ Resolve Scripting API ไม่มีเมธอดสำหรับใส่หรือปรับ Limiter บน Fairlight Main Bus
-- **วิธีแก้มาตรฐาน (Audio-only Stream Copy Normalization)**:
+- **บันทึกประวัติ Day 40 (ไม่ใช่วิธีมาตรฐานปัจจุบัน)**: ขั้นตอน stream-copy `loudnorm` ด้านล่างเป็นวิธีที่เคยใช้ในงาน Day 40/41 ปัจจุบัน `AGENTS.md` กำหนดให้ใช้ FFmpeg เพื่อวัดและ QC เท่านั้นในงาน Resolve และห้ามเขียนไฟล์ส่งมอบใหม่ด้วย FFmpeg — ให้ปรับเกน/ limiter ใน Resolve/Fairlight (Dialogue Leveler + AudioVolume ต่อคลิป) และใช้ `loudnorm` เฉพาะเพื่อวัด เก็บขั้นตอนเดิมไว้เป็นหลักฐานการวัดเท่านั้น
+- **วิธีเดิม (Audio-only Stream Copy Normalization)**:
   1. เรนเดอร์ภาพและเสียงออกมาจาก Resolve ตามปกติ (Pass 2)
   2. ใช้ FFmpeg ดึงเฉพาะแทร็กเสียงมาปรับระดับด้วย 2-pass `loudnorm` (`-af loudnorm=I=-13.5:TP=-1.5:LRA=11.0`)
   3. สตรีมก๊อปปี้แทร็กวิดีโอเดิมโดยไม่ encode ซ้ำ (`-c:v copy -map 0:v:0 -map 0:a:0`) เพื่อรักษาคุณภาพของภาพและจำนวนเฟรมเดิมครบถ้วน 100% (3,597 เฟรม) และตัดแทร็ก Data/Timecode ของ Resolve ออก
@@ -327,7 +328,7 @@ user-invocable: true
 ### 11.4 การจัดการซับไตเติลและการตรวจทาน
 - คัดกรองคิวซับจาก Transcript ดิบ 52 คิว ตัดช่วงนับเลข 1-2-3 และช่วงตายออก เหลือ 49 คิว
 - ความยาวซับคุมไม่เกิน 14 ตัวอักษร/คิว แสดงไม่เกิน 1.5 วิ ไม่เว้นวรรคคำไทย
-- ใช้ Preset `Mitr Font` (16:9) และ `Mitr-short-001` (9:16) ซับอยู่ระดับปลอดภัย ไม่บังตา/ไม่ทับหน้าตัวละคร
+- ใช้ Preset `Mitr Font` (16:9) และ `mitr-short` (9:16; งาน Day 40 ใช้ `Mitr-short-001` ตัวเก่า) ซับอยู่ระดับปลอดภัย ไม่บังตา/ไม่ทับหน้าตัวละคร — ตำแหน่ง y ของ `mitr-short` ต้องวัดใหม่ ห้ามใช้ตัวเลขเก่า
 
 ---
 
@@ -342,7 +343,7 @@ user-invocable: true
 - หากไม่มั่นใจตัวเลขจากการฟัง ให้เว้นคิวซับช่วงนั้นไว้และแจ้งผู้ใช้ให้ฟังยืนยันด้วยหูก่อนขึ้นซับจริง/อัปโหลด ห้ามเดาตัวเลข
 
 ### 12.3 2-Pass Linear `loudnorm` (`-c:v copy`) เมื่อเสียงเรนเดอร์เบามาก
-- หากไฟล์เรนเดอร์ดิบยังเบามาก (Day 41: `-27.47 LUFS / -6.46 dBTP`) ให้ใช้ FFmpeg 2-pass linear `loudnorm` เฉพาะแทร็กเสียงโดยก๊อปปี้วิดีโอ (`-c:v copy`):
+- **บันทึกประวัติ Day 41**: วิธีนี้ superseded แล้ว — ปัจจุบันตาม `AGENTS.md` ห้ามใช้ FFmpeg เขียนไฟล์ส่งมอบในงาน Resolve (ใช้วัด/QC เท่านั้น) ให้ปรับเสียงใน Resolve/Fairlight หากไฟล์ดิบยังเบามาก (Day 41: `-27.47 LUFS / -6.46 dBTP`) วิธีเดิมที่ใช้ตอนนั้นคือ FFmpeg 2-pass linear `loudnorm` เฉพาะแทร็กเสียงโดยก๊อปปี้วิดีโอ (`-c:v copy`):
   1. Pass 1 วัดค่า `measured_I`, `measured_TP`, `measured_LRA`, `measured_thresh`, `offset` ด้วย `I=-14:TP=-1.5:LRA=11`
   2. Pass 2 ใช้ `linear=true` พร้อมค่า `measured_*` ตั้งเป้า `I=-13.5:TP=-1.5:LRA=11` (Day 41 ได้ผล **`-13.88 LUFS / -1.26 dBTP`**)
 
@@ -384,5 +385,5 @@ user-invocable: true
 - **ตรวจซับบน cut WAV + เทียบตัวเลข 3 โมเดล + บังคับ `48 kHz`:**
   - ต่อเสียงตาม `cut_plan.json` เป็นไฟล์ WAV ของไทม์ไลน์ที่ตัดแล้ว แล้วรัน `large-v3` (`vad_filter=False`) ทีละหน้าต่างคิวเพื่อเทียบ `subtitle_text | heard_text` ครบทุกบรรทัดก่อนเรนเดอร์
   - ตัวเลขสำคัญ (`44`, `10,000`, `2,430`, `เทค 2`) ให้ cross-check ข้าม 3 โมเดล (`large-v3`, `medium`, `large-v3-turbo`) แต่ยังคงสถานะ `ear-check` จนกว่าคนจะฟังยืนยัน
-  - ใน FFmpeg Pass 2 `loudnorm` (`-c:v copy`) ต้องระบุ `-c:a aac -ar 48000` เสมอ (Day 44 16:9 ที่ไม่ใส่ `-ar 48000` ออกเป็น `96 kHz`)
+  - ใน FFmpeg Pass 2 `loudnorm` (`-c:v copy`) ต้องระบุ `-c:a aac -ar 48000` เสมอ (Day 44 16:9 ที่ไม่ใส่ `-ar 48000` ออกเป็น `96 kHz`) — เป็นบันทึกขั้นตอนเดิมของ Day 44 ดูหมายเหตุ superseded ที่ §11.3/§12.3
 
