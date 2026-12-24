@@ -20,7 +20,7 @@ def title(canvas, lines, font, box):
     else:
         raise ValueError("Shorten the title or split it across two lines")
     y += (height - total) // 2
-    for line, (l, t, r, b), fill in zip(lines, boxes, ("#ffdb42", "white")):
+    for line, (l, t, r, b), fill in zip(lines, boxes, ("#EC1C24", "white")):
         pos = (x + (width - r - l) // 2, y - t)
         draw.text(pos, line, font=face, fill=fill, stroke_width=stroke, stroke_fill="#151124")
         y += b - t + stroke

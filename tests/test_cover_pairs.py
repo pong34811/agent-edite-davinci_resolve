@@ -36,3 +36,14 @@ def test_unsafe_plan(tmp_path, ids):
     with pytest.raises(ValueError):
         cover_pairs.build([dict(id=i, lines=["Hook"]) for i in ids], tmp_path, "", out)
     assert not out.exists()
+
+
+def test_hook_line_is_red_and_second_line_white():
+    canvas = Image.new("RGB", (800, 400), "#202020")
+    default = ImageFont.load_default(120)
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(ImageFont, "truetype", lambda *args: default)
+        cover_pairs.title(canvas, ["HOOK", "second"], "unused", (0, 0, 800, 400))
+    colors = {color for _, color in canvas.getcolors(800 * 400)}
+    assert (0xEC, 0x1C, 0x24) in colors
+    assert (255, 255, 255) in colors
