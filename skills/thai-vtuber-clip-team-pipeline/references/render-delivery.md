@@ -17,9 +17,11 @@ Depth for steps 7–9 of `SKILL.md`. Use the repo's own scripts (`scripts/resolv
 
 An active render blocks Resolve's UI thread: UIA returns zero elements, window capture times out, `Responding=False`, and a scripting connect can exceed its timeout. Do not conclude a crash from those signals. Run the connect/poll under a bounded `timeout <seconds> python -c ...`, and check for a peer's render process first. A completed render stays in Resolve even if the polling client was killed — read the queue before re-rendering.
 
-## Audio-only loudness rescue (video never re-encoded)
+## Audio-only loudness rescue (historical Day 40/41 record — superseded)
 
-Measured render audio is often far below the channel gate (e.g. around -27 LUFS) despite a timeline leveler; fix the rendered file, not the timeline.
+> **Superseded:** the 2-pass audio-only `loudnorm` rewrite below was the Day 40/41 rescue. Current rule (`AGENTS.md`): in Resolve work FFmpeg is for measurement and QC only — never write a deliverable file with it. Fix loudness in Resolve/Fairlight (Dialogue Leveler + per-clip `AudioVolume`) and re-measure the render with Pass 1. The passes below are kept as the record of how the original Day 40/41 numbers were produced.
+
+Measured render audio is often far below the channel gate (e.g. around -27 LUFS) despite a timeline leveler; in the Day 40/41 jobs the rendered file was fixed, not the timeline (superseded — see note above).
 
 Pass 1 — measure:
 

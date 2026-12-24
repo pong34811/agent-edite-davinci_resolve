@@ -16,6 +16,10 @@ trigger: >
 
 > **Requirement:** DaVinci Resolve **Studio** (paid). The free version does not expose the scripting API. Resolve must be running (or launched in headless `-nogui` mode) for scripts to connect.
 
+> **Repo rule for this checkout (overrides the upstream examples below):** connect through `scripts/resolve_common.py` (`connect_resolve`, `require_resolve`, `preserved_state`) — do not hand-roll the `DaVinciResolveScript` environment setup or connect directly. Probe the `davinci-resolve` MCP first and print an `MCP-GAP:` line before falling back to a script (`AGENTS.md`). This file is an upstream API reference; treat its connection snippets as background only. Rule source: `AGENTS.md` "Tool Selection Hierarchy" and `docs/OPERATING-NOTES.md`.
+
+> **`AppendToTimeline` `endFrame` is exclusive in this repo’s verified builds:** pass the frame count itself (`endFrame = Frames`), never `Frames - 1`, then read back the placed range. Measured locally: `endFrame = duration - 1` leaves a 1-frame gap on chapter overlays (`docs/OPERATING-NOTES.md`, "Overlay append range", Resolve 21.1.0.17) and shortens every segment by one frame on half-open cuts (Katy404 Day 44, Resolve 21.2, same file). The examples below follow this rule.
+
 ---
 
 ## 1. Environment Setup
@@ -1324,7 +1328,7 @@ def build_timeline(project, name, master_video, overlay_clips, audio_stems, fps=
     media_pool.AppendToTimeline([{
         "mediaPoolItem": master_clip,
         "startFrame": 0,
-        "endFrame": int(master_clip.GetClipProperty("Frames")) - 1,
+        "endFrame": int(master_clip.GetClipProperty("Frames")),  # exclusive in this repo (see header note)
         "trackIndex": 1,
         "recordFrame": timeline.GetStartFrame(),
         "mediaType": 1,
@@ -1344,7 +1348,7 @@ def build_timeline(project, name, master_video, overlay_clips, audio_stems, fps=
         media_pool.AppendToTimeline([{
             "mediaPoolItem": clip,
             "startFrame": 0,
-            "endFrame": frames - 1,
+            "endFrame": frames,  # exclusive in this repo (see header note)
             "trackIndex": 2,
             "recordFrame": timeline.GetStartFrame() + start_frame,
             "mediaType": 1,
@@ -1361,7 +1365,7 @@ def build_timeline(project, name, master_video, overlay_clips, audio_stems, fps=
         media_pool.AppendToTimeline([{
             "mediaPoolItem": stem_clip,
             "startFrame": 0,
-            "endFrame": frames - 1,
+            "endFrame": frames,  # exclusive in this repo (see header note)
             "trackIndex": i,
             "recordFrame": timeline.GetStartFrame(),
             "mediaType": 2,
@@ -1546,7 +1550,7 @@ video_clip = clips[0]
 media_pool.AppendToTimeline([{
     "mediaPoolItem": video_clip,
     "startFrame": 0,
-    "endFrame": int(video_clip.GetClipProperty("Frames")) - 1,
+    "endFrame": int(video_clip.GetClipProperty("Frames")),  # exclusive in this repo (see header note)
     "trackIndex": 1,
     "recordFrame": timeline.GetStartFrame(),
     "mediaType": 1,
@@ -1557,7 +1561,7 @@ audio_clip = clips[1]
 media_pool.AppendToTimeline([{
     "mediaPoolItem": audio_clip,
     "startFrame": 0,
-    "endFrame": int(audio_clip.GetClipProperty("Frames")) - 1,
+    "endFrame": int(audio_clip.GetClipProperty("Frames")),  # exclusive in this repo (see header note)
     "trackIndex": 1,
     "recordFrame": timeline.GetStartFrame(),
     "mediaType": 2,

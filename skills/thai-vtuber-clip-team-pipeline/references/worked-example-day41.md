@@ -1,12 +1,12 @@
 # Worked example: Day 41 (Katy404, 100-day Minecraft)
 
-A verified, single-job instance of the parent runbook. Use it as a frame-math and loudness-rescue **template** for the next "day N" clip — every number below is this day's own measurement, not a reusable constant. Distilled from `work/day41/`, `work/day41_editor/`, and `work/day41_resolve/` in the `agent-edite-davinci_resolve` repo. Load with `skill_view(name="thai-vtuber-clip-team-pipeline", file_path="references/worked-example-day41.md")`.
+A verified, single-job instance of the parent runbook. Use it as a frame-math **template** for the next "day N" clip — every number below is this day's own measurement, not a reusable constant. Note on loudness: the audio-only 2-pass `loudnorm` rescue (§ "Loudness rescue" and reusable rule 5) is the historical Day 41 method and is **superseded** — current `AGENTS.md` rule allows FFmpeg for measurement/QC only in Resolve work; fix loudness in the timeline (Dialogue Leveler + `AudioVolume`) instead of rewriting the render. Distilled from `work/day41/`, `work/day41_editor/`, and `work/day41_resolve/` in the `agent-edite-davinci_resolve` repo. Load with `skill_view(name="thai-vtuber-clip-team-pipeline", file_path="references/worked-example-day41.md")`.
 
 ## Source and probe (verified)
 
 - Media: `G:\My Drive\Projects\Katy404\Mincecraft_100_day\วันที่ 41 ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม - Katy404\2026-11-30 18-17-22.mp4`
 - 300,697,725 bytes; **66.5167 s = 3,991 frames @ 60 fps**; 2560x1440; H.264 yuv420p; AAC 48 kHz stereo 152 kbps.
-- Raw loudness **-28.29 LUFS / -4.80 dBTP / LRA 7.70** (threshold -38.91, offset +1.47) — about 14 dB below the channel's -13~-14 LUFS gate. Never flat-gain quiet OBS audio: +14 dB would clip the true peak. Level in the timeline, then rescue the render with audio-only loudnorm.
+- Raw loudness **-28.29 LUFS / -4.80 dBTP / LRA 7.70** (threshold -38.91, offset +1.47) — about 14 dB below the channel's -13~-14 LUFS gate. Never flat-gain quiet OBS audio: +14 dB would clip the true peak. Level in the timeline (the Day 41 audio-only loudnorm rescue that followed is superseded — see the note at the top of this file).
 - Backup before any edit: `backups/day41_pre_edit_20261130.drp`, 38,555 bytes, zip test passed. `Timeline 1` stayed intact (3,991 frames, read back after render).
 - Read-only evidence: `work/day41/day41_contact.jpg`, `sheet_head_0-8s.jpg`, `sheet_mid_36-46s.jpg`, `sheet_tail_50-66s.jpg`; local ASR `work/day41/asr_words.json` (timing only, never subtitle text).
 
@@ -38,7 +38,7 @@ Total **3,490 frames / 58.17 s** (from 66.52 s). Frame math maps source in/out t
 - House style: **no title card, no chibi** (as days 29-40). Measure each day's own avatar geometry — never copy the previous day's coordinates.
 - Subtitles came from a trusted SRT remapped to source time (`day41_source.srt` -> `day41_remapped.srt`), NOT from ASR. Ear-check flags: "วันที่ 41", **"10,000" (ASR emitted "1,000")**, "+7 คน", "เคที่" (spelled เคที่, not KT).
 
-## Loudness rescue — exact numbers, video stream copied
+## Loudness rescue — exact numbers, video stream copied (historical Day 41 record — superseded, see top note)
 
 Render measured **-27.47 LUFS / -6.46 dBTP** → below gate. Both formats recorded in `work/day41_resolve/loudness_final_report.json`.
 
@@ -74,6 +74,6 @@ ffmpeg -i in.mp4 -map 0:v:0 -map 0:a:0 -c:v copy -c:a aac -b:a 320k \
 2. Silence map is a candidate list only: check picture/audio before removing mid-clip silence; tail silence is safe.
 3. ASR is for timing only: numerals and names need an ear check; never promote ASR digits to captions.
 4. Measure the day's own avatar geometry and raw loudness; never inherit the previous day's coordinates or dB value.
-5. Level in the timeline, rescue the render with audio-only 2-pass loudnorm; never re-encode video, never flat-gain quiet audio.
+5. Level in the timeline; never flat-gain quiet audio. (Day 41 then rescued the render with audio-only 2-pass `loudnorm` — superseded: FFmpeg is now measure/QC only in Resolve work, so keep the leveling in Resolve/Fairlight.)
 6. One Resolve writer; verified `.drp` backup before edits; read back every timeline. An `@everyone` broadcast is not a write-turn grant — stay read-only and hand off a draft plan.
 7. No title card/chibi for this channel; open on the greeting, end on the goodbye after the CTA.

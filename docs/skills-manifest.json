@@ -5632,7 +5632,7 @@
       "path": "skills/davinci-resolve-api/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "4951e33384607526dba0f048930090982416b4da8d880936a482d3e467b9003b"
+      "sha256": "8950612779c91af37c8977c2b71068095a88e5c898be28f2139f8bde8eef69a1"
     },
     {
       "path": "skills/diagram-animation/README.md",
@@ -13065,7 +13065,7 @@
       "source_sha256": "13a8673442d604f220e61c0681bfcf5a370be131cd623295e1313385a2a8a49b",
       "kind": "editing_skill",
       "local_amendment": "House-style 1.5s cue cap; bare SRT payload; conservative structural mutation pacing; native-only migration reference; current-state readback and explicit style/SQL scope.",
-      "sha256": "65a8e70ee7a14b1e78bb42470bbbabba1a5b3ed0621153536e7e53c70cebf354"
+      "sha256": "ebb2e20e67272055779877eff8d62ecb9a5589cbdb460439ba777bde1a5b240d"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/ctc-retime-delivery.md",
@@ -13083,13 +13083,13 @@
       "path": "skills/thai-subtitles-resolve/references/srt-insertion-and-presets.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "dc8dd596f6aea69d7d1168e0322196b4a14ccb57d4fc67beb0a5b3f0c0d07849"
+      "sha256": "7109b06ee86357504754f180d5faaaa84ef9a7c991a12a37c9a5c60ba7461afd"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "9861c1ad2d44205e3ce7b713c9251540776c2803cea18bce4e083a6f2f744f97"
+      "sha256": "fc706625a97aa7c6d40b5eaacd78a3ae9aa2de5c7e6e1efdae71465f8ccfb7eb"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md",
@@ -13107,13 +13107,13 @@
       "path": "skills/thai-vtuber-clip-team-pipeline/references/render-delivery.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "48dae29ffcf17b931d8a3d2150d2b136863c6b66c90afe22cbac5fcb14816795"
+      "sha256": "aa0f96f34c38beb6ccefa888e7cfbb4c834f3c27098e2817ff947199e8ae1a7d"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/worked-example-day41.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "a9c520b5de6323da292f8f8c64b7ef1a3deebc9e6aff12385379cb2d52a67aba"
+      "sha256": "fefd0b8c9b86a3d658831ef7d9d93d37909b8871d102ce552ccdb2e28557a28b"
     },
     {
       "path": "skills/threejs-animation/README.md",

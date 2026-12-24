@@ -1,7 +1,7 @@
 ---
 name: thai-subtitles-resolve
 description: Insert, style, and CTC-sync Thai subtitles in Resolve.
-version: 0.5.18
+version: 0.5.19
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]

@@ -1,7 +1,7 @@
 ---
 name: thai-vtuber-clip-team-pipeline
 description: Run a Thai VTuber clip job from brief to verified export.
-version: 0.1.9
+version: 0.1.10
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -67,7 +67,7 @@ Follow the numbered Procedure with `terminal` for commands, `read_file` for brie
 - Sequence dependent work with `channel_assign` `dependencies` (subtitles → render/QC) so the single-writer rule holds without the lead babysitting; give each its own Resolve write turn in the task text.
 - `channel_assign` `resources` accepts only `browser`, `none`, or `workspace:<absolute path>` — use a per-role folder such as `<footage folder>/_work/dayNN_resolve` so tasks on the same folder queue.
 - Each assignment must stand alone: backup path, brief path, input files, measured numbers, explicit prohibitions (no final render/upload/Timeline 1 edits), and the expected readback evidence.
-- When a teammate reports FAIL with a clear fix the lead can do safely (audio-only loudnorm, visual check), do it in the same turn instead of another assignment round.
+- When a teammate reports FAIL with a clear fix the lead can do safely without touching the timeline or rewriting files (visual check of contact sheets, re-measuring loudness), do it in the same turn instead of another assignment round. Audio fixes that change the sound (Dialogue Leveler, `AudioVolume`) belong to the Resolve editor's write turn — the lead never rewrites a render file with an FFmpeg loudnorm pass.
 - Before agreeing that pending items are "done", check repo state (`git fetch && git status -sb`, validator) and report any mismatch plainly.
 
 ### When the write turn is not yours on an `@everyone` job
@@ -83,15 +83,15 @@ A broadcast is not a write-turn assignment. If the lead has not split the job an
 
 - **Two agents writing Resolve at once** (Day 35 failure): declare the write turn in chat and hold it until handoff. Everyone else reads only.
 - **Flat gain on quiet OBS audio**: -31 LUFS needs leveling/dynamics, not +17 dB (peak would exceed 0 dBTP). Measure the rendered file, not the timeline.
-- **Scripted limiter absent**: Resolve exposed no verified Main Bus limiter API; do not claim a limiter was applied — rescue loudness with audio-only ffmpeg and say video was not re-encoded.
+- **Scripted limiter absent**: Resolve exposed no verified Main Bus limiter API; do not claim a limiter was applied — fix loudness in Resolve/Fairlight (Dialogue Leveler + per-clip `AudioVolume`) and report any remaining gate gap honestly. FFmpeg `loudnorm` is measurement/QC only in Resolve work; the audio-only FFmpeg rewrite below is the superseded Day 40/41 rescue, not a current step.
 - **Copying avatar geometry from a previous day** misframes the character and breaks subtitles/headroom; measure each day's own coordinates.
 - **Trusting counts/filenames as QC**: native cue count, `ExportSubtitle=true`, and ffprobe are not visual proof. A model without image input must state visual placement unverified; still export omits subtitles.
 - **Resolve renders carry an extra data/timecode stream**: `-map 0` into mp4 fails (`codec none`); map only `0:v:0` and `0:a:0`.
 - **An unresponsive Resolve during a render is not proof of a hang**: an active render blocks the UI thread (empty UIA tree, window capture timeout, `Responding=False`, scripting connect can time out). Poll `GetRenderJobList`/`GetRenderJobStatus` under a bounded `timeout` and check for a peer's render process before concluding a freeze; do not start a second render or restart Resolve on that evidence alone.
 - **Resolve renders outlive the controlling script**: if the polling client dies, the queued job keeps running. Read back the queue and reuse a completed output instead of adding a duplicate job and racing for the same filename.
 - **Prefer `LoadRenderPreset` for format/codec**; a redundant `SetCurrentRenderFormatAndCodec` is a secondary freeze suspect only after the render-queue check, since the preset already sets mp4/H264.
-- **Scripting writes return `None` while a Resolve modal is open** (e.g. "Audio Output – Remote Audio not found"): reads still work, but `SaveProject`/`ExportProject` silently no-op. List the Resolve windows, dismiss the modal with OK, then retry before blaming the bridge.
-- **`H.264 Master` preset alone renders `.mov`**, not `.mp4`: a script that checks for `<name>.mp4` fails after a good render. Expect `.mov` (or set the format) and let the audio-only loudnorm pass remux to `.mp4` with `-c:v copy`.
+- **Scripting writes return `None` while a Resolve modal is open** (e.g. "Audio Output – Remote Audio not found"): reads still work, but `SaveProject`/`ExportProject` silently no-op. Stop writing, report that a modal dialog is likely blocking scripting, and ask the user to close it (GUI/computer-use automation is prohibited, `AGENTS.md`), then retry before blaming the bridge.
+- **`H.264 Master` preset alone renders `.mov`**, not `.mp4`: a script that checks for `<name>.mp4` fails after a good render. Expect `.mov` (or set the format); keep the Resolve render as the deliverable source — do not remux or rewrite it with an FFmpeg loudnorm pass in current Resolve work (measure only).
 - **The countdown's last number leaks into the cold open**: "สาม" of the 1-2-3 count sits right before the greeting and is heard as a stray word (user heard "ซัมอยู่นะ"). Set the in-point from a 10 ms RMS map plus ASR on a 4–5 s head window: the first voiced burst after the menu may be "3"; cut in ~0.1 s before the greeting's own onset, then ASR the first 3 s of the render to prove it opens on the greeting.
 - **Hand-estimated cue times drift off the voice** (user: "เสียงไม่ตรงกับข้อความ"): before render, build a dialogue-only wav of the *cut* (source wav sliced by cut_plan), run local ASR with word timestamps on it, and set each cue from those word times snapped to 10 ms RMS onsets; then compare every cue to the words heard in its window. Whisper pads a word after a pause (e.g. 2 s), so snap starts to voice energy, not the raw word start.
 - **Unsplit `@everyone` job → duplicate versions** (Day 42: two Resolve sets plus an ffmpeg cut of one clip). The lead assigns roles before anyone edits. If parallel sets happen anyway, give each a distinct timeline name and offer the user a choice.

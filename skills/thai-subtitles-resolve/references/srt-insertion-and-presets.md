@@ -135,8 +135,10 @@ helper ยืนยัน exact style bytes, จำนวน subtitle tracks แ
 - คืน original project/timeline, playhead/page และ Media Pool folder
   `ProjectManager.GetCurrentFolder()` เป็น Project Manager folder ไม่ใช่
   `MediaPool.GetCurrentFolder()`; ต้องคืน Media Pool folder แยกต่างหาก
-- ตรวจ Viewer screenshot ด้วย `computer_use` + `vision_analyze` หรือ burn-in
-  render ที่อนุมัติแล้ว: caption visibility, readability, HUD/avatar overlap
+- ตรวจภาพด้วย burn-in render ที่ผู้ใช้อนุมัติแล้วเท่านั้น: caption visibility,
+  readability, HUD/avatar overlap ห้ามใช้ `computer_use`/GUI screenshot ตาม
+  `AGENTS.md` (ห้าม screenshot/GUI automation คุม Resolve) ถ้าไม่ได้รับอนุญาต
+  ให้เรนเดอร์ ให้ขอผู้ใช้ตรวจใน Viewer เองและรายงานว่า visual QC ยังไม่ได้ตรวจ
   native still export อาจไม่แสดง subtitle overlay จึงใช้พิสูจน์ซับไม่ได้
 - บันทึกผล/backup paths และบอกสิ่งที่ยังไม่ได้ตรวจ แยก “inserted”, “style bytes
   match”, “visual QC” และ “listening/transcription QC” ไม่รวมเป็น verdict เดียว
