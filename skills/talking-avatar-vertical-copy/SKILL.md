@@ -1,7 +1,7 @@
 ---
 name: talking-avatar-vertical-copy
 description: "Use when making a 9:16 copy of a solo VTuber Resolve clip."
-version: 0.1.9
+version: 0.1.10
 author: Hermes
 platforms: [windows]
 metadata:
@@ -56,9 +56,9 @@ Turns a 16:9 Resolve timeline whose V1 is **one avatar talking in a room (no gam
 - **Fusion Transform Adjustment Clips on V2** (Laffy intro, 2026-11-20): keep `Size`, re-aim `Center` in 9:16 frame
   coordinates: `Cx = 0.5 - (frame_x - 0.5)*Size` with `frame_x = 0.5 + (src_x - V1_CX)/WIN_W`, `Cy = 0.5 + (src_y - 0.5)*Size`
   (Fusion y is up). Pick `src_y` from the SUBTITLE, not the 16:9 window: under the old `Mitr-short-001` band (y ~940-1056, pre-2026-12-05) the 16:9
-  centre put the cue over the eyes; aiming at source y 0.53 put the chin at ~897. Re-measure the live `mitr-short` band first (one authorized short burn-in render), then aim from that band; do not reuse the y ~940-1056 numbers.
+  centre put the cue over the eyes; aiming at source y 0.53 put the chin at ~897. Measure the live `mitr-short` band first (`house-style` "Saved subtitle font presets"), then aim from that band.
 - **Side cards rebuilt as a native 1080x1920 HyperFrames reel** beat `short` for HyperFrames cards (user-approved for
-  Laffy): `short` shrank a 460 px side card to ~110 px. Under the old `Mitr-short-001` band the only room was y ~1075+ (measured pre-2026-12-05; re-measure the live `mitr-short` band before applying this), past the
+  Laffy): `short` shrank a 460 px side card to ~110 px. Under the old `Mitr-short-001` band the only room was y ~1075+ (old preset), past the
   Shorts/TikTok safe bottom (~1250, HyperFrames `outside_safe_zone`). Laffy's final choice was the TOP of the frame
   instead (cy 215, y 35-395, above the hair at ~434, outside every zoom range): offer the top first next time.
 - **Subtitles from a 16:9 Subtitle track get a 9:16 preset by DRT round trip**: export the master DRT,

@@ -1,7 +1,7 @@
 ---
 name: resolve-clip-editing
 description: Cut, trim, and assemble clips in DaVinci Resolve.
-version: 0.1.3
+version: 0.1.4
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -72,7 +72,7 @@ timeline(action="copy_range", params={"start_frame": 110, "end_frame": 130, "rec
 timeline(action="detect_gaps_overlaps")
 timeline(action="source_range_report")
 timeline(action="probe_timeline_structure")
-timeline(action="export", params={"path": "C:/tmp/cut.fcp7xml", "type": "FCP_7_XML"})
+timeline(action="export", params={"path": "<footage folder>/_work/<job>/cut.fcp7xml", "type": "FCP_7_XML"})
 media_pool(action="append_to_timeline", params={"clip_infos": [{"clip_id": "<uuid>", "start_frame": 0, "end_frame": 100, "record_frame": 1200, "track_index": 4}]})
 resolve_control(action="api_truth", params={"topic": "timeline"})
 ```

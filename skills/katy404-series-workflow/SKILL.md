@@ -1,7 +1,7 @@
 ---
 name: katy404-series-workflow
 description: "Day-by-day rice series edit, review, and delivery."
-version: 0.1.1
+version: 0.1.2
 author: Hermes Agent
 license: MIT
 metadata:
@@ -50,13 +50,13 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 | Day brief | `<day>/brief.md` with day number, source, cut list, zoom, audio, subtitles | write_file |
 | Source | Day-specific `<date> <time>.mp4` (e.g., 71.9s, 2560×1440, 60fps) | media pool import |
 | Backup | 3 pre-edit `.drp` files: `<day>_pre_edit`, `<day>_pre_resync`, `<day>_pre_open` | `backup_drp.py export_verified` × 3 |
-| Create timelines | `DayN_16x9`, `DayN_9x16` | `timeline.duplicate_timeline` |
+| Create timelines | `DayN_16x9`, `DayN_9x16` | `timeline.duplicate` |
 | Cut | menu + counting intro, mid-silence cuts, pre-game ending | `timeline` edit kernel |
 | Avatar zoom | 6 focus points, recalculated per source | `timeline_item.set_property` |
 | Vertical layout | game top, avatar bottom, eyes visible | `timeline_item.set_property` |
 | Audio | Dialogue Leveler, 7 SFX, Melody Island -20 dB | Fairlight mix |
 | Subtitles | Mitr font, line-length check | `thai-subtitles-resolve` |
-| Render | 16:9 -13.88 LUFS, 9:16 -13.76 LUFS | `render.add_render_job` |
+| Render (when ordered) | -13 to -14 LUFS | `render.add_job` |
 | QC | frame count, black frames, stills, Drive byte verification | `ffprobe`, `ffmpeg`, `vision_analyze` |
 | Series progress | Update `series.json` with day count, followers gained | write_file |
 | Report | `<day>/QC_REPORT.md` with day tracking | write_file |
@@ -76,7 +76,7 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 
 ### 2. Day Preparation
 
-1. Verify the day’s source file: `<date> <time>.mp4` (e.g., 71.9s, 2560×1440, 60fps). The old date’s file is gone from the folder.
+1. Verify the day’s source file: `<date> <time>.mp4` (e.g., 71.9s, 2560×1440, 60fps).
 1. Confirm the “Remote Audio not found” dialog is closed in Resolve before saving.
 1. Export verified `.drp` backups of the 3 pre-edit states.
 1. Write the day brief to `<day>/brief.md`:
@@ -102,8 +102,8 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 
 ### 4. Render and QC
 
-1. Render in Resolve. Do two loudness-only audio rounds; do not re-compress the image.
-   - 16:9 target: -13.88 LUFS; 9:16 target: -13.76 LUFS.
+1. Render in Resolve only when ordered. Fix loudness in Resolve (Dialogue Leveler, per-clip `AudioVolume`) and re-render; never rewrite the file with FFmpeg (`AGENTS.md`).
+   - Target -13 to -14 LUFS, true peak <= -1 dBTP.
 1. Check: frame count; black frames (should be none); still extraction of edges, subtitles, zoom.
 1. Upload to Drive.
 1. Verify Drive files byte-for-byte match the files you QC’d.
@@ -121,16 +121,7 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 1. After delivery, update `series.json`:
    - Day count: +1
    - Follower count: (updated)
-2. Handle revision rounds:
-   - **Round 1**: delivered at 63s.
-   - **Round 2**: “เสียงไม่ตรงกับข้อความ” (audio out of sync with text).
-     - Cause: first subtitle pass rounded; 0.3–1s early; wrong words.
-     - Fix: re-transcribe word by word; reset 69 subtitle lines to sound-start points; correct words; add missing “แล้วนะครับ”.
-     - Verify: re-transcription confirms corrected text.
-   - **Round 3**: heard “ซัมอยู่นะ” (sound “ซัม”).
-     - Cause: “sาม” (three) from “1 2 3” count ran into “สวัสด” greeting.
-     - Fix: move start point 0.1s before “สวัสด”; move zoom, SFX, subtitles along.
-     - Verify: first 3s transcribe to “สวัสดีทุกๆคนกันด้วยนะครับ” with no other leading word.
+2. Handle revision rounds. The two Day 41 causes to check first (subtitle times guessed early, count word "สาม" left before the greeting) and their fixes are in `katy404-day41-workflow` section 4.
 3. Preserve previous day versions (named `*_offsync`, `*_open3`) for rollback.
 
 ## Pitfalls
@@ -139,10 +130,7 @@ End-to-end workflow for the Katy404 “ปลูกข้าว” (rice plantin
 - “Remote Audio not found” dialog open → project will not save.
 - Zoom focus points must be recalculated per source; avatar position is not transferable from the old file.
 - 9:16: check eyes visible and shoulders not overflowing.
-- Loudness only on audio chain; image re-compression double-encodes and softens the look.
 - Subtitle lines must pass line-length checks before rendering.
-- First subtitle pass rounding is the top cause of Round 2.
-- Round 3’s “ซัม” is a boundary artifact: “1 2 3” meets “สวัสด”.
 - Drive verification must be byte-level; re-encode can hide the mismatch.
 - Preserve `*_offsync` and `*_open3` versions, never delete.
 - Day-specific source files change each day; do not carry over old file references.

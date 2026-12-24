@@ -75,7 +75,12 @@ def apply_update(directory, tag, install_requirements=True):
         python = Path(directory) / "venv" / "Scripts" / "python.exe"
         if not python.exists():
             python = Path(directory) / "venv" / "bin" / "python"
-        subprocess.run([str(python), "-m", "pip", "install", "-q", "-r", str(requirements)], check=True)
+        try:
+            subprocess.run([str(python), "-m", "pip", "install", "-q", "-r", str(requirements)], check=True)
+        except (OSError, subprocess.CalledProcessError):
+            # otherwise the next check reads the new VERSION and says UP-TO-DATE with old dependencies
+            _git(directory, "checkout", "--quiet", "-")
+            raise
 
 
 def main(argv=None):
@@ -91,8 +96,12 @@ def main(argv=None):
         return 1
 
     installed = installed_version(directory)
-    remote = subprocess.run(["git", "ls-remote", "--tags", UPSTREAM], capture_output=True,
-                            text=True, timeout=60)
+    try:
+        remote = subprocess.run(["git", "ls-remote", "--tags", UPSTREAM], capture_output=True,
+                                text=True, timeout=60)
+    except subprocess.TimeoutExpired:
+        print(f"UNKNOWN: upstream did not answer in 60 s; installed {installed}")
+        return 0
     if remote.returncode != 0:
         print(f"UNKNOWN: cannot reach upstream ({remote.stderr.strip()[:120]}); installed {installed}")
         return 0

@@ -56,6 +56,8 @@ def patch_xml(text: str, style: bytes, track_numbers: list[int] | None = None) -
 
 
 def patch_drt(src: Path, dst: Path, style: bytes, track_numbers: list[int] | None = None) -> list[dict]:
+    if dst.exists():
+        raise FileExistsError(f"refusing to overwrite {dst}; choose a new output path")
     report: list[dict] = []
     buf = io.BytesIO()
     with zipfile.ZipFile(src) as zin, zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zout:

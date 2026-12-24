@@ -216,8 +216,8 @@ as `p2_trim_bad_gif_tail.py`.
 
 Traps: **re-append drops grades, Fusion comps and links** not copied — tell the
 user to eyeball the variant; do not trust a verify script that counts trimmed items
-as tail items; scratch scripts must use a native path
-(`C:/Users/<user>/AppData/Local/hermes/cache/scratch`), not bash `$TMPDIR`.
+as tail items; scratch scripts live in `scripts/scratch/` and take native paths, not bash
+`$TMPDIR`.
 
 ## Build a cut from scratch through the API
 
@@ -229,8 +229,8 @@ clips = resolve.GetMediaStorage().AddItemListToMediaPool(paths)
 timeline = pool.CreateEmptyTimeline("CUT_v001")
 project.SetCurrentTimeline(timeline)
 pool.AppendToTimeline([
-    {"mediaPoolItem": clips[0], "startFrame": 0,  "endFrame": 191},
-    {"mediaPoolItem": clips[1], "startFrame": 24, "endFrame": 71},
+    {"mediaPoolItem": clips[0], "startFrame": 0,  "endFrame": 192},
+    {"mediaPoolItem": clips[1], "startFrame": 24, "endFrame": 72},
 ])
 ```
 

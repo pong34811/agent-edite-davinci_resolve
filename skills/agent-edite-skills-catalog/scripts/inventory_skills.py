@@ -9,7 +9,7 @@ Invoke through the `terminal` tool:
     python scripts/inventory_skills.py --root <repo> --problems
 
 Scans skills and .claude/skills for <dir>/SKILL.md, reads the YAML
-frontmatter (top-level scalar keys only), counts support files per skill, and
+frontmatter (top-level scalars, folded text and metadata.version), counts support files per skill, and
 flags directory-name/frontmatter-name drift, over-long descriptions, and
 missing required keys.
 """
@@ -33,11 +33,20 @@ def parse_frontmatter(text):
     m = FM_RE.match(text)
     if not m:
         return {}
-    fm = {}
+    fm, blocks, nested_version, key = {}, {}, "", None
     for line in m.group(1).splitlines():
         km = TOP_KEY_RE.match(line)
         if km:
-            fm[km.group(1)] = km.group(2).strip().strip('"').strip("'")
+            key = km.group(1)
+            fm[key] = km.group(2).strip().strip('"').strip("'")
+        elif key and fm[key][:1] in (">", "|") and line.strip():
+            blocks.setdefault(key, []).append(line.strip())
+        elif key == "metadata" and re.match(r"  version:", line):
+            nested_version = line.split(":", 1)[1].strip().strip('"').strip("'")
+    for key, lines in blocks.items():
+        fm[key] = " ".join(lines)
+    if nested_version:
+        fm.setdefault("version", nested_version)
     return fm
 
 

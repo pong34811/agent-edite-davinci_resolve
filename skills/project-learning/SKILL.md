@@ -1,7 +1,7 @@
 ---
 name: project-learning
 description: Use at the start and end of any DaVinci Resolve editing task in this repo, and whenever you are about to write a new script. Finds the existing tool first, keeps throwaway scripts inside the repo, and records new rules, scripts and corrections so the next session (Claude Code, Codex or Hermes) starts smarter and faster.
-version: 0.3.2
+version: 0.3.3
 author: Warit (pong34811)
 license: MIT
 platforms: [windows]
@@ -67,9 +67,6 @@ Gitignored folders are not proof of junk: tests, scripts, channel profiles and l
 
 ## Finish
 
-- After changing tracked skills, scripts, or docs, run `python scripts/refresh_skill_manifest.py` first, then `py -m pytest -q tests/test_skill_bundle.py` on this Windows setup (or `python -m pytest -q tests/test_skill_bundle.py` where `python` has pytest). Run affected tests as well when changing reusable code.
-- Run the full suite (`py -m pytest -q` on this Windows setup) before a release and when changing shared validation, packaging, or test infrastructure. Do not remove or disable tests. Measured on this workstation: bundle check about 5 seconds; full suite about 3 minutes.
-- Inspect `git status`; stage only this task's files. Never stage footage, renders, `.drp`/`.drt`, `.env`, credentials, or unrelated pre-existing changes.
-- Write release notes in Thai as verified bullet points. Preview a patch release (default) with `python scripts/release.py --title "<หัวข้อไทย>" --notes-file <path>`; add `--publish` to update `VERSION`/`RELEASE-NOTES.md`, commit those paths, tag, push `main` + the tag, and publish the GitHub Release. Use `--bump minor|major` only when justified. The helper appends `### Skill ที่อัปเดต` and `### ไฟล์ที่เปลี่ยน` from `git diff --name-status <previous tag> HEAD`, so push the content commit first and do not hand-write those lists. Verify the published tag and release URL; never force-push or move an existing tag.
-- If checks, credentials, or network block publishing, report the blocker and do not claim success.
+- Follow `AGENTS.md` "Finish of task: record what you learned" for the manifest refresh, which tests to run, what to stage and how to release. It is the only home of those rules.
+- Bundle check: `py -3.13 -m pytest -q tests/test_skill_bundle.py` on the katy404 PC (`py` alone is 3.14 there, without pytest; other PCs: `docs/OPERATING-NOTES.md`, "Repo Python and scripting"). On the NAS checkout it takes about 2 minutes, and the manifest refresh longer, so give both a long timeout. Do not remove or disable tests.
 - In the final report: name the path used (`davinci-resolve` MCP, Studio MCP, or script), list recorded learnings and paths, include version/release URL when published, and say what was not verified.

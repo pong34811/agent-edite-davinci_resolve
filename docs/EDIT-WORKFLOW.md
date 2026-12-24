@@ -8,7 +8,7 @@
 ## 1. เตรียมงานหนึ่งคำสั่ง
 
 ```powershell
-python scripts/prepare_edit.py 'G:/My Drive/Projects/YourChannel/Source' --out-dir 'scratch/edit-review'
+python scripts/prepare_edit.py 'G:/My Drive/Projects/YourChannel/Source' --out-dir '<footage folder>/_work/<job>/edit-review'
 ```
 
 เติม `--srt 'path/to/captions.srt'` เพื่อเรียก `caption_lint` เดิม
@@ -48,7 +48,7 @@ contact sheet ตรวจ hash ของผลที่ cache ไว้ก่�
 ตัวอย่างเป็นข้อมูลสมมติ ไม่ใช่ค่า default หรือคำสั่งให้เปลี่ยนสัดส่วนโปรเจกต์
 
 ```powershell
-python scripts/edit_workflow.py validate 'scratch/edit-review/edit_decisions.json'
+python scripts/edit_workflow.py validate '<footage folder>/_work/<job>/edit-review/edit_decisions.json'
 ```
 
 - กรอก timeline จากสัดส่วน/ความละเอียด/FPS ที่อนุมัติจริง ไม่มีค่า 9:16 หรือ 24 fps อัตโนมัติ
@@ -67,8 +67,8 @@ python scripts/edit_workflow.py validate 'scratch/edit-review/edit_decisions.jso
 ตัว validator ใช้เฉพาะ JSON Schema keywords ใน schema ที่ส่งมาพร้อม repo ไม่ใช่ validator ของ schema ใด ๆ จากภายนอก
 จะตรวจ duplicate ID/path, source bounds, timeline start, FPS และ overlap
 การปัดความยาว record ใช้ rational arithmetic แล้ว round half up หนึ่งครั้ง
-อย่าส่ง OUT จากแผนเข้า API ที่ใช้ endFrame แบบ inclusive โดยตรง: ต้องแปลง convention
-และอ่านกลับบน build ปัจจุบัน รวมถึงตรวจ audio sync ก่อน apply เป็นชุด
+OUT ของแผนส่งเข้า `endFrame` ของ Resolve 21.x ได้ตรง เพราะไม่รวมเฟรมสุดท้ายเหมือนกัน
+(ดู `resolve-edit` Pitfalls) แต่ต้องอ่านกลับบน build ปัจจุบัน รวมถึงตรวจ audio sync ก่อน apply เป็นชุด
 
 ผล `passed` ยืนยันความถูกต้องของแผนเท่านั้น ไม่ตรวจว่า evidence ในแผนมีจริง
 หรือภาพ/เสียงมีความหมายตามเหตุผลที่เขียน และไม่ยืนยัน live timeline
@@ -94,8 +94,8 @@ check ที่ passed ต้องมี `reviewer`, `note` และ `evidence
 ```
 
 ```powershell
-python scripts/edit_workflow.py hash 'scratch/edit-review/story-review.json'
-python scripts/edit_workflow.py accept 'scratch/edit-review/acceptance_checks.json' --out 'scratch/edit-review/acceptance-report-v1.json'
+python scripts/edit_workflow.py hash '<footage folder>/_work/<job>/edit-review/story-review.json'
+python scripts/edit_workflow.py accept '<footage folder>/_work/<job>/edit-review/acceptance_checks.json' --out '<footage folder>/_work/<job>/edit-review/acceptance-report-v1.json'
 ```
 
 evidence paths สัมพันธ์กับโฟลเดอร์ของ acceptance_checks.json หรือเป็น absolute path

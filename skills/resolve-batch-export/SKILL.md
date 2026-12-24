@@ -1,7 +1,7 @@
 ---
 name: resolve-batch-export
 description: Use when batch-exporting Resolve timelines with a preset.
-version: 0.1.1
+version: 0.1.2
 platforms: [windows]
 ---
 
@@ -56,30 +56,11 @@ Depth: `references/provenance-audit.md` (five read-only proofs for "which timeli
 - Switch projects with `ProjectManager.SaveProject` -> `CloseProject` -> `LoadProject` (skip Save for an "Untitled" project, it can open a name dialog); wrap in `preserved_state`. `LoadProject` only sees the folder/library open in Project Manager: probe `GetCurrentDatabase/GetProjectListInCurrentFolder` first; never `SetCurrentDatabase` yourself.
 - Foreground commands over 600s are auto-backgrounded; run long loops with `terminal(background=true, notify=true)`, log to a file, wait via `process_manage`.
 - Resuming a run killed earlier (e.g. by the user, or a session that ended): inspect `done.jsonl` and output QC first. The script skips an existing output only when its recorded Resolve job status is `Complete` and ffprobe/duration/dimensions (plus the vertical cover-frame comparison) pass. An existing file without that evidence, or an output that fails QC, stops the run; inspect and move/delete it manually before retrying. Recover the exact prior command/flags with `session_search` (role_filter `tool,assistant`, query on literal tokens like the project-name prefix or script module name) rather than reconstructing flags from memory.
-- Before resuming, the project that was open at kill-time can be mid-cleanup: a `for n in range(1,trackcount+1)` kill can land inside the script's own "delete this job's `__cover_tmp`" loop. Check it: list timelines containing `__cover_tmp` and read every queued `GetRenderJobStatus(id)['JobStatus']` — only call `DeleteAllRenderJobs()` once every status is terminal (`Complete`/`Failed`/`Cancelled`), then `MediaPool.DeleteTimelines` each leftover tmp timeline (sleep ~1.3s between each per the mutation-pacing trap below) and `SaveProject()` before restarting the loop.
+- Before resuming, the project that was open at kill-time can be mid-cleanup: a `for n in range(1,trackcount+1)` kill can land inside the script's own "delete this job's `__cover_tmp`" loop. Check it: list timelines containing `__cover_tmp` and read every queued `GetRenderJobStatus(id)['JobStatus']` — once every status is terminal (`Complete`/`Failed`/`Cancelled`), `DeleteRenderJob` only the ids recorded in this run's `jobs.json`/log (never `DeleteAllRenderJobs()`: the queue also holds the user's older jobs), then `MediaPool.DeleteTimelines` each leftover tmp timeline (sleep ~1.3s between each per the mutation-pacing trap below) and `SaveProject()` before restarting the loop.
 
 ## Provenance audit: "which timeline did this file come from?"
-When asked whether exported files came from a reserve/backup timeline, do NOT judge by filename alone (a same-named
-reserve project is common). Collect these five independent proofs, strongest first, all read-only:
-1. **Render-job queue** — `project.GetRenderJobList()` returns per job: `TimelineName`, `OutputFilename`, `TargetDir`,
-   `PresetName`. Join on `OutputFilename` and you have direct project+timeline attribution. Read the whole queue for
-   EVERY candidate project (`GetRenderJobStatus(id)` for status). A project with 0 jobs cannot be the source.
-2. **Timeline inventory per project** — walk every project in the database tree (`GetFolderListInCurrentFolder` /
-   `OpenFolder` / `GotoParentFolder` / `GetProjectListInCurrentFolder`) and compare timeline names against the files.
-   Report `timelines with no output file` and `output files with no timeline`. Beware `LoadProject` returning None:
-   retry ~3x with a sleep; it is flaky on a large Drive-backed database, not a missing project.
-3. **Track structure as a fingerprint** — a reserve/rough-cut timeline is typically `(video 1, audio 1, subtitle 0)`
-   with 0 cues, while an enriched deliverable is `(video 2-4, audio 3, subtitle 1)` with tens of cues. Compare the
-   SAME-named timelines between candidate projects; the structure tells you which one the file matches.
-4. **Exact frame count, not duration** — `ffprobe -select_streams v:0 -count_frames -show_entries stream=nb_read_frames`.
-   Deliverable lengths cluster on round values (55/60/65 s), so duration ties and proves nothing; frame count
-   separates a 3300-frame rough cut from a 3316-frame finished timeline. `-count_frames` is slow (minutes over 176
-   files on Drive) — run it backgrounded and only on the ambiguous files.
-5. **Sidecar artefacts** — a `<name>_Subtitle 1.ttml` next to the output proves the timeline had a subtitle track and
-   that the job was queued with subtitle "As separate file" instead of BurnIn. Absence of .ttml + a subtitle track in
-   the source means the captions are burned in.
-Also confirm the reserve project CANNOT be the source on its own merits: 0 vertical timelines means every `_9x16`
-file came from elsewhere, regardless of name collisions.
+Never judge by filename: a same-named reserve project is common. Follow `references/provenance-audit.md` (five
+read-only proofs, strongest first, starting with `GetRenderJobList()` of every candidate project).
 
 ## Traps
 - Interrupting a running batch (the user says stop, or you spot a wrong setting): kill the process, then clean up

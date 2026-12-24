@@ -11,55 +11,23 @@ import copy
 import io
 import json
 import re
-import uuid
 import xml.etree.ElementTree as ET
 import zipfile
 from decimal import Decimal
 from pathlib import Path
 
 try:
-    from scripts.drt_shift_subtitles import SubtitleDrtError, _parse_srt, _patch_fields_blob
+    from scripts.drt_focus_track import _fresh_dbid
+    from scripts.drt_shift_subtitles import (SubtitleDrtError, _parse_srt, _patch_fields_blob, _read_archive,
+                                             _sequence_member)
 except ModuleNotFoundError as exc:
     # Support both `python -m scripts.drt_add_native_subtitle` from the repo
     # root and direct execution via `python scripts/drt_add_native_subtitle.py`.
-    if exc.name not in {"scripts", "scripts.drt_shift_subtitles"}:
+    if exc.name not in {"scripts", "scripts.drt_focus_track"}:
         raise
-    from drt_shift_subtitles import SubtitleDrtError, _parse_srt, _patch_fields_blob
-
-
-def _read_archive(path: Path):
-    try:
-        with zipfile.ZipFile(path, "r") as archive:
-            infos = archive.infolist()
-            names = [info.filename for info in infos]
-            if len(names) != len(set(names)):
-                raise SubtitleDrtError("DRT contains duplicate archive members")
-            bad = archive.testzip()
-            if bad:
-                raise SubtitleDrtError(f"DRT CRC check failed for {bad!r}")
-            return {name: archive.read(name) for name in names}, infos, archive.comment
-    except SubtitleDrtError:
-        raise
-    except (OSError, zipfile.BadZipFile, RuntimeError, EOFError) as exc:
-        raise SubtitleDrtError(f"cannot read DRT archive {path}: {exc}") from exc
-
-
-def _sequence_member(payloads: dict[str, bytes]) -> str:
-    matches = [
-        name for name in payloads
-        if name.startswith("SeqContainer/") and name.lower().endswith(".xml")
-    ]
-    if len(matches) != 1:
-        raise SubtitleDrtError(f"expected one sequence XML, found {len(matches)}")
-    return matches[0]
-
-
-def _fresh_dbid(used: set[str]) -> str:
-    while True:
-        candidate = str(uuid.uuid4())
-        if candidate not in used:
-            used.add(candidate)
-            return candidate
+    from drt_focus_track import _fresh_dbid
+    from drt_shift_subtitles import (SubtitleDrtError, _parse_srt, _patch_fields_blob, _read_archive,
+                                     _sequence_member)
 
 
 def _all_dbids(payloads: dict[str, bytes]) -> set[str]:

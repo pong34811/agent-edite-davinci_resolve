@@ -56,6 +56,12 @@ def wait_resolve(timeout=180):
     raise RuntimeError("Resolve did not come back")
 
 
+def run_patch(cmd: list[str]) -> bool:
+    out = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
+    print(out.stdout, out.stderr)
+    return out.returncode == 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser()
     ap.add_argument("--timeline", required=True, action="append",
@@ -98,20 +104,17 @@ def main(argv=None) -> int:
         return [sys.executable, "-m", "scripts.patch_subtitle_preset_offline", "--project-db", str(project_db),
                 "--user-db", str(user_db), "--timeline-id", tid, "--preset", a.preset]
     if not a.apply:
+        ok = True
         for n in names:
-            print(subprocess.run(cmd(tids[n]), capture_output=True, text=True, encoding="utf-8").stdout)
+            ok = run_patch(cmd(tids[n])) and ok
             print(f"dry run: {pname!r} / {n!r}, {len(before[n]['cues'])} cues; use --apply")
-        return 0
+        return 0 if ok else 1
     if not pm.SaveProject():
         raise RuntimeError("SaveProject failed")
     bak = a.backup_dir / f"{pname[:20]}_pre_subpreset_{time.strftime('%Y%m%d-%H%M%S')}.drp".replace(" ", "_")
     print("drp backup bytes:", export_verified(pm, p, bak))
     close_resolve()
-    rc = 0
-    for n in names:
-        out = subprocess.run(cmd(tids[n]) + ["--apply", "--backup-dir", str(a.backup_dir)], capture_output=True, text=True, encoding="utf-8")
-        print(n, out.stdout, out.stderr)
-        rc = rc or out.returncode
+    failed = [n for n in names if not run_patch(cmd(tids[n]) + ["--apply", "--backup-dir", str(a.backup_dir)])]
     # launch through Explorer: a Resolve started as a child of the agent's shell never answered scripting (2026-10-23)
     subprocess.Popen(["explorer.exe", RESOLVE_EXE])
     r2 = wait_resolve()
@@ -122,13 +125,16 @@ def main(argv=None) -> int:
     time.sleep(5)
     p2 = pm2.GetCurrentProject()
     if p2 is None or p2.GetName() != pname:
-        raise RuntimeError("project did not reload; open it manually (the patch itself succeeded)" if rc == 0 else "patch failed")
+        raise RuntimeError("project did not reload; open it manually (the patch itself succeeded)" if not failed else f"patch failed: {failed}")
     for n in names:
         after = snapshot(find(p2, name=n))
         if after != before[n]:
             raise RuntimeError(f"readback differs from the pre-patch snapshot: {n}")
+        if n in failed:
+            print(f"PATCH_FAILED {a.preset} on {n}: preset not loaded, timeline unchanged")
+            continue
         print(f"LOAD_OK {a.preset} on {n}: {len(after['cues'])} cues, video/audio ranges unchanged")
-    return rc
+    return 1 if failed else 0
 
 
 def _open_containing_folder(pm, pname, depth=0):

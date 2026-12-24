@@ -119,6 +119,14 @@ def scripting_responsive(timeout: float) -> bool:
     return "PROBE ok" in out
 
 
+def responsive_on_two_probes(timeout: float, pause: float = 10) -> bool:
+    """A busy Resolve can miss one probe; killing it then would lose unsaved edits."""
+    if scripting_responsive(timeout):
+        return True
+    time.sleep(pause)
+    return scripting_responsive(timeout)
+
+
 def _name_of(obj):
     """GetName() that tolerates a Resolve wrapper whose attributes read as None (seen right after a
     LoadProject/relaunch); re-fetch a few times before giving up."""
@@ -194,7 +202,7 @@ def main() -> int:
     a = ap.parse_args()
 
     running = resolve_running()
-    responsive = running and scripting_responsive(a.probe_timeout)
+    responsive = running and responsive_on_two_probes(a.probe_timeout)
     action = decide(running, responsive)
     lib = library_of(a.project)
     print(f"running={running} responsive={responsive} action={action} library={lib!r} "

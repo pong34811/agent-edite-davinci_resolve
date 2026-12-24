@@ -32,10 +32,8 @@ def export_verified(project_manager, project, path) -> int:
     """
     path = Path(path).resolve()
     path.parent.mkdir(parents=True, exist_ok=True)
-    try:
-        project_manager.SaveProject()
-    except Exception:
-        pass
+    if not project_manager.SaveProject():
+        raise RuntimeError("SaveProject failed for %s; the export would miss unsaved edits" % project.GetName())
     if not project_manager.ExportProject(project.GetName(), str(path), False):
         raise RuntimeError("ExportProject failed for %s" % project.GetName())
     return verify_drp(path)

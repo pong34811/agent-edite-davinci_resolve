@@ -1,7 +1,7 @@
 ---
 name: hermes-mcp-setup
 description: "Connect MCP servers to Hermes (stdio, OAuth)."
-version: 0.1.1
+version: 0.1.2
 author: Hermes Agent
 license: MIT
 platforms: [windows, linux, macos]

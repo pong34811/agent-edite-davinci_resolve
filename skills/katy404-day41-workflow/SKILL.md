@@ -1,7 +1,7 @@
 ---
 name: katy404-day41-workflow
 description: "Day 41 Katy404 edit, review, and delivery workflow."
-version: 0.1.1
+version: 0.1.2
 author: Hermes Agent
 license: MIT
 metadata:
@@ -21,7 +21,7 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 - Setting up the vertical 9:16 layout (game top, avatar bottom)
 - Mixing Dialogue Leveler, 7 SFX, and Melody Island BGM at -20 dB
 - Applying Mitr-font Thai subtitles with line-length checks
-- Rendering with 2 loudness rounds; no image re-compression
+- Rendering (when ordered) and fixing loudness in Resolve
 - Checking frame count, black frames, and still extraction
 - Verifying Drive uploads byte-for-byte
 - Running revision rounds 1-3 (audio sync, subtitle timing, missing word)
@@ -51,13 +51,13 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 | Backup | 3 files: `day41v2_pre_edit`, `day41v2_pre_resync`, `day41v2_pre_open` | `backup_drp.py export_verified` × 3 |
 | Replace source | `18-17-22.mp4` → `2026-11-30 22-20-55.mp4` | media pool import / relink |
 | Close dialog | "Remote Audio not found" popup | UI close |
-| Create timelines | `Day41v2_16x9`, `Day41v2_9x16` | `timeline.duplicate_timeline` |
+| Create timelines | `Day41v2_16x9`, `Day41v2_9x16` | `timeline.duplicate` |
 | Cut | menu+counting, 4 mid-silences, pre-game ending | `timeline` edit kernel |
 | Avatar zoom | 6 focus points, recalculated positions | `timeline_item.set_property` |
 | Vertical layout | game top, avatar bottom, eyes visible | `timeline_item.set_property` |
 | Audio | Dialogue Leveler, 7 SFX, Melody Island -20 dB | Fairlight mix |
 | Subtitles | Mitr font, line-length check | `thai-subtitles-resolve` |
-| Render | 16:9 -13.88 LUFS, 9:16 -13.76 LUFS | `render.add_render_job` |
+| Render | 16:9 -13.88 LUFS, 9:16 -13.76 LUFS | `render.add_job` |
 | QC | frame count, black frames, stills | `ffprobe`, `ffmpeg`, `vision_analyze` |
 | Drive verify | byte-for-byte match | `drive_preview`, `ffprobe` hash |
 | Report | `<footage folder>/_work/day41v2_resolve/QC_REPORT.md` | write_file |
@@ -84,8 +84,8 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 
 ### 3. Render and QC
 
-1. Render in Resolve. Do two loudness-only audio rounds; do not re-compress the image.
-   - 16:9 target: -13.88 LUFS; 9:16 target: -13.76 LUFS.
+1. Render in Resolve only when ordered. Fix loudness in Resolve (Dialogue Leveler, per-clip `AudioVolume`) and re-render; never rewrite the file with FFmpeg (`AGENTS.md`).
+   - Target -13 to -14 LUFS, true peak <= -1 dBTP. Day 41 measured -13.88 (16:9) and -13.76 (9:16) with the old FFmpeg pass.
 1. Check: frame count; black frames (should be none); still extraction of edges, subtitles, zoom.
 1. Upload to Drive.
 1. Verify Drive files byte-for-byte match the files you QC'd.
@@ -118,7 +118,6 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 - "Remote Audio not found" dialog open → project will not save.
 - Zoom focus points must be recalculated per source; avatar position is not transferable from the old file.
 - 9:16: check eyes visible and shoulders not overflowing.
-- Loudness only on audio chain; image re-compression double-encodes and softens the look.
 - Subtitle lines must pass line-length checks before rendering.
 - First subtitle pass rounding is the top cause of Round 2.
 - Round 3's "ซัม" is a boundary artifact: "1 2 3" meets "สวัสด".

@@ -21,12 +21,12 @@ For a clip with Resolution rw x rh on a 1920x1080 canvas:
 - Preset values are copied raw, so Pan/Tilt in a preset do not rescale per clip aspect.
 
 ## 3. GIF import facts that broke earlier plans
-- Resolve normalizes imported GIFs to 25 fps (`GetClipProperty("FPS")`, `"Frames"`); ffprobe fps/frames differ. Plan holds from Resolve's values: n = min(Frames, round(2.0 * FPS)); append with endFrame n-1; record length lands at about 1.75-1.95 s on a 60 fps timeline.
+- Resolve normalizes imported GIFs to 25 fps (`GetClipProperty("FPS")`, `"Frames"`); ffprobe fps/frames differ. Plan holds from Resolve's values: n = min(Frames, round(2.0 * FPS)); append with endFrame n (exclusive, see `resolve-edit` Pitfalls); record length lands at about 1.75-1.95 s on a 60 fps timeline.
 - Screen out GIFs under 1.5 s or under about 8 frames (single-frame stickers, 0.1-0.2 s loops); a hold must stay within 1.5-2.5 s. In one 158-file library only 80 qualified. Replace by same Thai emotion prefix (`ขำ`, `ตกใจ`, `งง`, ...).
-- Append form that worked: `{"mediaPoolItem": c, "startFrame": 0, "endFrame": n-1, "mediaType": 1, "trackIndex": 2, "recordFrame": f}`, 0.5 s apart; add V2 first with `AddTrack("video")` and `SetTrackName`.
+- Append form that worked: `{"mediaPoolItem": c, "startFrame": 0, "endFrame": n, "mediaType": 1, "trackIndex": 2, "recordFrame": f}`, 0.5 s apart; add V2 first with `AddTrack("video")` and `SetTrackName`.
 
 ## 4. Related enrichment numbers measured in the same job
-- Audio source frames use the timeline rate (audio clips report FPS 60 on a 60 fps timeline): SFX endFrame = int(min(dur, 3.0)*60)-1; BGM endFrame = timeline length.
+- Audio source frames use the timeline rate (audio clips report FPS 60 on a 60 fps timeline): SFX endFrame = int(min(dur, 3.0)*60); BGM endFrame = timeline length.
 - Source dialogue loudness varied from about -10 to -29.5 LUFS across timelines. Measure speech from the source file (offset from `GetLeftOffset()/fps`) with ffmpeg `ebur128`, and use `loudnorm=print_format=json` (`input_i`) for short SFX where `ebur128` returns -70. Set per-timeline AudioVolume: BGM about speech-20 LU, SFX about speech-3 LU, cap SFX at 0 dB.
 - Lock V1/A1/subtitle tracks while appending, then restore the previous lock states; compare V1/A1/subtitle ranges before and after each timeline.
 - `DuplicateTimeline(name)` appends the copy at the end of the timeline list, so indices 1..N stay the originals; still look targets up by `GetUniqueId()`.

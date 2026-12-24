@@ -1,7 +1,7 @@
 ---
 name: resolve-video-enrichment
 description: Use when editing Thai VTuber clips for YouTube.
-version: 0.2.6
+version: 0.2.7
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -122,5 +122,5 @@ MCP availability can change between sessions (a running server keeps its origina
 - **DRT injection verified pattern**: `InsertGeneratorIntoTimeline` on Resolve 21.1.0.17 returns None when video tracks are locked, or inserts into V1 when unlocked (ripple). For N clips on a new track, use `scripts/drt_focus_track.py` — export `.drt`, inject Adjustment Clip track with Fusion comps, re-import. This preserves all original tracks, subtitle routings, and composite layers with 100% fidelity. Using generator insert for multi-track focus risks corrupting underlying V1/A1/S1 items.
 - **30fps vs 60fps mismatch**: `focus_apply_batch.py` hardcodes 60fps FPS enforcement. For 30fps projects (like Sakuyako), the script will reject timelines or fail to apply. Adjust the FPS check or use a project-specific batch script.
 - **MCP not attached**: `tool_search` returning no resolve source means the scripting API fallback is required. Do not attempt MCP tools; they will error or report unavailable methods. Use `connect_resolve()` from `scripts/resolve_common.py` instead.
-- **Project inventory**: This project (2026-06-Sakuyako) has 85 timelines with varying subtitle coverage. Always inventory timelines before batch operations using `scripts/scratch/analyze_vtuber_focus_targets.py` or equivalent.
-- **mitr-short subtitle y position**: re-measure the y position from one short test render; do not guess or reuse numbers measured under the old `Mitr-short-001` preset before 2026-12-05 (e.g. y ~1000).
+- **Project inventory**: always inventory timelines and their subtitle coverage before a batch (example: `scripts/scratch/analyze_vtuber_focus_targets.py`).
+- **mitr-short subtitle y position**: see `house-style` "Saved subtitle font presets".

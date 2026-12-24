@@ -35,8 +35,6 @@ try:
 except Exception:
     pass
 
-SCRIPT_API = r"C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Scripting"
-SCRIPT_LIB = r"C:\Program Files\Blackmagic Design\DaVinci Resolve\fusionscript.dll"
 PRESET_FILE = Path(__file__).with_name("video_presets.json")
 TOL = 1e-4
 GAP = 0.45  # s between property writes (transform setters can return False if hit too fast)
@@ -182,17 +180,20 @@ def main() -> int:
                     changed += 0 if bad else 1
                 print(f"  {tl.GetName()[:28]:28} @{it.GetStart():>5} {it.GetName()[:30]:30} {tag}")
         if args.apply:
-            print("SaveProject:", pm.SaveProject())
+            save_ok = pm.SaveProject()
+            print("SaveProject:", save_ok)
+            if not save_ok:
+                failures.append((project.GetName(), "SaveProject", ["not saved"]))
     finally:
-        if True:  # restore working state and read it back (also after a dry run, which activates each timeline)
-            back = next((t for t in timelines(project) if t.GetUniqueId() == saved["id"]), None)
-            if back:
-                project.SetCurrentTimeline(back)
-                time.sleep(1.0)
-                back.SetCurrentTimecode(saved["tc"])
-                time.sleep(1.0)
-                print("restored:", project.GetCurrentTimeline().GetUniqueId() == saved["id"],
-                      back.GetCurrentTimecode() == saved["tc"], resolve.GetCurrentPage() == saved["page"])
+        # restore working state and read it back (also after a dry run, which activates each timeline)
+        back = next((t for t in timelines(project) if t.GetUniqueId() == saved["id"]), None)
+        if back:
+            project.SetCurrentTimeline(back)
+            time.sleep(1.0)
+            back.SetCurrentTimecode(saved["tc"])
+            time.sleep(1.0)
+            print("restored:", project.GetCurrentTimeline().GetUniqueId() == saved["id"],
+                  back.GetCurrentTimecode() == saved["tc"], resolve.GetCurrentPage() == saved["page"])
 
     print(f"GIF items checked: {total}; applied: {changed}; failures: {len(failures)}")
     return 1 if failures else 0

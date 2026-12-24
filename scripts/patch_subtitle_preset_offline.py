@@ -12,11 +12,10 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import shutil
 import sqlite3
 import subprocess
 import sys
-import time
+from datetime import datetime
 from pathlib import Path
 
 from scripts.load_subtitle_preset import (STYLE_KEY, _ro, get_bytearray, plan_updates, read_presets,
@@ -24,13 +23,15 @@ from scripts.load_subtitle_preset import (STYLE_KEY, _ro, get_bytearray, plan_up
 
 
 def resolve_running() -> bool:
-    out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq Resolve.exe", "/NH"], capture_output=True, text=True).stdout
+    # check=True: a failed tasklist proves nothing, so it must stop the write instead of reading as "closed"
+    out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq Resolve.exe", "/NH"], capture_output=True, text=True,
+                         check=True).stdout
     return "Resolve.exe" in out
 
 
 def sqlite_backup(src: Path, dst_dir: Path) -> Path:
     dst_dir.mkdir(parents=True, exist_ok=True)
-    dst = dst_dir / f"Project_{time.strftime('%Y%m%d-%H%M%S')}.db"
+    dst = dst_dir / f"Project_{datetime.now():%Y%m%d-%H%M%S-%f}.db"
     s, d = sqlite3.connect(f"file:{src.as_posix()}?mode=ro", uri=True), sqlite3.connect(dst)
     try:
         s.backup(d)

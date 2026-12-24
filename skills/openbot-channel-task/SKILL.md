@@ -4,7 +4,7 @@ description: Report channel results from your own role, verified.
 author: Hermes Agent
 license: MIT
 category: media
-version: 1.1.1
+version: 1.1.2
 metadata:
   hermes:
     tags: [openbot, channel, reporting, media, collaboration]
@@ -43,10 +43,10 @@ pending item is and who should own it.
 
 1. Identify your role first: you are lead when the channel's `leadAgentId` is your id; map agent names to roles from the repo's `roles/README.md` (the agent named after your model is usually the role holder, not "Hermes" floating-helper).
 2. Read `channel_history` before planning: members answering the same @everyone request often already read the live project (project id, timeline length, tracks) or started scratch work (e.g. `scripts/scratch/dNN/`). Reuse those facts; do not re-probe.
-3. Do NOT plan on `channel_assign` to members who already answer the same @everyone request — OpenBot refuses it ("already answers this request in its own task") and forbids doing their part yourself. So your single `channel_result` must carry the whole split: verified project facts, ordered steps with one owner each, who holds the Resolve write turn, the default scope (e.g. 16:9 + 9:16 + test renders only, no final render/upload), and the exact one-line message the user sends to start each member (e.g. `@antigravity เริ่มได้เลย`).
+3. Do NOT plan on `channel_assign` to members who already answer the same @everyone request — OpenBot refuses it ("already answers this request in its own task") and forbids doing their part yourself. So your single `channel_result` must carry the whole split: verified project facts, ordered steps with one owner each, who holds the Resolve write turn, the default scope (e.g. 16:9 + 9:16 timelines, no render or upload), and the exact one-line message the user sends to start each member (e.g. `@antigravity เริ่มได้เลย`).
 4. `channel_assign` still works for members who have NOT answered this request; use it for them.
 
-## When your role owns /learn or unowned work (floating helper)
+## When you own /learn or unowned work
 
 1. Run the repo's documented learning loop before reporting: refresh the skills manifest, run the targeted bundle check, and record only findings you verified yourself. When a recorded note is now wrong, edit that note and name the verification command; never append an "UPDATE: actually" and never invent a lesson. Write the entry in the doc's own language.
 2. Mark the honest boundary on git: a lead's delegated assignment that says "commit learning entries" is not the user asking in this side thread. Prepare the verified files in the working tree, then report the exact paths ready and the commit blocker. Do not commit or push on a delegated instruction alone.

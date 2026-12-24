@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import filecmp
 import ntpath
 import shutil
 import sys
@@ -75,6 +76,24 @@ def plan(clips, dest: str):
     return moves, skipped
 
 
+def conflicts(moves):
+    """Targets that already exist with other content: copying would destroy a user's file, reusing it would relink wrongly."""
+    return [m for m in moves if Path(m["target"]).exists()
+            and not filecmp.cmp(m["file"], m["target"], shallow=False)]
+
+
+def copy_missing(moves):
+    """Copy through a .partial name, so an interrupted run never leaves a half file under the real name."""
+    for m in moves:
+        target = Path(m["target"])
+        if target.exists():
+            continue
+        target.parent.mkdir(parents=True, exist_ok=True)
+        partial = target.with_name(target.name + ".partial")
+        shutil.copy2(m["file"], partial)
+        partial.replace(target)
+
+
 def walk(folder, path="Master"):
     for c in folder.GetClipList() or []:
         yield c, path
@@ -105,21 +124,20 @@ def main():
     missing = [m for m in moves if not Path(m["file"]).is_file()]
     for m in missing:
         print("MISSING SOURCE", m["file"])
+    clashes = conflicts([m for m in moves if m not in missing])
+    for m in clashes:
+        print("TARGET EXISTS WITH OTHER CONTENT", m["target"])
     if not a.apply:
         print("dry-run: %d to copy, %d skipped, %d missing" % (len(moves), len(skipped), len(missing)))
         return 0
     if missing:
         raise SystemExit("refusing to apply: missing sources")
+    if clashes:
+        raise SystemExit("refusing to apply: rename or move the files listed above first")
 
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
     print("drp bytes", export_verified(pm, project, backup_dir_for(a.dest, a.backup_dir) / f"{project.GetName()}-before-consolidate-{stamp}.drp"))
-    for m in moves:
-        target = Path(m["target"])
-        target.parent.mkdir(parents=True, exist_ok=True)
-        if not (target.is_file() and target.stat().st_size == Path(m["file"]).stat().st_size):
-            shutil.copy2(m["file"], target)
-        if target.stat().st_size != Path(m["file"]).stat().st_size:
-            raise SystemExit("copy size mismatch: %s" % target)
+    copy_missing(moves)
 
     failed = []
     with preserved_state(resolve):
@@ -131,11 +149,13 @@ def main():
             now = items[m["id"]][0].GetClipProperty("File Path") or ""
             if norm(now) != norm(m["target"]):
                 failed.append((m, now))
-        pm.SaveProject()
+        saved = pm.SaveProject()
     for m, now in failed:
         print("NOT RELINKED", m["name"], "->", now)
     print("relinked %d/%d" % (len(moves) - len(failed), len(moves)))
-    return 1 if failed else 0
+    if not saved:
+        print("SaveProject failed: the relink is not saved yet")
+    return 1 if failed or not saved else 0
 
 
 if __name__ == "__main__":

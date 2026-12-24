@@ -1,7 +1,7 @@
 ---
 name: resolve-smart-edit
 description: Assemble and verify cuts in DaVinci Resolve Studio.
-version: 0.1.0
+version: 0.1.1
 author: Hermes
 platforms: [windows]
 metadata:
@@ -22,7 +22,7 @@ Build a reviewable rough cut using Resolve MCP and, where necessary, the local P
 
 ## Non-Negotiable Safety Invariants (AGENTS.md)
 
-1. **Source Media Safety:** Never modify, transcode, convert, proxy, relink, replace, or create derivatives of source media. All analysis artifacts go to session scratch or the configured analysis root.
+1. **Source Media Safety:** Never modify, transcode, convert, proxy, relink, replace, or create derivatives of source media. All analysis artifacts go to `<footage folder>/_work/<job>/`.
 2. **Non-Destructive Timelines:** Never overwrite or mutate the active user timeline. Smart edits always assemble into a **new variant timeline** (e.g., `<name>_smart_edit_v1`), leaving the original timeline completely intact.
 3. **Mandatory Human Review Gate:** Present planned cuts, total time saved, and top lifts to the editor before assembling the variant cut.
 
@@ -65,7 +65,7 @@ Use the attached MCP schema for live actions. Through `terminal`, invoke `python
 
 1. **Confirm target and routes.** Read project/timeline IDs, start frame, resolution, distinct source/timeline/playback FPS, bins and track inventory. Try the community action first. If absent or demonstrably wrong, record `MCP-GAP: <tool/action checked> -> <reason>` and confirm the exact method in the installed Scripting API or Studio MCP before using sandboxed `run_script`. If that is unsuitable, use `read_file` on `scripts/INDEX.md` and `search_files` for a reusable helper. A new one-off goes in `scripts/scratch/` and uses `connect_resolve` and `preserved_state(resolve)` from `scripts/resolve_common.py`. No `run_script_unsafe` without explicit approval.
 2. **Reuse evidence and cut for the story.** Check `coverage_report` and reuse current transcripts, markers and contact sheets; fill only gaps that affect the cut. For dialogue, establish premise → setup → turn → payoff in sound before choosing pictures. Judge cuts by whether a thought lands, a reaction adds meaning, and sound stays natural; confirm those beats in picture and audio. Do not remove pauses or retakes unless authorized; Thai caption text follows `house-style`.
-3. **Review before applying.** Present the cut list, reasons, largest removals, runtime estimate and uncertain points. For a review-only request, propose markers instead of cutting. Record source IDs, `[IN, OUT)` at source FPS, absolute record frames at timeline FPS, and target tracks. Validate an existing draft through `terminal`: `python scripts/edit_workflow.py validate scratch/edit-review/edit_decisions.json`. See `docs/EDIT-WORKFLOW.md` for the plan and QC receipt format.
+3. **Review before applying.** Present the cut list, reasons, largest removals, runtime estimate and uncertain points. For a review-only request, propose markers instead of cutting. Record source IDs, `[IN, OUT)` at source FPS, absolute record frames at timeline FPS, and target tracks. Validate an existing draft through `terminal`: `python scripts/edit_workflow.py validate "<footage folder>/_work/<job>/edit-review/edit_decisions.json"`. See `docs/EDIT-WORKFLOW.md` for the plan and QC receipt format.
 4. **Pilot, then batch.** Verify the `.drp` backup (`scripts/backup_drp.py`, `export_verified`) before batch writes. Apply to a new variant after approval. Pilot the hardest case first (e.g. mixed FPS, nonzero timeline start, linked audio). Read back both source and record ranges, then apply serially. If the result differs, stop and inspect before retrying; reuse completed work only when it matches the plan. No pytest in the live run–inspect–fix loop.
 
 ### Execution recipes
@@ -167,7 +167,7 @@ Use the attached MCP schema for live actions. Through `terminal`, invoke `python
 
 | Trap | Symptom | Invariant Fix |
 |---|---|---|
-| **End-frame convention** | One frame missing after append | Verify the wrapper and item type. Half-open ranges matched tested video/audio appends on 21.1.0.17; verify the current build on a pilot. |
+| **End-frame convention** | One frame missing after append | Pass the exclusive end (`resolve-edit` Pitfalls) and read back a pilot. |
 | **`ImportMedia` current folder** | Clips land in root bin or wrong folder | Call `media_pool(action="set_current_folder")` **before** importing |
 | **Locked `timelineFrameRate`** | Project fps cannot be changed | Set project frame rate before creating the first timeline |
 | **WAV Source Rate Freeze** | Audio item source start drifts by minutes | Audio items take project rate at import. Divide by reported `source_fps`, never hardcode 24 |

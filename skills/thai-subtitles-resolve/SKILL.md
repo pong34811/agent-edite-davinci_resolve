@@ -1,7 +1,7 @@
 ---
 name: thai-subtitles-resolve
 description: Transcribe locally, insert, style, and CTC-sync Thai subtitles in Resolve.
-version: 0.6.0
+version: 0.6.1
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -119,8 +119,6 @@ Worked for a 72 s gameplay clip: ffmpeg decode -> `scripts/asr_words_th.py` (fas
 - Read back with `scripts/verify_srt_on_timeline.py <srt>`. It reads the CURRENT timeline, so
   activate the target first (another timeline's copy can differ, e.g. an extended cue).
 - Digits-only cues need an explicit end (see house-style); numbers spoken as words are long.
-- `scripts/load_subtitle_preset.py --backup-dir` is now resolved to an absolute path; a relative
-  path made Resolve's `ExportProject` fail ("DRP backup failed; nothing written").
 - Preset names are exact: `Mitr Font` exists, `Mitr-Font` does not. Ask, never substitute.
 - **Never estimate cue timestamps**: Guessing cue starts without word-level timestamps or speech-onset alignment causes `0.3–1.0 s` early/late drift. Always derive cue starts from word-level ASR (or forced alignment + RMS onset) on the **cut** timeline audio, and verify spoken phrasing (e.g. `ทุกคน` vs `ทุกๆคน`, `ให้ผมด้วย` vs `ให้ผมเลย`, trailing particles like `แล้วนะครับ`) before final delivery.
 
@@ -205,6 +203,8 @@ silence and no speech is uncovered; then replace the track by DRT (`clone_styled
 timeline's own DRT as the style source) and compare every non-subtitle item. Details: OPERATING-NOTES.
 
 ## Retime by CTC forced alignment, not Whisper word times (2026-11-20, Laffy เหตุผลที่มาเป็นวี, 240.4 s @ 30 fps)
+
+Record of why. To do it today run `scripts/ctc_align_srt.py`; the scratch scripts below were never kept in the repo.
 
 Measured against 71 speech onsets (10 ms energy, >= 0.25 s silence before): faster-whisper large-v3 Thai word
 times lead the voice by 0.36 s median (p10 -0.74, p90 +0.22) and leave holes (one 8 s token at 136-144.6 s,

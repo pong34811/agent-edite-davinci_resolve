@@ -66,7 +66,7 @@ python scripts/load_subtitle_preset.py --preset "Mitr Font"
 
 คำสั่งที่สองเป็น **dry run** บน current timeline เท่านั้น
 ตัวอย่างชื่อไม่ได้อนุญาตให้แทนชื่อที่ผู้ใช้ระบุ ต้องตรวจ `--list` ก่อนเสมอ
-`Mitr-Font`, `Mitr Font` และ `Mitr-short-001` เป็นคนละ identifier
+`Mitr-Font`, `Mitr Font`, `mitr-short` และ `Mitr-short-001` เป็นคนละ identifier
 ถามผู้ใช้เมื่อชื่อไม่ตรง อย่า normalize hyphen เป็น space เอง
 
 Preset ผูกกับ library/User.db ไม่ใช่ global list เสมอไป ถ้า list ว่าง:
@@ -94,32 +94,16 @@ python scripts/load_subtitle_preset.py --preset "<exact-approved-name>" --user-d
 และ `LoadRenderPreset` ไม่ใช่ตัวแทน ตรวจ build/API ใหม่ก่อนสรุปกับเวอร์ชันอื่น
 probe method ด้วย `name in dir(obj)` ไม่ใช้ `hasattr` ซึ่งให้ผลบวกปลอม
 
-`scripts/load_subtitle_preset.py` ใช้ Python scripting API สำหรับ save/close/reopen
-แต่ **ใช้ SQLite สำหรับเปลี่ยน style**: คัดลอก bytes ของ named preset จาก
-`SM_User.FieldsBlob / SubtitlePresetsBA` ไปเฉพาะ keyed value `EffectFiltersBA`
-ใน `Sm2TiTrack.FieldsBlob` (`Type=2`) ห้ามบอกว่าเป็น native preset API
+ลำดับที่ใช้: (1) โหลดผ่าน DRT โดยไม่ปิด Resolve (หัวข้อท้ายไฟล์นี้) ก่อนเสมอ
+(2) ถ้าทำไม่ได้ จึงใช้ `scripts/load_subtitle_preset_auto.py` ซึ่งเขียน `Project.db`
+ขณะ Resolve ปิด ขั้นตอนและด่านอนุมัติอยู่ที่ `resolve-mitr-subtitle-presets`
+"How to Run" และ "Procedure" `scripts/load_subtitle_preset.py` ใช้ดูรายชื่อและ
+dry run เท่านั้น `--apply` ของมันหยุดก่อนเขียนเสมอ
 
 Permission ให้ใส่ซับ/จัดฟอนต์/รัน Python ไม่ใช่ permission แก้ฐานข้อมูล
-ขอ **explicit database-write approval** หลังอธิบายสำรอง/ปิด/เปิดโปรเจกต์
-ตรวจ dry-run target IDs และจำนวน tracks; helper เปลี่ยนทุก subtitle track ของ
-selected timeline ถ้ามีหลาย tracks แต่อนุมัติเพียง track เดียวให้หยุด ไม่ใช้ helper ทั้งก้อน
-
-เมื่ออนุมัติ exact targets และ source preset แล้ว:
-
-```bash
-python scripts/load_subtitle_preset.py --preset "<exact-approved-name>" --user-db "<discovered-source-User.db>" --timeline "<exact-target-timeline-name>" --backup-dir "<approved-scratch-backup-directory>" --apply
-```
-
-ตรวจ no-op ถ้า style bytes ตรงแล้ว มิฉะนั้น:
-
-1. บันทึก exact before snapshot ตามข้อ 1; SaveProject และตรวจ verified DRP
-   ที่ไม่ว่างและอ่าน archive ได้ก่อน SQL (helper ตรวจแค่ existence/size ของ DRP)
-2. ปิด project สำเร็จและตรวจว่า target project ไม่เปิดอยู่ ห้าม patch open database
-3. ทำ SQLite backup ของ database ที่ปิดแล้ว ตรวจ integrity และ exact target rows
-4. helper เขียน transaction เดียว เฉพาะ style key ของ target subtitle rows;
-   ห้ามเปลี่ยน non-style keys/source clips/video/audio หรือเปิด database อื่นแทน
-5. เปิด project เดิมกลับ คืน active timeline/playhead/page, SaveProject และ readback
-   หาก reopen/verify ล้มให้รายงาน blocker กับ backup paths อย่าประกาศว่าจบ
+ขอ **explicit database-write approval** หลังแสดงผล dry run ตรวจ target IDs และ
+จำนวน tracks: ทุก subtitle track ของ timeline ที่เลือกจะเปลี่ยน ถ้าอนุมัติเพียง
+track เดียวให้หยุด ไม่ใช้ helper ทั้งก้อน
 
 ## 5. Verification และ handoff
 
@@ -142,15 +126,6 @@ helper ยืนยัน exact style bytes, จำนวน subtitle tracks แ
   native still export อาจไม่แสดง subtitle overlay จึงใช้พิสูจน์ซับไม่ได้
 - บันทึกผล/backup paths และบอกสิ่งที่ยังไม่ได้ตรวจ แยก “inserted”, “style bytes
   match”, “visual QC” และ “listening/transcription QC” ไม่รวมเป็น verdict เดียว
-
-ก่อน apply ทดสอบ helper offline ผ่าน `terminal`:
-
-```bash
-python -m unittest discover -s tests -p test_load_subtitle_preset.py -v
-```
-
-Tests นี้ทดสอบ parser/exact database rows บน fixtures ไม่ได้เชื่อม Resolve
-และไม่เป็นหลักฐาน live verification ของโปรเจกต์ที่จะทำครั้งถัดไป
 
 ## เมื่อ Resolve กลับมาแต่ scripting ไม่ตอบหลัง `load_subtitle_preset_auto --apply`
 

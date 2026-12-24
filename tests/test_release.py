@@ -179,3 +179,29 @@ def test_summarize_changes_caps_long_file_lists():
 def test_changelog_entry_appends_change_summary():
     entry = release.format_changelog("1.0.1", "หัวข้อ", "- ข้อหนึ่ง", release.summarize_changes(NAME_STATUS))
     assert entry.index("### รายละเอียด") < entry.index("### Skill ที่อัปเดต") < entry.index("### ไฟล์ที่เปลี่ยน")
+
+
+def test_gh_uses_the_multica_proxy_when_set(monkeypatch):
+    monkeypatch.delenv("MULTICA_GH_PATH", raising=False)
+    assert release.gh() == "gh"
+    monkeypatch.setenv("MULTICA_GH_PATH", r"C:\shims\gh.cmd")
+    assert release.gh() == r"C:\shims\gh.cmd"
+
+
+def test_preflight_stops_when_gh_is_logged_out(monkeypatch, tmp_path):
+    # v0.22.0: a logged-out gh was only noticed after the tag had been pushed
+    import subprocess
+    monkeypatch.setenv("MULTICA_GH_PATH", "gh-proxy")
+
+    def fake_run(*args, cwd=None):
+        if args[0] == "gh-proxy":
+            raise subprocess.CalledProcessError(1, args)
+        return "main" if args[1] == "branch" else ""
+    monkeypatch.setattr(release, "run", fake_run)
+    (tmp_path / "RELEASE-NOTES.md").write_text("# Changelog\n", encoding="utf-8")
+    try:
+        release.preflight("1.2.3", tmp_path)
+    except RuntimeError as exc:
+        assert "GitHub login" in str(exc)
+    else:
+        raise AssertionError("logged-out gh should be rejected before anything is pushed")

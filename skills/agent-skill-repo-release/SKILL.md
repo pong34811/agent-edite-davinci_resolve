@@ -1,7 +1,7 @@
 ---
 name: agent-skill-repo-release
 description: Version, tag, push, and publish skill-repo releases.
-version: 0.1.0
+version: 0.1.1
 author: Hermes
 license: MIT
 metadata:
@@ -28,6 +28,12 @@ current task. Uses `git` and an authenticated `gh` CLI.
 - `gh auth status` logged in. Remotes are `git@github.com:<owner>/<repo>.git`.
 - An explicit user request to push or release. That request is the authorization;
   rewriting a pushed tag still needs its own confirmation.
+
+## This repository (agent-edite-davinci_resolve)
+
+Stop here and follow `AGENTS.md` "Finish of task": `scripts/release.py` bumps
+the patch version, writes `VERSION` and `RELEASE-NOTES.md`, tags, pushes and
+publishes. The manual procedure below is for sister repos without that helper.
 
 ## Procedure
 
@@ -116,8 +122,8 @@ current task. Uses `git` and an authenticated `gh` CLI.
   task's change.
 - `scripts/release.py --publish` refuses unless the tree is fully clean AND
   `HEAD == origin/main`. Push the task's content commit first, then release. A
-  local-only `.mcp.json` (machine paths) blocks the clean check: wrap the release
-  in `git stash push -- .mcp.json` / `git stash pop`; never commit it.
+  local-only `.mcp.json` (machine paths) blocks the clean check: `AGENTS.md`
+  says how to set it aside without `git stash`; never commit it.
 - Another agent session can reset `main` to `origin/main` mid-task (reflog shows
   `reset: moving to origin/main` after a `backup/local-work-*` branch commit).
   Recover your files from that backup branch with `git checkout <sha> -- <paths>`
