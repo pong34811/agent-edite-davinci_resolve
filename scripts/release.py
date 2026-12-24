@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import subprocess
 import sys
@@ -81,6 +82,11 @@ def changes_since_last_tag(root: Path = ROOT) -> str:
     return summarize_changes(run("git", "diff", "--name-status", "-M", last, "HEAD", cwd=root))
 
 
+def gh() -> str:
+    """Multica's gh proxy when it is set; a plain `gh` on PATH may be another, logged-out install."""
+    return os.environ.get("MULTICA_GH_PATH") or "gh"
+
+
 def run(*args: str, cwd: Path = ROOT) -> str:
     result = subprocess.run(args, cwd=cwd, check=True, text=True, capture_output=True,
                             encoding="utf-8", errors="replace")
@@ -107,6 +113,8 @@ def preflight(version: str, root: Path = ROOT) -> None:
         stage = "remote tag"
         if run("git", "ls-remote", "--tags", "origin", f"refs/tags/{tag}", cwd=root):
             raise RuntimeError(f"remote tag already exists: {tag}")
+        stage = "GitHub login"  # checked here because the Release is created after the tag is already pushed
+        run(gh(), "auth", "status", cwd=root)
         stage = "RELEASE-NOTES"
         changelog = (root / "RELEASE-NOTES.md").read_text(encoding="utf-8")
         if len(re.findall(r"(?m)^# Changelog\s*$", changelog)) != 1:
@@ -130,7 +138,7 @@ def publish(version: str, title: str, changelog_entry: str) -> str:
         notes_file.write(f"## 🚀 Release {tag} — {title}\n\n{changelog_entry.split('### รายละเอียด', 1)[1].strip()}\n")
         notes_path = Path(notes_file.name)
     try:
-        run("gh", "release", "create", tag, "--verify-tag", "--latest", "--title", f"{tag} — {title}", "--notes-file", str(notes_path))
+        run(gh(), "release", "create", tag, "--verify-tag", "--latest", "--title", f"{tag} — {title}", "--notes-file", str(notes_path))
     finally:
         notes_path.unlink(missing_ok=True)
     return tag
