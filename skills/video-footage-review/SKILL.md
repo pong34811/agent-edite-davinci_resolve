@@ -1,7 +1,7 @@
 ---
 name: video-footage-review
 description: Review video footage and produce a first-pass edit cutlist.
-version: 0.3.1
+version: 0.3.2
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -20,7 +20,7 @@ For game or channel identification, follow the [game identification evidence con
 
 List all files in the target folder. If the path is a single file, note that — do not assume a folder of clips.
 
-Use `search_files(pattern="*", target="files", path="<folder-path>")`; do not assume the inventory contains multiple clips.
+Use `rg --files "<folder-path>"` (or `ls`); do not assume the inventory contains multiple clips.
 
 ### 2. Get video metadata
 
@@ -99,7 +99,7 @@ ffmpeg -y -i "<video-file>" -vn -acodec pcm_s16le -ar 16000 -ac 1 "<scratch-dir>
 
 ### 5. Transcribe with Whisper
 
-**Pitfall — Whisper is not in the default Python.** On this machine openai-whisper lives in Python 3.12 at `C:/Users/warit/AppData/Local/Programs/Python/Python312/python.exe`. Do not use the default `python` or venv `python` — they will raise `ModuleNotFoundError`.
+**Probe the interpreter first.** Which Python has openai-whisper changes between machines: run `<python> -c "import whisper"` and use the one that works (see [whisper-transcription.md](references/whisper-transcription.md)).
 
 ```bash
 
@@ -109,7 +109,7 @@ ffmpeg -y -i "<video-file>" -vn -acodec pcm_s16le -ar 16000 -ac 1 "<scratch-dir>
 
 
 
-C:/Users/warit/AppData/Local/Programs/Python/Python312/python.exe -c "
+<verified-python> -c "
 
 
 
@@ -174,7 +174,7 @@ for seg in result['segments']:
 
 ### 6. Visually inspect key frames
 
-Use `vision_analyze` on frames at: start (frame_001), ~25% through, ~50%, ~75%, and the last frame. Look for:
+Open these frames with your client's image viewer: start (frame_001), ~25% through, ~50%, ~75%, and the last frame. Look for:
 
 - Visual quality issues (artifacts, corruption, glitches)
 - Scene changes or shot boundaries

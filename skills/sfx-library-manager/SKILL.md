@@ -1,7 +1,7 @@
 ---
-version: 0.1.1
+version: 0.1.2
 name: sfx-library-manager
-description: "จัดการ SFX library — ค้นหา, จัดหมวดหมู่, เปรียบเทียบ, เลือกเสียงที่เหมาะ ใช้เมื่อต้องการหา SFX ที่เข้ากับจังหวะ, ต้องการ知道 library มีไฟล์อะไรบ้าง, ต้องการ compare เสียง 2 ตัว, หรือต้องการแนะนำเสียงสำหรับ context ที่กำหนด"
+description: "จัดการ SFX library — ค้นหา, จัดหมวดหมู่, เปรียบเทียบ, เลือกเสียงที่เหมาะ ใช้เมื่อต้องการหา SFX ที่เข้ากับจังหวะ, ต้องการรู้ว่า library มีไฟล์อะไรบ้าง, ต้องการ compare เสียง 2 ตัว, หรือต้องการแนะนำเสียงสำหรับ context ที่กำหนด"
 ---
 
 # SFX Library Manager
@@ -17,7 +17,7 @@ description: "จัดการ SFX library — ค้นหา, จัดห�
 **เปรียบเทียบก่อนเลือก:** บางครั้งเสียง 2 ตัวคล้ายกัน — ต้องรู้ว่าต่างกันยังไง
 
 ## Library Structure
-ตรวจว่าเข้าถึงคลังได้จริงก่อนใช้ ตัวอย่างด้านล่างเป็นข้อมูลเดิม จำนวนไฟล์อาจเปลี่ยนได้ คำสั่ง `sfx` ในทุกขั้นใช้เฉพาะเมื่อพบเครื่องมือและ action ในรายการ MCP ถ้าไม่มี ให้ตรวจรายชื่อในคลังที่ผู้ใช้ระบุแบบอ่านอย่างเดียว หากไม่พบคลัง ให้เสนอประเภทเสียงกับเวลาโดยไม่เดาชื่อไฟล์ เก็บรายการใน `<footage folder>/_work/<job>/` และแยกไฟล์สำหรับไทม์ไลน์ไว้ใน `<footage folder>/sfx/`
+ตรวจว่าเข้าถึงคลังได้จริงก่อนใช้ ตัวอย่างด้านล่างเป็นข้อมูลเดิม จำนวนไฟล์อาจเปลี่ยนได้ ไม่มีเครื่องมือ `sfx` ให้ตรวจรายชื่อในคลังที่ผู้ใช้ระบุแบบอ่านอย่างเดียว หากไม่พบคลัง ให้เสนอประเภทเสียงกับเวลาโดยไม่เดาชื่อไฟล์ เก็บรายการใน `<footage folder>/_work/<job>/` และแยกไฟล์สำหรับไทม์ไลน์ไว้ใน `<footage folder>/sfx/`
 ```
 Z:\SFX\              — ไฟล์ต้นฉบับ (mp3/wav, 71 ไฟล์)
 Z:\SFX_processed\    — ไฟล์ wav ที่ normalize แล้ว (34 ไฟล์)
@@ -29,19 +29,16 @@ Z:\SFX_processed\    — ไฟล์ wav ที่ normalize แล้ว (34 �
 
 ### Step 1: Scan Library
 
-```python
-sfx(action="scan")
+```bash
+rg --files "Z:/SFX_processed" "Z:/SFX"
 ```
 
-ดู:
-- `total_files` — ไฟล์ทั้งหมด
-- `families` — ตระกูลเสียงที่มี
-- `processed_count` / `raw_count` — แยกจำนวน
+ดูจำนวนไฟล์ ตระกูลเสียง (ดูจากชื่อไฟล์) และแยกไฟล์ processed กับ raw
 
 ### Step 2: Search by Category
 
-```python
-sfx(action="search", params={"category": "success"})
+```bash
+rg --files "Z:/SFX_processed" | rg -i "collect|ding"
 ```
 
 Categories ที่มี:
@@ -81,8 +78,8 @@ Categories ที่มี:
 
 ก่อนเขียน plan ต้องแน่ใจว่าไฟล์มีจริง:
 
-```python
-sfx(action="search", params={"query": "impact"})
+```bash
+rg --files "Z:/SFX_processed" "Z:/SFX" | rg -i "impact"
 ```
 
 ถ้าไม่มีใน list = ห้ามใช้

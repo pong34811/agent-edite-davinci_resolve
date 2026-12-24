@@ -20,8 +20,12 @@ description: "วิเคราะห์ subtitle/transcript สำหรับ
 ### Step 1: ดึง Subtitle
 
 จาก DaVinci Resolve:
+อ่าน subtitle track แบบ read-only (MCP `timeline get_items_in_track` track type `subtitle` หรือ Python API):
 ```python
-timeline.get_transcript(with_timecodes=True)
+fps = float(timeline.GetSetting("timelineFrameRate"))
+zero = timeline.GetStartFrame()
+cues = [((c.GetStart() - zero) / fps, (c.GetEnd() - zero) / fps, c.GetName())
+        for c in timeline.GetItemListInTrack("subtitle", 1) or []]
 ```
 
 จาก SRT file:
@@ -50,7 +54,7 @@ timeline.get_transcript(with_timecodes=True)
 | ตัวเลขสูง, "สุดยอด", "เย้!" | ดีใจ, สำเร็จ |
 | "แต่...", "ปรากฎว่า...", pause | ลุ้น, suspense |
 | "ไม่ผ่าน", "(ร้องไห้)", "พัง" | เสียใจ, ล้มเหลว |
-| "ห๊ะ?!", "อ้าว!", "啥" | ตกใจ, งง |
+| "ห๊ะ?!", "อ้าว!" | ตกใจ, งง |
 | "555", "ตลก", "ขำ" | ตลก |
 | "ขอบคุณ", "รัก", "ซึ้ง" | ซาบซึ้ง |
 

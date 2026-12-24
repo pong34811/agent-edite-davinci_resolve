@@ -4,7 +4,7 @@ This reference repairs a missing link in the imported footage-review skill. Foll
 
 ## Probe the interpreter before a batch
 
-The recorded working openai-whisper interpreter was `C:/Users/warit/AppData/Local/Programs/Python/Python312/python.exe`. This is a historical environment path, not proof it still exists. Through `terminal`, probe that interpreter (or the approved ASR venv) with `-c "import whisper; print(whisper.__file__)"`; do not install into the default Python just because it lacks the module. The default command in this Windows Git Bash environment is `python`, and `pip` may belong to a different interpreter. Use `<verified-interpreter> -m pip` only when installation is actually authorized.
+Probe the approved ASR venv or an installed Python (`py -0p` lists them on Windows) with `-c "import whisper; print(whisper.__file__)"`; do not install into the default Python just because it lacks the module. The default command in this Windows Git Bash environment is `python`, and `pip` may belong to a different interpreter. Use `<verified-interpreter> -m pip` only when installation is actually authorized.
 
 For faster-whisper CUDA, register PyTorch's `torch/lib` or the installed NVIDIA wheel DLL directories before importing ctranslate2/faster-whisper. Probe WhisperModel loading, not only torch.cuda.is_available(). Preserve CPU fallback as an explicit, measured choice; do not promise CUDA works without a real model-load result.
 

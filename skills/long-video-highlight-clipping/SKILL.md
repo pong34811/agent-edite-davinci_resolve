@@ -1,7 +1,7 @@
 ---
 name: long-video-highlight-clipping
 description: Use when cutting highlights from long VODs into Resolve.
-version: 0.2.3
+version: 0.2.4
 ---
 
 # Long-video highlight clipping -> Resolve timelines
@@ -49,7 +49,7 @@ Also load `resolve-rough-cut` (assembly traps, no titles/captions/effects), `res
    - Full run, Katy404 2026-10 (12 lives, about 27 h): `fulltext` for 11 videos took 42 min on the 8 GB RTX. 61 sonnet readers took 30-65 s each, with 6-8 in parallel, starting each video's readers as soon as its transcript finished. The result was 342 proposals, 248 of them `quiet`, and only 36 with confidence >= 0.5. They covered 37 of the 48 approved clips (77%); the misses were mostly action scenes carried by game audio rather than words. Multi-speaker and collab streams gave the most garbled ASR. Rank the human listening by confidence and do not hand over all 342.
    - Parallel readers once wrote helper scripts to the same `%TEMP%` file name (`w.py`) and one overwrote another's output. The reader brief now forbids helper files (use an inline heredoc). Check `%TEMP%` for new `*.py` after each batch.
    - Readers often mislabel H:MM:SS in their summaries; their JSON seconds were right every time. Read the files, not the summaries.
- the brief uses (`<id>-read-NN.md`); a dot/dash mismatch made all three trial readers guess the input file.
+   - Name each pack file with the exact pack id the brief uses (`<id>-read-NN.md`); a dot/dash mismatch made all three trial readers guess the input file.
    - A fixed dB bar for `!!` flagged 89 of 90 minutes on Katy404 v05, because every minute's peak jump is high; flag relative to the stream instead.
 5. Contact sheets of 6 small frames per window via `ffmpeg -ss <t> -i ... -frames:v 1` (fast seek). Do not use Resolve `analyze_bin` for this: it pulls full-res frames. Spot-check that each sheet's burned-in yellow `H:MM:SS` tile timestamps match the window start in its filename (`frames/<id>_*.jpg`); if a sheet is mismatched (e.g., `v06_000180.jpg` labeled `1:06:52–1:10:37` in `KT404 Highlights 2026-11-2`), delete and regenerate it before readers or reviewers inspect it.
 6. Parallel subagents (one per video, max 8 per call) pick clips from a per-video packet; snap cut points to silence (`silencedetect n=-35dB:d=0.4`). The parent verifies subagent output with a schema pytest (keys, category set, length bounds, end <= duration, no overlaps), not their summaries.
@@ -83,7 +83,7 @@ Keep every script a job needs inside the repo, never only in chat or a one-off t
 - Edits to `AGENTS.md` can be blocked by an approval prompt that times out; silence is not consent. Do not retry or route around it via terminal; finish the rest, then tell the user exactly which line is still stale and ask.
 - When the user asks to commit or add something by a name that matches nothing in the repo (e.g. a `Releases` folder), say so and offer the readings (folder, tag, GitHub release) instead of guessing; commit what is unambiguous. Never push or tag without being asked.
 - Git branch: this user wants work committed and pushed on `main` only; do not create feature branches (a feature-branch rule in the repo's `AGENTS.md` is stale once they say so; flag it, since editing that file needs approval). Check `git rev-list --left-right --count origin/main...HEAD` and push with a fast-forward, not a merge commit.
-- Release flow when asked: (in this repo use `scripts/release.py` per `AGENTS.md`, which supersedes the rest of this line) write notes to `Releases/<tag>-<job>.md` (what was added with real counts from files and test output, problems and fixes, what was verified vs not, commit table, how to run next), commit, `git tag -a`, push the tag, then `gh release create <tag> --notes-file <that file>`. Later doc fixes do not move the tag; refresh the page with `gh release edit <tag> --notes-file` and say the tag still points at the old commit.
+- Release flow when asked: use `scripts/release.py` as `AGENTS.md` describes.
 - A bare repeated "go ahead" with nothing pending is not an instruction: say nothing is queued and offer concrete next steps (PR, listening to low-confidence clips, per-timeline gap checks) instead of inventing work.
 
 - Never kill python by image name when a pipeline and a benchmark may both be running; list `Get-CimInstance Win32_Process` command lines via powershell and `Stop-Process -Id`. In git-bash, `taskkill //F` is rejected here; use powershell. Two concurrent GPU jobs silently slow each other, so kill the stale one before benchmarking.
