@@ -321,3 +321,11 @@ def test_intake_does_not_follow_windows_directory_junction(tmp_path):
         assert result['files'][0]['path'].endswith('own.wav')
     finally:
         link.rmdir()  # Removes only this junction, never its target.
+
+
+def test_work_folder_is_not_counted_as_footage(tmp_path):
+    from scripts.prepare_edit import _files
+    (tmp_path / '_work' / 'job').mkdir(parents=True)
+    (tmp_path / '_work' / 'job' / 'audio.wav').touch()
+    (tmp_path / 'camera.mp4').touch()
+    assert [p.name for p in _files(tmp_path, tmp_path / 'out')] == ['camera.mp4']

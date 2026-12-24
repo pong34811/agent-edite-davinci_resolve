@@ -70,7 +70,8 @@ def _files(root, output):
             if _directory_link(entry) or path.resolve() == output:
                 continue
             if entry.is_dir(follow_symlinks=False):
-                if entry.name not in ('.git', '__pycache__'):
+                # _work holds this job's own extracted audio and renders, not footage
+                if entry.name not in ('.git', '__pycache__', '_work'):
                     yield from _files(path, output)
             elif entry.is_file(follow_symlinks=False) and path.suffix.lower() in MEDIA_EXTENSIONS:
                 yield path
