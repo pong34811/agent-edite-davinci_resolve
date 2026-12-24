@@ -1,7 +1,7 @@
 ---
 name: vtuber-cover-source-video
 description: Build YouTube covers from video, character-free background.
-version: 0.1.1
+version: 0.1.2
 author: Hermes
 license: MIT
 metadata:
@@ -44,7 +44,7 @@ python skills/vtuber-cover-source-video/scripts/character_free_bg.py --source "<
 - `scan` → JSON ต่อ sample: `frame`, `bbox`, `left`, `right`, `both` (=left+right) เลือก `both` มากสุด
 - `crop --side L|R|LR` → PNG ของช่องที่ไม่มีตัวละคร; `LR` = ซ้าย+ขวาจากเฟรมเดียวกันต่อกัน
 - hair mask: `B > R+70 and B > G+70`; นับเป็นโมเดลได้ก็ต่อเมื่อ bbox สูง > 400 px และ y0 < 200
-- `--pad` (default 10 px) ระยะเว้นรอบ bbox; `--fps` (default 30)
+- `--pad` (default 10 px) ระยะเว้นรอบ bbox; `--fps` (ไม่ใส่ = อ่านจากไฟล์ต้นทาง)
 - ฉากหลัง: ห้องนอน L|R ใช้ blur 2; หน้าคอมเมนต์ใช้ blur 8 ตามที่ช่องอนุมัติไว้
 
 ## Procedure

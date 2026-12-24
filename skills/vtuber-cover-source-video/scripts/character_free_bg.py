@@ -22,6 +22,7 @@ import json
 import subprocess
 import sys
 import tempfile
+from fractions import Fraction
 from pathlib import Path
 
 import numpy as np
@@ -49,7 +50,14 @@ def model_bbox(a: np.ndarray) -> tuple[int, int, int, int] | None:
     return x0, y0, x1, y1
 
 
-def extract_frame(source: str, frame: int, dest: Path, fps: float = 30.0) -> Path:
+def source_fps(source: str) -> float:
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                          "stream=r_frame_rate", "-of", "csv=p=0", source],
+                         check=True, capture_output=True, text=True).stdout
+    return float(Fraction(out.split()[0].strip(",")))
+
+
+def extract_frame(source: str, frame: int, dest: Path, fps: float) -> Path:
     dest.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{frame / fps:.4f}",
                     "-i", source, "-frames:v", "1", str(dest)], check=True)
@@ -117,7 +125,7 @@ def cmd_crop(args: argparse.Namespace) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--source", required=True)
-    ap.add_argument("--fps", type=float, default=30.0)
+    ap.add_argument("--fps", type=float, help="default: read from the source")
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("scan")
     s.add_argument("--around-frame", type=int, required=True)
@@ -130,6 +138,7 @@ def main() -> int:
     c.add_argument("--pad", type=int, default=10)
     c.add_argument("--out", required=True)
     args = ap.parse_args()
+    args.fps = args.fps or source_fps(args.source)
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace")
     return cmd_scan(args) if args.cmd == "scan" else cmd_crop(args)

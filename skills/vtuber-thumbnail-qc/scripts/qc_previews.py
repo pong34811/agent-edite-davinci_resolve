@@ -92,12 +92,14 @@ def main() -> None:
     args.out.mkdir(parents=True, exist_ok=True)
 
     report, feed, written = [], [], []
-    for path in args.images:
+    stems = [p.stem.lower() for p in args.images]
+    for number, path in enumerate(args.images, 1):
         with Image.open(path) as raw:
             info = tech(path, raw)
             im = ImageOps.exif_transpose(raw).convert("RGB")
         report.append(info)
-        stem = path.stem
+        # v1/cover.jpg and v2/cover.jpg would otherwise overwrite each other's previews
+        stem = path.stem if stems.count(path.stem.lower()) == 1 else f"{number}_{path.stem}"
 
         mobile = hstack([label(scaled(im, 0.10), "10%"), label(scaled(im, 0.20), "20%")])
         gray = ImageOps.grayscale(scaled(im, 0.33)).convert("RGB")

@@ -1,7 +1,7 @@
 ---
 name: vtuber-thumbnail-qc
 description: QC Thai VTuber YouTube thumbnails with scored fix lists.
-version: 0.1.2
+version: 0.1.3
 author: Hermes
 metadata:
   hermes:
