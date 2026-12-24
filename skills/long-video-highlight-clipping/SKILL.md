@@ -1,12 +1,12 @@
 ---
 name: long-video-highlight-clipping
 description: Use when cutting highlights from long VODs into Resolve.
-version: 0.2.2
+version: 0.2.3
 ---
 
 # Long-video highlight clipping -> Resolve timelines
 
-> **In this repo:** pipeline code is `scripts/highlight/` (was `work/*.py`), tests `tests/highlight/`, job folders `<footage folder>/_work/<job>/`, outside this repository (`HIGHLIGHT_JOB` points at its `job.json`), job prompt template `docs/highlight/prompt-template.md`, wiki `docs/highlight/wiki/`. Older wording that says `work/`, `prompt.md` or `llm_wiki/` means these paths.
+Use `scripts/highlight/` for code, `tests/highlight/` for tests and `docs/highlight/prompt-template.md` for the brief. For a quick shortlist see `livestream-highlight-clipping`. For interactive vertical selection see `shorts`.
 
 Start from the one-page `highlight` skill (map, steps, `pipeline.py status`); this file holds the details and traps.
 
@@ -16,7 +16,7 @@ Also load `resolve-rough-cut` (assembly traps, no titles/captions/effects), `res
 
 ## Always-on rules
 
-- Nothing channel- or folder-specific is hardcoded in plans or prompts. The input folder changes often and other channels exist. Put every changeable value (INPUT_DIR, CHANNEL, JOB, WORK_DIR, clip min/max seconds, categories, clips per video, aspect, language, approval mode) in ONE variables table at the top of a `prompt.md`; the plan and scripts read from it. Footage facts (count, codec, fps, duration, clip ids) are read live from ffprobe/Resolve, never copied into docs: they are stale on the next job.
+- Set `HIGHLIGHT_JOB` to the absolute path of `<footage folder>/_work/<job>/job.json`. Put channel, input folder, job name, clip limits, categories, language and review preferences there. `config.py` derives `WORK_DIR` from the file's parent. Check inventory, codec, fps, duration and Resolve IDs live each time.
 - Assign `source_id` as `v01..vNN` by sorted filename and store the mapping in `inventory.json`; never match substrings of filenames. Filenames contain Thai, full-width brackets and bars: glob with `pathlib`, pass paths to subprocess as list args (no shell).
 - Source files in the input folder are never edited or deleted; resolve `WORK_DIR` from the current variables table once and put all job artifacts there. If it already includes the channel and job, do not append them again.
 - Separate a prompt-update request from execution: change only the requested job variables until the user asks to run. When running an existing pipeline, reuse its implementation and test it against the new job rather than recreating the plan's already-implemented code tasks. Keep progress per job: a reusable plan's old completion ledger does not establish completion for new footage.
@@ -54,6 +54,7 @@ Also load `resolve-rough-cut` (assembly traps, no titles/captions/effects), `res
 5. Contact sheets of 6 small frames per window via `ffmpeg -ss <t> -i ... -frames:v 1` (fast seek). Do not use Resolve `analyze_bin` for this: it pulls full-res frames. Spot-check that each sheet's burned-in yellow `H:MM:SS` tile timestamps match the window start in its filename (`frames/<id>_*.jpg`); if a sheet is mismatched (e.g., `v06_000180.jpg` labeled `1:06:52–1:10:37` in `KT404 Highlights 2026-11-2`), delete and regenerate it before readers or reviewers inspect it.
 6. Parallel subagents (one per video, max 8 per call) pick clips from a per-video packet; snap cut points to silence (`silencedetect n=-35dB:d=0.4`). The parent verifies subagent output with a schema pytest (keys, category set, length bounds, end <= duration, no overlaps), not their summaries.
     - Opening-frame & visual-action check: inspect contact sheet tiles before approving a candidate; reject or down-rank windows sitting on champion-select/loadout screens (even at loudness score `1.00`), opening on chat/Discord windows, or carrying static visuals during storytelling unless the channel explicitly requests pure talk clips.
+    - In Multica collect long stages and review results in the same run. The notification instructions below apply only to other clients.
     - Antigravity mapping: `delegate_task` -> `invoke_subagent` (`TypeName: "self"`, one per video, max 8 per call; pass the brief text as `Prompt` and the exact `HIGHLIGHT_JOB` export inside it). Hermes `terminal` background/`notify` -> `run_command` for long stages; the system notifies on completion, so do not poll. Load other skills by reading `skills/<name>/SKILL.md` directly rather than reporting them missing.
    - Batched Whisper returns coarse ~30 s segments with little timing precision, so reviewers place cut points only approximately and `snap.py` often returns the time unchanged. Tell reviewers to flag low-confidence clips in their reply and surface those ids to the user in the final report; do not present the clip list as verified content.
    - Do not trust filenames or titles for category: a stream titled for one game can contain another. Let reviewers categorise from transcript plus contact sheet.

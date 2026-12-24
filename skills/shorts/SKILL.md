@@ -1,4 +1,5 @@
 ---
+version: 0.1.1
 name: shorts
 description: >
   Interactive longform-to-shortform video creator. Extracts viral-ready short clips
@@ -25,36 +26,28 @@ them for approval, snap boundaries to natural audio cut points, and render premi
 vertical videos with animated captions.
 
 ## Pre-Flight
+Use this workflow for interactive vertical selection. For a VOD folder start with `highlight`. In Resolve jobs use steps 1–7 for analysis only, then hand the approved ranges to the editor. Steps 8–10 are for separately requested standalone production only. Never render without explicit instruction.
 
-Before starting, locate the project root:
-```bash
-# Try common locations in priority order
-SHORTS_ROOT=""
-for dir in "$HOME/.claude/skills/shorts" "$HOME/.claude/skills/claude-shorts" "$HOME/claude-shorts" "$(pwd)"; do
-    if [ -f "$dir/SKILL.md" ]; then
-        SHORTS_ROOT="$dir"
-        break
-    fi
-done
-if [ -z "$SHORTS_ROOT" ]; then
-    echo "ERROR: shorts skill project root not found. Please run from the project directory or install with install.sh"
-fi
-```
+Read `resolve-project-media-storage` first. From the repository root set `WORK_DIR` to the verified absolute `<footage folder>/_work/<job>` path. Stop if the footage location is unknown or unwritable.
 
-Set up the temp directory (configurable via `SHORTS_TMP` environment variable):
 ```bash
-SHORTS_TMP="${SHORTS_TMP:-/tmp/claude-shorts}"
+export SHORTS_ROOT="$PWD/skills/shorts"
+export SHORTS_TMP="${WORK_DIR:?Set the verified job folder}/shorts"
 mkdir -p "$SHORTS_TMP/clips"
 ```
+
+Check that the chosen Python imports `faster_whisper`. Before standalone rendering verify Remotion resolves from `$SHORTS_ROOT/remotion`. A package manifest alone does not install dependencies. If missing, return the approved ranges and report the gap.
 
 ## 10-Step Interactive Pipeline
 
 ### Step 1: PREFLIGHT
 
-Run safety checks on the input video:
+For analysis alone (skip the standalone preflight), verify readable media, timestamps, the selected Python and free space on the job volume. Use an existing timed transcript if ASR is unavailable. Skip the standalone preflight and GPU detection when reviewing supplied text.
+
+For standalone production the Bash preflight also requires a Unix-style venv and Remotion. Its disk check measures /tmp, so check the actual destination with `df -h "$SHORTS_TMP"` too:
 
 ```bash
-bash "$SHORTS_ROOT/scripts/preflight.sh" INPUT_FILE [OUTPUT_DIR]
+bash "$SHORTS_ROOT/scripts/preflight.sh" INPUT_FILE "$SHORTS_TMP/exports"
 ```
 
 If preflight fails, report errors and stop. If warnings exist, report them and ask
@@ -77,7 +70,7 @@ VENV="$HOME/.video-skill"
 source "$VENV/bin/activate"
 
 python3 "$SHORTS_ROOT/scripts/transcribe.py" INPUT_FILE \
-    --output $SHORTS_TMP/transcript.json
+    --output "$SHORTS_TMP/transcript.json"
 ```
 
 Output is dual-format JSON:
@@ -91,7 +84,7 @@ Report to user: transcription time, word count, language detected.
 Auto-detect whether the video is talking-head, screen recording, or podcast:
 ```bash
 python3 "$SHORTS_ROOT/scripts/detect_content.py" INPUT_FILE \
-    --output $SHORTS_TMP/content_type.json
+    --output "$SHORTS_TMP/content_type.json"
 ```
 
 Report detected type to user. Ask if they want to override.
@@ -103,7 +96,7 @@ Report detected type to user. Ask if they want to override.
 
 Read the full transcript directly:
 ```
-Read $SHORTS_TMP/transcript.json
+Read "$SHORTS_TMP/transcript.json"
 ```
 
 Also load the scoring rubric:
@@ -166,7 +159,7 @@ After user selects segments:
 
 Write approved segments to:
 ```bash
-cat > $SHORTS_TMP/approved_segments.json << 'EOF'
+cat > "$SHORTS_TMP/approved_segments.json" << 'EOF'
 {
   "segments": [
     {
@@ -192,10 +185,10 @@ or mid-sentence:
 
 ```bash
 python3 "$SHORTS_ROOT/scripts/snap_boundaries.py" \
-    --segments $SHORTS_TMP/approved_segments.json \
-    --transcript $SHORTS_TMP/transcript.json \
+    --segments "$SHORTS_TMP/approved_segments.json" \
+    --transcript "$SHORTS_TMP/transcript.json" \
     --input-video INPUT_FILE \
-    --output $SHORTS_TMP/snapped_segments.json
+    --output "$SHORTS_TMP/snapped_segments.json"
 ```
 
 The script:
@@ -218,15 +211,15 @@ Extract each snapped segment via FFmpeg stream copy (near-instant, lossless).
 Use the snapped start/end times from `$SHORTS_TMP/snapped_segments.json`:
 ```bash
 ffmpeg -y -ss START -to END -i INPUT_FILE -c copy \
-    $SHORTS_TMP/clips/clip_01.mp4
+    "$SHORTS_TMP/clips/clip_01.mp4"
 ```
 
 Compute reframe coordinates for each clip:
 ```bash
 python3 "$SHORTS_ROOT/scripts/compute_reframe.py" \
-    --clips-dir $SHORTS_TMP/clips/ \
+    --clips-dir "$SHORTS_TMP/clips/" \
     --content-type CONTENT_TYPE \
-    --output $SHORTS_TMP/reframe.json
+    --output "$SHORTS_TMP/reframe.json"
 ```
 
 Report to user: clips extracted, content type per clip, reframe strategy.
@@ -236,12 +229,12 @@ Report to user: clips extracted, content type per clip, reframe strategy.
 Render all snapped segments with the selected caption style:
 ```bash
 node "$SHORTS_ROOT/remotion/render.mjs" \
-    --segments $SHORTS_TMP/snapped_segments.json \
-    --reframe $SHORTS_TMP/reframe.json \
-    --captions $SHORTS_TMP/transcript_cleaned.json \
+    --segments "$SHORTS_TMP/snapped_segments.json" \
+    --reframe "$SHORTS_TMP/reframe.json" \
+    --captions "$SHORTS_TMP/transcript_cleaned.json" \
     --style STYLE \
-    --clips-dir $SHORTS_TMP/clips/ \
-    --output-dir $SHORTS_TMP/render/
+    --clips-dir "$SHORTS_TMP/clips/" \
+    --output-dir "$SHORTS_TMP/render/"
 ```
 
 The render script:
@@ -257,9 +250,9 @@ Report progress to user as each segment renders.
 Export rendered shorts with platform-specific encoding:
 ```bash
 bash "$SHORTS_ROOT/scripts/export.sh" \
-    --input-dir $SHORTS_TMP/render/ \
+    --input-dir "$SHORTS_TMP/render/" \
     --platform PLATFORM \
-    --output-dir ./shorts/
+    --output-dir "$SHORTS_TMP/exports/"
 ```
 
 Platform encoding specs:
@@ -282,7 +275,7 @@ Present final summary table:
 
 **Post-export validation:** Run validation on all exported files:
 ```bash
-bash "$SHORTS_ROOT/scripts/validate.sh" --output-dir ./shorts/
+bash "$SHORTS_ROOT/scripts/validate.sh" --output-dir "$SHORTS_TMP/exports/"
 ```
 
 Checks: file is playable, resolution is 1080x1920, audio track exists and isn't silent,
@@ -296,7 +289,7 @@ or re-exported before delivery.
 2. **Always present segments for approval** — never auto-render without user confirmation
 3. **Always report costs** — Remotion rendering is free (local), only potential cost is GPU power
 4. **Handle errors gracefully** — if any step fails, report the error and suggest fixes
-5. **Clean up on success** — offer to delete $SHORTS_TMP/ after export
+5. Preserve job files and source footage. Do not delete the job directory.
 6. **Respect the user's choices** — if they say "re-analyze", go back to Step 4
 7. **Stream copy for extraction** — never re-encode when cutting segments (use -c copy)
 8. **One segment at a time** for progress reporting during render
@@ -324,7 +317,7 @@ These defaults work well for most content. Offer alternatives when the user has 
 | Silence detection | enabled | `--no-silence` | Faster processing, word-boundary-only snapping |
 | Score threshold | 60 | (SKILL.md instruction) | Lower for longer videos with fewer highlights |
 | Segment duration | 15-55s | (SKILL.md instruction) | Adjust per platform (TikTok prefers 21-34s) |
-| Temp directory | `/tmp/claude-shorts/` | `SHORTS_TMP` env var | Systems with limited /tmp space |
+| Temp directory | `$WORK_DIR/shorts` | `SHORTS_TMP` | Keep under the job folder |
 | Export platform | `all` | `--platform youtube` | Single-platform targeting |
 
 ## Error Recovery
@@ -332,4 +325,4 @@ These defaults work well for most content. Offer alternatives when the user has 
 - **Transcription fails**: Check venv activation, try `--model small` for less VRAM
 - **Remotion render fails**: Check `cd remotion && npm install`, verify node_modules exists
 - **Export fails**: Check FFmpeg version (`ffmpeg -version`), try CPU encoding if NVENC fails
-- **Out of disk space**: Clean $SHORTS_TMP/, check with `df -h /tmp`
+- **Out of disk space**: Check free space with `df -h "$WORK_DIR"` and pause if insufficient.

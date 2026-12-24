@@ -1,7 +1,7 @@
 ---
 name: gif-search
 description: "Search/download GIFs from Tenor via curl + jq."
-version: 1.1.0
+version: 1.1.1
 author: Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -15,7 +15,7 @@ metadata:
 
 # GIF Search (Tenor API)
 
-Search and download GIFs directly via the Tenor API using curl. No extra tools needed.
+Check for both `curl` and `jq` on PATH and a configured Tenor key without printing it. If unavailable, return search terms and timing suggestions. For timeline assets set `GIF_DIR` to the verified `<footage folder>/gif/` directory before downloading.
 
 ## When to use
 
@@ -33,7 +33,7 @@ Get a free API key at https://developers.google.com/tenor/guides/quickstart — 
 
 ## Prerequisites
 
-- `curl` and `jq` (both standard on macOS/Linux)
+- Bash examples require curl and jq. Check with `command -v curl && command -v jq`.
 - `TENOR_API_KEY` environment variable
 
 ## Search for GIFs
@@ -51,7 +51,7 @@ curl -s "https://tenor.googleapis.com/v2/search?q=nice+work&limit=3&key=${TENOR_
 ```bash
 # Search and download the top result
 URL=$(curl -s "https://tenor.googleapis.com/v2/search?q=celebration&limit=1&key=${TENOR_API_KEY}" | jq -r '.results[0].media_formats.gif.url')
-curl -sL "$URL" -o celebration.gif
+curl -fsSL "$URL" -o "${GIF_DIR:?Set the job GIF directory}/celebration.gif"
 ```
 
 ## Get Full Metadata

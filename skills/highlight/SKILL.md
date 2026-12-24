@@ -1,10 +1,17 @@
 ---
 name: highlight
 description: Entry point for finding the interesting moments in long livestream/VOD files (2-3 h mp4, Thai audio) and turning them into one Resolve timeline per clip. Use when the user runs /highlight, gives a footage folder and asks to find highlights, "หาช่วงน่าสนใจ", "ตัดไฮไลต์", or asks to resume a highlight job. Works the same in Claude Code, Codex and Hermes.
-version: 0.4.0
+version: 0.4.1
 ---
 
 # /highlight
+## Which workflow fits?
+
+- Start or resume a VOD folder here. Use the full transcript alongside audio peaks to catch quiet jokes.
+- Open `long-video-highlight-clipping` for scoring, ASR checks, reviewer validation and timeline boundaries.
+- Use `livestream-highlight-clipping` as a quick checklist for shortlist-only transcription. It can miss quiet setups.
+- Use `shorts` for interactive vertical clip selection. In Resolve jobs hand approved ranges to the editor and stop before external assembly.
+
 
 ```
  footage folder (sources untouched)                 <footage folder>/_work/<job>/
@@ -31,15 +38,12 @@ export PYTHONIOENCODING=utf-8                                                   
 python pipeline.py status
 ```
 No job.json yet: follow `skills/new-channel-job-setup/SKILL.md` (ask the user's open questions ONCE), copy the spec below, then `python pipeline.py inventory`.
-GPU: run `python tools/gpu_smoke.py` once before `fulltext` (CUDA DLLs on Windows: `gpu_env.setup()`).
+Before ASR, check the interpreter with `python -c "import faster_whisper"`. On Windows try `py -3.13` if the repo venv lacks it. Use the same working interpreter for every stage, including `python tools/gpu_smoke.py` before transcription. An import alone does not verify GPU support.
 
 ## Steps
 1. **Status.** `python pipeline.py status [ids]`. Do what NEXT says, then run it again after each step. Never redo a stage whose files exist unless its inputs changed. `fulltext`, `readpacks`, `readbriefs`, `proposals`, `packets` and `status` accept video ids, so you can work on one video (`fulltext v01`).
    - **Redoing a video that already has an approved `review/<id>.json`** (status prints a NOTE): ask the user first. Archive the file as `review/<id>.v1.json` before the reviewer writes a new one. Its timelines already exist, so new clips need new names or the `_bak` replacement pattern from `long-video-highlight-clipping`.
-   - **Long stages** (`features`, `fulltext`) run in the background:
-     - Claude Code: Bash `run_in_background`.
-     - Hermes: terminal background/`notify`.
-     - Codex: `nohup <cmd> > <WORK_DIR>/<stage>.log 2>&1 &`, then read the log.
+   - For long stages (`features`, `fulltext`) keep resumable output and logs under `WORK_DIR`. In Multica wait for completion in this run and check status before handing off. Outside Multica use background execution only if the client can collect the result.
 2. **Cheap signals.** `features`, then `shortlist` (loudness windows). Footage on `G:/My Drive`: set `DEMUX_WORKERS` 1-2 first.
 3. **Whole transcript.** `fulltext` (background; about 34x realtime on the 8 GB RTX, so a 3 h stream takes about 5 min). If repo `.venv` lacks `faster-whisper` or CUDA DLLs, run with base system Python (e.g. `Python313`) where CUDA libraries are installed. Cloud drive reads add latency (~45 min for 14 streams). It writes `transcripts/<id>.fulltext.txt`: `[H:MM:SS] text   [ends s]`.
 4. **Readers.** `readpacks` then `readbriefs`. If `docs/channels/<channel>-games.md` exists, read the game glossary first and pass it into `briefs.run_readers(..., hint=...)` (or append to the brief context) so readers catch garbled game nouns. Assign packs explicitly per subagent/member before `@everyone` calls so packs are not duplicated or skipped. Spawn one subagent per pack with the prompt `Read <WORK_DIR>/review/<pack>.brief.md and follow it exactly.` Run up to 8 at a time. Then `proposals`; it prints rejected items (quote not in the pack, bad order/length) and missing packs.

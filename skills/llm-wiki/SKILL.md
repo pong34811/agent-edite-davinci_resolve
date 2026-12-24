@@ -1,7 +1,7 @@
 ---
 name: llm-wiki
 description: "Karpathy's LLM Wiki: build/query interlinked markdown KB."
-version: 2.2.0
+version: 2.2.1
 author: Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -37,10 +37,12 @@ Use this skill when the user:
 
 **Location:** Set via `WIKI_PATH` environment variable (e.g. in `${HERMES_HOME:-~/.hermes}/.env`).
 
-If unset, defaults to `~/wiki`.
+For highlight work set `WIKI_PATH` to the absolute path of `docs/highlight/wiki/` from this checkout. Read its `AGENTS.md`, then `wiki/index.md`, `wiki/overview.md` and recent `wiki/log.md` entries. Preserve existing raw sources and append corrections to the log. Skip generic initialization, sync and layout examples for this vault. Keep job transcripts and reports under `<footage folder>/_work/<job>/`.
+
+For other vaults confirm the destination before writing.
 
 ```bash
-WIKI="${WIKI_PATH:-$HOME/wiki}"
+WIKI="${WIKI_PATH:?Set the verified vault root}"
 ```
 
 The wiki is just a directory of markdown files — open it in Obsidian, VS Code, or
@@ -78,7 +80,7 @@ When the user has an existing wiki, **always orient yourself before doing anythi
 ③ **Scan recent `log.md`** — read the last 20-30 entries to understand recent activity.
 
 ```bash
-WIKI="${WIKI_PATH:-$HOME/wiki}"
+WIKI="${WIKI_PATH:?Set the verified vault root}"
 # Orientation reads at session start
 read_file "$WIKI/SCHEMA.md"
 read_file "$WIKI/index.md"
@@ -98,7 +100,7 @@ at hand before creating anything new.
 
 When the user asks to create or start a wiki:
 
-1. Determine the wiki path (from `$WIKI_PATH` env var, or ask the user; default `~/wiki`)
+1. Confirm the vault root in `WIKI_PATH` and apply its local schema first.
 2. Create the directory structure above
 3. Ask the user what domain the wiki covers — be specific
 4. Write `SCHEMA.md` customized to the domain (see template below)
@@ -436,7 +438,7 @@ ob login --email <email> --password '<password>'
 ob sync-create-remote --name "LLM Wiki"
 
 # Connect the wiki directory to the vault
-cd ~/wiki
+cd "${WIKI_PATH:?Set the verified vault root}" || exit 1
 ob sync-setup --vault "<vault-id>"
 
 # Initial sync
@@ -471,7 +473,7 @@ systemctl --user enable --now obsidian-wiki-sync
 sudo loginctl enable-linger $USER
 ```
 
-This lets the agent write to `~/wiki` on a server while you browse the same
+This lets the agent write to the selected vault on a server while you browse the same
 vault in Obsidian on your laptop/phone — changes appear within seconds.
 
 ## Vaults That Carry Their Own AGENTS.md

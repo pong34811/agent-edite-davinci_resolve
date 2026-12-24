@@ -1,7 +1,7 @@
 ---
 name: youtube-downloader
 description: "Download YouTube videos and playlists with yt-dlp."
-version: 1.2.0
+version: 1.2.1
 author: Hermes Agent
 license: MIT
 platforms: [windows, linux, macos]
@@ -23,7 +23,7 @@ Use the project Python CLI for downloading individual YouTube videos with yt-dlp
 - Entry points: `python downloader.py` (compatibility shim) and installed `download` command.
 - Code lives in `youtube_downloader/` package; CLI is `youtube_downloader.cli.main`.
 - Runtime dependency: `yt-dlp`. Python 3.10+.
-- Output: MP4 merge, best video up to 1080p, saved under output folder.
+- Verify the wrapper with `Get-Command download` or locate its actual script first. Having yt-dlp alone does not provide the queue commands. For editing jobs confirm the destination with the user, run from `<footage folder>/_work/<job>/` so queue state stays there, and set the output directory explicitly to the footage folder. Use an absolute wrapper path in the examples below.
 - Batch limit: up to 22 unique HTTP(S) YouTube URLs per run; playlist URLs expand to individual videos before limit/dedup/queue.
 - Queue state: `.download_queue.json` in working directory. `--resume` resumes pending/failed items in original output folder. See `references/queue-format.md` for schema.
 - Cookies: do not read a browser cookie store or use account credentials unless the user explicitly authorizes cookie-based access for this download. Prefer public, unauthenticated access. A `cookies.txt` file may contain session secrets; never print, copy, stage, or expose it.
@@ -66,7 +66,7 @@ Use the project Python CLI for downloading individual YouTube videos with yt-dlp
 ## Pitfalls
 
 - Existing queue blocks new batch. CLI prompts "Found unfinished download session... Resume? [Y/n]". In headless mode, clear queue or use `--resume`. Clear by removing `.download_queue.json`.
-- Long downloads time out terminal tool. CLI streams progress continuously; use generous timeout or background run. If timeout occurs, re-run `--resume` — queue persists and download resumes at byte offset.
+- In Multica wait for the download in the current run. On interruption verify the queue destination before resuming.
 - Playlist expansion happens before validation. Validation errors after expansion are per-video, not per-playlist URL.
 - Video unavailable errors are permanent for that session. yt-dlp reports `ERROR: [youtube] <id>: Video unavailable`. Queue marks item `failed`. Re-trying will fail again unless video becomes available.
 - Do not enable browser-cookie extraction as an automatic fallback. If public access fails and the user has not explicitly approved cookie access, stop and ask before using account credentials.

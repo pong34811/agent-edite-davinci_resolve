@@ -1,11 +1,12 @@
 ---
+version: 0.1.1
 name: livestream-highlight-clipping
 description: Use when cutting stream VOD highlights into timelines.
 ---
 
 # Livestream Highlight Clipping
 
-> **In this repo:** pipeline code is `scripts/highlight/` (was `work/*.py`), tests `tests/highlight/`, job folders `<footage folder>/_work/<job>/`, outside this repository (`HIGHLIGHT_JOB` points at its `job.json`), job prompt template `docs/highlight/prompt-template.md`, wiki `docs/highlight/wiki/`. Older wording that says `work/`, `prompt.md` or `llm_wiki/` means these paths.
+Start with `highlight` and set `HIGHLIGHT_JOB` to the absolute path of `<footage folder>/_work/<job>/job.json`. Run `python pipeline.py status` from `scripts/highlight/`. Use this checklist for a fast shortlist. For quiet dialogue use the whole-stream pass in `highlight`, for detailed validation use `long-video-highlight-clipping`, and for interactive vertical selection use `shorts`.
 
 Class of task: a folder of multi-hour stream VODs -> inventory -> 30s-3min highlight candidates (gameplay, fun, meme) -> one DaVinci Resolve timeline per clip. Funnel pipeline: cheap audio scoring, shortlist-only transcription, parallel review, then timelines. User communicates in Thai; write the final report in Thai. Deliverable is assembled timelines only (see `resolve-rough-cut`: no titles/captions/music/effects/grading unless asked).
 
@@ -27,6 +28,6 @@ Class of task: a folder of multi-hour stream VODs -> inventory -> 30s-3min highl
 
 - Avoid Resolve `analyze_bin` for shot finding on hours of 1080p+: it extracts full-res frames. Use small ffmpeg contact sheets with input-seek (`-ss` before `-i`).
 - Plain loudness ranking surfaces BGM stingers; combine it with jump and speech-ratio features.
-- Long jobs (transcription) run as background processes with notify and resumable per-span output, never as a foreground call.
+- Save resumable per-span results under the job folder. In Multica wait for the transcription and verify its output before returning.
 - Execution split: script-writing tasks are tightly coupled, do them natively; use subagents only for the parallel review pass.
 - Overlaps heavily with `long-video-highlight-clipping`, which carries the tested details (batched Whisper, Windows CUDA DLL fix, shortlist sizing, repeated-char hallucination cleanup, tooling pitfalls). Load that one first; this file is the shorter order-of-work view. Feature weights and loudnorm settings are starting points to tune.

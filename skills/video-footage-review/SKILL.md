@@ -1,7 +1,7 @@
 ---
 name: video-footage-review
 description: Review video footage and produce a first-pass edit cutlist.
-version: 0.3.0
+version: 0.3.1
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -56,6 +56,7 @@ Extract one frame every N seconds (10s is a good default for a first pass; use 5
 
 
 
+# Set <scratch-dir> to <footage folder>/_work/<job> after checking resolve-project-media-storage.
 mkdir -p "<scratch-dir>/frames"
 
 

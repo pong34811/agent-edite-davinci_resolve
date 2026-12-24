@@ -6316,7 +6316,7 @@
       "path": "skills/gif-search/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "60780ed24c53e2e01f14f6e728e1f6c220b3cf8e8dd0df6d1c5fb72091cf3c5a"
+      "sha256": "1cd292f6c809e3a4275f20f8656ce2cf9336d0f22f72d8332408b0ba996dc616"
     },
     {
       "path": "skills/glassmorphism/README.md",
@@ -6418,7 +6418,7 @@
       "path": "skills/highlight/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "90ec4a5a6fc95e59e6b8470e7afd717b6d9e02c234ab8c99a9da1e612ae05f3f"
+      "sha256": "b5344b3bd484260aa0cf3716e4b1137c52126ebeaedc7700a3afc3151296186a"
     },
     {
       "path": "skills/highlight/references/qc-retro-per-game.md",
@@ -9762,13 +9762,13 @@
       "path": "skills/livestream-highlight-clipping/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "7f767f74f603c9fdf2f54e9915350cfb1e0cc32cc811e5ed1a476b9c83cd949c"
+      "sha256": "38827c25184f4a31576ceef9ffe38b87957b6db33989813e19889fd80309d1a4"
     },
     {
       "path": "skills/llm-wiki/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "e3fadc3e4fe28317e816e5a18a83f6206e7bc6faf5810711e12aee1f7e6573f6"
+      "sha256": "c3ff95fd8c1866549e501265d67d60c94b3f4263688cc93d49ccd21c8f2b6f3f"
     },
     {
       "path": "skills/llm-wiki/scripts/lint_vault.py",
@@ -9798,7 +9798,7 @@
       "path": "skills/long-video-highlight-clipping/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "0ad437004c4f2bdac354928cf07b2ec65f0a46ea59e9052731c988820406b92b"
+      "sha256": "d7b9970e4d52dd02e2ed796df80d2e27563973a82a74c847e7a91d68a89f6382"
     },
     {
       "path": "skills/long-video-highlight-clipping/templates/reviewer_brief.md",
@@ -11965,7 +11965,7 @@
       "path": "skills/sfx-library-manager/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "b1a1e084289045501e17fa549c868032fbf475b0f2f96da7c827834a04462fff"
+      "sha256": "4d3b970e46f65b95039dbafbd05146ea5abb7a896b8d9e15475b916a65df803b"
     },
     {
       "path": "skills/sfx-library-manager/evals/evals.json",
@@ -11977,7 +11977,7 @@
       "path": "skills/sfx-story-analyzer/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "88f64e79fd1fe99ce5dd4dce901e826ece9447ea56f02fc7bb3fac2f2bd9c820"
+      "sha256": "98df0e78cbae49aa8c56992a74e2304108e8c36a0e8423b7d28c8d8c85ad2de3"
     },
     {
       "path": "skills/sfx-story-analyzer/evals/evals.json",
@@ -12115,7 +12115,7 @@
       "path": "skills/shorts/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "35cbb04c082101b00839468f7d028575e23bc99084dfdb3dd4cefcbc6294b0dc"
+      "sha256": "47c255035f7d8282c642cce346098d6a5d335bb35879e82e0815239fd15022e0"
     },
     {
       "path": "skills/shorts/install.sh",
@@ -13289,7 +13289,7 @@
       "source_sha256": "c16281a4c076ae438c85398705767c2c4eaa60c9c6273fd8222d3781b5aa0e41",
       "kind": "editing_skill",
       "local_amendment": "Hermes search_files inventory instead of ls; supplied missing Whisper reference.",
-      "sha256": "49c194be230f59b5f80a11960df1113ca933a491afcefd00b51bfa8b1578d8d3"
+      "sha256": "b2ec4661d63c91a48d183da4a1b42ff50f96b362a143504ced78c68bca6b0ae8"
     },
     {
       "path": "skills/video-footage-review/references/game-identification.md",
@@ -13523,7 +13523,7 @@
       "path": "skills/youtube-content/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "9b33ad4af251dcc8a33c4e49296579539bc24c5af1023ab6d2571a5fcc803c91"
+      "sha256": "34e03a04ecddfd222d29485b58133c5433943b0116672a77515fc022a3ca5b9a"
     },
     {
       "path": "skills/youtube-content/references/output-formats.md",
@@ -13541,7 +13541,7 @@
       "path": "skills/youtube-downloader/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "ae1b894651114903c95851d5d7295ed02cfed2273390d7497978e43b50637f34"
+      "sha256": "cffb25a8208ed1e4e0cef1e12120c6f8e2e91a3b26f2dde3b9aa46fcc16c1cc3"
     },
     {
       "path": "skills/youtube-downloader/references/queue-format.md",

@@ -1,4 +1,5 @@
 ---
+version: 0.1.1
 name: sfx-story-analyzer
 description: "วิเคราะห์คลิปวิดีโอจาก subtitle track แล้ววาง SFX ให้ตรงจังหวะ story arc — ใช้เมื่อต้องการใส่ SFX ให้คลิปที่มี subtitle/subtitle track อยู่แล้ว, ต้องการวิเคราะห์ว่าจังหวะไหนควรใส่ SFX, ต้องการให้ AI คิดเหมือน Video Editor ที่เข้าใจเนื้อหา, หรือต้องการ workflow ที่อ่าน subtitle ก่อนค่อยตัดสินใจวาง SFX — ใช้กับทุกรูปแบบ: talking-head, gaming, vlog, podcast, meme, livestream"
 ---
@@ -19,13 +20,7 @@ description: "วิเคราะห์คลิปวิดีโอจาก
 
 ### Step 1: ดึง Subtitle
 
-ใช้ MCP tools ดึง subtitle จาก timeline:
-
-```
-timeline(action="get_transcript")
-```
-
-ถ้าไม่มี subtitle track ให้ใช้ SRT file ที่用户提供
+ใช้ซับที่ผู้ตัดต่ออ่านจากไทม์ไลน์หรือไฟล์ SRT ที่ผู้ใช้ให้ ตรวจชื่อไทม์ไลน์และฐานเวลาก่อนระบุจุดวาง
 
 ### Step 2: วิเคราะห์ Story Arc
 
@@ -59,21 +54,13 @@ timeline(action="get_transcript")
 
 ### Step 4: ตรวจ Library
 
-เรียก `sfx` MCP tool เพื่อดูไฟล์ที่มีจริง:
-
-```
-sfx(action="scan")
-```
-
-มี 2 โฟลเดอร์:
-- `Z:\SFX` — ไฟล์ต้นฉบับ (mp3/wav)
-- `Z:\SFX_processed` — **ใช้เป็นหลัก** ไฟล์ wav ที่ normalize แล้ว
+ตรวจคลังด้วย `sfx-library-manager` ก่อนเลือกเสียง ถ้าไม่มีเครื่องมือหรือเข้าโฟลเดอร์ไม่ได้ ให้ส่งเฉพาะเวลา ประเภทเสียงและเหตุผล ข้ามแผนที่ต้องระบุชื่อไฟล์
 
 **ห้ามเดาชื่อไฟล์** ถ้าไม่อยู่ใน list = ห้ามใช้
 
 ### Step 5: เขียน Plan JSON
 
-เขียน plan ด้วย format นี้:
+เก็บแผนที่ยืนยันไฟล์แล้วใน `<footage folder>/_work/<job>/plan.json` ตามรูปแบบนี้
 
 ```json
 {
@@ -91,16 +78,9 @@ sfx(action="scan")
 
 **ทุกตัวต้องมี `reason`** — ถ้าเขียน reason ไม่ได้ = ไม่ต้องใส่
 
-### Step 6: Dry-run แล้ว Place
+### Step 6: ส่งแผนให้ผู้ตัดต่อ
 
-```bash
-# Dry-run ก่อนเสมอ
-python scripts/sfx_place.py --plan plan.json --dry-run
-
-# วางจริง
-python scripts/sfx_place.py --plan plan.json --verify
-```
-
+ชุดนี้ไม่มีสคริปต์ sfx_place.py ส่งแผนให้ผู้ถือสิทธิ์เขียน Resolve ตรวจไฟล์ เวลา และแทร็กก่อนวางผ่านช่องทางที่ AGENTS.md กำหนด ใช้ไฟล์สำหรับไทม์ไลน์ใน `<footage folder>/sfx/` และรอผลอ่านกลับก่อนรายงานว่าวางแล้ว
 ### Step 7: Hindsight Pass
 
 หลังวางเสร็จ ถามตัวเอง:

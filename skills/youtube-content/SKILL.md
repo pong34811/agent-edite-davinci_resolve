@@ -1,7 +1,7 @@
 ---
 name: youtube-content
 description: "YouTube transcripts to summaries, threads, blogs."
-version: 1.0.0
+version: 1.0.1
 author: Teknium (teknium1), Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -15,6 +15,7 @@ metadata:
 
 ## When to use
 
+Before fetching, check `python -c "import youtube_transcript_api"` in the actual helper environment. If missing, follow Setup or work from a user-supplied transcript. Keep saved transcripts and analysis under `<footage folder>/_work/<job>/` for editing jobs.
 Use when the user shares a YouTube URL or video link, asks to summarize a video, requests a transcript, or wants to extract and reformat content from any YouTube video. Transforms transcripts into structured content (chapters, summaries, threads, blog posts).
 
 Extract transcripts from YouTube videos and convert them into useful formats.
