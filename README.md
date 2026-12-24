@@ -80,7 +80,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
 ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `roles/`
 
-## ชุด Skills — 176 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
+## ชุด Skills — 175 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
 
 อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json` (ดูจำนวนจริงล่าสุดใน `docs/validation-report.json`)
 
@@ -110,7 +110,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`resolve-conform`](skills/resolve-conform/SKILL.md) | 0.3.1 | Conform/interchange ตรวจ source range และ relink |
 | [`resolve-delivery`](skills/resolve-delivery/SKILL.md) | 0.3.4 | Render และตรวจไฟล์ส่งมอบตามสเปก |
 
-### ชุดเสริม — 159 ชุด
+### ชุดเสริม — 158 ชุด
 
 #### ไฮไลต์และคลิปแนวตั้ง — 8 ชุด
 
@@ -148,7 +148,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`ffmpeg-skill`](skills/ffmpeg-skill/SKILL.md) | 4.40.5 | ตัดต่อวิดีโอ/เสียงในเครื่องด้วย FFmpeg |
 | [`video-delivery-specs`](skills/video-delivery-specs/SKILL.md) | 0.1.0 | สเปกไฟล์ส่งมอบของ Reels, TikTok, YouTube, broadcast |
 
-#### ช่อง ปก และ YouTube — 16 ชุด
+#### ช่อง ปก และ YouTube — 15 ชุด
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
@@ -158,12 +158,11 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`katy404-bunny-girl-vertical`](skills/katy404-bunny-girl-vertical/SKILL.md) | 0.1.2 | ตัด Bunny Girl แนวตั้ง 9:16 |
 | [`katy404-canva-thumbnails`](skills/katy404-canva-thumbnails/SKILL.md) | — | ทำปกคลิปเกม Shorts และ LIVE สไตล์ KATY404 |
 | [`kt404-youtube-upload`](skills/kt404-youtube-upload/SKILL.md) | — | อัปโหลด/ตั้งเวลาวิดีโอขึ้น YouTube ด้วย uploader ในเครื่อง |
-| [`resolve-folder-cover-batch`](skills/resolve-folder-cover-batch/SKILL.md) | 1.0.0 | ทำปกทั้งโฟลเดอร์ Resolve |
-| [`vtuber-cover-batch-pipeline`](skills/vtuber-cover-batch-pipeline/SKILL.md) | — | ทำปกทั้งโปรเจกต์ Resolve |
-| [`vtuber-cover-source-video`](skills/vtuber-cover-source-video/SKILL.md) | 0.1.0 | สร้างปกจากวิดีโอ โดยใช้พื้นหลังที่ไม่มีตัวละคร |
-| [`vtuber-thai-cover-design`](skills/vtuber-thai-cover-design/SKILL.md) | 0.1.0 | กฎออกแบบปก VTuber ไทย |
-| [`vtuber-thumbnail-layout`](skills/vtuber-thumbnail-layout/SKILL.md) | 0.1.0 | กฎจัดวางปกแนวนอนและ Shorts |
-| [`vtuber-thumbnail-qc`](skills/vtuber-thumbnail-qc/SKILL.md) | 0.1.1 | ตรวจปก ให้คะแนน และลิสต์จุดแก้ |
+| [`vtuber-cover-pairs`](skills/vtuber-cover-pairs/SKILL.md) | 1.0.0 | ประกอบปกคู่ 16:9 และ 9:16 เป็นชุดจากภาพนิ่ง |
+| [`vtuber-cover-source-video`](skills/vtuber-cover-source-video/SKILL.md) | 0.1.1 | สร้างปกจากวิดีโอ โดยใช้พื้นหลังที่ไม่มีตัวละคร |
+| [`vtuber-thai-cover-design`](skills/vtuber-thai-cover-design/SKILL.md) | 0.1.1 | กฎออกแบบปก VTuber ไทย |
+| [`vtuber-thumbnail-layout`](skills/vtuber-thumbnail-layout/SKILL.md) | 0.1.1 | กฎจัดวางปกแนวนอนและ Shorts |
+| [`vtuber-thumbnail-qc`](skills/vtuber-thumbnail-qc/SKILL.md) | 0.1.2 | ตรวจปก ให้คะแนน และลิสต์จุดแก้ |
 | [`vtuber-content-curriculum`](skills/vtuber-content-curriculum/SKILL.md) | 0.1.0 | หลักสูตรทำคอนเทนต์ VTuber ไทย |
 | [`youtube-content`](skills/youtube-content/SKILL.md) | 1.0.0 | แปลง transcript YouTube เป็นสรุป เธรด หรือบล็อก |
 | [`youtube-downloader`](skills/youtube-downloader/SKILL.md) | 1.2.0 | ดาวน์โหลดวิดีโอ/เพลย์ลิสต์ด้วย yt-dlp |
@@ -292,7 +291,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.1 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
+| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.2 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
 | [`project-learning`](skills/project-learning/SKILL.md) | 0.3.2 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
 | [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
 | [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |

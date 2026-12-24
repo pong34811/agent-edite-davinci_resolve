@@ -1,12 +1,14 @@
 ---
 name: vtuber-thumbnail-qc
 description: QC Thai VTuber YouTube thumbnails with scored fix lists.
-version: 0.1.1
+version: 0.1.2
 author: Hermes
 metadata:
   hermes:
     tags: [YouTube, Thumbnail, VTuber, Thai, QC, Design-Review]
 ---
+
+Use a local image viewer such as `view_image` wherever this guide names `vision_analyze`.
 
 # VTuber Thumbnail QC (Thai Audience)
 
@@ -18,18 +20,18 @@ Acts as Senior YouTube Thumbnail QC Director + VTuber Creative Director + Thai A
 - User sends a thumbnail (optionally + title, timeline, transcript, character ref, brand guide, old thumbnails)
 - A/B/C thumbnail comparison, or "which moment should be the thumbnail?"
 - Final gate before export/upload of a VTuber cover
-- **Automatically, without being asked**, right after any thumbnail build finishes (davinci-thumbnails skill, `python -m cli.build`, Canva export) — see "Auto-QC after a build"
+- **Automatically, without being asked**, right after any thumbnail build finishes (vtuber-cover-pairs, Canva export) — see "Auto-QC after a build"
 
 ## Prerequisites
 
 - `vision_analyze` for viewing images (required — never QC from filename/description alone).
-- Python with Pillow for `scripts/qc_previews.py` (in the agent-thumbnail repo: `requirements.txt`).
+- Python with Pillow for `scripts/qc_previews.py`.
 - Optional context: title, timeline/transcript, character reference, channel's previous thumbnails.
 
 ## How to Run
 
 1. Generate real test previews instead of "imagining" mobile/grayscale/squint — invoke through the `terminal` tool:
-   `python <skill_dir>/scripts/qc_previews.py <thumb.jpg> [B.jpg C.jpg ...] --out <scratch>/thumb-qc`
+   `python <skill_dir>/scripts/qc_previews.py <thumb.jpg> [B.jpg C.jpg ...] --out <footage>/_work/<job>/thumb-qc`
 2. `vision_analyze` the original at full size, then each preview (`*_mobile.png`, `*_gray.png`, `*_squint.png`, `*_badge.png`, `feed_sheet.png`). Use `region` to zoom on face, hair edges, hands, and every Thai text line.
 3. Read `tech_report.json` for resolution / ratio / file size / mode.
 4. Load the checklist: `skill_view(name="vtuber-thumbnail-qc", file_path="references/qc-checklist.md")`.
@@ -61,8 +63,8 @@ Acts as Senior YouTube Thumbnail QC Director + VTuber Creative Director + Thai A
 
 ### Auto-QC after a build
 
-1. Trigger: every cover in the job is exported and `python -m cli.verify` (repo) passes. Don't wait for the user to ask.
-2. Run `scripts/qc_previews.py` on ALL final JPGs in one call (feed sheet doubles as the repetition check, step 17); use the job's hook, timeline/subtitle and `delivery-manifest.json` as content evidence.
+1. Trigger: every cover in the job is exported and the output count matches the plan. Don't wait for the user to ask.
+2. Run `scripts/qc_previews.py` on ALL final JPGs in one call (feed sheet doubles as the repetition check, step 17); use the job's hook, timeline/subtitle and `covers.json` as content evidence.
 3. 1–3 covers → full 12-section report each. 4+ covers → one summary table (file · score · CRITICAL count · top fix) plus full reports only for covers with any 🔴 or score < 80; for large sets split covers across `delegate_task` children (same rubric, return the table row + report).
 4. Fix every 🔴 CRITICAL, rebuild, re-verify, re-QC only the fixed covers; loop until none remain. Can't fix (missing asset/expression)? Stop and report — never mark it passed.
 5. Package/deliver only after QC passes; include the QC summary in the handoff.
@@ -75,10 +77,10 @@ Acts as Senior YouTube Thumbnail QC Director + VTuber Creative Director + Thai A
 - Can't verify something (event in clip, correct outfit without reference)? Write "ไม่สามารถยืนยันจากข้อมูลที่มี" — never guess.
 - Thai readability at thumbnail size is tested on `*_mobile.png`, not the full-res image; thick strokes that look fine at 1920px often swallow ั ิ ่ ้ at 168px.
 - The badge overlay is an approximation of YouTube's duration badge position, not pixel-exact; treat overlap as WARNING unless key content sits squarely under it.
-- On Windows/git-bash pass a native `--out` path (e.g. `C:/Users/<you>/AppData/Local/hermes/cache/scratch/thumb-qc`); `$TMPDIR`/`/tmp` silently lands in `C:\tmp`.
+- On Windows/git-bash pass a native `--out` path (e.g. `G:/footage/_work/job/thumb-qc`); `$TMPDIR`/`/tmp` silently lands in `C:\tmp`.
 - Score is secondary — the fix list is the deliverable.
 - If the image-viewing path is unavailable or its output is suspect (a returned screenshot does not match the file on disk, or shows text that exists nowhere in the repo), do not QC from it: fall back to numeric checks on the delivered file itself — Pillow pixel masks for hook-red `#EC1C24`/white-text counts and text bbox, byte diff against the previous render, file mtime/timestamps — and say in the report which verdicts are numeric only (Aomi-mama 2026-10 covers v2, 2026-11-17: numeric QC passed all 12 while the image readback showed hook text absent from any source file).
-- In the agent-thumbnail repo, house conventions (AGENTS.md: hook 1–4 words, `#EC1C24` red/gold with ~8% black stroke, avatar right 35–50%, 0px-blur gameplay + left gradient mask, Shorts safe zone avoids bottom 25% / right 15%) count as the brand guide; `python -m cli.verify` covers the technical gate.
+- Apply the approved channel guide and inspect tech_report.json before delivery.
 
 ## Verification
 

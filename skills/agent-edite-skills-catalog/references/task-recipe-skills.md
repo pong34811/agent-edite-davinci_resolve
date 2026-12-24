@@ -115,36 +115,13 @@ matches the wrapper shell and kills itself); an ad-hoc audit that calls
 `LoadProject` still moves the user's session — put Resolve back and report which
 project you left open.
 
-## `resolve-folder-cover-batch` — covers for a whole Resolve folder (56 lines)
+## `vtuber-cover-pairs` — paired covers for one project or a folder
 
-**External dependency**: needs a separate `agent-thumbnail` project that is NOT
-in this bundle. Locate that repo and read its own `AGENTS.md` before use; if
-unavailable, stop before any Resolve or file mutation and report the missing
-prerequisite.
-
-Scope = **projects, not timelines** (each project holds N landscape + N `_9x16`
-timelines; report pairs × 2 before building). Read names from the live folder,
-never from screenshots or OCR. Split hook planning across ~5 subagents by
-project, writing a shared `BRIEF.md` into `reports/<channel>/<date>/` *before*
-dispatching. Hooks come from subtitle cues only; ASR is often garbled, so
-children set `flag` (`subs doubtful` / `title-only`) instead of inventing text.
-TDD the mapping; check assets before the full build (placeholder coloured boxes
-in a Channel Kit `CHECKLIST.md` must never ship; mixed 1920×1080 / 1280×720
-source frames must be resized before fixed crop boxes). Verify with
-`py -m cli.verify --jpg-dir ... --manifest ...`, then QC in parallel subagents
-and fix every CRITICAL.
-
-## `vtuber-cover-batch-pipeline` — project → 16:9 + 9:16 JPGs (48 lines)
-
-Same external `agent-thumbnail` dependency and the same stop-if-missing rule.
-Adds: check for an existing batch first (if the open project's timeline names
-already equal a mapping's name set and every `<name>.jpg` exists, re-verify and
-report instead of rebuilding); landscape = width 1920, the 9:16 twin's name
-already ends in `_9x16` so the twin check is `name in portrait_names`; extract
-one frame per timeline at `src_start + frame_tl`; reject inventory/menu screens,
-Minecraft F3 overlays (server name + coordinates), end-of-mission banners,
-desktop shares showing a username, near-black frames, calm game-start frames for
-fight hooks.
+Reconcile project IDs and timeline pairs before choosing frames. Run
+`scripts/cover_pairs.py` with a UTF-8 plan, approved font and fresh output
+directory under the footage job's _work folder. Check two files per row in
+covers.json, then run the local vtuber-thumbnail-qc previews on every JPG.
+Still inputs require no Resolve session. See the skill for schema and commands.
 
 ## `resolve-offline-media-repair` — media offline though the file exists (34 lines)
 

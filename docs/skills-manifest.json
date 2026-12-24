@@ -1048,15 +1048,6 @@
       "history_sessions": 12
     },
     {
-      "name": "resolve-folder-cover-batch",
-      "tier": "supporting",
-      "path": "skills/resolve-folder-cover-batch/SKILL.md",
-      "source": "profile skill sync (commit 10370a1)",
-      "history_evidence": [],
-      "history_loads": 0,
-      "history_sessions": 0
-    },
-    {
       "name": "resolve-fusion",
       "tier": "editing",
       "path": "skills/resolve-fusion/SKILL.md",
@@ -1908,9 +1899,9 @@
       "history_sessions": 0
     },
     {
-      "name": "vtuber-cover-batch-pipeline",
+      "name": "vtuber-cover-pairs",
       "tier": "supporting",
-      "path": "skills/vtuber-cover-batch-pipeline/SKILL.md",
+      "path": "skills/vtuber-cover-pairs/SKILL.md",
       "source": "profile skill sync (commit 10370a1)",
       "history_evidence": [],
       "history_loads": 0,
@@ -2033,7 +2024,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "f86bac960c57a39aaa6315575e3045b7796c0d61d5d3483c75d99c73c4cbbf2e"
+      "sha256": "d1bb071f36ea2a7a1acc55fcbc9618b8b20bcbfed48c77185bc1bfb37dc25295"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -2187,7 +2178,7 @@
       "path": "docs/channels/sakuyako-cheris.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "91e7025a1f8443b606308759579bf975efd11e65ce1cdbb993ee3031564c31ac"
+      "sha256": "eb131ea1b626750763755af53511716099223fe89130c5b21e8819eee9e6db61"
     },
     {
       "path": "docs/channels/tygarina.md",
@@ -4109,7 +4100,7 @@
       "path": "roles/render-qc.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "04dc498e2ce515eb71ba8549393ec262efbd9287c4119d5465ad2df89ab2b356"
+      "sha256": "bc31ee981742f3798078c7c276c65b6d318188a6d43ceae2585e7b5db2b5d6b7"
     },
     {
       "path": "roles/resolve-editor.md",
@@ -4127,7 +4118,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "524317dc98b15bf88e08ece869c9180bfa508636f47a7016576c3493cd019e26"
+      "sha256": "a0009c05e6cdc71f64c2df0ab6b6d84a8044473445cad58d6b96e2748cc03abb"
     },
     {
       "path": "scripts/README.md",
@@ -4370,6 +4361,12 @@
       "kind": "analysis_helper",
       "local_amendment": "Refuse output overwrites, preserve pending vision indices by failing on missing frames, validate positive grid dimensions with CLI usage errors, and use the Windows python command.",
       "sha256": "ba5b017830b598feb7991340f24d34ee10a36c8c6cc4e272760015c74980dbb5"
+    },
+    {
+      "path": "scripts/cover_pairs.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "4c9a552eb4133336641064ce859efeb5bf7faefb3c3f2bce3b20bd37c6aed5f0"
     },
     {
       "path": "scripts/create_and_fix.py",
@@ -5269,7 +5266,7 @@
       "path": "skills/agent-edite-skills-catalog/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "08c13dc49f5af2f8b4972d88f3e5410c67a44818eb8e5ab9f09cfe4cb6dd1714"
+      "sha256": "06559aecacbf2611148833d9e0d53a0d9286314a0571cefe92a5c51f95fe487c"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/domain-resolve-skills.md",
@@ -5305,7 +5302,7 @@
       "path": "skills/agent-edite-skills-catalog/references/task-recipe-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "0c2cbdb3ef1a78f25d5fec78841bf7f7d803b43753f1c9f8ac6c05b5fc924fad"
+      "sha256": "855792b08eaa387d2a615818ae82da0c6fbde9a7d93868eddf34042620961972"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/thai-vtuber-skills.md",
@@ -11609,12 +11606,6 @@
       "sha256": "27e7476affb4dc0a54aa276b8093c92892fe1492cd46bfb7d320a5ca47133d9d"
     },
     {
-      "path": "skills/resolve-folder-cover-batch/SKILL.md",
-      "source": "project-authored",
-      "kind": "editing_skill",
-      "sha256": "ff8fdde395c6b9c5a81c33383b9fe6c4feedd858b282e4ee490bcc2229e1c24c"
-    },
-    {
       "path": "skills/resolve-fusion/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-fusion\\SKILL.md",
       "source_sha256": "ed18e1b025ef9b27afbc9115327df54bfc287c591d7948e8403390ec59280b4b",
@@ -13373,16 +13364,16 @@
       "sha256": "b2a83e21cca2f86efcdd1036a78df7f8899b61b3540cda8b677d0f2105e7caee"
     },
     {
-      "path": "skills/vtuber-cover-batch-pipeline/SKILL.md",
+      "path": "skills/vtuber-cover-pairs/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "9831deb3187719c7f013fbd8da7ecfc645a4cfba85d648d7110e9fa96427ac66"
+      "sha256": "2f624b76f29eadc73ba9fe25cc8a3e4af79a81e6210230260aaa1aa458f37c7f"
     },
     {
       "path": "skills/vtuber-cover-source-video/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "bbf28b26bcd5183a116a4b85ae49b693bb663c700a44207c3c7744365074f68d"
+      "sha256": "bcc22795354ddf2a26056918a27cce49eb566a1aeb9e21af1c8ba721e724b6c2"
     },
     {
       "path": "skills/vtuber-cover-source-video/scripts/character_free_bg.py",
@@ -13394,7 +13385,7 @@
       "path": "skills/vtuber-thai-cover-design/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "5bb462c0a53dda44937923069c652c6c880290701006bb2a60b4905f07ab91f9"
+      "sha256": "3159ca22fb0466a8d74d756c3480d92f4658947b92ab9028b6db5c9fc5fc6512"
     },
     {
       "path": "skills/vtuber-thai-cover-design/references/click-appeal.md",
@@ -13406,13 +13397,13 @@
       "path": "skills/vtuber-thai-cover-design/references/text-placement.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "a6622b63f9549050999ecd16ae02641619f525a44d05bd955ebcd239038f6b4c"
+      "sha256": "ef79f40876c54838096bedce8f518f614a249235548e37b371a016ed171d8956"
     },
     {
       "path": "skills/vtuber-thumbnail-layout/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "22a3b80db0ad54ab6cc18f27d7d84e0715d5f2c3d0d97459fd9e2c7c03db08b9"
+      "sha256": "1f5f3677c4341227f76bac3f5f484a8d37b21f563fb6b031a03a04e25a824423"
     },
     {
       "path": "skills/vtuber-thumbnail-layout/references/avatar-placement.md",
@@ -13430,7 +13421,7 @@
       "path": "skills/vtuber-thumbnail-layout/references/delegation-pattern.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "3930355f1db640323955a73192184a0451bce2d732b696b09ab87d8afb1e054b"
+      "sha256": "a8f0a7c4e1009e5116119fc44f4839646b11241f4e2bbdd185bec351a74f853b"
     },
     {
       "path": "skills/vtuber-thumbnail-layout/references/landscape-layout.md",
@@ -13454,7 +13445,7 @@
       "path": "skills/vtuber-thumbnail-qc/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "4043941dd2bfc1ff6aac2607d8a0aa6785c97b447b144454439ad379fbbc9bf8"
+      "sha256": "8f7f7c159cb0ff1f4929e6910b3510b4681dada8b217bf9df7673a06c9b2e6d8"
     },
     {
       "path": "skills/vtuber-thumbnail-qc/references/qc-checklist.md",
@@ -13797,6 +13788,12 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "addadc497e4c640d96ee2be114076c88a76ecbec90856a93b0af230b18888216"
+    },
+    {
+      "path": "tests/test_cover_pairs.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "c492d5c9a51c76467d6f06d8d593bf68f6a4c956d257fb82c1700ea8e0972667"
     },
     {
       "path": "tests/test_delete_archived_timelines.py",
@@ -14542,9 +14539,9 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1994,
-    "supporting_skills": 159,
-    "active_skills": 176
+    "manifest_files": 1995,
+    "supporting_skills": 158,
+    "active_skills": 175
   },
   "bundle_version": "0.21.1",
   "excluded_repository_paths": [

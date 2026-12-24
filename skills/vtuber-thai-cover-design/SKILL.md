@@ -1,16 +1,18 @@
 ---
 name: vtuber-thai-cover-design
 description: Design rules for effective Thai VTuber YouTube covers.
-version: 0.1.0
+version: 0.1.1
 author: Hermes
 metadata:
   hermes:
     tags: [VTuber, Thumbnail, Thai, YouTube, CTR, Design]
 ---
 
+Use a local image viewer such as `view_image` wherever this guide names `vision_analyze`.
+
 # Thai VTuber Cover Design
 
-Decision rules for what makes a Thai VTuber YouTube cover (16:9 1920x1080 and Shorts 9:16 1080x1920) readable, accurate and clickable. It covers design and judgement only; for the batch pipeline over Resolve timelines load `vtuber-cover-batch-from-resolve`. It does not claim a design causes higher CTR: popularity of reference covers is correlation, not proof.
+Decision rules for what makes a Thai VTuber YouTube cover (16:9 1920x1080 and Shorts 9:16 1080x1920) readable, accurate and clickable. It covers design and judgement only; for the batch pipeline over Resolve timelines load `vtuber-cover-pairs`. It does not claim a design causes higher CTR: popularity of reference covers is correlation, not proof.
 
 ## When to Use
 

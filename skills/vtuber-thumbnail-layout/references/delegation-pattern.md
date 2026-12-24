@@ -1,6 +1,6 @@
 # Subagent Delegation Pattern for Thumbnail Concepts
 
-Source: davinci-thumbnails SKILL.md §Procedure ขั้นตอนที่ 2, hermes-agent skill (delegation).
+Use this pattern only for authorized delegation.
 
 ## 4 บทบาท (หนึ่ง `delegate_task` call, 4 sub-tasks)
 
@@ -30,7 +30,7 @@ Source: davinci-thumbnails SKILL.md §Procedure ขั้นตอนที่ 2
 ## Hermes Tooling
 
 - `delegate_task(goal=..., context=..., toolsets=[...], role="leaf")` — ส่งงานย่อย
-- `skill_view(name="davinci-thumbnails")` — อ่านขั้นตอนการทำปกเต็มรูปแบบ
+- `skill_view(name="vtuber-cover-pairs")` — อ่านขั้นตอนการทำปกเต็มรูปแบบ
 - `skill_view(name="vtuber-thumbnail-qc")` — QC ปกหลังทำเสร็จ (บังคับ)
 
 ## When NOT to Use Delegation

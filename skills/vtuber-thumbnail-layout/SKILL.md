@@ -1,7 +1,7 @@
 ---
 name: vtuber-thumbnail-layout
 description: "VTuber thumbnail layout rules for landscape and Shorts."
-version: 0.1.0
+version: 0.1.1
 author: Hermes
 platforms: [windows, linux, macos]
 metadata:

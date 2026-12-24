@@ -91,10 +91,6 @@ confidence: high
 - [skills/resolve-clip-editing/references/resolve-timeline-model.md](../../skills/resolve-clip-editing/references/resolve-timeline-model.md)
 - [skills/resolve-clip-editing/references/verification-and-safety.md](../../skills/resolve-clip-editing/references/verification-and-safety.md)
 
-## resolve-folder-cover-batch
-
-- [resolve-folder-cover-batch/SKILL.md](../../skills/resolve-folder-cover-batch/SKILL.md)
-
 ## resolve-highlight-batch-production
 
 - [resolve-highlight-batch-production/SKILL.md](../../skills/resolve-highlight-batch-production/SKILL.md)
@@ -185,9 +181,9 @@ confidence: high
 - [skills/vtuber-content-curriculum/references/video-production.md](../../skills/vtuber-content-curriculum/references/video-production.md)
 - [skills/vtuber-content-curriculum/references/visual-elements.md](../../skills/vtuber-content-curriculum/references/visual-elements.md)
 
-## vtuber-cover-batch-pipeline
+## vtuber-cover-pairs
 
-- [vtuber-cover-batch-pipeline/SKILL.md](../../skills/vtuber-cover-batch-pipeline/SKILL.md)
+- [vtuber-cover-pairs/SKILL.md](../../skills/vtuber-cover-pairs/SKILL.md)
 
 ## vtuber-cover-source-video
 

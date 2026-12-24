@@ -1,6 +1,6 @@
 # Text Placement on Landscape and Shorts Covers
 
-Distilled from the agent-thumbnail repo (`src/engine/compositor.py`, `src/engine/layout.py`, `.agents/skills/vtuber-thumbnail-layout/references/landscape-layout.md` and `portrait-layout.md`) plus review of a 70-cover Sakuyako batch. Numbers are the repo's defaults; the repo's AGENTS.md wins on conflict.
+Layout examples from a Sakuyako batch. Measure the actual artwork and follow the current channel brief.
 
 ## Principles that make text interesting (not just legible)
 

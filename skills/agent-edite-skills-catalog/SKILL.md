@@ -1,7 +1,7 @@
 ---
 name: agent-edite-skills-catalog
 description: Inventory, read, and route this repo's project skills.
-version: 0.1.1
+version: 0.1.2
 author: Hermes
 license: MIT
 metadata:
@@ -54,8 +54,8 @@ render, import, relink, or publish. Read-only; stdlib only.
 |---|---|---|
 | Domain map + Resolve MCP routing (9) | `resolve-mcp`, `resolve-color`, `resolve-edit`, `resolve-conform`, `resolve-delivery`, `resolve-fusion`, `resolve-audio`, `resolve-media-pool`, `resolve-media-analysis` | `references/domain-resolve-skills.md` |
 | Domain depth — build gates, current schema, and gotchas | the `resolve-*` domain skills | `references/resolve-domain-depth.md` |
-| End-to-end task recipes (11) | `resolve-session`, `resolve-rough-cut`, `resolve-tighten-recording`, `resolve-trim-to-length`, `resolve-batch-export`, `resolve-folder-cover-batch`, `resolve-offline-media-repair`, `resolve-mitr-subtitle-presets`, `resolve-highlight-batch-production`, `video-footage-review`, `video-provider-smoke-qc` | `references/task-recipe-skills.md` |
-| Thai / VTuber production (10) | `resolve-video-enrichment`, `thai-subtitles-resolve`, `thai-proofread`, `vtuber-content-curriculum`, `vtuber-thumbnail-layout`, `vtuber-thumbnail-qc`, `vtuber-cover-batch-pipeline`, `youtube-content`, `youtube-downloader`, `gif-search` | `references/thai-vtuber-skills.md` |
+| End-to-end task recipes (11) | `resolve-session`, `resolve-rough-cut`, `resolve-tighten-recording`, `resolve-trim-to-length`, `resolve-batch-export`, `vtuber-cover-pairs`, `resolve-offline-media-repair`, `resolve-mitr-subtitle-presets`, `resolve-highlight-batch-production`, `video-footage-review`, `video-provider-smoke-qc` | `references/task-recipe-skills.md` |
+| Thai / VTuber production (10) | `resolve-video-enrichment`, `thai-subtitles-resolve`, `thai-proofread`, `vtuber-content-curriculum`, `vtuber-thumbnail-layout`, `vtuber-thumbnail-qc`, `vtuber-thai-cover-design`, `youtube-content`, `youtube-downloader`, `gif-search` | `references/thai-vtuber-skills.md` |
 | Superpowers methodology (15) | `superpowers-*` (dir prefix) → frontmatter names without the prefix | `references/superpowers-skills.md` |
 | House rules and release (2) | `house-style`, `agent-skill-repo-release` | `references/governance-and-conventions.md` |
 | Utility tools (3) | `youtube-content`, `gif-search`, `video-provider-smoke-qc` | `references/utility-tool-skills.md` |
@@ -104,9 +104,7 @@ Load a reference on demand with
   default editing instructions.
 - **`docs/SKILL.md` (~150 KB) is the Resolve MCP operating reference, not a
   skill.** Never load it whole; use `read_file` with offset/limit.
-- **Two skills depend on an external `agent-thumbnail` repo that is not in this
-  bundle** — `resolve-folder-cover-batch`, `vtuber-cover-batch-pipeline`. Read
-  that repo's `AGENTS.md` or stop before mutating anything.
+- **Cover batches** use `vtuber-cover-pairs` and local Pillow with RAQM for Thai.
 - **Skills whose `platforms:` is `[windows]`** (`house-style`, `resolve-mcp`,
   and the Resolve family) encode native paths; pass `C:/...` forward-slash paths
   to native tools, never MSYS `/tmp`.

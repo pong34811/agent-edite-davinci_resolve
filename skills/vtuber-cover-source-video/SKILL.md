@@ -1,7 +1,7 @@
 ---
 name: vtuber-cover-source-video
 description: Build YouTube covers from video, character-free background.
-version: 0.1.0
+version: 0.1.1
 author: Hermes
 license: MIT
 metadata:
@@ -9,9 +9,11 @@ metadata:
     tags: [VTuber, Thumbnail, Cover, ffmpeg, Background]
 ---
 
+Use a local image viewer such as `view_image` wherever this guide names `vision_analyze`.
+
 # VTuber Cover from Source Video
 
-Builds 16:9 + 9:16 YouTube covers straight from a source video file: ffmpeg extracts frames read-only, Pillow composites the channel's model PNG over a background region that contains no character, and headless Chrome renders the Thai hook because Pillow has no RAQM. It does not drive Resolve and does not need the agent-thumbnail repo. The hard part is the background — the in-stream model is often baked into every frame — so the skill centres on measuring where the model actually is and cutting the room beside it.
+Builds 16:9 + 9:16 YouTube covers straight from a source video file: ffmpeg extracts frames read-only, Pillow composites the channel's model PNG over a background region that contains no character, and headless Chrome renders the Thai hook when Pillow lacks RAQM. It does not drive Resolve. The hard part is the background — the in-stream model is often baked into every frame — so the skill centres on measuring where the model actually is and cutting the room beside it.
 
 ## When to Use
 
@@ -24,7 +26,7 @@ Builds 16:9 + 9:16 YouTube covers straight from a source video file: ffmpeg extr
 
 - `ffmpeg` อยู่บน PATH (อ่านต้นทางเท่านั้น ห้ามเขียนทับ)
 - Python ที่มี `numpy` + `Pillow`
-- Chrome (Windows ค่า default `C:\Program Files\Google\Chrome\Application\chrome.exe`) — ข้อความไทยต้องผ่าน Chrome เพราะ Pillow ไม่มี RAQM สระ/วรรณยุกต์จะเพี้ยน
+- Chrome (Windows ค่า default `C:\Program Files\Google\Chrome\Application\chrome.exe`) — ใช้เมื่อ Pillow ไม่มี RAQM เพื่อจัดวางสระและวรรณยุกต์
 - ฟอนต์ `C:\Windows\Fonts\Mitr-Bold.ttf` หรือฟอนต์ที่ช่องยืนยัน
 - โมเดล PNG มี alpha จากโฟลเดอร์ `1.picture` ของช่อง
 
@@ -51,7 +53,7 @@ python skills/vtuber-cover-source-video/scripts/character_free_bg.py --source "<
 2. **สแกนหยาบ** ทุก 10 วิ หาเฟรมที่ไม่มีตัวละครทั้งเฟรม ถ้าตัวละครอยู่กลางจอตลอดคลิป เฟรมว่างจะมีแต่ช่วงเปิด/ปิดสตรีม — และช่วงเหล่านั้นมักเป็นภาพประกอบของตัวละคร ต้องดูก่อนใช้
 3. **สแกน fine** ด้วย `scan` รอบ evidence frame (±120 วิ ทีละ 3 วิ) เรียงตาม `both`
 4. **ตัดฉาก** ด้วย `crop` จากเฟรมที่ชนะ สคริปต์วัด bbox บนเฟรมนั้นจริง ๆ อีกครั้งเสมอ
-5. **ประกอบปก** — ฉากหลัง (blur ตามที่อนุมัติ) + โมเดล crop ตาม alpha bbox + hook แดง `#EC1C24` และบรรทัดรองขาว ผ่าน Chrome ด้วย Mitr Bold; ข้อความจาก subtitle cue จริงเท่านั้น
+5. **ประกอบปก** — ฉากหลัง (blur ตามที่อนุมัติ) + โมเดล crop ตาม alpha bbox + hook แดง `#EC1C24` และบรรทัดรองขาว ด้วย Mitr Bold ผ่าน Chrome หรือ Pillow ที่มี RAQM; ข้อความจาก subtitle cue จริงเท่านั้น
 6. **QC สองชั้น** — ตัวเลข (ขนาด, hook แดง, ข้อความขาว, จำนวน hair/skin px ในฉาก) แล้ว `vision_analyze` ยืนยันไม่มีตัวละครในฉากหลัง
 7. **ส่งมอบ** — `<timeline>.jpg` + `manifest.json` ไปโฟลเดอร์ที่ผู้ใช้ระบุ ฝากชุดก่อนไว้ `vN/` แทนการเขียนทับ แล้วสร้าง contact sheet
 8. **บันทึกบทเรียน** — ช่องที่ `docs/channels/<slug>.md` และ skill นี้ พร้อมรัน `pytest` + `refresh_skill_manifest.py`

@@ -22,7 +22,7 @@
 ## Script และ skill ที่เกี่ยวข้อง
 - ส่งออก: `sakuyako_export_preflight.py`, `sakuyako_export_final_audit.py`, `sakuyako_export_qc.py`, `sakuyako_export_resume.py`, `drt_prepend_cover.py`, `sakuyako_update_vertical_masters.py`
 - แปลง/QC แนวตั้ง: `build_9x16_batch.py`, `run_batch_9x16.py`, `inventory_remaining_9x16.py`, `inventory_sources_9x16.py`, `qc_vertical_all.py`, `qc_vertical_stills.py`
-- skill: `resolve-delivery`, `resolve-batch-export`, `resolve-folder-cover-batch`, `vtuber-cover-batch-pipeline`
+- skill: `resolve-delivery`, `resolve-batch-export`, `vtuber-cover-pairs`
 
 ## กับดักและงานค้าง
 - `drt_prepend_cover.py` ต้องมี `zstandard` (`pip install zstandard`) สำหรับบีบอัด DRT
