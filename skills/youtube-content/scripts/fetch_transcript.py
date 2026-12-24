@@ -64,7 +64,8 @@ def fetch_transcript(video_id: str, languages: list | None = None):
     if languages:
         result = api.fetch(video_id, languages=languages)
     else:
-        result = api.fetch(video_id)
+        # fetch() without languages means English only, so take whatever the video has
+        result = next(iter(api.list(video_id))).fetch()
 
     # v1.x returns FetchedTranscriptSnippet objects; normalize to dicts
     return [
