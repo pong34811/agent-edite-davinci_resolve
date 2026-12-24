@@ -34,3 +34,11 @@ def test_project_library_from_recentprojects():
             "2026-06-Sakuyako:Sakuyako-Cheris\\2026-06:171396b2\n")
     assert rr.project_library(text, "2026-06-Sakuyako") == "google drive"
     assert rr.project_library(text, "other") is None
+
+
+def test_one_missed_probe_is_not_enough_to_call_resolve_hung(monkeypatch):
+    answers = iter([False, True])
+    monkeypatch.setattr(rr, "scripting_responsive", lambda timeout: next(answers))
+    assert rr.responsive_on_two_probes(1, pause=0) is True
+    monkeypatch.setattr(rr, "scripting_responsive", lambda timeout: False)
+    assert rr.responsive_on_two_probes(1, pause=0) is False

@@ -81,3 +81,35 @@ def test_apply_checks_out_tag_in_clean_repo(tmp_path):
     assert cmu.is_dirty(local) is False
     cmu.apply_update(local, "v1.1.0", install_requirements=False)
     assert cmu.installed_version(local) == "1.1.0"
+
+
+def test_slow_upstream_reports_unknown(tmp_path, monkeypatch, capsys):
+    (tmp_path / "src").mkdir()
+    server = tmp_path / "src" / "server.py"
+    server.write_text('VERSION = "1.0.0"\n', encoding="utf-8")
+    cfg = tmp_path / ".mcp.json"
+    cfg.write_text(json.dumps({"mcpServers": {"davinci-resolve": {"command": "x", "args": [str(server)]}}}),
+                   encoding="utf-8")
+
+    def run(cmd, **_):
+        raise subprocess.TimeoutExpired(cmd, 60)
+    monkeypatch.setattr(cmu.subprocess, "run", run)
+    assert cmu.main(["--mcp-json", str(cfg)]) == 0
+    assert capsys.readouterr().out.startswith("UNKNOWN:")
+
+
+def test_failed_pip_returns_to_the_previous_checkout(tmp_path, monkeypatch):
+    (tmp_path / "requirements.txt").write_text("x", encoding="utf-8")
+    calls = []
+    monkeypatch.setattr(cmu, "_git", lambda directory, *a: calls.append(a) or "")
+
+    def run(cmd, **_):
+        raise subprocess.CalledProcessError(1, cmd)
+    monkeypatch.setattr(cmu.subprocess, "run", run)
+    try:
+        cmu.apply_update(tmp_path, "v2.0.0")
+    except subprocess.CalledProcessError:
+        pass
+    else:
+        raise AssertionError("pip failure must stay visible")
+    assert calls[-1] == ("checkout", "--quiet", "-")
