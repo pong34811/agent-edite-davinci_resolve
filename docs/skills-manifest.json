@@ -13065,7 +13065,7 @@
       "source_sha256": "13a8673442d604f220e61c0681bfcf5a370be131cd623295e1313385a2a8a49b",
       "kind": "editing_skill",
       "local_amendment": "House-style 1.5s cue cap; bare SRT payload; conservative structural mutation pacing; native-only migration reference; current-state readback and explicit style/SQL scope.",
-      "sha256": "6e19051319619c4fe65a36edad5210c6a215a9344f7868e321cfbb35137b8041"
+      "sha256": "65a8e70ee7a14b1e78bb42470bbbabba1a5b3ed0621153536e7e53c70cebf354"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/ctc-retime-delivery.md",
