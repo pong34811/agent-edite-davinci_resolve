@@ -119,8 +119,6 @@ Worked for a 72 s gameplay clip: ffmpeg decode -> `scripts/asr_words_th.py` (fas
 - Read back with `scripts/verify_srt_on_timeline.py <srt>`. It reads the CURRENT timeline, so
   activate the target first (another timeline's copy can differ, e.g. an extended cue).
 - Digits-only cues need an explicit end (see house-style); numbers spoken as words are long.
-- `scripts/load_subtitle_preset.py --backup-dir` is now resolved to an absolute path; a relative
-  path made Resolve's `ExportProject` fail ("DRP backup failed; nothing written").
 - Preset names are exact: `Mitr Font` exists, `Mitr-Font` does not. Ask, never substitute.
 - **Never estimate cue timestamps**: Guessing cue starts without word-level timestamps or speech-onset alignment causes `0.3–1.0 s` early/late drift. Always derive cue starts from word-level ASR (or forced alignment + RMS onset) on the **cut** timeline audio, and verify spoken phrasing (e.g. `ทุกคน` vs `ทุกๆคน`, `ให้ผมด้วย` vs `ให้ผมเลย`, trailing particles like `แล้วนะครับ`) before final delivery.
 

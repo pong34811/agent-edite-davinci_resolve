@@ -1,7 +1,7 @@
 ---
 name: resolve-mitr-subtitle-presets
 description: "Apply Mitr subtitle presets to 16:9 and 9:16 Resolve tracks."
-version: 0.2.5
+version: 0.2.6
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -19,7 +19,13 @@ retime captions, or invent styles. It only copies an existing preset. Uses the
 stdlib plus Resolve's own scripting bridge. Resolve has no preset API, so the
 write goes into the disk-database `Project.db` while the project is closed.
 
-## Keep-open alternative (no Project.db write)
+## Keep-open route first (no Project.db write)
+
+No styled DRT at hand (the normal case for `mitr-short`): patch the preset from
+`User.db` into the timeline's own DRT with `scripts/drt_set_subtitle_preset.py`;
+steps in `thai-subtitles-resolve`, `references/srt-insertion-and-presets.md`,
+"โหลด preset ผ่าน DRT โดยไม่ปิด Resolve". The `Project.db` route below is the
+last resort.
 
 When a DRT already holds a Subtitle track with the wanted style (for example
 `.hermes/kt404-hl/batch/pilot_edit.drt`, `Mitr Font`), prefer
@@ -87,11 +93,11 @@ Mitr-short-001; current required vertical preset is `mitr-short` only):
 | (legacy/deprecated) | 1080x1920 | `Mitr-short-001`, `mitr` | Do not use for new 9:16 timelines; user mandated `mitr-short` only (2026-12-05) |
 
 ```
-python load_subtitle_preset.py --list
-python load_subtitle_preset.py --preset "Mitr Font" --orientation horizontal
-python load_subtitle_preset.py --preset "mitr-short" --orientation vertical
-python load_subtitle_preset.py --preset "Mitr Font" --all-timelines
-python load_subtitle_preset.py --preset "Mitr Font" --timeline "TL name" --timeline "TL 2"
+python scripts/load_subtitle_preset.py --list
+python scripts/load_subtitle_preset.py --preset "Mitr Font" --orientation horizontal
+python scripts/load_subtitle_preset.py --preset "mitr-short" --orientation vertical
+python scripts/load_subtitle_preset.py --preset "Mitr Font" --all-timelines
+python scripts/load_subtitle_preset.py --preset "Mitr Font" --timeline "TL name" --timeline "TL 2"
 ```
 
 `--apply` currently exits before writing any database bytes. Use this helper

@@ -140,8 +140,6 @@ activate the target first).
   the Media Pool folder on `Archive` — report both, clean up only on request.
 - Preset names are exact: `Mitr Font` exists, `Mitr-Font` does not. Ask, never
   substitute.
-- `scripts/load_subtitle_preset.py --backup-dir` must be an absolute path; a
-  relative path made Resolve's `ExportProject` fail.
 
 ### Caption timing for short-form
 

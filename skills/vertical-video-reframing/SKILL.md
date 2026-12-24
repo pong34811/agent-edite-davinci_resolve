@@ -1,7 +1,7 @@
 ---
 name: vertical-video-reframing
 description: Use when reframing edited landscape video to portrait.
-version: 0.3.2
+version: 0.3.3
 ---
 
 # Reframe an existing cut for portrait delivery
@@ -72,9 +72,9 @@ This is a **reframing** workflow, not the raw-footage assembly covered by `resol
 
 ## Full-screen V4 VTuber Zoom without Adjustment-Clip/DRT traps (verified 2026-11-25)
 
-Track numbers below follow the current `AGENTS.md` 9:16 layout (`V1` Game Top, `V2` REACTIONS, `V3` VTuber Bottom, `V4` VTuber Zoom). The 2026-11-25 verification ran on the older KT404 highlight layout (V2 bottom avatar / V3 zoom); the method is identical, only the track index differs. When adding or fixing `V4` `"VTuber Zoom"` punch-ins on stacked `9:16` timelines (subtitle preset `mitr-short`; re-measure its live band from one authorized short test render — the old `Mitr-short-001` band `y ≈ 974–1090` predates 2026-12-05 and must not be reused), replace `16:9` Adjustment Clips with **raw uncropped source clip segments** on `V4` (`CropTop=0`, `AppendToTimeline`, `trackIndex=4`) matching the original `16:9` V2 ranges:
+Track numbers below follow the current `AGENTS.md` 9:16 layout (`V1` Game Top, `V2` REACTIONS, `V3` VTuber Bottom, `V4` VTuber Zoom). The 2026-11-25 verification ran on the older KT404 highlight layout (V2 bottom avatar / V3 zoom); the method is identical, only the track index differs. When adding or fixing `V4` `"VTuber Zoom"` punch-ins on stacked `9:16` timelines (subtitle preset `mitr-short`; how to measure its band: `house-style` "Saved subtitle font presets"), replace `16:9` Adjustment Clips with **raw uncropped source clip segments** on `V4` (`CropTop=0`, `AppendToTimeline`, `trackIndex=4`) matching the original `16:9` V2 ranges:
 
-- **Why not scale `V3` via a `V4` Adjustment Clip Fusion Transform**: `Pivot=(0.5,0), Center=(0.5,0.5)` lifts the bottom panel into a half-screen black void; scaling `V3` when `CropTop > 0` also crops avatar width down tightly. Raw `V4` source segments fill `1080x1920` cleanly and align source bottom (`1080`) to canvas bottom (`1920`) so **eyes sit below the live `mitr-short` band** (measure the band first; the old `y > 1090` rule came from the `Mitr-short-001` band) while hair/ahoge, mic, hands, and shoulders remain unclipped.
+- **Why not scale `V3` via a `V4` Adjustment Clip Fusion Transform**: `Pivot=(0.5,0), Center=(0.5,0.5)` lifts the bottom panel into a half-screen black void; scaling `V3` when `CropTop > 0` also crops avatar width down tightly. Raw `V4` source segments fill `1080x1920` cleanly and align source bottom (`1080`) to canvas bottom (`1920`) so **eyes sit below the live `mitr-short` band** while hair/ahoge, mic, hands, and shoulders remain unclipped.
 - **Split zoom ranges across multi-segment `V1` cuts:** When the `16:9` timeline has multiple cut segments `(s0, s1, lo)` (e.g. silence cuts), a single `16:9` zoom range `[a, b)` can span one or more `V1` cut boundaries. Never append `[a, b)` as one contiguous source span on the vertical full-screen avatar track (`V3`/`V4`): split `[a, b)` at every `V1` segment into `x0 = max(a, s0) .. x1 = min(b, s1)` with `src_in = lo + (x0 - s0)` and append each piece in order (Katy404 Day 44: 15 `V1` segments, 6 zoom ranges → 8 vertical pieces).
 - **No DRT round-trip**: Removing/appending `V4` via Python avoids DRT export/import, preserving `mitr-short` (`EffectFiltersBA`) and zero `_archived` timelines (whereas MCP `delete_clips` / `set_track_enable` auto-archive copies).
 - **Mandatory guards on Resolve `21.1.0.17`**:

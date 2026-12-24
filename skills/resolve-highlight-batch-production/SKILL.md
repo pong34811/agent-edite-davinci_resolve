@@ -1,7 +1,7 @@
 ---
 name: resolve-highlight-batch-production
 description: Use when running 16:9->9:16 highlight batches in Resolve.
-version: 0.1.3
+version: 0.1.4
 author: Warit (pong34811), Antigravity
 license: MIT
 platforms: [windows]
@@ -60,7 +60,7 @@ End-to-end production playbook verified on `KT404 Highlights 2026-11` (`14` stre
   1. Read exact zoom intervals `[(r0, r1), ...]` from the untouched `16:9` original `V2` track.
   2. Switch to Edit page (`r.OpenPage("edit")`) — `Timeline.DeleteClips` deterministically fails on other pages in `21.1.0.17` — and clear old V4 Adjustment Clips with readback retries.
   3. Append raw **uncropped** (`CropTop=0`) source clip segments (`mediaType=1`, `trackIndex=4`, `recordFrame=r0`, `src_offset + r0 .. src_offset + r1`) via `mp.AppendToTimeline`.
-  4. Apply per-group full-screen properties (`1080x1920`, bottom `y_src=1080` aligned at `1920`, horizontal `cx_src` centered) so **eyes stay below the live `mitr-short` band** (re-measure that band from one authorized short test render; do not reuse the old `Mitr-short-001` band `y ≈ 974..1090` from before 2026-12-05), full ahoge/hair/shoulders/mic/hands stay inside `0..1080`, and zero black edges appear. Example calibrated groups on `KT404 Highlights 2026-11` (older V3-zoom layout): Group A (`k_full=2.50`, `40` clips) and Group B (`k_full=2.15`, `16` clips for taller framing).
+  4. Apply per-group full-screen properties (`1080x1920`, bottom `y_src=1080` aligned at `1920`, horizontal `cx_src` centered) so **eyes stay below the live `mitr-short` band** (how to measure it: `house-style` "Saved subtitle font presets"), full ahoge/hair/shoulders/mic/hands stay inside `0..1080`, and zero black edges appear. Example calibrated groups on `KT404 Highlights 2026-11` (older V3-zoom layout): Group A (`k_full=2.50`, `40` clips) and Group B (`k_full=2.15`, `16` clips for taller framing).
   5. Assert `it.GetFusionCompCount() == 0` (catches leftover or competing writers' Fusion Transforms), compare protected tracks (`V1`, `V2`, `V3`, Audio, Subtitle, fps, range) against pre-edit baseline, and `pm.SaveProject()`.
   6. Ensure `V4` is named `"VTuber Zoom"` and enabled (`Flags=0` in `Project.db`; if `GetIsTrackEnabled` returns `False` right after `SetTrackEnable`, verify `Flags=0` offline and reload/re-verify).
   7. Verify all timelines without activating every single one in UI (avoids `~24 GB` RAM bloat and `~45s/timeline` switch lag): read `V1..V4` items/properties inactive in one pass + activate diverse per-game pilot samples for live `GetIsTrackEnabled`; burn-in `H.264 Master` render QC (`ffprobe` + inspected `normal`/`zoom`/`after` frames) only when rendering is explicitly authorized, otherwise report picture QC as not checked.

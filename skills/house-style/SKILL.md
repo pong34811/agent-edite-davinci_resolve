@@ -1,7 +1,7 @@
 ---
 name: house-style
 description: The editorial and finishing preferences this project's work is judged against — cut rhythm, shot selection, delivery conventions, and the corrections that have already been given. Load before assembling, restructuring, or refining any cut so the same note does not have to be given twice.
-version: 0.3.17
+version: 0.3.18
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -140,6 +140,8 @@ drop A1 or every SFX (Bunny Girl ep6, 2026-11-08: -0.3 -> -1.1 dBFS).
 
 For **9:16 vertical timelines**, always use the exact saved preset **`mitr-short`** (never `Mitr-short-001`). Why: the user explicitly corrected this on 2026-12-05 (`"เราบอกให้ใช่ mitr-short เท่านั้น"`) after `Mitr-short-001` placed cues across the eyes. The trap is assuming `Mitr-short-001` and `mitr-short` are interchangeable or that `mitr-short` is an unused basic preset.
 
+**Where the 9:16 cues sit (y).** This section is the only home of the rule; other files point here. The position cannot be read from the preset bytes, and native stills omit subtitles. Measure the band from one burned-in frame when the user has ordered a render, or from the user's own Viewer screenshot (Bunny Girl ep11: y ~1110–1240). With neither, report the subtitle position as not checked; do not render only to measure it. Numbers recorded before 2026-12-05 (y ~940–1090) were measured under `Mitr-short-001` and must not be reused.
+
 When the user requests subtitle font styling by preset, load the exact approved
 saved Subtitle-track preset instead of manually guessing font, size, stroke or
 position. Discover the saved name and source library; ask before substituting
@@ -180,7 +182,7 @@ counts Thai letters; check each cue's end against the audio and set it explicitl
   - `Video 2 (REACTIONS)`: ว่างสำรองไว้
   - `Video 3 (VTuber Bottom)`: สเกล 3.56x โฟกัสอวาตาร์ขวาล่างให้เด่น (960..1920 px) รักษาระดับ Headroom เหนือจงอยผม ~6-7% ไมค์และมือไม่ตกขอบ
   - `Video 4 (VTuber Full Zoom)`: สเกล 4.27x ซูมโคลสอัปเต็มจอสำหรับช่วง Focus Zoom
-  - `Subtitle 1`: Preset `mitr-short` ลอยระดับรอยต่อจอ/หน้าอก ไม่ทับหน้าตัวละคร (ตำแหน่ง y ของ `mitr-short` ต้องวัดใหม่จากเรนเดอร์คลิปสั้น 1 ครั้ง ห้ามเดาหรือใช้ตัวเลขเก่า เช่น y ~1000 จาก preset `Mitr-short-001` ก่อน 2026-12-05)
+  - `Subtitle 1`: Preset `mitr-short` ลอยระดับรอยต่อจอ/หน้าอก ไม่ทับหน้าตัวละคร (วิธีวัด y: หัวข้อ "Saved subtitle font presets")
 
 ## Reaction GIFs and VTuber zoom framing
 

@@ -123,4 +123,4 @@ MCP availability can change between sessions (a running server keeps its origina
 - **30fps vs 60fps mismatch**: `focus_apply_batch.py` hardcodes 60fps FPS enforcement. For 30fps projects (like Sakuyako), the script will reject timelines or fail to apply. Adjust the FPS check or use a project-specific batch script.
 - **MCP not attached**: `tool_search` returning no resolve source means the scripting API fallback is required. Do not attempt MCP tools; they will error or report unavailable methods. Use `connect_resolve()` from `scripts/resolve_common.py` instead.
 - **Project inventory**: This project (2026-06-Sakuyako) has 85 timelines with varying subtitle coverage. Always inventory timelines before batch operations using `scripts/scratch/analyze_vtuber_focus_targets.py` or equivalent.
-- **mitr-short subtitle y position**: re-measure the y position from one short test render; do not guess or reuse numbers measured under the old `Mitr-short-001` preset before 2026-12-05 (e.g. y ~1000).
+- **mitr-short subtitle y position**: see `house-style` "Saved subtitle font presets".

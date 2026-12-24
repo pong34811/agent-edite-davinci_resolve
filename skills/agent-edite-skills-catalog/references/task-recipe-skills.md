@@ -153,14 +153,14 @@ Triggers: "load preset Mitr Font ให้ทุก timeline", "จัดกา�
 | Orientation | Raster | Preset | Font in preset |
 |---|---|---|---|
 | horizontal (แนวนอน) | 1920x1080 | `Mitr Font` | Mitr SemiBold, default position |
-| vertical (แนวตั้ง) | 1080x1920 | `mitr-short` | Required vertical preset; re-measure its y position from one authorized short test render |
+| vertical (แนวตั้ง) | 1080x1920 | `mitr-short` | Required vertical preset; y position: `house-style` "Saved subtitle font presets" |
 | (legacy, do not use) | 1080x1920 | `Mitr-short-001` | Old preset before 2026-12-05 |
 | (unused/basic) | any | `mitr` | Mitr Regular |
 
 ```
-python load_subtitle_preset.py --list
-python load_subtitle_preset.py --preset "Mitr Font" --orientation horizontal
-python load_subtitle_preset.py --preset "mitr-short" --orientation vertical
+python scripts/load_subtitle_preset.py --list
+python scripts/load_subtitle_preset.py --preset "Mitr Font" --orientation horizontal
+python scripts/load_subtitle_preset.py --preset "mitr-short" --orientation vertical
 ```
 
 Preset names are case- and punctuation-sensitive: if the requested name differs
