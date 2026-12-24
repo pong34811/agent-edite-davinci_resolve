@@ -1,5 +1,98 @@
 # Changelog
 
+## v0.22.0 — สกิลทำปกคู่ 16:9 และ 9:16 พร้อมปรับกฎและหน้าที่ทีมให้ตรงกัน
+
+### รายละเอียด
+- เพิ่มสกิล `vtuber-cover-pairs` และสคริปต์ `scripts/cover_pairs.py` สำหรับทำปก 16:9 และ 9:16 เป็นชุดในเครื่อง โดยไม่ต้องใช้ repo `agent-thumbnail`
+- ถอดสกิลปกเก่า 2 ตัวที่ต้องพึ่ง repo ดังกล่าว คือ `resolve-folder-cover-batch` และ `vtuber-cover-batch-pipeline`
+- ซับแนวตั้ง 9:16 ใช้ preset `mitr-short` ในคำสั่งปัจจุบันทั้งหมด ชื่อเก่า `Mitr-short-001` เหลือเฉพาะในประวัติ คำเตือน และสคริปต์เฉพาะงาน Day 30
+- ปรับกฎในสกิลให้ตรงกับ `AGENTS.md`: เรนเดอร์และอัปโหลด Descript เมื่อผู้ใช้สั่งเท่านั้น แก้เสียงใน Resolve ไม่ใช้ FFmpeg เขียนไฟล์ใหม่ และไม่ควบคุมหน้าจอแทนผู้ใช้
+- แก้ลำดับแทร็ก 9:16 ในเอกสารเป็น V2 REACTIONS, V3 อวาตาร์, V4 zoom
+- แก้ตัวอย่าง `endFrame` ใน `davinci-resolve-api` ที่ทำให้คลิปสั้นไป 1 เฟรม
+- อัปเดตหน้าที่ทีมเป็นชุดปัจจุบัน และปรับคำแนะนำการเลือกไฮไลต์กับที่เก็บไฟล์งานให้ชัดขึ้น
+- ย้ายไฟล์บทบาทจาก `.agents/roles/` มาที่ `roles/` และให้ใช้สกิลจาก `skills/` โดยตรง ไม่ต้องสร้าง junction
+- ข้อจำกัด: รอบนี้ยังไม่ได้ทดสอบกับ DaVinci Resolve จริง และยังไม่ได้วัดตำแหน่งซับ `mitr-short` บนภาพ
+
+### Skill ที่อัปเดต
+- `agent-edite-skills-catalog` (แก้ไข): `SKILL.md`, `references/task-recipe-skills.md`
+- `davinci-resolve-api` (แก้ไข): `SKILL.md`
+- `gif-search` (แก้ไข): `SKILL.md`
+- `highlight` (แก้ไข): `SKILL.md`
+- `house-style` (แก้ไข): `SKILL.md`
+- `katy404-bunny-girl-vertical` (แก้ไข): `SKILL.md`
+- `katy404-minecraft-editing` (แก้ไข): `SKILL.md`
+- `livestream-highlight-clipping` (แก้ไข): `SKILL.md`
+- `llm-wiki` (แก้ไข): `SKILL.md`
+- `long-video-highlight-clipping` (แก้ไข): `SKILL.md`
+- `openbot-channel-task` (แก้ไข): `SKILL.md`
+- `pop-kinetic-chapter-gap` (แก้ไข): `SKILL.md`, `references/vertical-graphics-vs-subtitles.md`
+- `project-learning` (แก้ไข): `SKILL.md`
+- `resolve-clip-editing` (แก้ไข): `SKILL.md`
+- `resolve-folder-cover-batch` (ลบ): `SKILL.md`
+- `resolve-highlight-batch-production` (แก้ไข): `SKILL.md`
+- `resolve-mitr-subtitle-presets` (แก้ไข): `SKILL.md`
+- `resolve-rough-cut` (แก้ไข): `SKILL.md`
+- `resolve-video-enrichment` (แก้ไข): `SKILL.md`
+- `sfx-library-manager` (แก้ไข): `SKILL.md`
+- `sfx-story-analyzer` (แก้ไข): `SKILL.md`
+- `shorts` (แก้ไข): `SKILL.md`
+- `talking-avatar-vertical-copy` (แก้ไข): `SKILL.md`
+- `thai-subtitles-resolve` (แก้ไข): `SKILL.md`, `references/ctc-retime-delivery.md`, `references/native-caption-migration.md`, `references/srt-insertion-and-presets.md`
+- `thai-vtuber-clip-team-pipeline` (แก้ไข): `SKILL.md`, `references/render-delivery.md`, `references/worked-example-day41.md`
+- `vertical-video-reframing` (แก้ไข): `SKILL.md`
+- `video-footage-review` (แก้ไข): `SKILL.md`
+- `vtuber-cover-batch-pipeline` (ลบ): `SKILL.md`
+- `vtuber-cover-pairs` (ใหม่): `SKILL.md`
+- `vtuber-cover-source-video` (แก้ไข): `SKILL.md`
+- `vtuber-thai-cover-design` (แก้ไข): `SKILL.md`, `references/text-placement.md`
+- `vtuber-thumbnail-layout` (แก้ไข): `SKILL.md`, `references/delegation-pattern.md`
+- `vtuber-thumbnail-qc` (แก้ไข): `SKILL.md`
+- `youtube-content` (แก้ไข): `SKILL.md`
+- `youtube-downloader` (แก้ไข): `SKILL.md`
+
+### ไฟล์ที่เปลี่ยน
+- ลบ `.agents/plugins/marketplace.json`
+- แก้ไข `.gitignore`
+- แก้ไข `AGENTS.md`
+- แก้ไข `README.md`
+- แก้ไข `check_skills.py`
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/README.md`
+- แก้ไข `docs/REVIEW.md`
+- แก้ไข `docs/channels/sakuyako-cheris.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- แก้ไข `docs/youtube-trends/feed-research-log.md`
+- เพิ่ม `opencode.json`
+- เปลี่ยนชื่อ `.agents/roles/README.md` → `roles/README.md`
+- เปลี่ยนชื่อ `.agents/roles/cut-reviewer.md` → `roles/cut-reviewer.md`
+- เปลี่ยนชื่อ `.agents/roles/floating-helper.md` → `roles/floating-helper.md`
+- เปลี่ยนชื่อ `.agents/roles/grade-match-verifier.md` → `roles/grade-match-verifier.md`
+- เปลี่ยนชื่อ `.agents/roles/producer-lead.md` → `roles/producer-lead.md`
+- เปลี่ยนชื่อ `.agents/roles/render-qc.md` → `roles/render-qc.md`
+- เปลี่ยนชื่อ `.agents/roles/resolve-editor.md` → `roles/resolve-editor.md`
+- เปลี่ยนชื่อ `.agents/roles/thai-content.md` → `roles/thai-content.md`
+- แก้ไข `scripts/INDEX.md`
+- แก้ไข `scripts/build_wiki_graph.py`
+- เพิ่ม `scripts/cover_pairs.py`
+- ลบ `scripts/link_agent_skills.py`
+- แก้ไข `scripts/load_subtitle_preset.py`
+- แก้ไข `scripts/load_subtitle_preset_auto.py`
+- แก้ไข `scripts/patch_subtitle_preset_offline.py`
+- แก้ไข `scripts/refresh_skill_manifest.py`
+- แก้ไข `scripts/verify_skill_bundle.py`
+- แก้ไข `skills/agent-edite-skills-catalog/SKILL.md`
+- แก้ไข `skills/agent-edite-skills-catalog/references/task-recipe-skills.md`
+- แก้ไข `skills/davinci-resolve-api/SKILL.md`
+- แก้ไข `skills/gif-search/SKILL.md`
+- แก้ไข `skills/highlight/SKILL.md`
+- แก้ไข `skills/house-style/SKILL.md`
+- แก้ไข `skills/katy404-bunny-girl-vertical/SKILL.md`
+- แก้ไข `skills/katy404-minecraft-editing/SKILL.md`
+- แก้ไข `skills/livestream-highlight-clipping/SKILL.md`
+- แก้ไข `skills/llm-wiki/SKILL.md`
+- ... และอีก 46 ไฟล์ (ดู `git diff --name-status` ของ tag นี้)
+
 ## v0.21.1 — สกิล reverse-engineer-anything และกฎเก็บไฟล์งานไว้ข้าง footage
 
 ### รายละเอียด
