@@ -11,9 +11,9 @@ handoff contains.
 |---|---|---|
 | Producer / lead | `producer-lead.md` | brief, plan, Resolve write turn, final QC, repo learning and commit |
 | Resolve editor | `resolve-editor.md` | all timeline writes: 16:9 cut, 9:16 build, zoom, subtitles, audio mix |
-| Render & QC | `render-qc.md` | `.drp` backups, test renders, ffprobe/loudness/black-frame/position checks, scripts and tests |
+| Render & QC | `render-qc.md` | `.drp` backups, renders the user asked for, ffprobe/loudness/black-frame/position checks, scripts and tests |
 | Thai content | `thai-content.md` | highlight picks, hook, Thai subtitle proofread, YouTube title/description/thumbnail text |
-| Floating helper | `floating-helper.md` | any unowned or late part, /learn ownership (docs/OPERATING-NOTES.md, skills manifest refresh, commit for learning entries), and help for a role that asks; no Resolve writes without the turn |
+| Floating helper | `floating-helper.md` | any unowned or late part, and help for a role that asks; no Resolve writes without the turn |
 
 **Reviewer roles** — single-purpose checkers that never edit:
 `cut-reviewer.md`, `grade-match-verifier.md`.
@@ -26,10 +26,6 @@ handoff contains.
 | Resolve editor (16:9 + 9:16, default holder of the Resolve write turn) | opencode-katy |
 | Render & QC (and backup editor) | Chatgpt-katy |
 | Thai content + floating helper (non-Resolve gaps: ASR, subtitle drafts, titles, docs) | hermes-katy |
-
-Subtitle preset note: the exact 9:16 preset is `mitr-short`. Its y position must be
-re-measured from one short test render; do not guess a value or reuse numbers measured
-under the old `Mitr-short-001` preset before 2026-12-05 (e.g. y ~1000).
 
 The agent names change; the roles do not. Update this table when the user
 reassigns someone.
@@ -50,8 +46,8 @@ reassigns someone.
    Other members must check for active claim files (e.g. `_DOWNLOADING_by_<agent>.txt`
    or lock files) and active system processes before initiating work, preventing
    duplicate work runs (e.g. parallel downloaders creating ~110 GB of duplicate data).
-4. No upload, final render, release, or timeline deletion unless the user asked
-   for it in words.
+4. No upload, render (test renders included), release, or timeline deletion
+   unless the user asked for it in words.
 5. Report only what was verified, with the evidence (file path, measured
    number, frame checked). Say what was not checked.
 6. Name every file you changed in your handoff, so the lead can stage only the
@@ -76,15 +72,15 @@ work and rework, not editing. These rules remove those losses.
    track (`V1..V4`, `A1..A3`, `Subtitle 1`). If a script crashed, timed out,
    or stopped mid-run, report `FAILED / INCOMPLETE` with the last verified
    step — never report "done" or guess teammate names/results.
-9. **Long Resolve batches run under the watchdog**, never in a chat turn:
-   `python scripts/scratch/hl2611/supervise.py --out <dir> --project "<P>" -- <py> <resume-safe script>`
-   started detached. It restarts Resolve and resumes after a hang (no new file
-   for 8 min and Resolve CPU idle). Read `<dir>/supervise.log` for status.
-   Batch scripts must be resume-safe (skip finished items) and do one
-   timeline per Resolve call; never queue all timelines in one render.
+9. **Long Resolve batches never run in a chat turn.** The batch script must be
+   resume-safe (skip finished items) and do one timeline per Resolve call; never
+   queue all timelines in one render. Hung = no new output file for 8 min *and*
+   Resolve CPU idle: stop your own script by PID, run
+   `python scripts/resolve_recover.py --project "<P>"`, then start it again.
 10. **Quality gates before Resolve work, not after.** Check on a 1–2 clip pilot
     first and only then batch: subtitles from the clip's own audio + lint +
-    a listen of the pilot; loudness measured (≤ −1 dBTP) on the pilot mix;
+    a listen of the pilot; loudness (≤ −1 dBTP) measured on the pilot render when
+    the user ordered one, otherwise reported as not measured;
     project created with `CreateProject(name, media_location)` and verified.
 11. **Never wait on your own command.** Wait loops must match a PID or an
     output file, not a process command line.

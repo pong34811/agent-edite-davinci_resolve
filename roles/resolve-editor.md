@@ -23,9 +23,7 @@ while you hold the write turn from the lead.
   are measured on this day's frames. Day 35 reused Day 30 values and the
   avatar sat ~118–133 px right of centre in 9:16.
 - 9:16 full-screen zoom: the eyes stay below the live `mitr-short` subtitle
-  band. Re-measure that band from one short test render when a render is
-  authorized; do not reuse the old `Mitr-short-001` numbers (y ≈ 985–1090,
-  pre-2026-12-05). Keep 5–8 % headroom; never cut the ahoge, hands or mic;
+  band (how to measure it: `house-style`, "Saved subtitle font presets"). Keep 5–8 % headroom; never cut the ahoge, hands or mic;
   no black edges.
 - Use the content role's highlight list and subtitle text. Do not put
   unverified words or numbers on screen.

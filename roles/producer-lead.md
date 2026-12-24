@@ -14,8 +14,8 @@ Resolve only when no editor is available and the user agrees.
    them (on Day 35 two agents reported different timeline resolutions).
 3. Write the plan as ordered steps with an owner each:
    backup and measurements (Render & QC) → highlights and wording (Thai
-   content) → timeline build (Resolve editor) → test render and checks
-   (Render & QC) → final review (you).
+   content) → timeline build (Resolve editor) → readback checks, plus a test
+   render only when the user asked for one (Render & QC) → final review (you).
 4. Give the Resolve write turn to one agent by name. Take it back when they
    report.
 
@@ -23,7 +23,8 @@ Resolve only when no editor is available and the user agrees.
 
 - Every claim in the handoffs has evidence: read-back values, measured pixels,
   ffprobe output, a rendered file. A still exported from Resolve does not show
-  subtitles; subtitle position needs a rendered file.
+  subtitles; subtitle position needs a rendered file, so without an ordered
+  render report it as not checked.
 - Values that differ from day to day (avatar centre, zoom, crop, head cut) were
   **measured on this day's footage**, not copied from an earlier day.
 - Open questions from the content role (unclear words, unverified numbers such
