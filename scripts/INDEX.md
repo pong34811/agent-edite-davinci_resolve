@@ -188,7 +188,7 @@
 
 | Script | ทำอะไร | ขอบเขต |
 |---|---|---|
-| `cleanup_and_rename_timelines.py` | ลบ timeline สำรอง + ตั้งชื่อไทยมาตรฐาน | ใช้ซ้ำ |
+| `cleanup_and_rename_timelines.py` | ลบ timeline สำรอง + ตั้งชื่อไทยของงาน Tygarina Climbing (dry-run เป็นค่าเริ่มต้น) | ครั้งเดียว |
 
 ---
 
