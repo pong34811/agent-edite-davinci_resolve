@@ -38,14 +38,14 @@ The example below assumes matching source/timeline frame units and no retime. Ve
 info = {
     "mediaPoolItem": clip,
     "startFrame":   recorded_left_offset,
-    "endFrame":     recorded_left_offset + recorded_duration - 1,
+    "endFrame":     recorded_left_offset + recorded_duration,  # exclusive
     "recordFrame":  recorded_start,
     "trackIndex":   recorded_track,
     "mediaType":    1,   # 1 video, 2 audio
 }
 ```
 
-Clamp `endFrame` to the source's own `Frames - 1` and report when you did, so a
+Clamp `endFrame` to the source's own `Frames` and report when you did, so a
 short replacement file is visible rather than silently truncating.
 
 Begin structural mutations at roughly 1.2-second spacing and save/read back between batches. A historical 0.45-second append-only delay is not a safe general delete/import/append policy; rapid mutations have crashed Resolve.

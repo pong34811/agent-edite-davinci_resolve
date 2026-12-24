@@ -1,7 +1,7 @@
 ---
 name: resolve-edit
 description: Editing, cutting, trimming, pacing, and timeline restructuring in the DaVinci Resolve MCP. Apply when duplicating or moving clips, copying ranges, building variants, tightening a cut, editing selects, or making a changelist in a running Resolve project. Routes to current edit tools and project craft guidance.
-version: 0.3.2
+version: 0.3.3
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -255,13 +255,15 @@ generated probe reports as local scratch artifacts, not committed files.
 
 ## Pitfalls
 
-- MCP `timeline.duplicate_clips` (v4.19.3) on a 24 fps timeline with 60 fps media copied 310 of 775 frames (it read timeline frames as source frames) yet reported `duplicate_verified: true`. Place the copy with `media_pool.append_to_timeline` and explicit SOURCE frames (`end_frame` = V1 `GetSourceEndFrame()+1` gave an exact match), then compare start/end with V1 yourself. Also `timeline.duplicate` and the first destructive call on a timeline each add a `<name>_archived_v01` timeline to the project: delete the ones you created when done (Armigon 2026-10, 2026-11-11).
+- MCP `timeline.duplicate_clips` (v4.19.3) on a 24 fps timeline with 60 fps media copied 310 of 775 frames (it read timeline frames as source frames) yet reported `duplicate_verified: true`. Place the copy with `media_pool.append_to_timeline` and explicit SOURCE frames (`end_frame` = V1 `GetSourceEndFrame()+1` gave an exact match), then compare start/end with V1 yourself. Also `timeline.duplicate` and the first destructive call on a timeline each add a `<name>_archived_v01` timeline to the project: report them and delete only when the user asks (Armigon 2026-10, 2026-11-11).
 
-- **AppendToTimeline endFrame is exclusive on 60 fps timelines.** Passing
-  `endFrame = sourceStart + duration - 1` produces one frame less than
-  requested. Pass `endFrame = sourceStart + duration` (exclusive source end)
-  and read back the placed range before batching. Applies to MP4/MOV video
-  and MP3 audio on Resolve 21.1.0.17.
+- **AppendToTimeline endFrame is exclusive (home of this rule).** Passing
+  `endFrame = sourceStart + duration - 1` places one frame less than requested.
+  Pass `endFrame = sourceStart + duration` and read back
+  `GetStart`/`GetEnd`/`GetLeftOffset` before batching. Measured on MP4/MOV video
+  and MP3 audio (21.1.0.17), on 60 fps cuts (21.2, Day 44) and on a GIF played
+  to its last frame. Build 19.1.3.7 behaved as inclusive, so measure one item on
+  a build not listed here. PNG stills ignore `endFrame`.
 - **Activate the target timeline before comparing track enable/lock state.**
   An inactive timeline's track inventory can differ from the active one;
   the inventory matches its immutable baseline only after activation. Read

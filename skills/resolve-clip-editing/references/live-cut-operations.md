@@ -117,12 +117,9 @@ media_pool(action="append_to_timeline", params={"clip_infos": [
   `verified_operation` (item count before/after) on the error.
   `error.retryable` is true **only** when that readback shows nothing was
   appended — otherwise inspect the timeline before retrying or the clips land twice.
-- **`end_frame` exclusivity is build/layer dependent.** Measured on Studio 21.0
-  the MCP `clip_infos` contract is **exclusive** (`end_frame = start_frame +
-  duration`; otherwise a 1-frame gap between every clip, with matching audio
-  gaps). Measured on 19.1.3.7 the raw `AppendToTimeline` `endFrame` is
-  **inclusive of the last frame**. Verify with `detect_gaps_overlaps` instead of
-  trusting either from memory.
+- **`end_frame`/`endFrame` is exclusive on Studio 21.x**, for MCP `clip_infos`
+  and the raw call; `resolve-edit` Pitfalls has the evidence and the 19.1
+  exception. Verify with `detect_gaps_overlaps`.
 - **Do not build a repeated clip with `CreateTimelineFromClips([clip] * n)`.** It
   deduplicates identical MediaPoolItem references: fifteen copies produced a
   one-copy timeline, returned a valid Timeline, and reported no error. Use

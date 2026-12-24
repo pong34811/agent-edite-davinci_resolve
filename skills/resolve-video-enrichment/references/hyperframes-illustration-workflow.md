@@ -36,10 +36,7 @@ settings that the session discovered. For static stills use
   scripting.
 - Set the current Media Pool folder before import; `ImportMedia` has no
   destination parameter.
-- **AppendToTimeline endFrame is exclusive on 60 fps timelines.** Passing
-  `endFrame = sourceStart + duration - 1` produces one frame less. Pass
-  `endFrame = sourceStart + duration` and read back the placed range before
-  batching.
+- `AppendToTimeline` `endFrame` is exclusive: see `resolve-edit` Pitfalls.
 - Activate the target timeline before comparing track enable/lock state or
   reading `GetCurrentTimecode()`.
 - Place full-frame cutaways on a dedicated video track (typically V2

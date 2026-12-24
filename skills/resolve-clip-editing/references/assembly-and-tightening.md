@@ -229,8 +229,8 @@ clips = resolve.GetMediaStorage().AddItemListToMediaPool(paths)
 timeline = pool.CreateEmptyTimeline("CUT_v001")
 project.SetCurrentTimeline(timeline)
 pool.AppendToTimeline([
-    {"mediaPoolItem": clips[0], "startFrame": 0,  "endFrame": 191},
-    {"mediaPoolItem": clips[1], "startFrame": 24, "endFrame": 71},
+    {"mediaPoolItem": clips[0], "startFrame": 0,  "endFrame": 192},
+    {"mediaPoolItem": clips[1], "startFrame": 24, "endFrame": 72},
 ])
 ```
 
