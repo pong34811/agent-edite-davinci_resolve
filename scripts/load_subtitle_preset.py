@@ -23,7 +23,6 @@ Usage::
 from __future__ import annotations
 
 import argparse
-import datetime as _dt
 import glob
 import json
 import os
@@ -38,12 +37,9 @@ try:
 except Exception:
     pass
 
-SCRIPT_API = r"C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Scripting"
-SCRIPT_LIB = r"C:\Program Files\Blackmagic Design\DaVinci Resolve\fusionscript.dll"
 PREFS = Path(os.path.expandvars(r"%APPDATA%\Blackmagic Design\DaVinci Resolve\Preferences"))
 STYLE_KEY = "EffectFiltersBA"
 PRESETS_KEY = "SubtitlePresetsBA"
-MUTATION_GAP_S = 1.2
 SUBTITLE_TRACK_TYPE = 2
 
 
@@ -356,12 +352,6 @@ def timeline_orientation(tl) -> str:
     return "vertical" if h > w else "horizontal"
 
 
-def cue_counts(project, ids: list[str]) -> dict[str, list[int]]:
-    tls = timelines_by_id(project)
-    return {i: [len(tls[i].GetItemListInTrack("subtitle", t) or [])
-                for t in range(1, tls[i].GetTrackCount("subtitle") + 1)] for i in ids}
-
-
 def wait_page(resolve, page: str, timeout: float = 10.0) -> bool:
     resolve.OpenPage(page)
     end = time.time() + timeout
@@ -385,7 +375,7 @@ def main(argv=None) -> int:
     ap.add_argument("--user", default="guest", help="Resolve database user folder (default guest)")
     ap.add_argument("--project-db", type=Path, help="override Project.db path")
     ap.add_argument("--user-db", type=Path, help="override User.db path")
-    ap.add_argument("--backup-dir", type=Path, default=Path(os.environ.get("TMPDIR", ".")) / "subtitle_preset_backups")
+    ap.add_argument("--backup-dir", type=Path, help="accepted for documented commands; unused while --apply is blocked")
     ap.add_argument("--apply", action="store_true", help="request a write (currently blocked before any database change)")
     args = ap.parse_args(argv)
 
@@ -467,71 +457,6 @@ def main(argv=None) -> int:
         "before its SQLite write. No database changes were made. Use an approved "
         "offline workflow with a verified .drp backup and explicit authorization."
     )
-
-    # ---- capture state ---------------------------------------------------
-    page = resolve.GetCurrentPage()
-    active_id = current.GetUniqueId() if current else None
-    playhead = current.GetCurrentTimecode() if current else None
-    folder = pm.GetCurrentFolder()
-    cues_before = cue_counts(project, target_ids)
-
-    stamp = _dt.datetime.now().strftime("%Y%m%d-%H%M%S")
-    # Resolve's ExportProject silently fails on a relative path ("DRP backup failed; nothing written").
-    backup_dir = args.backup_dir.resolve() / f"{project_name}_{stamp}"
-    backup_dir.mkdir(parents=True, exist_ok=True)
-
-    if not pm.SaveProject():
-        raise SystemExit("SaveProject failed; nothing written")
-    time.sleep(MUTATION_GAP_S)
-    drp = backup_dir / f"{project_name}_before_preset.drp"
-    if not pm.ExportProject(project_name, str(drp), False) or not drp.is_file() or drp.stat().st_size == 0:
-        raise SystemExit(f"DRP backup failed ({drp}); nothing written")
-    if not pm.CloseProject(project):
-        raise SystemExit("CloseProject failed; nothing written")
-    time.sleep(MUTATION_GAP_S)
-
-    reopened = None
-    try:
-        snapshot = backup_dir / "Project.db.before_preset.sqlite"
-        src = sqlite3.connect(project_db)
-        dst = sqlite3.connect(snapshot)
-        with dst:
-            src.backup(dst)
-        src.close(); dst.close()
-        write_plan(project_db, plan, style)
-    finally:
-        if folder and pm.GetCurrentFolder() != folder:
-            pm.OpenFolder(folder)
-        reopened = pm.LoadProject(project_name)
-    if not reopened:
-        raise SystemExit(f"Wrote DB but could not reopen {project_name!r}. Backups in {backup_dir}")
-    time.sleep(MUTATION_GAP_S)
-
-    # ---- restore state, save, verify -------------------------------------
-    tls = timelines_by_id(reopened)
-    if active_id in tls:
-        reopened.SetCurrentTimeline(tls[active_id])
-        time.sleep(0.5)
-        if playhead:
-            reopened.GetCurrentTimeline().SetCurrentTimecode(playhead)
-    if page:
-        wait_page(resolve, page)
-    pm.SaveProject()
-    time.sleep(MUTATION_GAP_S)
-    cues_after = cue_counts(reopened, target_ids)
-    if cues_after != cues_before:
-        raise SystemExit(f"Cue counts changed! before={cues_before} after={cues_after}. Backups: {backup_dir}")
-    verified = verify_db(project_db, target_ids, style, len(plan))
-    restored = reopened.GetCurrentTimeline()
-    result = {"verified_tracks": verified, "changed_tracks": to_change, "backup_dir": str(backup_dir),
-              "cue_counts": cues_after, "page": resolve.GetCurrentPage(),
-              "active_timeline_restored": bool(restored and restored.GetUniqueId() == active_id),
-              "playhead": restored.GetCurrentTimecode() if restored else None}
-    (backup_dir / "result.json").write_text(json.dumps({**report, **result}, ensure_ascii=False, indent=1),
-                                            encoding="utf-8")
-    print(json.dumps(result, ensure_ascii=False, indent=1))
-    print("Done. Check the viewer: Inspector should show the preset's font/position on each subtitle track.")
-    return 0
 
 
 if __name__ == "__main__":
