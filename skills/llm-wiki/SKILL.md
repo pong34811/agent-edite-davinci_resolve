@@ -1,7 +1,7 @@
 ---
 name: llm-wiki
 description: "Karpathy's LLM Wiki: build/query interlinked markdown KB."
-version: 2.2.1
+version: 2.2.2
 author: Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -82,9 +82,8 @@ When the user has an existing wiki, **always orient yourself before doing anythi
 ```bash
 WIKI="${WIKI_PATH:?Set the verified vault root}"
 # Orientation reads at session start
-read_file "$WIKI/SCHEMA.md"
-read_file "$WIKI/index.md"
-read_file "$WIKI/log.md" offset=<last 30 lines>
+cat "$WIKI/SCHEMA.md" "$WIKI/index.md"
+tail -n 30 "$WIKI/log.md"
 ```
 
 Only after orientation should you ingest, query, or lint. This prevents:
@@ -93,7 +92,7 @@ Only after orientation should you ingest, query, or lint. This prevents:
 - Contradicting the schema's conventions
 - Repeating work already logged
 
-For large wikis (100+ pages), also run a quick `search_files` for the topic
+For large wikis (100+ pages), also search it (`rg -i "<topic>" "$WIKI"`) for the topic
 at hand before creating anything new.
 
 ## Initializing a New Wiki
@@ -261,8 +260,9 @@ a `_meta/topic-map.md` that groups pages by theme for faster navigation.
 When the user provides a source (URL, file, paste), integrate it into the wiki:
 
 ① **Capture the raw source:**
-   - URL → use `web_extract` to get markdown, save to `raw/articles/`
-   - PDF → use `web_extract` (handles PDFs), save to `raw/papers/`
+   - URL → fetch it with your client's web-fetch tool, save the markdown to `raw/articles/`
+   - PDF → extract its text with your client's PDF reader, save to `raw/papers/`
+   - No such tool in this client → ask the user to paste the text; never write a source from memory
    - Pasted text → save to appropriate `raw/` subdirectory
    - Name the file descriptively: `raw/articles/karpathy-llm-wiki-2026.md`
    - **Add raw frontmatter** (`source_url`, `ingested`, `sha256` of the body).
@@ -273,7 +273,7 @@ When the user provides a source (URL, file, paste), integrate it into the wiki:
 ② **Discuss takeaways** with the user — what's interesting, what matters for
    the domain. (Skip this in automated/cron contexts — proceed directly.)
 
-③ **Check what already exists** — search index.md and use `search_files` to find
+③ **Check what already exists** — search index.md and run `rg` over the vault to find
    existing pages for mentioned entities/concepts. This is the difference between
    a growing wiki and a pile of duplicates.
 
@@ -307,9 +307,9 @@ and desired — it's the compounding effect.
 When the user asks a question about the wiki's domain:
 
 ① **Read `index.md`** to identify relevant pages.
-② **For wikis with 100+ pages**, also `search_files` across all `.md` files
+② **For wikis with 100+ pages**, also run `rg -i "<term>" -g "*.md" "$WIKI"`
    for key terms — the index alone may miss relevant content.
-③ **Read the relevant pages** using `read_file`.
+③ **Read the relevant pages.**
 ④ **Synthesize an answer** from the compiled knowledge. Cite the wiki pages
    you drew from: "Based on [[page-a]] and [[page-b]]..."
 ⑤ **File valuable answers back** — if the answer is a substantial comparison,
@@ -323,7 +323,7 @@ When the user asks to lint, health-check, or audit the wiki:
 
 ① **Orphan pages:** Find pages with no inbound `[[wikilinks]]` from other pages.
 ```python
-# Use execute_code for this — programmatic scan across all wiki pages
+# Run as a short Python script (lint_vault.py below already does this)
 import os, re
 from collections import defaultdict
 wiki = "<WIKI_PATH>"
@@ -372,17 +372,10 @@ wiki = "<WIKI_PATH>"
 ### Searching
 
 ```bash
-# Find pages by content
-search_files "transformer" path="$WIKI" file_glob="*.md"
-
-# Find pages by filename
-search_files "*.md" target="files" path="$WIKI"
-
-# Find pages by tag
-search_files "tags:.*alignment" path="$WIKI" file_glob="*.md"
-
-# Recent activity
-read_file "$WIKI/log.md" offset=<last 20 lines>
+rg -i "transformer" -g "*.md" "$WIKI"          # pages by content
+rg --files -g "*.md" "$WIKI"                   # pages by filename
+rg -i "^tags:.*alignment" -g "*.md" "$WIKI"    # pages by tag
+tail -n 20 "$WIKI/log.md"                      # recent activity
 ```
 
 ### Bulk Ingest
@@ -420,61 +413,11 @@ For best results:
 If using the Obsidian skill alongside this one, set `OBSIDIAN_VAULT_PATH` to the
 same directory as the wiki path.
 
-### Obsidian Headless (servers and headless machines)
+### Obsidian Headless (not installed here)
 
-On machines without a display, use `obsidian-headless` instead of the desktop app.
-It syncs vaults via Obsidian Sync without a GUI — perfect for agents running on
-servers that write to the wiki while Obsidian desktop reads it on another device.
-
-**Setup:**
-```bash
-# Requires Node.js 22+
-npm install -g obsidian-headless
-
-# Login (requires Obsidian account with Sync subscription)
-ob login --email <email> --password '<password>'
-
-# Create a remote vault for the wiki
-ob sync-create-remote --name "LLM Wiki"
-
-# Connect the wiki directory to the vault
-cd "${WIKI_PATH:?Set the verified vault root}" || exit 1
-ob sync-setup --vault "<vault-id>"
-
-# Initial sync
-ob sync
-
-# Continuous sync (foreground — use systemd for background)
-ob sync --continuous
-```
-
-**Continuous background sync via systemd:**
-```ini
-# ~/.config/systemd/user/obsidian-wiki-sync.service
-[Unit]
-Description=Obsidian LLM Wiki Sync
-After=network-online.target
-Wants=network-online.target
-
-[Service]
-ExecStart=/path/to/ob sync --continuous
-WorkingDirectory=%h/wiki
-Restart=on-failure
-RestartSec=10
-
-[Install]
-WantedBy=default.target
-```
-
-```bash
-systemctl --user daemon-reload
-systemctl --user enable --now obsidian-wiki-sync
-# Enable linger so sync survives logout:
-sudo loginctl enable-linger $USER
-```
-
-This lets the agent write to the selected vault on a server while you browse the same
-vault in Obsidian on your laptop/phone — changes appear within seconds.
+Syncing a vault from a machine without a display needs the external `obsidian-headless`
+package and an Obsidian Sync subscription. Set it up only when the user asks, follow its own
+documentation, and log in interactively: never put a password on a command line.
 
 ## Vaults That Carry Their Own AGENTS.md
 
