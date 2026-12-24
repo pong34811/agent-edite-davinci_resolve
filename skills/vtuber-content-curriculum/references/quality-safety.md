@@ -47,7 +47,7 @@
 - Commercial music: Requires license or Content ID claim
 - Game music: Varies by publisher — check policy
 
-**Meme and GIF usage:**n- Fair use is a defense, not a right
+**Meme and GIF usage:** Fair use is a defense, not a right
 - Credit sources when required
 - Transformative use (commentary, criticism) is stronger
 - Don't use memes/GIFs that contain copyrighted content
