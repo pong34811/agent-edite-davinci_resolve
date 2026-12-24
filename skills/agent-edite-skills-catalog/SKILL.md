@@ -1,7 +1,7 @@
 ---
 name: agent-edite-skills-catalog
 description: Inventory, read, and route this repo's project skills.
-version: 0.1.4
+version: 0.1.5
 author: Hermes
 license: MIT
 metadata:
@@ -114,8 +114,8 @@ Load a reference on demand with
 ## Verification
 
 `python <skill_dir>/scripts/inventory_skills.py --root <repo> --problems` prints
-one line per frontmatter defect. Verified baseline (2026-11-25 KT404 batch): **62 of 88 skills
-flagged**, all in known classes — long descriptions
+one line per frontmatter defect. Compare the classes, not the count, which grows
+with every imported skill. Known classes: long descriptions
 (>60 chars) on many skills, missing `version` / non-sentence-final descriptions, and the `superpowers-*`
 directory/name alias pairs.
 

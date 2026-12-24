@@ -66,7 +66,8 @@ def probe(name: str, spec: dict, timeout: float = 60.0) -> int:
             [command, *args],
             input="\n".join(json.dumps(m) for m in payload),
             capture_output=True,
-            text=True,
+            encoding="utf-8",
+            errors="replace",
             env=env,
             timeout=timeout,
         )
@@ -77,7 +78,7 @@ def probe(name: str, spec: dict, timeout: float = 60.0) -> int:
         print(f"{name}: timed out after {timeout:.0f}s", file=sys.stderr)
         return 1
 
-    tools = []
+    tools = None
     server_info = None
     for line in proc.stdout.splitlines():
         line = line.strip()
@@ -89,7 +90,7 @@ def probe(name: str, spec: dict, timeout: float = 60.0) -> int:
             continue
         if msg.get("id") == 1:
             server_info = (msg.get("result") or {}).get("serverInfo")
-        if msg.get("id") == 2:
+        if msg.get("id") == 2 and "result" in msg:
             tools = [t.get("name") for t in ((msg.get("result") or {}).get("tools") or [])]
 
     if server_info is None:
@@ -97,6 +98,10 @@ def probe(name: str, spec: dict, timeout: float = 60.0) -> int:
         tail = (proc.stderr or "")[-800:]
         if tail:
             print(tail, file=sys.stderr)
+        return 1
+
+    if tools is None:
+        print(f"{name}: no tools/list response", file=sys.stderr)
         return 1
 
     version = server_info.get("version")
