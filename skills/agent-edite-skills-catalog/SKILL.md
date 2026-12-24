@@ -1,7 +1,7 @@
 ---
 name: agent-edite-skills-catalog
 description: Inventory, read, and route this repo's project skills.
-version: 0.1.5
+version: 0.1.6
 author: Hermes
 license: MIT
 metadata:
@@ -55,10 +55,10 @@ render, import, relink, or publish. Read-only; stdlib only.
 | Domain map + Resolve MCP routing (9) | `resolve-mcp`, `resolve-color`, `resolve-edit`, `resolve-conform`, `resolve-delivery`, `resolve-fusion`, `resolve-audio`, `resolve-media-pool`, `resolve-media-analysis` | `references/domain-resolve-skills.md` |
 | Domain depth — build gates, current schema, and gotchas | the `resolve-*` domain skills | `references/resolve-domain-depth.md` |
 | End-to-end task recipes (11) | `resolve-session`, `resolve-rough-cut`, `resolve-tighten-recording`, `resolve-trim-to-length`, `resolve-batch-export`, `vtuber-cover-pairs`, `resolve-offline-media-repair`, `resolve-mitr-subtitle-presets`, `resolve-highlight-batch-production`, `video-footage-review`, `video-provider-smoke-qc` | `references/task-recipe-skills.md` |
-| Thai / VTuber production (10) | `resolve-video-enrichment`, `thai-subtitles-resolve`, `thai-proofread`, `vtuber-content-curriculum`, `vtuber-thumbnail-layout`, `vtuber-thumbnail-qc`, `vtuber-thai-cover-design`, `youtube-content`, `youtube-downloader`, `gif-search` | `references/thai-vtuber-skills.md` |
+| Thai / VTuber production (9) | `resolve-video-enrichment`, `thai-subtitles-resolve`, `thai-proofread`, `vtuber-content-curriculum`, `vtuber-thumbnail-layout`, `vtuber-thumbnail-qc`, `vtuber-thai-cover-design`, `youtube-content`, `youtube-downloader` | `references/thai-vtuber-skills.md` |
 | Superpowers methodology (15) | `superpowers-*` (dir prefix) → frontmatter names without the prefix | `references/superpowers-skills.md` |
 | House rules and release (2) | `house-style`, `agent-skill-repo-release` | `references/governance-and-conventions.md` |
-| Utility tools (3) | `youtube-content`, `gif-search`, `video-provider-smoke-qc` | `references/utility-tool-skills.md` |
+| Utility tools (2) | `youtube-content`, `video-provider-smoke-qc` | `references/utility-tool-skills.md` |
 | DaVinci MCP install and update | `davinci-mcp-install`, `davinci-mcp-update` | the two lifecycle skills |
 | Authoring or editing a skill | `superpowers-writing-skills` distilled — the Iron Law, form-matching, micro-tests | `references/skill-authoring-rules.md` |
 | Cutting clips in Resolve | the profile's `resolve-clip-editing` knowledge base | `skill_view(name="resolve-clip-editing")` |
@@ -71,7 +71,7 @@ Load a reference on demand with
 1. Confirm the repo root and read `AGENTS.md` first — it carries the tool
    mandate, track architecture, and the "current explicit user instructions
    govern scope" rule that overrides any skill text.
-2. Run the inventory script (step 1 of How to Run). Expect 175 `SKILL.md` files;
+2. Run the inventory script (step 1 of How to Run). Expect 174 `SKILL.md` files;
    a different count means a skill was added or removed — read `RELEASE-NOTES.md`
    and `git status` before trusting the table above.
 3. Match the task to a group in Quick Reference, then load that reference file.
@@ -93,7 +93,7 @@ Load a reference on demand with
   characters; Claude/Codex route on the full text. Do not copy them verbatim
   into a profile skill — the Hermes index truncates at 60 characters.
 - **Platforms are a routing signal.** The Resolve family declares
-  `[windows]`; `gif-search`, `thai-proofread`, `youtube-content`,
+  `[windows]`; `thai-proofread`, `youtube-content`,
   `youtube-downloader`, and `vtuber-thumbnail-layout` declare cross-platform,
   so they are the ones safe to reuse outside this host.
 - **Project skills are not loaded until the repo is trusted.**

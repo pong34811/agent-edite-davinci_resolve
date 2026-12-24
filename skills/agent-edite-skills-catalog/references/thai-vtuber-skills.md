@@ -1,4 +1,4 @@
-# Thai / VTuber production skills (10 skills)
+# Thai / VTuber production skills (9 skills)
 
 This is the user's actual production domain: Thai VTuber clips for YouTube,
 native Thai subtitles, thumbnails, and the enrichment layer.
@@ -269,9 +269,3 @@ expose it.
 User preferences: reply in Thai for user-facing summaries, keep code/paths in
 English; report status as `path:line`; prefer continuous execution over repeated
 confirmation; assume resume when a queue exists.
-
-## `gif-search` — Tenor GIF search/download (91 lines)
-
-curl + jq against the Tenor API; search, get URLs, preview sizes, download, top
-result, full metadata. Pairs with the GIF placement rules in
-`resolve-video-enrichment`'s `references/horizontal-gif-placement.md`.

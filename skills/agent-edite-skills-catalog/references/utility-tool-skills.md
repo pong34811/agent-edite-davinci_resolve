@@ -1,6 +1,6 @@
-# Utility tool skills (3 skills)
+# Utility tool skills (2 skills)
 
-The three small non-Resolve skills in the bundle. Each is thin on prose but has
+The two small non-Resolve skills in the bundle. Each is thin on prose but has
 one rule that matters more than its size suggests.
 
 ## `video-provider-smoke-qc` — validate a provider before batch QC (24 lines)
@@ -101,32 +101,3 @@ coherence, timestamps and completeness. If the transcript is empty, retry withou
 `--language` to get any available transcript, then tell the user the video likely
 has transcripts disabled. On a missing dependency, repeat the PM preparation and
 reactivation — **do not repair the selected generation with pip.**
-
-## `gif-search` — Tenor GIF search and download (91 lines)
-
-Triggers: reaction GIFs, visual content, sending GIFs in chat. Pairs with the GIF
-placement rules in `resolve-video-enrichment`.
-
-Setup: `TENOR_API_KEY` in `${HERMES_HOME:-~/.hermes}/.env`; free key from
-https://developers.google.com/tenor/guides/quickstart. Needs `curl` and `jq`.
-
-```bash
-curl -s "https://tenor.googleapis.com/v2/search?q=thumbs+up&limit=5&key=${TENOR_API_KEY}" | jq -r '.results[].media_formats.gif.url'
-curl -s "https://tenor.googleapis.com/v2/search?q=nice+work&limit=3&key=${TENOR_API_KEY}" | jq -r '.results[].media_formats.tinygif.url'
-URL=$(curl -s "https://tenor.googleapis.com/v2/search?q=celebration&limit=1&key=${TENOR_API_KEY}" | jq -r '.results[0].media_formats.gif.url')
-curl -sL "$URL" -o celebration.gif
-```
-
-| Parameter | Description |
-|---|---|
-| `q` | Search query (URL-encode spaces as `+`) |
-| `limit` | Max results (1-50, default 20) |
-| `key` | API key from `$TENOR_API_KEY` |
-| `media_filter` | `gif`, `tinygif`, `mp4`, `tinymp4`, `webm` |
-| `contentfilter` | `off`, `low`, `medium`, `high` |
-| `locale` | `en_US`, `es`, `fr`, ... |
-
-Formats under `.media_formats`: `gif` (full quality), `tinygif` (small preview),
-`mp4` (smaller file size), `tinymp4`, `webm`, `nanogif` (tiny thumbnail). For
-chat, `tinygif` URLs are lighter weight; GIF URLs work directly in markdown.
-URL-encode the query (spaces as `+`, special chars as `%XX`).

@@ -26,10 +26,6 @@ confidence: high
 
 - [davinci-resolve-api/SKILL.md](../../skills/davinci-resolve-api/SKILL.md)
 
-## gif-search
-
-- [gif-search/SKILL.md](../../skills/gif-search/SKILL.md)
-
 ## highlight
 
 - [highlight/SKILL.md](../../skills/highlight/SKILL.md)
@@ -69,7 +65,6 @@ confidence: high
 ## long-video-highlight-clipping
 
 - [long-video-highlight-clipping/SKILL.md](../../skills/long-video-highlight-clipping/SKILL.md)
-- [skills/long-video-highlight-clipping/templates/reviewer_brief.md](../../skills/long-video-highlight-clipping/templates/reviewer_brief.md)
 
 ## pop-kinetic-chapter-gap
 

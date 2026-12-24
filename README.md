@@ -80,7 +80,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 กฎหลัก: แก้ Resolve ได้ทีละคน (lead ให้สิทธิ์ตามชื่อ), "เสร็จ" ต้องมี path + จำนวน + ผลตรวจ 1 อย่าง,
 ไม่ upload / render / ลบ timeline ถ้าผู้ใช้ไม่ได้สั่ง รายละเอียดอยู่ใน `roles/`
 
-## ชุด Skills — 175 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
+## ชุด Skills — 174 ชุดที่เปิดใช้ + 6 ชุดอ้างอิง
 
 อยู่ที่ `skills/` แหล่งที่มาและ SHA-256 ทุกไฟล์อยู่ใน `docs/skills-manifest.json` (ดูจำนวนจริงล่าสุดใน `docs/validation-report.json`)
 
@@ -110,14 +110,14 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`resolve-conform`](skills/resolve-conform/SKILL.md) | 0.3.1 | Conform/interchange ตรวจ source range และ relink |
 | [`resolve-delivery`](skills/resolve-delivery/SKILL.md) | 0.3.5 | Render และตรวจไฟล์ส่งมอบตามสเปก |
 
-### ชุดเสริม — 158 ชุด
+### ชุดเสริม — 157 ชุด
 
 #### ไฮไลต์และคลิปแนวตั้ง — 8 ชุด
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
 | [`highlight`](skills/highlight/SKILL.md) | 0.4.1 | จุดเริ่มงานหาช่วงเด่นจากไลฟ์/VOD ยาว 2–3 ชม. (เสียงไทย) แล้วทำเป็นไทม์ไลน์ Resolve |
-| [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.4 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
+| [`long-video-highlight-clipping`](skills/long-video-highlight-clipping/SKILL.md) | 0.2.5 | ตัดไฮไลต์จาก VOD ยาวเข้า Resolve |
 | [`livestream-highlight-clipping`](skills/livestream-highlight-clipping/SKILL.md) | 0.1.1 | ตัดไฮไลต์จากไลฟ์สตรีมเป็นไทม์ไลน์ |
 | [`resolve-highlight-batch-production`](skills/resolve-highlight-batch-production/SKILL.md) | 0.1.4 | ทำไฮไลต์หลายคลิปเป็นชุด 16:9 → 9:16 |
 | [`thai-vtuber-clip-team-pipeline`](skills/thai-vtuber-clip-team-pipeline/SKILL.md) | 0.1.12 | ขั้นตอนงานคลิป VTuber ไทยทั้งทีม ตั้งแต่บรีฟถึงไฟล์ที่ตรวจแล้ว |
@@ -168,14 +168,13 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`youtube-downloader`](skills/youtube-downloader/SKILL.md) | 1.2.1 | ดาวน์โหลดวิดีโอ/เพลย์ลิสต์ด้วย yt-dlp |
 | [`youtube-intro-outro`](skills/youtube-intro-outro/SKILL.md) | 0.1.0 | ทำ intro/outro และ bumper ของช่อง |
 
-#### ซับ SFX GIF และเสียงประกอบ — 5 ชุด
+#### ซับ SFX GIF และเสียงประกอบ — 4 ชุด
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
 | [`subtitle-analyzer`](skills/subtitle-analyzer/SKILL.md) | — | วิเคราะห์ซับเพื่อหาจังหวะ แบ่งช่วง และแนะนำจุดตัด |
 | [`sfx-library-manager`](skills/sfx-library-manager/SKILL.md) | 0.1.2 | ค้น จัดหมวด และเทียบเสียงใน SFX library |
 | [`sfx-story-analyzer`](skills/sfx-story-analyzer/SKILL.md) | 0.1.1 | วาง SFX ตามจังหวะเรื่องจากแทร็กซับ |
-| [`gif-search`](skills/gif-search/SKILL.md) | 1.2.0 | ค้นและดาวน์โหลด GIF จาก Tenor |
 | [`soundtrack`](skills/soundtrack/SKILL.md) | 0.4.1 | สร้างเพลง/เสียงประกอบแอนิเมชันด้วยโค้ด |
 
 #### HyperFrames (วิดีโอจาก HTML) — 15 ชุด
@@ -291,7 +290,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 | Skill | เวอร์ชัน | หน้าที่ |
 |---|---|---|
-| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.5 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
+| [`agent-edite-skills-catalog`](skills/agent-edite-skills-catalog/SKILL.md) | 0.1.6 | สารบัญสกิลและทางเลือกว่างานไหนใช้ตัวไหน |
 | [`project-learning`](skills/project-learning/SKILL.md) | 0.3.3 | ค้นบทเรียนก่อนเริ่มและบันทึกหลังจบงาน (/learn) |
 | [`new-channel-job-setup`](skills/new-channel-job-setup/SKILL.md) | — | เตรียมงานช่องใหม่/โฟลเดอร์ฟุตเทจใหม่ |
 | [`user-feedback-capture`](skills/user-feedback-capture/SKILL.md) | — | บันทึกผลอนุมัติ/แก้ไขของผู้ใช้ลง wiki |

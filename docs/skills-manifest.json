@@ -383,15 +383,6 @@
       "history_sessions": 0
     },
     {
-      "name": "gif-search",
-      "tier": "supporting",
-      "path": "skills/gif-search/SKILL.md",
-      "source": "profile skill sync (commit 10370a1)",
-      "history_evidence": [],
-      "history_loads": 0,
-      "history_sessions": 0
-    },
-    {
       "name": "glassmorphism",
       "tier": "supporting",
       "path": "skills/glassmorphism/SKILL.md",
@@ -2024,7 +2015,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "67a8cf080b8f536d1e7231959132d35c512965683b7eaa6e24ca689deb906f8d"
+      "sha256": "a9d191141dc46679645e8dc9252c2114a50a563ef0a26b9d99386add42c85192"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -4118,7 +4109,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "c7ca1c540bfa8328002c031b729d66351d7476be66a9a988b327bd8733d32cf4"
+      "sha256": "cada40747642f2799dc9493bb4574e20bea8342ad78021771041d1995fb583e2"
     },
     {
       "path": "scripts/README.md",
@@ -4193,12 +4184,6 @@
       "sha256": "39457d62933595a4540e77a67829c7f95a7befefda7eff6203edd4b2683b1956"
     },
     {
-      "path": "scripts/armigon_9x16_fractional_probe.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "16302c62107e8065803a585f4ac12c0c3e7db55b4b45a5298029efd062a13cea"
-    },
-    {
       "path": "scripts/armigon_9x16_pilot.py",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4209,12 +4194,6 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "338c479bf76d5c3b6ab7095145fb8b1b383291b29642ec1eec5d29457e1888fc"
-    },
-    {
-      "path": "scripts/armigon_9x16_snapshot.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "fb80ffb442710fcc784dbd73652fcd15f0282967b679002116fd8df4b6b7c094"
     },
     {
       "path": "scripts/armigon_audio_qc.py",
@@ -4310,7 +4289,7 @@
       "path": "scripts/build_wiki_graph.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "c1a9081b1b6a6d8ce3799e15f21bfbf3841e2a76fcde8824bfedb52e75ecf60e"
+      "sha256": "cc5475bf6e0b76d46d8399758e461f50d69a1c1b3f03b5bf304d4b16df793602"
     },
     {
       "path": "scripts/caption_lint.py",
@@ -4366,7 +4345,7 @@
       "path": "scripts/cover_pairs.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "4c9a552eb4133336641064ce859efeb5bf7faefb3c3f2bce3b20bd37c6aed5f0"
+      "sha256": "431df1631ab6b4e49e512889498ca4e894640a43dd411d2e17b2c3734e5f287a"
     },
     {
       "path": "scripts/create_and_fix.py",
@@ -4477,12 +4456,6 @@
       "sha256": "6fa6f88830c3c09a04cb8cde358d70ccf380250eabbae5b26757134ae3c1c4cd"
     },
     {
-      "path": "scripts/fix_t3_9x16.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "dfb48d8780980ef21f979694cc41b52dfbe24d3099d4385fc604b2e984de7bcc"
-    },
-    {
       "path": "scripts/fix_vtuber2d_9x16.py",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4505,12 +4478,6 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "61fb653ca9657ff3e3523130181405452662167259a18b1834682c38daa4e0d0"
-    },
-    {
-      "path": "scripts/focus_qc_all.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "fbdd8840942ac313cea48fd4dd9698aac3f092f95c4ae644c42e075a3523c6c7"
     },
     {
       "path": "scripts/focus_qc_frames.py",
@@ -4645,12 +4612,6 @@
       "sha256": "42fe455a615fb8d3641711f12c2b9beeac0a71cb19ab2adc34790b90cdd31a81"
     },
     {
-      "path": "scripts/highlight/tools/make_timelines.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "f719e6155dab984a0b79b18472e0573a32e7e3794bbe0a7ec2e0acd383418446"
-    },
-    {
       "path": "scripts/highlight/transcribe.py",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4681,12 +4642,6 @@
       "sha256": "9dc6bccf4afa2b8c1224e5be3833c4ff8cee0bedcfc0741be4deb5b5a5c0a7c5"
     },
     {
-      "path": "scripts/inspect_t3.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "1ce7672e11fa6b4fab1e0c45e57460394ae346c28eeb6a3685a557d5bfcba30e"
-    },
-    {
       "path": "scripts/inventory_remaining_9x16.py",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4697,12 +4652,6 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "e88b09a55ca190df58e8a43bfd928ec7cbe98f270cf50ff2cd13b370c1247a1a"
-    },
-    {
-      "path": "scripts/katy_9x16.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "3cde93bfffa971c8db0080ed638574561bea67af54914df10bd96d978b8ffca3"
     },
     {
       "path": "scripts/load_subtitle_preset.py",
@@ -4741,12 +4690,6 @@
       "sha256": "8e8cfdf471c1b38f1bf5f7c9937c84cd43a113cf3186a14753fb6aed51f152ce"
     },
     {
-      "path": "scripts/p2_9x16_cutscan.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "77b156342fbff5dce3805e0c37adee5b198540f15073b1ca85690f4dd3fc53b1"
-    },
-    {
       "path": "scripts/p2_9x16_gif_relayout.py",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4765,28 +4708,10 @@
       "sha256": "75288d6b39830d50b8a4040ce8edcf2ff4ce0d202e8712904c48375fd01846c8"
     },
     {
-      "path": "scripts/p2_9x16_sections.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "484a509ced05639ae06cc8988d77ce2236f89163051608ba0f4e5214b59d3664"
-    },
-    {
-      "path": "scripts/p2_9x16_sources.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "4aacd4e280b0db01b716c381b2cc559b12c5bea9918c2c3c2c12e37125e716f0"
-    },
-    {
       "path": "scripts/p2_9x16_verify.py",
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "6a3fe9485b0863524466f9ffc53c7ff8681d04ad2af2629908770275039e5d8e"
-    },
-    {
-      "path": "scripts/p2_9x16_verify_t3.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "0020e71f718c7bfe6483797489a61ba2261feca149eedf80b83108954517c7a0"
     },
     {
       "path": "scripts/p2_apply_cues.py",
@@ -4801,28 +4726,10 @@
       "sha256": "2e3a166bd95c781df38031492bd891f9dcb3e03aa5fade6cdbdc353f20396235"
     },
     {
-      "path": "scripts/p2_build_all_cues.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "3ba8436e6ca78749635e8ea43a8c178a6864c901beb62c3ae297e0f9244d3634"
-    },
-    {
       "path": "scripts/p2_build_sample_cues.py",
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "efe87f54a0a4326c0e8b28b20d679db36343bf38454ca6bcf19544ee1cac347e"
-    },
-    {
-      "path": "scripts/p2_delete_stray_copy.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "12e0017d49f002d66770d0aa5bca8f335589da905a36343d2d6bfaf79ec4e594"
-    },
-    {
-      "path": "scripts/p2_dump_cue_inputs.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "082f15eab6c1d53401c6c8428beff3105ff49257952f5379fd054cbbed53cc47"
     },
     {
       "path": "scripts/p2_export_final.py",
@@ -4837,18 +4744,6 @@
       "sha256": "638e37ddbeb4119418c955ab64df61b7326840a5e6a177f1bcfcfc0eb1f495a1"
     },
     {
-      "path": "scripts/p2_fix_captions_horizontal.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "5a054833f65cfc4d7dd359f34ea00916b6371b6490610f1a9cad1333b440e792"
-    },
-    {
-      "path": "scripts/p2_inventory_readonly.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "34fcd417153013295b2508c84f42817f4e72410584d85a000a6bd9685729a10a"
-    },
-    {
       "path": "scripts/p2_loudnorm_worker.py",
       "source": "project-authored",
       "kind": "project_helper",
@@ -4861,22 +4756,10 @@
       "sha256": "9edb481727662f3509fba1b51656db39c67d2a7431617c4877888d7d664bbf24"
     },
     {
-      "path": "scripts/p2_publish_audio_qc.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "d52ce58dfd5e5ecc5f39664efb55e6cfee3ca52e4e5e35e919db523a2640543a"
-    },
-    {
       "path": "scripts/p2_publish_qc.py",
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "fc83d143511debf8da48afd200135a520bf0e4ca3cf9087912921ac4c10ccd7e"
-    },
-    {
-      "path": "scripts/p2_publish_stills.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "67bbc5a0fa46a5ceb7b738c93349c10ba904891d96865a7c9fd5d4932511c292"
     },
     {
       "path": "scripts/p2_render_horizontal.py",
@@ -4949,12 +4832,6 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "338487c3cd0f746233279105ef518270d84a831b3b496f8b483bcb9cfacf98f2"
-    },
-    {
-      "path": "scripts/rebuild_t3_9x16.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "5f8c10ee788ca9be23af02b7cd72d4f3a53dcd22e868f4323019c89010f1ce7f"
     },
     {
       "path": "scripts/rebuild_trimmed_zoom_clip.py",
@@ -5063,12 +4940,6 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "a451fc5fe61d326370f3a4027cb2884fe6c2fb8724ee479ad60eaf54b21e721f"
-    },
-    {
-      "path": "scripts/scan_p2_vtuber_presence.py",
-      "source": "project-authored",
-      "kind": "project_helper",
-      "sha256": "a68776082fa53770eeae923648bdb6deb5e4f69accd0231f0355da1f3c162873"
     },
     {
       "path": "scripts/scratch/.gitkeep",
@@ -5272,7 +5143,7 @@
       "path": "skills/agent-edite-skills-catalog/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "34d620030085f63de65b16f4163afb1e5bd87d168533247317211123dfb7c153"
+      "sha256": "b22e76422670d4ef49fc1cc54ec2f5886fc753ba92edee834ef234bc2c4bc3de"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/domain-resolve-skills.md",
@@ -5314,13 +5185,13 @@
       "path": "skills/agent-edite-skills-catalog/references/thai-vtuber-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "d8bec76a7a031148b607b90cd2e355ec22262f959e082820187726fa496f1510"
+      "sha256": "6375d69bc01714dc7e5c59de6c2018b3962ed0448b417101c9d15ef0bf09a4c4"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/utility-tool-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "546630a192486f069c5bc83176eb64009bdd61b9787af3f94828e8be3c841c9b"
+      "sha256": "40dc5335a2a2f5e93d6d4e95a0567c32c6132ee0fdc15f0cb2406dd9444f9f14"
     },
     {
       "path": "skills/agent-edite-skills-catalog/scripts/inventory_skills.py",
@@ -6317,12 +6188,6 @@
       "source": "project-authored",
       "kind": "editing_skill_reference",
       "sha256": "b4451396b08ee68ffae3d821b4a84fe8a69e2424349cdb9c0b6f09c9b61b5bc5"
-    },
-    {
-      "path": "skills/gif-search/SKILL.md",
-      "source": "project-authored",
-      "kind": "editing_skill",
-      "sha256": "cba43d42ac4fd67fcbbb2276f8e7943f199870319882d6082fe8fbff3af2950a"
     },
     {
       "path": "skills/glassmorphism/README.md",
@@ -9804,13 +9669,7 @@
       "path": "skills/long-video-highlight-clipping/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "a16548ac65be0c8d6ec29ea607d12a8e66628b56abc949c172dcb99185a41a16"
-    },
-    {
-      "path": "skills/long-video-highlight-clipping/templates/reviewer_brief.md",
-      "source": "project-authored",
-      "kind": "editing_skill_reference",
-      "sha256": "5a59c60f737600d075645b452707469f9ae5e6f85b05e2fafe3ca0155a513a94"
+      "sha256": "465afef7ef1e21ae03981a5faa936a1fabef418e4eb77b29191cf63b43e60fc7"
     },
     {
       "path": "skills/lottie-animation/README.md",
@@ -13817,7 +13676,7 @@
       "path": "tests/test_cover_pairs.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "c492d5c9a51c76467d6f06d8d593bf68f6a4c956d257fb82c1700ea8e0972667"
+      "sha256": "ced60241dda2da595ceae92de741f0cd42ae039930476bd1d2651a81b78d65c7"
     },
     {
       "path": "tests/test_cover_skill_scripts.py",
@@ -14619,9 +14478,9 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 2005,
-    "supporting_skills": 158,
-    "active_skills": 175
+    "manifest_files": 1983,
+    "supporting_skills": 157,
+    "active_skills": 174
   },
   "bundle_version": "0.22.0",
   "excluded_repository_paths": [

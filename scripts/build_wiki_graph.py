@@ -89,7 +89,6 @@ RESOLVE_KEYWORDS = (
     "davinci-",
     "pop-kinetic",
     "youtube-",
-    "gif-search",
 )
 
 
