@@ -2018,13 +2018,13 @@
       "path": "AGENTS.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "fabd9c52706a60b8f8803fc4841477aff619a1feaf46988be93e022383328818"
+      "sha256": "0e9fb835c72eb3b9fc87955b90ba1f4b011b9f59e330dae795a1d200a71875cb"
     },
     {
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "25845f05f7141fabaad6c95a6acc80de1de4ac5ca14ef6d181e81f202631e0bb"
+      "sha256": "67a8cf080b8f536d1e7231959132d35c512965683b7eaa6e24ca689deb906f8d"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -2042,13 +2042,13 @@
       "path": "docs/EDIT-WORKFLOW.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "e359e4bb0ed8fdf255639749de310528ff556655b6af4a59554572f3d16ba998"
+      "sha256": "cb39c4873f1062a0332811f98fbf1f5908f6d0ed19d15e9b6f7ecad0eb4d7946"
     },
     {
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "775caebe2c218980259688b387b98bb2ea2dc7f4365cb95d2a013395436a6d2d"
+      "sha256": "8da28665f2c302c2db78a9e43bbd37137705197ec0de62dce188834a88c5dcf2"
     },
     {
       "path": "docs/README.md",
@@ -2148,7 +2148,7 @@
       "path": "docs/channels/hoshi-1489.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "460ce36bfb1df6feb3e7680974460912b278c6c765fe62a945111256bcc00fe8"
+      "sha256": "114ea22f1f6396e1bc1fc52b7c41acbc6f0ebede34dacbf44801db63b9516787"
     },
     {
       "path": "docs/channels/kael.md",
@@ -2535,14 +2535,14 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\fusion-composition-kernel.md",
       "source_sha256": "32c46d0aadb78dc0a3b05fd118a6861e0b6df057d906cdfed7ff866a889741d9",
       "kind": "mcp_reference",
-      "sha256": "bbcd39ddce3137793c804ea8e86a63bd75314b31e0d549e18514e7d44f06802a"
+      "sha256": "cb4608996aabefdcaff74dc25de84635cdd2f7987d743a6462ebdfb0de4650f2"
     },
     {
       "path": "docs/kernels/media-pool-ingest-kernel.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\media-pool-ingest-kernel.md",
       "source_sha256": "49e2333501af2bec03fa77b0d4366b3c658687e9d4261ee28680e1b8a03f8393",
       "kind": "mcp_reference",
-      "sha256": "f2618f859e19b4a0bb96fdabbcf30714eb209da8b3cc97b202f0e3902c96e720"
+      "sha256": "7f015bdbcf48215a89f65509eea9f65c070fc520b59b7d257de610acbb0377e0"
     },
     {
       "path": "docs/kernels/project-lifecycle-kernel.md",
@@ -2577,7 +2577,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\docs\\kernels\\timeline-edit-kernel.md",
       "source_sha256": "acf9d4c23bfd75ad337f10286e4b46bbd7d5386a024e2a4b3424d66a55cb32e9",
       "kind": "mcp_reference",
-      "sha256": "6e04da9654c6a0f940a12b4560ece33cad77a6eaf422b9c3bf7acad51ae4b429"
+      "sha256": "ed1e20e6ebc8f10e6dd20e880d4f7631c5e120b1ec19ab50b08b92ae400b0725"
     },
     {
       "path": "docs/notes/codec-plugin-notes.md",
@@ -4044,7 +4044,7 @@
       "path": "hooks/run-hook.cmd",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "d3d9c6199678dab2858e60509dde5e7414f13c2a2b5e48a38b1d368b6e1d6abb"
+      "sha256": "92bc19d8bf14a63019d123413beda3ba170f91d3b5de968cdcd85224c177cad1"
     },
     {
       "path": "hooks/session-start",
@@ -4068,7 +4068,7 @@
       "path": "roles/README.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "7f07338ade71bab681204e1f82f4734084c6499923e28cd803bff43a4dd97a9f"
+      "sha256": "d25f470e9b53b866938030299a24ba66be41acfaeeb514c28fbe7191e80d3761"
     },
     {
       "path": "roles/cut-reviewer.md",
@@ -4094,7 +4094,7 @@
       "path": "roles/producer-lead.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "6b8024f01bcb83d0ac5f32fab4fd0706a39a6c180d26ed40b43b662975b56462"
+      "sha256": "c76e17856f0bdbe0a7fe9b1d1319ce574c800e1614a35131184d7f0161b98c79"
     },
     {
       "path": "roles/render-qc.md",
@@ -4106,7 +4106,7 @@
       "path": "roles/resolve-editor.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "f3f38afbb7305bb48007dc0cd7e7d49eb0b15c85ebca5200370ea2b6805b781f"
+      "sha256": "43ee3ec971aca896d0bc791b571d9db5ef92afec3fde440b03256b35ac5ff63e"
     },
     {
       "path": "roles/thai-content.md",
@@ -4118,13 +4118,13 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "c30be334b6d072e0ad6cf4e508d9826832a810d7b8c94fa4834ef6feea2637fe"
+      "sha256": "c7ca1c540bfa8328002c031b729d66351d7476be66a9a988b327bd8733d32cf4"
     },
     {
       "path": "scripts/README.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "ce9e6f53533f12ec8b747144d528c93ed3717d5272f129a9146fef610ad14550"
+      "sha256": "1845336093a3358ee36b8d108f5080d977326f43f4e13369f07f557bab756ee0"
     },
     {
       "path": "scripts/analyze_review_previews.py",
@@ -4160,7 +4160,7 @@
       "path": "scripts/apply_vdo_preset.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "337dc87022d635e831c8d17b9410a4413f38bafbe722630db6df90e6093b82c9"
+      "sha256": "842c41e36eef64012bc1f745e11e8da3d7f952c821a458071abe74357a55bccc"
     },
     {
       "path": "scripts/apply_vdo_python.py",
@@ -4256,7 +4256,7 @@
       "path": "scripts/backup_drp.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "5ec4cf4467de51b5e163fcd4c162d7f15851fdbd13f9fa59965fc17220e3f4c2"
+      "sha256": "eb533dcee4ca30a51eda49f57da4e5da816d376d6eeea85c6b4879ffba70c325"
     },
     {
       "path": "scripts/build_9x16_batch.py",
@@ -4334,13 +4334,13 @@
       "path": "scripts/check_mcp_update.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "f43a5f317fc55546c8fa86accddcdc319f1e2568b106a1d6fb86687caca89197"
+      "sha256": "9e3897e31f8b1c83f063416ddeb03642d4904f23243861d3f7983add58ef1f82"
     },
     {
       "path": "scripts/cleanup_and_rename_timelines.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "bd331b2bbfa224f16bf0af3eb48bdef1c83aa16d6a94465b6471b56b504ab214"
+      "sha256": "f1f432c03d3ea9358a901dca87636d686ae16cf84179b2f3042005c2ece5ca2e"
     },
     {
       "path": "scripts/cleanup_backups.py",
@@ -4352,7 +4352,7 @@
       "path": "scripts/consolidate_project_media.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "b2d22889da34a7fd9444070eca29c4d4c7fbc3c3eac4c8be6957b0239e29d285"
+      "sha256": "d9183657bf0680d262d659a169dbd8ceaed9fc111b445ef4ad1e2fe39ed04812"
     },
     {
       "path": "scripts/contact_sheet.py",
@@ -4396,7 +4396,7 @@
       "path": "scripts/drt_add_native_subtitle.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "721dc0472484964ad8059a33554267bfe2afd7bccdc875b856feefddc25989cd"
+      "sha256": "1eb3368d34f925b2f900109c7122e1f777d1efcdcef4339e2dea527c435a3418"
     },
     {
       "path": "scripts/drt_clone_subtitle_style.py",
@@ -4432,7 +4432,7 @@
       "path": "scripts/drt_set_subtitle_preset.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "b4dee4a08d45d7ab2fbbedb395b532f4fe941934bf1349570bb4db02be37e1e3"
+      "sha256": "b645016348c5a88bf341929b569c1ed20765e130226b5c80f59597e3ff0c8414"
     },
     {
       "path": "scripts/drt_shift_subtitles.py",
@@ -4708,13 +4708,13 @@
       "path": "scripts/load_subtitle_preset.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "ee0ef202c32679510bbfc2301ea9ed1c97b8a209fc53953dacf253d0c099d6d0"
+      "sha256": "c43cc42880c75746347db7ee155aa68ac8bee61a47b594bea56b996a45a63a53"
     },
     {
       "path": "scripts/load_subtitle_preset_auto.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "feaeb0cf99e319f1a4b16ef722c8b68e3f10d4e762c7706e2ed6fc3ffc8dd8e3"
+      "sha256": "8cbf2eaff808bfc301f45756fcdb6f05a6612c864943f6d144e8d9e072bbaf85"
     },
     {
       "path": "scripts/p2_9x16_build.py",
@@ -4918,7 +4918,7 @@
       "path": "scripts/patch_subtitle_preset_offline.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "d4468af97b60512915d09d61ed90438ba76a462c6ec0f7735d005e2b6eaef14b"
+      "sha256": "22a7d6cf4f0143c802aca2820038584812c2e39ee3aa2671a7cfef9a219dd14e"
     },
     {
       "path": "scripts/plan_p2_focus.py",
@@ -4930,7 +4930,7 @@
       "path": "scripts/prepare_edit.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "786f5b6089cf7eff1bc77e3125558f4f2523171e849baec0b7b79aef6e8e3fc3"
+      "sha256": "c70602249018897e28c48bdcbb504cc2c794dfadc3c32e026addd65323c32ff5"
     },
     {
       "path": "scripts/promote_drafts_to_originals.py",
@@ -4972,7 +4972,7 @@
       "path": "scripts/release.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "d575a50f1504dff652772fbc0c6496447cb167deca9e13bcfe88c8a32b84f180"
+      "sha256": "4c51c3d12c551f49bb4ca0d0471f394688632ff2a641b8cf659ad28a706e0f7f"
     },
     {
       "path": "scripts/render_enrichment_pilot.py",
@@ -5008,7 +5008,7 @@
       "path": "scripts/resolve_recover.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "6703d1fdc2c4a624d3a5be1e7a83e0a914ca3ac9ce6e9bbfa284d7cb71dbce39"
+      "sha256": "2db0864d437b032622c43c40d348c31ece621edc29d345970b4b5fd9ae532c4e"
     },
     {
       "path": "scripts/retune_vtuber_zoom.py",
@@ -5272,7 +5272,7 @@
       "path": "skills/agent-edite-skills-catalog/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "bda75a9d61287b968a667cb60f3aa74e4064dbfd006a6c2c94f3c39036f05787"
+      "sha256": "34d620030085f63de65b16f4163afb1e5bd87d168533247317211123dfb7c153"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/domain-resolve-skills.md",
@@ -5308,13 +5308,13 @@
       "path": "skills/agent-edite-skills-catalog/references/task-recipe-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "6d6e3a067f2c4dc6c4157ec5393feb896c81d2171cb97dfcbd2d6841107ad0fc"
+      "sha256": "7d4a19438fb1355f200859e0a30942625e6cc1bd72f3df173fffcbf38121d604"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/thai-vtuber-skills.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "c1e9d19509bb40da89fb4d03c95a642334a976b62d17dfe407fefaf0ab94e9dd"
+      "sha256": "d8bec76a7a031148b607b90cd2e355ec22262f959e082820187726fa496f1510"
     },
     {
       "path": "skills/agent-edite-skills-catalog/references/utility-tool-skills.md",
@@ -5326,13 +5326,13 @@
       "path": "skills/agent-edite-skills-catalog/scripts/inventory_skills.py",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "9a3e2c9ec9a379ea328dbb1db5d289ef6942eda3f246c127bf8e766b4e6c5862"
+      "sha256": "22a1a97aa65d2e55d2cb764a85d0a7b073652e6bf0b06a050b4a0efec1b388ba"
     },
     {
       "path": "skills/agent-skill-repo-release/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "d8ba86c30a63cb90fa7ac5f6950a13cd8934ca667af72155c38c5a210f73bedf"
+      "sha256": "5903c8f8aba59bfa1ff820f0a400740a8141c54f9496195f31403b7824441e85"
     },
     {
       "path": "skills/animated-infographic/README.md",
@@ -6322,7 +6322,7 @@
       "path": "skills/gif-search/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "1cd292f6c809e3a4275f20f8656ce2cf9336d0f22f72d8332408b0ba996dc616"
+      "sha256": "cba43d42ac4fd67fcbbb2276f8e7943f199870319882d6082fe8fbff3af2950a"
     },
     {
       "path": "skills/glassmorphism/README.md",
@@ -6406,7 +6406,7 @@
       "path": "skills/hermes-mcp-setup/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "13f991bc1f29c39d5ae3099083b93ed50cc60e212405eef237cc29b55021ea13"
+      "sha256": "48c20c9dd9e470e0d806338e083d53f609052dd0f017436a08a4bf9ef2f82754"
     },
     {
       "path": "skills/hermes-mcp-setup/references/server-recipes.md",
@@ -6418,7 +6418,7 @@
       "path": "skills/hermes-mcp-setup/scripts/verify_mcp_config.py",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "eb5ea5e0d32b9800605a03a9d8aaca62ce3e2cf54a2b33e825b13cb95b243d74"
+      "sha256": "67bded45654ba967357c5bf384f51e4cbb65263174f415b3cce77f2578f554c5"
     },
     {
       "path": "skills/highlight/SKILL.md",
@@ -6438,7 +6438,7 @@
       "source_sha256": "2262cbf0ed33e48aaebc893f62b067574012d33fb7afe9f34151407e0f486d92",
       "kind": "editing_skill",
       "local_amendment": "Native Subtitle-only workflow; migration targets, protected legacy timelines, preserved text/timing, and user-owned style scope.",
-      "sha256": "cedf56e852eb871fe2c7072e150a92d3a80295c3c4be2d73539834eb6796040a"
+      "sha256": "df3bce32736a652fbd53fdd57a88909092718f9e0fce49e680fa5ad515559943"
     },
     {
       "path": "skills/hyperframes-animation/SKILL.md",
@@ -8520,7 +8520,7 @@
       "path": "skills/katy404-canva-thumbnails/references/jpg-render-notes.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "715d7a422e7c34c1413f3f14a76d8c8eca966162b3ca0e4703da33442fe9b9cb"
+      "sha256": "dee458ca001d66576e939892282feffedcf588f93e4b38dc22051b85cf20eb79"
     },
     {
       "path": "skills/katy404-canva-thumbnails/references/previews/clips-contact.jpg",
@@ -8568,19 +8568,19 @@
       "path": "skills/katy404-day41-workflow/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "68b1f00e360e3d653ae34485346938349fa1387b2faf33003cd239e6b5d46630"
+      "sha256": "7197d519b5c6f6e40c5e8dcda68f371613d1e05f5b25bad86b3dc94c6c000d51"
     },
     {
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "b1dedf3fc7a0d0251763d556000cade37d0aebef1de0cd83398a97307c37b458"
+      "sha256": "d7c072ff44c3940fb86ba52c03dd70c5ac6413cca3aa5e3c2a0ddf3fa8bc6661"
     },
     {
       "path": "skills/katy404-series-workflow/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "160ae20985010e7fcc7a20c3a8d82f68fc6727cf1a9a8feca6fed1e12935d75c"
+      "sha256": "f1074287f6223b7ac4dc6f7e458c90b10cdc3a7a1bd73bf9f35b00a076fe7829"
     },
     {
       "path": "skills/kinetic-typography/README.md",
@@ -9774,7 +9774,7 @@
       "path": "skills/llm-wiki/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "c3ff95fd8c1866549e501265d67d60c94b3f4263688cc93d49ccd21c8f2b6f3f"
+      "sha256": "0639ac81d1f1c05c393f3dd794abd79e96655c4301b20cb5d968a081ef8a8cba"
     },
     {
       "path": "skills/llm-wiki/scripts/lint_vault.py",
@@ -9804,7 +9804,7 @@
       "path": "skills/long-video-highlight-clipping/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "d7b9970e4d52dd02e2ed796df80d2e27563973a82a74c847e7a91d68a89f6382"
+      "sha256": "a16548ac65be0c8d6ec29ea607d12a8e66628b56abc949c172dcb99185a41a16"
     },
     {
       "path": "skills/long-video-highlight-clipping/templates/reviewer_brief.md",
@@ -10848,7 +10848,7 @@
       "path": "skills/openbot-channel-task/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "72d972ec672a9537ac66706e7c75c04411b9ce4e6f774677fe34067e75c39550"
+      "sha256": "2243b904843b821c97523c0ee99877be4fee1d997447dddd6e7dfe0cf5dc3184"
     },
     {
       "path": "skills/page-transition-animation/README.md",
@@ -11022,7 +11022,7 @@
       "path": "skills/project-learning/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "1a9b199d6ca651434ae9bb9998c60613f848ae17b5a09bb60fc7cea4642eaf46"
+      "sha256": "bfc161c139c9314d54fd42a851eff2f96710bfa255306f58d2e0de15422114c5"
     },
     {
       "path": "skills/promo-video/README.md",
@@ -11112,13 +11112,13 @@
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/Root.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "e3e158828c415ba90c158755d997eff6d5034e4ccd5c16dec7c5f271bcb3cc06"
+      "sha256": "d8cd254ba49b8a80a0252e65c3079e0cbda541f95504709d8ddf5e292fc95293"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/TitleCard.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "6ffcc488718b52a5206332881186331a9424e9c14d06c64ecc8219bff7718f8f"
+      "sha256": "f9b78f24ff89cd82326e7dd0ebc4f66495dce93a125ed3f2fa4929d724af3d96"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/index.ts",
@@ -11190,13 +11190,13 @@
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/MultiScene.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "a6c10fcbe7668cd0b8aca25d1423e53be4acb6cf37e51fa03bd73b8152a60fc8"
+      "sha256": "8b65783ceee33e5f9668130836cbcd524f634f5e916c5ed4a129d9ab41ddb812"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/Root.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "0d17fc76061ebcddfeabeea2caeb721b0f0fe7d2c6cd1e2fea116d5832dc49c1"
+      "sha256": "3eba084e92db6f69a1f5ffa103044e1d36345f584be643ebd8fc15bb8590ebf3"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/index.ts",
@@ -11274,31 +11274,31 @@
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Root.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "113fdac2ac92f90f135abbcc1e24ace0fd2ff50f861c93db94599f82771f1985"
+      "sha256": "3cb5e33cc2a623a31f4ffa1b4c2879f552b5697feefa395d85afd2836419090b"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Stargazed.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "151be9c45dbb626de4ad148f6a099b94b8cf1e717b79e98f9409a398cf4d8bb6"
+      "sha256": "b3222868f953e558f9dac33eccb2ef1fffb85070515a8d9b7efdfe9ac64d6cd5"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/AnimatedNumber.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "0f10007f91bc101fc4ad583b2456b6283cdf08b15a64f0028e43d45f1e3fd4b0"
+      "sha256": "c81d5110e145e36d6707af42a2b6cd4c2d9d0a2ae98226ba587cd56dff5b97bf"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/StatCard.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "e22d82bcdac1848059667ad9dc78f748337743cefa13fbb2514d0df20054b5d7"
+      "sha256": "41199348065b39953cbdfc6af6a54480ab17a5e5000ee818f8ce1c88d2fa0615"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/UnderlinedText.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "356978f113c97f9ca3fb7dd81b830d1abf91bad67b36a7fb10641816e2df9b34"
+      "sha256": "f1a80ab03cf5eb8cec847e1496e16d3152dc57bf2baad47cb16f1ccdd30b409e"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/index.ts",
@@ -11310,19 +11310,19 @@
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/OutroScene.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "356071b5cb883c9c637ccb97a17732839d885e4a3cdac31d2734a474050036e0"
+      "sha256": "9c4d87aab092bfd18441d3d3d257b64f36ec3756d62c32a7925724737cdf9e8f"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/StatsScene.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "6a7b3f777ce4762f54fe86961f2050b696a4810d06616cf3bd0db6d9addcad38"
+      "sha256": "10ceca55da1b6fb383514722ccb6f38322582c543cfbfe12584d5ab69a27b075"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/TitleScene.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "24cabaabcd364c3e434aa8ac46929830c54eca3edaf355c143f0bac8b1d851c3"
+      "sha256": "130947a1d91e8afd243b9c29fb1ad896d647bf56f177ba3d20fee91de63c316e"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/tsconfig.json",
@@ -11340,49 +11340,49 @@
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/01-use-state.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "9e22cd1f74df87f34a0c3682e4aa7e948c582b4031b6226a054e384d609cc816"
+      "sha256": "3d3322d6dd0329a98571b3af1de275cf0d832159ffa6604f1a20e3414601a9af"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/02-use-effect-deps.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "5fb0307fd81f712a2e8109940201af26f925acab1d840b0f9539e1a8b615d077"
+      "sha256": "4042f544d2bf6d6d833789c604be32729cbd39ff51d53ed7cd682f9016f6d403"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/03-async-metadata.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "62cf1868ef9bbef0bc2173118a0e90e894cb94f5dfa54ab8ad632c0a3da7fa0f"
+      "sha256": "2abe414bc99297c8153b6b4da39eb982148cbc5f6cdd91c87c10a69e409ef140"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/04-third-party-react.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "74b145ed7e3c0568dda453f01b9ec6cdaec37478791a5edd3941447f1490f5e3"
+      "sha256": "779b8c6e8eef4cc43d99d973dd002ec6237a1f158afe347bf6259533af58b3a3"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/05-lambda-config.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "961b9d599dab03e167775a14ee23cbee2d0c80ff8da4da34818d9433603c7ad8"
+      "sha256": "c64fa6e8926c5b34273140a1aa4f836a66df4108860e31fb032d3498cbb75495"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/06-warnings-only.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "38a93a2eeb5a4935afc56fba76eef263885e357901331e96a001f68417c269d4"
+      "sha256": "540b9b50e3c0f6e4f4a9ce8a5cfa2450910ebce8654a379124c26b996e9d5e45"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/07-custom-hook.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "eafc07dfb99f2e78246663219ea251a2b98f1a6daff94d8689aa4f8a34fab41c"
+      "sha256": "96bea3e8747249158ec0af35cbf548f5557f9d41de938e80e83aed82f980ff87"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/08-mixed.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "4a3c2c65c563ff4af123dee0a90082a1e408f7fbfd6c14795940821956d2baa1"
+      "sha256": "d4a8da4e176f7817ebb9d172938c47183a98c5e996bbca59fbd92e324337cc11"
     },
     {
       "path": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/expected.json",
@@ -11490,13 +11490,13 @@
       "path": "skills/remotion-to-hyperframes/scripts/tests/fixtures/blocker.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "e12bc7d06340b71cebbdbc8aae9f948a21f7487dbccafcdea6be9f1936f7e4c0"
+      "sha256": "f900a539e4658a3dcc00b3c4d09895df20ba11a84618f924347955ae2b849e5d"
     },
     {
       "path": "skills/remotion-to-hyperframes/scripts/tests/fixtures/clean.tsx",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "912f5a176e8b4eee7acbdf9a9334e1edcb14f6859cab397846ed8a63f13d080d"
+      "sha256": "861d57d1f9c7d9edb9621514948c529e9d8e77d0ca74bf8740212e5c41d4e666"
     },
     {
       "path": "skills/remotion-to-hyperframes/scripts/tests/smoke.sh",
@@ -11533,7 +11533,7 @@
       "path": "skills/resolve-batch-export/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "38be844f3f4e2517dc57a49365386f46484b7b37d5a954bdeddd2496d5054c14"
+      "sha256": "1a3960bee27d5f39b5ef2d3ff9c364dbc8457f5acc3434b4e764fe7aca9d86dc"
     },
     {
       "path": "skills/resolve-batch-export/references/provenance-audit.md",
@@ -11545,13 +11545,13 @@
       "path": "skills/resolve-clip-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "4567edb2d5e157bc4e9b258a6b3d9b0249a256fe01dd2436c44adb7c9e8ef643"
+      "sha256": "1ab320871bf73244f3878434d64f27a5d4ef1160ee2117d6fdd88875c4fd04d1"
     },
     {
       "path": "skills/resolve-clip-editing/references/assembly-and-tightening.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "a44d51346dc928d6b455628e4a6f2594e0fa066c90ed9aebdd47cb1e78eb3f9f"
+      "sha256": "1b1034f0da20d54d9a484c0147a71e68f6ed1fcc833c72c4018c709240c47851"
     },
     {
       "path": "skills/resolve-clip-editing/references/editorial-craft.md",
@@ -11569,7 +11569,7 @@
       "path": "skills/resolve-clip-editing/references/live-cut-operations.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "443b5f297b73f579489c6214aa902b788a362c2b095d4a07b3a7f43e8f06c24d"
+      "sha256": "324b9174656ee11fc32688a4c6683023a895a7bf416594c53b58e4efead3e802"
     },
     {
       "path": "skills/resolve-clip-editing/references/resolve-timeline-model.md",
@@ -11602,14 +11602,14 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-delivery\\SKILL.md",
       "source_sha256": "ea471434a6acabd8430d58d3622d175b15ceb7f641070aec9b12cba8c95c3dd8",
       "kind": "editing_skill",
-      "sha256": "4e535237fa2c8fe951fcff940d6ab394e1345bb51d1761b4ec92171334a58d37"
+      "sha256": "134db442658bfcb4d267a42fd567db90b672393b8c8fd95b44649dc7076d35b4"
     },
     {
       "path": "skills/resolve-edit/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-edit\\SKILL.md",
       "source_sha256": "ebe03e21a12e3be91441231749a8cd328cb4e7beac6adaf7468b7b8aad847b63",
       "kind": "editing_skill",
-      "sha256": "27e7476affb4dc0a54aa276b8093c92892fe1492cd46bfb7d320a5ca47133d9d"
+      "sha256": "ab8f28cb65101d7e92aae1211d5e726757955a45aed8636e473ba6c9ac523d60"
     },
     {
       "path": "skills/resolve-fusion/SKILL.md",
@@ -11622,14 +11622,14 @@
       "path": "skills/resolve-highlight-batch-production/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "830e07d66a60e1373167507eaa083a0fb3498339651524ae1c3f28c041a5a7fc"
+      "sha256": "77c75b13a976107aafa2bb731a2d67ce993f994fbccd69e02f4741e0beef8d20"
     },
     {
       "path": "skills/resolve-mcp/SKILL.md",
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-mcp\\SKILL.md",
       "source_sha256": "a575eba2344824bf6ad6e077d7873e547279cc655a93a0cc37a47139178aa8a6",
       "kind": "editing_skill",
-      "sha256": "ae4b0b986a38c676e6c6df379492fed99b594f40b2435aa93e9cf42f801b59f7"
+      "sha256": "c66abccd4f1e1846425147c9093d87a0568225bc0b5440462abfad6416c20dd6"
     },
     {
       "path": "skills/resolve-mcp/references/target-resolution.md",
@@ -11656,7 +11656,7 @@
       "path": "skills/resolve-mitr-subtitle-presets/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "39e819e5c04f56edf4da40381b58a206b65d2c593e00ddce57b9c764bc7d414e"
+      "sha256": "a3f53140b652237ace664914c1bb2bbc14d5a2020f9d52cc50bddab216773e62"
     },
     {
       "path": "skills/resolve-mitr-subtitle-presets/scripts/load_subtitle_preset.py",
@@ -11686,7 +11686,7 @@
       "path": "skills/resolve-recon-readback/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "336744dab40aed3fe23afe96a0b07446ea150acfee5f5ca60bc0df2b2c5574eb"
+      "sha256": "86999639ed4589c54d7a6ec2f5b109e61b84d06df0662a1b0db55aeb0905f7c5"
     },
     {
       "path": "skills/resolve-rough-cut/SKILL.md",
@@ -11701,7 +11701,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-session\\SKILL.md",
       "source_sha256": "15dffe7af2b1a7330fbab730d9d9b9ba5241e2958e00347e1272dfbfb5a4b90c",
       "kind": "editing_skill",
-      "sha256": "5cf4e3658785d43cf8da4914d11b1f4fbf18833e3a366bfb58e08f3794c733ac"
+      "sha256": "567c0f329b9bdb413db895a8cbf20404216942fb9e207be223770ef7fd39ec0b"
     },
     {
       "path": "skills/resolve-session/agents/openai.yaml",
@@ -11714,7 +11714,7 @@
       "path": "skills/resolve-smart-edit/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "70e172faaf6de1e2e02bdf34359e73679775c6cb2a0ae747f7f80f9ec0c4886b"
+      "sha256": "1f24c3162c4befbe69e1063126b84f8a9862c2298f8f1db7b25ac5b3e8c801f4"
     },
     {
       "path": "skills/resolve-still-qc-capture/SKILL.md",
@@ -11733,7 +11733,7 @@
       "path": "skills/resolve-trim-to-length/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "b304da9f1efcf5e67098e99883e5f57bc9479f3516bd2368018e047a0f0e20d9"
+      "sha256": "5c55b354c4ad65fcf0d7e604f204f28dadfccc366df337342ea82a59f55483d6"
     },
     {
       "path": "skills/resolve-video-enrichment/SKILL.md",
@@ -11741,7 +11741,7 @@
       "source_sha256": "2cc8d462fe479a2746f87cda0f332a58be105ca3432e671e960e615ceed8d575",
       "kind": "editing_skill",
       "local_amendment": "Retain regression-tested state, caption-legibility, and AAC verification guards in the lean core.",
-      "sha256": "bc7009babe6637db4a149802e1c10e2041cae327db7ce69ad8d9940dfc0c1f78"
+      "sha256": "712666bc8d71296d33b288c39959e5bd837f301199127b25f753cab0270c89c3"
     },
     {
       "path": "skills/resolve-video-enrichment/assets/katy404-vertical-reaction-layout.png",
@@ -11768,7 +11768,7 @@
       "source": "C:\\Users\\warit\\AppData\\Local\\hermes\\skills\\media\\resolve-video-enrichment\\references\\asset-library-and-cues.md",
       "source_sha256": "4b34d3e949dcff3f372c23ca97d47e658d102ee3b3f051683af4a09e99397232",
       "kind": "editing_skill",
-      "sha256": "8b68b081a48c8f591acf262c231a99dde1e7822f42cc1c0ca743201a1347445f"
+      "sha256": "d44bbe59f1fc8c66796fc710c618fe1a2bdd33b3b24b3866386af8a4d076f480"
     },
     {
       "path": "skills/resolve-video-enrichment/references/automation-safety.md",
@@ -11782,13 +11782,13 @@
       "path": "skills/resolve-video-enrichment/references/horizontal-gif-placement.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "48a6508f8e0d4c3b4e129ac9e127dbfca29301389786eb283848ab000cc46f9d"
+      "sha256": "9f746f72c1e970ec0a1e32ec5d34bf30982022c9e5f01293de1d4bd24c8805ef"
     },
     {
       "path": "skills/resolve-video-enrichment/references/hyperframes-illustration-workflow.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "09b0c2905d6df61475d1a3aa1537276d7c3e51b76fdcaf16af785868d23aa035"
+      "sha256": "c148a35647f8e2edbc35167a7883d0036dc1d1c947ff69d2aa068faa9a5dc963"
     },
     {
       "path": "skills/resolve-video-enrichment/references/illustration-assets.md",
@@ -11808,7 +11808,7 @@
       "source": "C:\\Users\\warit\\AppData\\Local\\hermes\\skills\\media\\resolve-video-enrichment\\references\\offline-media-repair.md",
       "source_sha256": "322595db89aec5cd99d3ae392ab6c7aa4d7259ac6c58ec2812a1204ab48a3404",
       "kind": "editing_skill",
-      "sha256": "322595db89aec5cd99d3ae392ab6c7aa4d7259ac6c58ec2812a1204ab48a3404"
+      "sha256": "2eb64ec0b44fc46b2fc88b4b6ec8301f6928a09a6425295579702b6e16e58b8a"
     },
     {
       "path": "skills/resolve-video-enrichment/references/post-edit-review.md",
@@ -11971,7 +11971,7 @@
       "path": "skills/sfx-library-manager/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "4d3b970e46f65b95039dbafbd05146ea5abb7a896b8d9e15475b916a65df803b"
+      "sha256": "885da7471cb9480a88945449aadea82ae725a72a7cbc82617176d41f076cbaca"
     },
     {
       "path": "skills/sfx-library-manager/evals/evals.json",
@@ -12433,7 +12433,7 @@
       "path": "skills/subtitle-analyzer/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "d304c4708ecfc2f572bf5fc47de5ad3a5ce48a14eb70c240804e2cc188b49982"
+      "sha256": "87545454706feee7bc06244cbd682fd73bffea58a07bf0f60ca096c6aa62efe7"
     },
     {
       "path": "skills/superpowers-brainstorming/SKILL.md",
@@ -12901,7 +12901,7 @@
       "path": "skills/talking-avatar-vertical-copy/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "ee44f10b5f2b4401f13f46e77f9686afde8df5dcab74f1c35826eedcd3f3dc45"
+      "sha256": "13d808d4e49dfb03374f98b0c6a99674929c566a8ea4ee9c3c32d5732da1f0d3"
     },
     {
       "path": "skills/talking-avatar-vertical-copy/scripts/overlay_place.py",
@@ -13071,13 +13071,13 @@
       "source_sha256": "13a8673442d604f220e61c0681bfcf5a370be131cd623295e1313385a2a8a49b",
       "kind": "editing_skill",
       "local_amendment": "House-style 1.5s cue cap; bare SRT payload; conservative structural mutation pacing; native-only migration reference; current-state readback and explicit style/SQL scope.",
-      "sha256": "ef0e2bc1046eb637bb1adaea0ec5f4337d1d8568e70f184c13f7dfeea2ee54bf"
+      "sha256": "a94fd5e016829d9df0dea0ae405ad97c0d12145ba54acd5f0ad4779dc6ddabbf"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/ctc-retime-delivery.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "0e8410222098364099fb164b71b815b22d17cb0e11e071714037ea52c52418c6"
+      "sha256": "55375ab369c322581ad92ce9736a0f4576af729edef71000423f565343b59f7d"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/local-whisper-route.md",
@@ -13095,13 +13095,13 @@
       "path": "skills/thai-subtitles-resolve/references/srt-insertion-and-presets.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "7109b06ee86357504754f180d5faaaa84ef9a7c991a12a37c9a5c60ba7461afd"
+      "sha256": "854cb765ff2c51857653ccb68178da72ad855cfdbd88a942483309606244d452"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "a49e682aae70b22f02824236b1f45a50d7972dd69cf185853bfa15001fd89536"
+      "sha256": "9b4b18b94d98891c075a2a7f42fb6cd9b4df390abbf87e82f2ebd714305c9da4"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md",
@@ -13239,7 +13239,7 @@
       "path": "skills/vertical-video-reframing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "3a057dc1953d65379709fc96f946b078bfe45ed8992be16522dddef13f8be041"
+      "sha256": "270b02e1f0bfc859d45492eb4af911fd541f13ae58403d537abe468854308539"
     },
     {
       "path": "skills/vertical-video-reframing/references/reference-study.md",
@@ -13301,7 +13301,7 @@
       "source_sha256": "c16281a4c076ae438c85398705767c2c4eaa60c9c6273fd8222d3781b5aa0e41",
       "kind": "editing_skill",
       "local_amendment": "Hermes search_files inventory instead of ls; supplied missing Whisper reference.",
-      "sha256": "b2ec4661d63c91a48d183da4a1b42ff50f96b362a143504ced78c68bca6b0ae8"
+      "sha256": "612f765fb457168c1127a0d8ea97b441c6a8aa4e3c2deb9f1eafa82deb3fe62b"
     },
     {
       "path": "skills/video-footage-review/references/game-identification.md",
@@ -13313,7 +13313,7 @@
       "path": "skills/video-footage-review/references/whisper-transcription.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "5bcdbdcaca8fae50d73f1f30330ca706cfbf082ffeb18a7cf23cb5b618eabc67"
+      "sha256": "56d29b76e816db27e4cabb5a528bd44bf1158bf33e6b3e156985821af3d108bc"
     },
     {
       "path": "skills/video-provider-smoke-qc/SKILL.md",
@@ -13325,13 +13325,13 @@
       "path": "skills/vtuber-content-curriculum/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "b5079b338391c2fbb21e4b386dba1e8df5db71891b910a4f504240de592f4f05"
+      "sha256": "28633182a376c9271655d436f7e3198a4ec3a5522c9524302f17af71c37eb1d5"
     },
     {
       "path": "skills/vtuber-content-curriculum/references/audio-and-subtitles.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "659bb59dc1b59305ca2719f15d01a706657c5f4147035e7ac54901b2af80d980"
+      "sha256": "98716844c0ac74fba562fd45d43ab993a038b78dd0b6c9cc2a2fd6d00760a5b8"
     },
     {
       "path": "skills/vtuber-content-curriculum/references/content-strategy.md",
@@ -13343,13 +13343,13 @@
       "path": "skills/vtuber-content-curriculum/references/intelligence-automation.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "1bc3713153f15b8b72659c3bbee9e5a6616286b0a16ba8bd882af68986e4de08"
+      "sha256": "5ba3b7ab33ae31a7134a9fd6ee8cbbd48e61a46bcc5875b68bde80ae89e74c90"
     },
     {
       "path": "skills/vtuber-content-curriculum/references/platform-editing.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "ce9c6a933ee8625f6171af650e47178f0523d3e6a336ea4aced569ee5ecfa227"
+      "sha256": "0a0dd834e65193fbcd5bddcabde61bddf081cccc7260fcca8050d6fe9d5f8a22"
     },
     {
       "path": "skills/vtuber-content-curriculum/references/quality-safety.md",
@@ -13367,13 +13367,13 @@
       "path": "skills/vtuber-content-curriculum/references/video-production.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "b4eb5d01a313359423df8a230a769f85a24e00ada759356d9793d39d630889d9"
+      "sha256": "f77792e762bab9ce3442319652c30c6aff8d34a604d7592a1eb8f0af9c0b1438"
     },
     {
       "path": "skills/vtuber-content-curriculum/references/visual-elements.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "b2a83e21cca2f86efcdd1036a78df7f8899b61b3540cda8b677d0f2105e7caee"
+      "sha256": "f2923ad78b92d8f8b779aa8e3ed3755dc6796b77b3040a4191dd05cdfc6d3b58"
     },
     {
       "path": "skills/vtuber-cover-pairs/SKILL.md",
@@ -13385,13 +13385,13 @@
       "path": "skills/vtuber-cover-source-video/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "bcc22795354ddf2a26056918a27cce49eb566a1aeb9e21af1c8ba721e724b6c2"
+      "sha256": "b2fc9becf33933d5b2ce01f92db72ba3770d8ea3b6a84e95b22ca5d4198eca82"
     },
     {
       "path": "skills/vtuber-cover-source-video/scripts/character_free_bg.py",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "74a646a87ace34391e12a4b2a26f4f2e4421b0691a495b91789b1d44acb270d1"
+      "sha256": "9c9e335f9bbb765e206b103fc91477b3c2b2929589f26e51ec1a3ddce79bd800"
     },
     {
       "path": "skills/vtuber-thai-cover-design/SKILL.md",
@@ -13415,7 +13415,7 @@
       "path": "skills/vtuber-thumbnail-layout/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "1f5f3677c4341227f76bac3f5f484a8d37b21f563fb6b031a03a04e25a824423"
+      "sha256": "83c33fe6c3617d5547975d9759534c8a68030e9c2707d4b4bf9fbab9502cfce1"
     },
     {
       "path": "skills/vtuber-thumbnail-layout/references/avatar-placement.md",
@@ -13457,7 +13457,7 @@
       "path": "skills/vtuber-thumbnail-qc/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "8f7f7c159cb0ff1f4929e6910b3510b4681dada8b217bf9df7673a06c9b2e6d8"
+      "sha256": "6c2f273dd4beb5ada087403a0d8295232b5a5cdbd1f7c236ec9fc88a04c742cc"
     },
     {
       "path": "skills/vtuber-thumbnail-qc/references/qc-checklist.md",
@@ -13469,7 +13469,7 @@
       "path": "skills/vtuber-thumbnail-qc/scripts/qc_previews.py",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "813fdfbe23f36a55a855ae6584b07a16a838c0e5628982c2bc9ffb24f3054a2a"
+      "sha256": "f78bc02639ee66c33f417f56793f7f7d827e4152436f309e046e635a1c1ce814"
     },
     {
       "path": "skills/vtuber-thumbnail-qc/templates/qc-report.md",
@@ -13535,7 +13535,7 @@
       "path": "skills/youtube-content/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "34e03a04ecddfd222d29485b58133c5433943b0116672a77515fc022a3ca5b9a"
+      "sha256": "920f23679cbc6bbec951668e0d7ed9cc53bcc691fbdb21326eea9069164ae97a"
     },
     {
       "path": "skills/youtube-content/references/output-formats.md",
@@ -13547,7 +13547,7 @@
       "path": "skills/youtube-content/scripts/fetch_transcript.py",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "9213e7d67635f17ea476b07c9523ebd45c6866297abb674cd84f7ff50c83d649"
+      "sha256": "ef0e3049a63e158c511a20fe44e297f82c8582b3b2e78662040586eef7068822"
     },
     {
       "path": "skills/youtube-downloader/SKILL.md",
@@ -13688,6 +13688,12 @@
       "sha256": "4943beb2181b3c9704552d60a2f45ebf9255d5194f8cdb38fec1a0a16eefcbbf"
     },
     {
+      "path": "tests/test_apply_vdo_preset.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "44b1532caedb85423ebb09d4157e76d55fe6787c36241d055c41849091c4465a"
+    },
+    {
       "path": "tests/test_apply_vdo_python.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -13721,7 +13727,7 @@
       "path": "tests/test_backup_drp_abspath.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "3e6d88a6e84ff9cbd1175b3571be0fb657be3c17f2aa942861bedc8d0dbba5db"
+      "sha256": "1d26157f8ff7e385c046c8b679f0d0875e95f69d13252cfa90074a6a221d0563"
     },
     {
       "path": "tests/test_build_9x16_day29.py",
@@ -13787,13 +13793,19 @@
       "path": "tests/test_check_mcp_update.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "24e4d293c0b3c522ddbd9812a9487b8f4e49d1e37f3348b69dcec74db9140dfd"
+      "sha256": "3a6736c9904eb42566b83ec23f958cea962f723c891654b184d60c13ee433e41"
+    },
+    {
+      "path": "tests/test_cleanup_and_rename_timelines.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "4cb748419e5764bab2a1b8b46600eb3b7016d9552274d797375056d34e27b4a6"
     },
     {
       "path": "tests/test_consolidate_project_media.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "fba1d5ef4fb2381985d9aec9d8a5fd57452469617ec1bd050f2d2dbd4ce784ce"
+      "sha256": "a4a6c83d39d0acd1be89faac3e880b607d627b4facd6ec319fe64686a17b0e8f"
     },
     {
       "path": "tests/test_contact_sheet.py",
@@ -13806,6 +13818,12 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "c492d5c9a51c76467d6f06d8d593bf68f6a4c956d257fb82c1700ea8e0972667"
+    },
+    {
+      "path": "tests/test_cover_skill_scripts.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "611196c45e3b6b37f98c0f4e211d9ffa9b2dbbf773173ac8483bb2e807d7ea8c"
     },
     {
       "path": "tests/test_ctc_align_srt.py",
@@ -13853,13 +13871,13 @@
       "path": "tests/test_drt_set_subtitle_preset.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "8267737e9d8ada4ef83a531ddd2ca697851c77433ce53e0afa1e323a3ec3c4b1"
+      "sha256": "e3dca57136ae126a98c0a81a2d0b5defead7c05f8f11b0ee9040456dc33b276b"
     },
     {
       "path": "tests/test_edit_workflow.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "205970ad436ec33d40dc090a82d4390915c0f9d091ec71f5645ba743191cbc57"
+      "sha256": "f7ca05f5ef67c7a2876dbe1bbb413a90592c7b2495e65f82f7636446cb3fbaf0"
     },
     {
       "path": "tests/test_emoji_pop_overlay.py",
@@ -13886,6 +13904,12 @@
       "sha256": "371224896c9c51ab07aeee93471a43ca18f7c4edae427e87c70e14f7c5895034"
     },
     {
+      "path": "tests/test_fetch_transcript.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "80a3ea3b717c3d61fb387ecccedfceee5fccd8d0e8522f042c36a83381b7b3f4"
+    },
+    {
       "path": "tests/test_focus_frame_qc.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -13910,6 +13934,12 @@
       "sha256": "62d6ee6de88a577cf08df2e9d4ba4b31405ddf6fe26a4556982e0d01cca42dd7"
     },
     {
+      "path": "tests/test_inventory_skills.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "57cf853f149593cb1379e078d43101a1a3105ead94e035b61b8a3589b425fac9"
+    },
+    {
       "path": "tests/test_job_files_beside_footage.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -13931,7 +13961,7 @@
       "path": "tests/test_load_subtitle_preset_auto.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "d3dbd9f0881099ed6f2097ec9171e2bf39fc5badf17a5aaeff858b6d304fe419"
+      "sha256": "45584caa65928f2c2e02da2dd260f21d2d2a089a55e41211887026957a9d5972"
     },
     {
       "path": "tests/test_offline_asset_draft.py",
@@ -13958,6 +13988,12 @@
       "sha256": "4045b7c9f2fd954045db89ce8d99321595bb8c354795f20614096d65bd90fa9a"
     },
     {
+      "path": "tests/test_patch_subtitle_preset_offline.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "5abb9a39fe581f604d99f7fec30c75f175fcc26bc7ecb383fcec7dd7d145255a"
+    },
+    {
       "path": "tests/test_pilot_readback.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -13979,7 +14015,7 @@
       "path": "tests/test_release.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "04ba363aadfaf389b41d2dc9d46d40f61176c324d166bb69dbf79f58b5c448ea"
+      "sha256": "c1b16e19dd517b4e62d84775de3e0cd47db25b956e587610b6e23ca9190d6319"
     },
     {
       "path": "tests/test_render_enrichment_pilot.py",
@@ -14003,7 +14039,7 @@
       "path": "tests/test_resolve_recover.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "da2772d5dad2841215835ac63f274e4055117539ba396e5e1bdb5f779746720d"
+      "sha256": "8f7cdad2cdd6294cacb566dd0c72984fd10c7ff47b10cb3c3ef89b99feae2580"
     },
     {
       "path": "tests/test_review_analysis_budget.py",
@@ -14058,6 +14094,12 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "16d51410fc344a0bb0205c2cc4ff6833da92723231727f28c86322f08d9f966d"
+    },
+    {
+      "path": "tests/test_verify_mcp_config.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "88b363207acc22ae828a5f74613d3ce3b1523fff7ffff0cc544d53f2ce023e63"
     },
     {
       "path": "tests/test_vertical_layout_repair_pilot.py",
@@ -14577,7 +14619,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1998,
+    "manifest_files": 2005,
     "supporting_skills": 158,
     "active_skills": 175
   },
