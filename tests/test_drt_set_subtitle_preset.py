@@ -62,6 +62,16 @@ class PatchXmlTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 d.patch_drt(src, Path(t) / "b.drt", STYLE)
 
+    def test_existing_output_is_not_overwritten(self):
+        with tempfile.TemporaryDirectory() as t:
+            src = Path(t) / "a.drt"
+            with zipfile.ZipFile(src, "w") as z:
+                z.writestr("SeqContainer/x.xml", XML)
+            before = src.read_bytes()
+            with self.assertRaises(FileExistsError):
+                d.patch_drt(src, src, STYLE)
+            self.assertEqual(src.read_bytes(), before)
+
 
 if __name__ == "__main__":
     unittest.main()

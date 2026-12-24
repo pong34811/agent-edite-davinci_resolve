@@ -34,5 +34,26 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(sorted(c["id"] for c, _ in skipped), ["1", "4"])
 
 
-if __name__ == "__main__":
-    unittest.main()
+def _move(tmp_path, source_bytes, target_bytes=None):
+    src, target = tmp_path / "lib" / "pop.wav", tmp_path / "job" / "sfx" / "pop.wav"
+    src.parent.mkdir(parents=True)
+    src.write_bytes(source_bytes)
+    if target_bytes is not None:
+        target.parent.mkdir(parents=True)
+        target.write_bytes(target_bytes)
+    return {"file": str(src), "target": str(target)}, target
+
+
+def test_existing_target_with_other_content_is_a_conflict_even_at_the_same_size(tmp_path):
+    move, target = _move(tmp_path, b"AAAA", b"BBBB")
+    assert cpm.conflicts([move]) == [move]
+    cpm.copy_missing([move])
+    assert target.read_bytes() == b"BBBB"  # the user's file is never overwritten
+
+
+def test_missing_target_is_copied_and_identical_target_is_reused(tmp_path):
+    move, target = _move(tmp_path, b"AAAA")
+    assert cpm.conflicts([move]) == []
+    cpm.copy_missing([move, move])  # two clips may share one source
+    assert target.read_bytes() == b"AAAA" and cpm.conflicts([move]) == []
+    assert [p.name for p in target.parent.iterdir()] == ["pop.wav"]  # no .partial left
