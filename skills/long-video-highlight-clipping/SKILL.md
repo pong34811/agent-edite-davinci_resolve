@@ -1,7 +1,7 @@
 ---
 name: long-video-highlight-clipping
 description: Use when cutting highlights from long VODs into Resolve.
-version: 0.2.4
+version: 0.2.5
 ---
 
 # Long-video highlight clipping -> Resolve timelines
@@ -74,7 +74,7 @@ Also load `resolve-rough-cut` (assembly traps, no titles/captions/effects), `res
 
 ## Reusable project scripts
 
-Keep every script a job needs inside the repo, never only in chat or a one-off temp file: reviewer prompt as a template rendered per video (`briefs.py` + `templates/reviewer_brief.md`, delegate_task context = that file's text), source_id->Resolve clip id mapper that fails on a missing video, a `calls <start> <end>` mode on the timeline builder that prints ready MCP payloads, a GPU smoke test that reads the first inventory video (no hardcoded channel or filename), and ffmpeg path resolution as env override -> bundled copy -> PATH. Write the test first for each; run the whole suite before committing.
+Keep every script a job needs inside the repo, never only in chat or a one-off temp file: reviewer prompt as a template rendered per video (`scripts/highlight/briefs.py` + `scripts/highlight/templates/reviewer_brief.md`, delegate_task context = that file's text), source_id->Resolve clip id mapper that fails on a missing video, a `calls <start> <end>` mode on the timeline builder that prints ready MCP payloads, a GPU smoke test that reads the first inventory video (no hardcoded channel or filename), and ffmpeg path resolution as env override -> bundled copy -> PATH. Write the test first for each; run the whole suite before committing.
 
 ## Tooling pitfalls
 

@@ -47,7 +47,6 @@
 | `drt_shift_subtitles.py` | แก้ offset ท้าย timeline ของซับที่สร้างจาก SRT ใน DRT | ใช้ซ้ำ |
 | `drt_clone_subtitle_style.py` | ใส่สไตล์ซับแบบ track (เช่น `Mitr Font`) โดย clone track จาก DRT อ้างอิง แล้ว import เป็น timeline ใหม่ (Resolve เปิดค้าง ไม่เขียน Project.db); timeline ที่ยังไม่มี Subtitle track (`<SubtitleTrackVec/>`) ได้ track ใหม่เป็น Subtitle 1 ไม่ต้อง AddTrack ชั่วคราว | ใช้ซ้ำ |
 | `p2_fix_captions.py` | สร้างซับแนวตั้ง p2 ใหม่ตามกฎสั้น | p2 |
-| `p2_fix_captions_horizontal.py` | แผน offline ซับแนวนอน p2 (44 timeline) | p2 |
 | `p2_apply_fixed_captions.py` | ใส่ SRT ที่แก้แล้วลง Subtitle track (`--horizontal` ได้) | p2 |
 | `p2_verify_captions_after.py` | ตรวจหลังแก้ซับ read-only | p2 |
 | `armigon_fix_captions.py` | แผน offline สร้างซับ armigon-2026-09 | armigon |
@@ -72,14 +71,12 @@
 | `focus_frame_qc.py` | contact sheet + รายงาน framing (headroom, ตัดหัว/มือ) | ใช้ซ้ำ |
 | `focus_tune.py` | ตั้ง Transform ของ focus clip 1 ตัว + render 1 เฟรม | ใช้ซ้ำ |
 | `focus_qc_frames.py` | render ช่วงสั้นของ timeline ที่เปิดอยู่ (burn-in ซับ) แล้วดึงเฟรม QC (`--width/--height` สำหรับ 9:16) | ใช้ซ้ำ |
-| `focus_qc_all.py` | render ทุก focus cue ต่อ timeline + contact sheet | p2 |
 | `focus_apply_batch.py` | apply/verify focus บน aomimama-2026-09-p1 | p2 |
 | `focus_apply_p2.py` | apply focus บน aomimama-2026-09-p2 | p2 |
 | `plan_p2_focus.py` | วางแผน beat ที่เห็น VTuber + ค่า Transform (read-only) | p2 |
 | `deploy_climbing_focus.py` | ย้าย focus timeline เข้าโปรเจคหลักผ่าน DRT | ครั้งเดียว |
 | `armigon_focus_pilot.py` | pilot Adjustment Clip บนสำเนาชั่วคราว | armigon |
 | `fix_focus_black_band.py` | แก้แถบดำใต้เฟรม focus ใน `_9x16` Mobile-Legends | ครั้งเดียว |
-| `scan_p2_vtuber_presence.py` | ดึงเฟรมกลางของแต่ละ timeline ดูว่ามี VTuber ไหม | p2 |
 
 ## 4. แปลง 16:9 → 9:16
 
@@ -87,18 +84,12 @@
 |---|---|---|
 | `p2_9x16_common.py` | helper ร่วม (import เท่านั้น) | p2 |
 | `p2_9x16_inventory.py` | inventory timeline p2 ก่อนแปลง (read-only) | p2 |
-| `p2_9x16_sources.py` | still ต้นฉบับสำหรับ calibrate facecam | p2 |
-| `p2_9x16_cutscan.py` | สแกน scene cut ของ V1 ทั้งช่วง | p2 |
 | `p2_9x16_build.py` | สร้างโครง `<name>_9x16` (pilot) | p2 |
 | `p2_9x16_layout.py` | ใส่ transform/layout ของ 9:16 | p2 |
 | `p2_9x16_convert.py` | ตัวแปลงหลัก 1 original → `<name>_9x16` (`--slow-raster`) | p2 |
-| `katy_9x16.py` | สร้าง/จัด layout `<original>_9x16` ของ Katy404 day-23 (`build`/`layout`/`stills`) | ครั้งเดียว |
 | `p2_9x16_charscene.py` | 9:16 เต็มจอสำหรับฉากตัวละคร (ไม่มี game panel) | p2 |
-| `p2_9x16_sections.py` | 9:16 ต่อ section เมื่อ V1 เปลี่ยนฉาก OBS | p2 |
 | `p2_9x16_gif_relayout.py` | จัด GIF V2 ให้อยู่ใน game panel เหนือรอยต่ออวาตาร์ | p2 |
 | `p2_9x16_verify.py` | ตรวจ 9:16 เทียบ original + baseline (read-only) | p2 |
-| `p2_9x16_verify_t3.py` | ตรวจเฉพาะ #3 | ครั้งเดียว |
-| `p2_delete_stray_copy.py` | ลบสำเนา `_9x16` ที่สร้างค้าง (ชื่อ+id ตรง) | p2 |
 | `build_9x16_batch.py` | สร้าง `<name>_9x16` จาก 16:9 (Mobile-Legends/Roblox) | sakuyako |
 | `run_batch_9x16.py` | รัน build ทีละ timeline + verify still | sakuyako |
 | `create_and_fix.py` | สร้าง 9:16 แล้ว apply crop fix | sakuyako |
@@ -108,16 +99,11 @@
 | `qc_vertical_all.py` | QC `_9x16` ทุกตัวเทียบ original | sakuyako |
 | `qc_vertical_stills.py` | สุ่ม still `_9x16` สำหรับ QC | sakuyako |
 | `vertical_layout_repair_pilot.py` | geometry ซ่อม vertical (pilot) | ครั้งเดียว |
-| `fix_t3_9x16.py` | แก้ #3 `_9x16` | ครั้งเดียว |
 | `fix_vtuber2d_9x16.py` | แก้ 9:16 VTuber 2D | ครั้งเดียว |
-| `rebuild_t3_9x16.py` | สร้าง #3 ใหม่ทั้งตัว | ครั้งเดียว |
-| `inspect_t3.py` | ดู #3 ละเอียด | ครั้งเดียว |
 | `armigon_9x16_pilot.py` | pilot 9:16 Armigon บน duplicate | armigon |
 | `armigon_9x16_batch_one.py` | สร้างและตรวจ Armigon 9:16 ทีละ 1 | armigon |
 | `armigon_9x16_focus_retarget.py` | ย้ายเป้า Adjustment Clip ของ pilot ไปที่ chibi | armigon |
 | `armigon_9x16_reframe_target.py` | reframe 9:16 ตัวแรกโดยไม่แตะ protected tracks | armigon |
-| `armigon_9x16_fractional_probe.py` | probe readback ช่วง focus เฟรมเรตผสม (ทิ้งได้) | ครั้งเดียว |
-| `armigon_9x16_snapshot.py` | baseline read-only ของ 48 timeline แนวนอน | armigon |
 | `build_9x16_day22.py` | สร้าง `<name>_9x16` โปรเจค Katy404 Minecraft day 22 (60 fps, อวาตาร์ขวาล่าง) | ครั้งเดียว |
 | `build_9x16_day24.py` | เหมือนกันสำหรับ day 24 | ครั้งเดียว |
 | `build_9x16_day29.py` | เหมือนกันสำหรับ day 29 | ครั้งเดียว |
@@ -142,13 +128,10 @@
 | `apply_offline_enrichment_pilot.py` | pilot บนสำเนาที่กู้คืนได้ | ครั้งเดียว |
 | `render_enrichment_pilot.py` | render pilot สำหรับ QC | ครั้งเดียว |
 | `run_pilot.py` | pilot บน Timeline 1 | ครั้งเดียว |
-| `p2_dump_cue_inputs.py` | dump ซับ + asset candidate สำหรับร่าง cue | p2 |
 | `p2_build_sample_cues.py` | cue sheet ตัวอย่าง 3 ชุด | p2 |
-| `p2_build_all_cues.py` | cue spec → cue sheet ที่วัดแล้ว | p2 |
 | `p2_apply_cues.py` | apply cue sheet ที่อนุมัติลง original | p2 |
 | `p2_verify_all.py` | ตรวจ enrichment เทียบ baseline + cue sheet | p2 |
 | `p2_trim_bad_gif_tail.py` | ตัดเฟรมท้าย GIF ที่ render ไม่ได้ | p2 |
-| `p2_inventory_readonly.py` | inventory p2 ผ่าน review_enrichment_readonly | p2 |
 | `illustration_reel.py` | วาง reel ภาพประกอบ HyperFrames (placements.json) บนสำเนา timeline + V2 `REACTIONS`; baseline/pilot/apply/verify, backup `.drp`, เทียบ track ต้นฉบับกับ baseline | ใช้ซ้ำ |
 | `card_pop_overlay.py` | ทำ MOV ProRes 4444 alpha เต็ม raster จากรูปของผู้ใช้เอง (การ์ด/โปสเตอร์) เด้งเข้า 115%/ค้าง/จางออก + เงา; หลายใบต่อ overlay เด้งไล่กัน (`stagger`) วางทับกันแบบพัด, คงสัดส่วนภาพ (`cx`/`cy`/`h` เป็น px); วางที่ Zoom 1 Pan 0 Tilt 0 | ใช้ซ้ำ |
 | `emoji_pop_overlay.py` | ดาวน์โหลด Noto Emoji 3D (Apache-2.0) แล้วทำ MOV ProRes 4444 alpha เต็ม raster แบบเด้งเข้า/ค้าง/จางออก จาก plan.json (`hex`, ตำแหน่ง x/y/size); วางที่ Zoom 1 Pan 0 ได้เลยไม่ต้องเดาหน่วย transform + `manifest.json` ที่มาและสัญญาอนุญาต | ใช้ซ้ำ |
@@ -162,8 +145,6 @@
 | `analyze_review_previews.py` | วิเคราะห์ preview ที่ได้รับอนุญาต | ใช้ซ้ำ |
 | `verify_review_resume.py` | ตรวจ preview ที่บันทึกกับ Resolve สด | ใช้ซ้ำ |
 | `p2_publish_qc.py` | QC ก่อนเผยแพร่ ทั้งแนวนอน/แนวตั้ง (read-only) | p2 |
-| `p2_publish_audio_qc.py` | QC loudness/silence ของเสียงต้นทาง | p2 |
-| `p2_publish_stills.py` | export still 3 เฟรมต่อ timeline | p2 |
 | `armigon_publish_qc.py` | QC ข้อมูลทุก timeline ของ armigon-2026-09 | armigon |
 | `armigon_audio_qc.py` | loudness + hook-frame ของ V1 | armigon |
 | `armigon_source_ranges.py` | dump source/range ของ V1 | armigon |
@@ -210,7 +191,6 @@
 | `highlight/build_timelines.py` | รวม `review/vNN.json` → `candidates.json`, `timeline_plan.json`; `calls <start> <end>` พิมพ์ payload MCP `create_timeline_from_clips` | ใช้ซ้ำ |
 | `highlight/verify_timelines.py` | อ่านกลับทุก timeline ใน `timeline_plan.json` จากโปรเจกต์ปัจจุบัน (read-only, ไม่สลับ timeline) เทียบ clip/source_start/ความยาว/เสียง → `timeline_verification.json` | ใช้ซ้ำ |
 | `highlight/tools/gpu_smoke.py` | ทดสอบ GPU/whisper กับวิดีโอแรกใน inventory ก่อน `transcribe` | ใช้ซ้ำ |
-| `highlight/tools/make_timelines.py` | สร้าง timeline จาก `timeline_plan.json` ผ่าน Resolve Python โดยตรง (ไม่ใช้ `resolve_common`, ชื่อ media folder `2026-09-aomimama` ฝังในโค้ด) — ตัวอย่างเท่านั้น ใช้ MCP ก่อน | ครั้งเดียว |
 | `highlight/tools/lint_vault.py` | wrapper ที่เรียก `skills/llm-wiki/scripts/lint_vault.py` เพื่อตรวจลิงก์/สารบัญ/frontmatter/drift ทั้ง `wiki/` และ `docs/highlight/wiki/` | ใช้ซ้ำ |
 
 ## เมื่อต้องเพิ่ม script ใหม่
