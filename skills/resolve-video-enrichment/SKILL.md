@@ -1,7 +1,7 @@
 ---
 name: resolve-video-enrichment
 description: Use when editing Thai VTuber clips for YouTube.
-version: 0.2.5
+version: 0.2.6
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -112,6 +112,15 @@ Use one acceptance-record check: every requested item in the task-owned `templat
 
 ## Tool selection (MCP first)
 
-## Tool selection (MCP first)\n\nBefore any script, check the davinci-resolve MCP catalog. Run `scripts/resolve_preflight.py --need <tool[.action]>` to determine the verdict: `USE_MCP`, `FALLBACK_SCRIPT`, or `BLOCKED`. If `FALLBACK_SCRIPT`, write a Resolve Python scripting-API script using `scripts/resolve_common.py:connect_resolve` — never invent method names. Record the `MCP-GAP:` line in your report showing what was checked and the result.\n\nMCP availability can change between sessions (a running server keeps its original version). Always verify with `resolve_control get_version` at the start of a new session.\n\n## Pitfalls\n- **Dry-run vs apply mode**: The `apply_vtuber_zoom.py` and `focus_apply_batch.py` scripts report `DRY RUN` successfully but `--apply` mode may fail on duplicate timeline/track creation in builds where the edit_engine lists no generator insert (observed on 21.1.0.17). Always test dry-run first, verify backup `.drp` exists, and only then proceed with `--apply` on explicit user instruction. If the apply fails, report the exact error location (file:line) and do not retry without user authorization.
-- **DRT injection verified pattern**: `InsertGeneratorIntoTimeline` on Resolve 21.1.0.17 returns None when video tracks are locked, or inserts into V1 when unlocked (ripple). For N clips on a new track, use `scripts/drt_focus_track.py` — export `.drt`, inject Adjustment Clip track with Fusion comps, re-import. This preserves all original tracks, subtitle routings, and composite layers with 100% fidelity. Using generator insert for multi-track focus risks corrupting underlying V1/A1/S1 items.\n- **30fps vs 60fps mismatch**: `focus_apply_batch.py` hardcodes 60fps FPS enforcement. For 30fps projects (like Sakuyako), the script will reject timelines or fail to apply. Adjust the FPS check or use a project-specific batch script.
-- **MCP not attached**: `tool_search` returning no resolve source means the scripting API fallback is required. Do not attempt MCP tools; they will error or report unavailable methods. Use `connect_resolve()` from `scripts/resolve_common.py` instead.\n- **Project inventory**: This project (2026-06-Sakuyako) has 85 timelines with varying subtitle coverage. Always inventory timelines before batch operations using `scripts/scratch/analyze_vtuber_focus_targets.py` or equivalent.",
+Before any script, check the davinci-resolve MCP catalog. Run `scripts/resolve_preflight.py --need <tool[.action]>` to determine the verdict: `USE_MCP`, `FALLBACK_SCRIPT`, or `BLOCKED`. If `FALLBACK_SCRIPT`, write a Resolve Python scripting-API script using `scripts/resolve_common.py:connect_resolve` — never invent method names. Record the `MCP-GAP:` line in your report showing what was checked and the result.
+
+MCP availability can change between sessions (a running server keeps its original version). Always verify with `resolve_control get_version` at the start of a new session.
+
+## Pitfalls
+
+- **Dry-run vs apply mode**: The `apply_vtuber_zoom.py` and `focus_apply_batch.py` scripts report `DRY RUN` successfully but `--apply` mode may fail on duplicate timeline/track creation in builds where the edit_engine lists no generator insert (observed on 21.1.0.17). Always test dry-run first, verify backup `.drp` exists, and only then proceed with `--apply` on explicit user instruction. If the apply fails, report the exact error location (file:line) and do not retry without user authorization.
+- **DRT injection verified pattern**: `InsertGeneratorIntoTimeline` on Resolve 21.1.0.17 returns None when video tracks are locked, or inserts into V1 when unlocked (ripple). For N clips on a new track, use `scripts/drt_focus_track.py` — export `.drt`, inject Adjustment Clip track with Fusion comps, re-import. This preserves all original tracks, subtitle routings, and composite layers with 100% fidelity. Using generator insert for multi-track focus risks corrupting underlying V1/A1/S1 items.
+- **30fps vs 60fps mismatch**: `focus_apply_batch.py` hardcodes 60fps FPS enforcement. For 30fps projects (like Sakuyako), the script will reject timelines or fail to apply. Adjust the FPS check or use a project-specific batch script.
+- **MCP not attached**: `tool_search` returning no resolve source means the scripting API fallback is required. Do not attempt MCP tools; they will error or report unavailable methods. Use `connect_resolve()` from `scripts/resolve_common.py` instead.
+- **Project inventory**: This project (2026-06-Sakuyako) has 85 timelines with varying subtitle coverage. Always inventory timelines before batch operations using `scripts/scratch/analyze_vtuber_focus_targets.py` or equivalent.
+- **mitr-short subtitle y position**: re-measure the y position from one short test render; do not guess or reuse numbers measured under the old `Mitr-short-001` preset before 2026-12-05 (e.g. y ~1000).

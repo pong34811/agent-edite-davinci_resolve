@@ -18,15 +18,18 @@ handoff contains.
 **Reviewer roles** — single-purpose checkers that never edit:
 `cut-reviewer.md`, `grade-match-verifier.md`.
 
-## Current assignment (Davinci Team channel, 2026-11-28)
+## Current assignment (Davinci Team channel, 2026-12-24)
 
 | Role | Agent |
 |---|---|
-| Producer / lead (+ /learn owner: docs/OPERATING-NOTES.md, skills manifest, commit/push) | Hermes-claude |
-| Resolve editor (16:9 + 9:16, default holder of the Resolve write turn) | antigravity |
-| Render & QC (and backup editor) | opencode (new agent, joined 2026-11-28) |
-| Thai content + floating helper (non-Resolve gaps: ASR, subtitle drafts, titles, docs) | Hermes chatgpt |
-| Cut reviewer (read-only, `cut-reviewer.md`) | Learning Coach |
+| Producer / lead (+ /learn owner: docs/OPERATING-NOTES.md, skills manifest, commit/push) | claude-katy |
+| Resolve editor (16:9 + 9:16, default holder of the Resolve write turn) | opencode-katy |
+| Render & QC (and backup editor) | Chatgpt-katy |
+| Thai content + floating helper (non-Resolve gaps: ASR, subtitle drafts, titles, docs) | hermes-katy |
+
+Subtitle preset note: the exact 9:16 preset is `mitr-short`. Its y position must be
+re-measured from one short test render; do not guess a value or reuse numbers measured
+under the old `Mitr-short-001` preset before 2026-12-05 (e.g. y ~1000).
 
 The agent names change; the roles do not. Update this table when the user
 reassigns someone.

@@ -4068,7 +4068,7 @@
       "path": "roles/README.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "22b4964191430ee7a1622aa803e578fa3cefc829dd17b55b69ca5bd46f5bd37d"
+      "sha256": "7f07338ade71bab681204e1f82f4734084c6499923e28cd803bff43a4dd97a9f"
     },
     {
       "path": "roles/cut-reviewer.md",
@@ -6432,7 +6432,7 @@
       "source_sha256": "2262cbf0ed33e48aaebc893f62b067574012d33fb7afe9f34151407e0f486d92",
       "kind": "editing_skill",
       "local_amendment": "Native Subtitle-only workflow; migration targets, protected legacy timelines, preserved text/timing, and user-owned style scope.",
-      "sha256": "b2463c2df87ecf4015e65333008efa6ab95660a6767eb927276084526d994510"
+      "sha256": "c7910a109f5bd819b075cef4a94dc7dc91fe4a79fe6d82b6007a1232189467e8"
     },
     {
       "path": "skills/hyperframes-animation/SKILL.md",
@@ -11735,7 +11735,7 @@
       "source_sha256": "2cc8d462fe479a2746f87cda0f332a58be105ca3432e671e960e615ceed8d575",
       "kind": "editing_skill",
       "local_amendment": "Retain regression-tested state, caption-legibility, and AAC verification guards in the lean core.",
-      "sha256": "8eb3e22bd8445447cb864978174f4f0530dcc8dc988793c138296970ef89179a"
+      "sha256": "bc7009babe6637db4a149802e1c10e2041cae327db7ce69ad8d9940dfc0c1f78"
     },
     {
       "path": "skills/resolve-video-enrichment/assets/katy404-vertical-reaction-layout.png",
@@ -13089,7 +13089,7 @@
       "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "31395c6b05d9c4d496fa69c4fe5eaef1a79d73249b36a77b9d6b353f7bdc7894"
+      "sha256": "4f1c3cb5719cdb05fbb3c96d2a0d459a4fa92342bc534d68123ebe8a4d0eccc5"
     },
     {
       "path": "skills/thai-vtuber-clip-team-pipeline/references/day42-team-retro.md",
@@ -13113,7 +13113,7 @@
       "path": "skills/thai-vtuber-clip-team-pipeline/references/worked-example-day41.md",
       "source": "project-authored",
       "kind": "editing_skill_reference",
-      "sha256": "50b8a339d4643393434a2272c92848e82c54b78eb96b48189f29c932be0b53cb"
+      "sha256": "a9c520b5de6323da292f8f8c64b7ef1a3deebc9e6aff12385379cb2d52a67aba"
     },
     {
       "path": "skills/threejs-animation/README.md",
@@ -14533,6 +14533,26 @@
     {
       "path": "README.md",
       "reason": "Document installed MCP locations and sync the current skill versions"
+    },
+    {
+      "path": "skills/house-style/SKILL.md",
+      "reason": "mitr-short preset replaces Mitr-short-001; old y values marked pre-2026-12-05"
+    },
+    {
+      "path": "skills/thai-vtuber-clip-team-pipeline/SKILL.md",
+      "reason": "9:16 preset mitr-short; y re-measure note"
+    },
+    {
+      "path": "skills/thai-vtuber-clip-team-pipeline/references/worked-example-day41.md",
+      "reason": "historical Day41 Mitr-short-001 kept with old-preset note"
+    },
+    {
+      "path": "skills/resolve-video-enrichment/SKILL.md",
+      "reason": "dedupe Tool selection heading; literal backslash-n converted to real lines; mitr-short y note"
+    },
+    {
+      "path": "roles/README.md",
+      "reason": "current team assignment table updated 2026-12-24"
     }
   ],
   "counts": {
