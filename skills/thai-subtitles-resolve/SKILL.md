@@ -1,7 +1,7 @@
 ---
 name: thai-subtitles-resolve
 description: Transcribe locally, insert, style, and CTC-sync Thai subtitles in Resolve.
-version: 0.6.1
+version: 0.6.2
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -282,6 +282,13 @@ Descript exports coarse 4–10 s segments (with `4.000 s` placeholder ends), so 
 2. Expand numerals, Latin terms, and live spoken contractions to spoken Thai before forced alignment (e.g. `37` -> `สามสิบเจ็ด`, `10,000` -> `หนึ่งหมื่น`, `2,356` -> `สองพันสามร้อยห้าสิบหก`, `Creeper` -> `ครีปเปอร์`, `Third Person` -> `เธิร์ดเพอร์สัน`, `เพื่อนๆ` -> `เพื่อนเพื่อน`, or `แล้วนะครับ` -> `แล้ว` when the audio drops the particle).
 3. Run monotonic block-wise Viterbi alignment across pause-bounded blocks (`<= 0.20 s` drift target; `LEAD = 0.04 s`, `MAXF = 90` @ 60 fps = `1.50 s`, `MINF >= 16` frames), and pin scream/gameplay-SFX-overlapping exclamations directly from 10 ms RMS bursts + ASR rather than trusting raw CTC alone.
 4. Re-run `caption_lint.py` on the synced SRT and verify the exact `(start, end, text)` list on **both** `16:9` and `9:16` timelines after DRT style cloning (`drt_clone_subtitle_style.py`), then spot-check burned-in frames against the audio timestamps at early, mid, and late cues.
+
+**Run the gate again after splitting or retiming cues by hand** (Katy404 Bunny Girl ep21, 2026-12-25): a track whose
+long cues were split by typed times and character count reached delivery without the gate and the user reported it out
+of sync; CTC put 64 of 165 cues more than 0.2 s off (max 1.5 s), worst inside phrases, not per cut. When a second method
+is asked for, Whisper large-v3 alignment (`stable-ts` `align`) is only a cross-check: it collapsed some segments to zero
+length and placed starts in silence, so settle each large disagreement from the RMS speech runs, not by trusting either.
+For Katy404 16:9 the subtitle preset is `Mitr Font`; `mitr-short` is for 9:16 only.
 
 ## The three findings that matter
 
