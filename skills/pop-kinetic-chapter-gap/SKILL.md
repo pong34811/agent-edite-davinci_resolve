@@ -1,7 +1,7 @@
 ---
 name: pop-kinetic-chapter-gap
 description: Give chapter cards a silent gap; rebuild the vertical cut.
-version: 0.3.0
+version: 0.3.1
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -93,6 +93,8 @@ delete/re-append only the items whose position changes; BGM stays put when the n
 Clips cannot be appended by the API: patch only `<Start>` in an exported DRT (their `FieldsBlob` holds no copy of the
 start, unlike media clips and subtitles) and import as the new timeline. Prove voice sync from the read-back (every cue
 starts on the same A1 source frame as before) and by correlating each cue window of the two renders.
+
+**Deriving the 9:16 copy after the user hand-trimmed the 16:9** (Bunny Girl ep21): compare the live timeline with what was delivered before deleting anything or building from the old plan. Build the vertical from the live 16:9 (DRT + `mitr-short`, then swap V3) and copy each V3 item's record range **and source offset**, so a ripple trim through a card splits the 9:16 card the same way; equal gains then give sample-identical render audio. A ripple trim right after a silent gap can remove the whole wipe-out (96 gap + about 31 slide frames), leaving a hard cut from the colour panel: keep the user's edit and report it.
 
 ## Pitfalls
 

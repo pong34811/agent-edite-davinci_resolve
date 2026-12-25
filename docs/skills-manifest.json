@@ -2015,7 +2015,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "a1065da6e6c06b6246e70af08fe0094f9ba3c85efa3be4f7290fedd069b503cd"
+      "sha256": "0070060217c4e414e48253dfda5a685f69ec3090807a30b478d0f1366fd1fe51"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -10821,7 +10821,7 @@
       "path": "skills/pop-kinetic-chapter-gap/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "de304802794888ffe0c6d46f77cd314e3864322f103d5adef3cdfb8799645a34"
+      "sha256": "93c1445d313fefd388ed61599de262b8308b5f942106c7e207e45b5481c90052"
     },
     {
       "path": "skills/pop-kinetic-chapter-gap/references/vertical-graphics-vs-subtitles.md",

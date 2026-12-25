@@ -195,7 +195,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`reverse-any-video`](skills/reverse-any-video/SKILL.md) | — | สร้างวิดีโอเดิมใหม่เป็นโปรเจกต์ที่แก้ไขได้ |
 | [`slideshow`](skills/slideshow/SKILL.md) | — | สไลด์นำเสนอสดพร้อม presenter mode |
 | [`style-sampling`](skills/style-sampling/SKILL.md) | — | ทำตอนใหม่ตามสไตล์วิดีโอที่พิสูจน์แล้ว |
-| [`pop-kinetic-chapter-gap`](skills/pop-kinetic-chapter-gap/SKILL.md) | 0.3.0 | เว้นช่วงเงียบให้การ์ดคั่นบท แล้วสร้างฉบับแนวตั้งใหม่ |
+| [`pop-kinetic-chapter-gap`](skills/pop-kinetic-chapter-gap/SKILL.md) | 0.3.1 | เว้นช่วงเงียบให้การ์ดคั่นบท แล้วสร้างฉบับแนวตั้งใหม่ |
 
 #### Motion: หลักการและงานลูกค้า — 9 ชุด
 
