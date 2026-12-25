@@ -1,7 +1,7 @@
 ---
 name: resolve-tighten-recording
 description: Tightening one long single-take recording — talking-head, screencast, tutorial, podcast video — by removing dead air in the DaVinci Resolve MCP. Apply when asked to tighten a recording, remove silences or dead air, cut the pauses out of a long take, or turn a raw one-take recording into a first cut. The subtractive counterpart to resolve-rough-cut, which selects shots from many clips; this skill removes time from one clip.
-version: 0.4.0
+version: 0.5.0
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -239,6 +239,24 @@ Measured on a 212 s Thai talking clip (Resolve 21.2.1, `large-v3`):
   `end_frame`, no `media_type`) placed matching video and audio, frame-exact.
 - `project_manager export_project` refuses a path outside the MCP output root
   (`OUTPUT_PATH_REFUSED`); use `scripts/backup_drp.py` for a `.drp` in `_work`.
+
+## QC the rendered joins (2026-12-25)
+
+Only when a render was requested: `python scripts/qc_cut_joins.py SOURCE RENDER
+plan.json <_work>/qc [fps]`. It maps every render frame and audio sample back to
+the source through the keep ranges.
+
+- `removed_peak_db` near digital silence means that cut cannot have clipped a
+  word; spend listening time on the joins that removed audible sound.
+- At those joins, read the source level and zero-crossing rate in 10 ms steps
+  around the cut-in. A Thai aspirated onset (ข ค ท พ) is quiet and high-rate, so
+  a level threshold places the cut inside it (Bunny Girl ep22: about 30 ms of
+  "ข้า" lost after an "เอ่อ"; fix is 2 frames earlier at 60 fps).
+- A second transcription of the render differs from the first even where the
+  samples are identical. Check the audio match before calling a word missing;
+  the second pass also recovers words the first one skipped.
+- The script proves signal equality, not how a join sounds. Say which joins a
+  person still has to listen to.
 
 ## Common mistakes
 

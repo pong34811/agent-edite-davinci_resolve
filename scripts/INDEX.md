@@ -142,6 +142,7 @@
 |---|---|---|
 | `contact_sheet.py` | contact sheet จากโฟลเดอร์เฟรม media_analysis | ใช้ซ้ำ |
 | `render_review_previews.py` | preview เพื่อ review (ไม่แก้ timeline) | ใช้ซ้ำ |
+| `qc_cut_joins.py` | QC ไฟล์ render ของงานตัดช่วงเงียบเทียบต้นฉบับ+`plan.json` ทุกรอยต่อ: เฟรมภาพ, lag เสียง, ระดับเสียงที่ถูกตัดออก, ความดังตรงรอยต่อ, contact sheet (read-only) | ใช้ซ้ำ |
 | `analyze_review_previews.py` | วิเคราะห์ preview ที่ได้รับอนุญาต | ใช้ซ้ำ |
 | `verify_review_resume.py` | ตรวจ preview ที่บันทึกกับ Resolve สด | ใช้ซ้ำ |
 | `p2_publish_qc.py` | QC ก่อนเผยแพร่ ทั้งแนวนอน/แนวตั้ง (read-only) | p2 |

@@ -4109,7 +4109,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "cada40747642f2799dc9493bb4574e20bea8342ad78021771041d1995fb583e2"
+      "sha256": "8791717629ee17cf2bb4b46bed4a52baef327267a3c5b1767fe30b5276c01e9d"
     },
     {
       "path": "scripts/README.md",
@@ -4820,6 +4820,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "cb392f6ac2b65ce108e7ec984a39e152cbe6cc5735085a13c8d27051b17aabd2"
+    },
+    {
+      "path": "scripts/qc_cut_joins.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "727a9469c3ec79517eff0393056eaf197dfb68365ed882ddaea7bd42989dd531"
     },
     {
       "path": "scripts/qc_vertical_all.py",
@@ -11586,7 +11592,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-tighten-recording\\SKILL.md",
       "source_sha256": "3ffa4d3fcb8a136c450a5aa4379e8d937ced440b6e0abbb207c8315bd5ba4243",
       "kind": "editing_skill",
-      "sha256": "d3bfba7335934f5793a22bfd1f1abddccb474e14929ebf57f19e702ac36093fe"
+      "sha256": "4ef237cb5a78c564c92b0ab2731b8e96fc5b7c5eacc5d02227f911597b052057"
     },
     {
       "path": "skills/resolve-trim-to-length/SKILL.md",
@@ -13865,6 +13871,12 @@
       "sha256": "aef3e3050cb08ec9daee157e1373a18495860b6d9550cfb5e19403e45d07f57e"
     },
     {
+      "path": "tests/test_qc_cut_joins.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "e67f2705df70b1d0396351434780a5d19540d0a6dc4f676d6942d4c8e9a8382f"
+    },
+    {
       "path": "tests/test_refresh_skill_manifest.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14472,13 +14484,21 @@
     {
       "path": "roles/README.md",
       "reason": "current team assignment table updated 2026-12-24"
+    },
+    {
+      "path": "scripts/INDEX.md",
+      "reason": "add qc_cut_joins row"
+    },
+    {
+      "path": "skills/resolve-tighten-recording/SKILL.md",
+      "reason": "0.5.0: QC rendered joins"
     }
   ],
   "counts": {
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1983,
+    "manifest_files": 1985,
     "supporting_skills": 157,
     "active_skills": 174
   },
