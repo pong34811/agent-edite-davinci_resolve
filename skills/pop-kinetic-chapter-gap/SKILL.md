@@ -1,7 +1,7 @@
 ---
 name: pop-kinetic-chapter-gap
 description: Give chapter cards a silent gap; rebuild the vertical cut.
-version: 0.2.1
+version: 0.3.0
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -84,6 +84,15 @@ Keep an outgoing subtitle on its outgoing speech segment: when it trails a cut
 inside measured silence, trim only that silent tail rather than shifting the
 whole outgoing cue to the next chapter. Patch each shifted cue's FieldsBlob
 with `_patch_fields_blob(blob, old_start, new_start)` as well as its Start.
+
+## Moving wipes on a finished timeline (Katy404 Bunny Girl ep21, 2026-12-25)
+
+When the user adds or removes chapter wipes on a delivered cut that already has gaps, the gap is a V1 filler plus empty
+A1: removing one is "delete the filler and pull the next pieces back", adding one is the reverse. Copy the timeline and
+delete/re-append only the items whose position changes; BGM stays put when the number of gaps is unchanged. Adjustment
+Clips cannot be appended by the API: patch only `<Start>` in an exported DRT (their `FieldsBlob` holds no copy of the
+start, unlike media clips and subtitles) and import as the new timeline. Prove voice sync from the read-back (every cue
+starts on the same A1 source frame as before) and by correlating each cue window of the two renders.
 
 ## Pitfalls
 
