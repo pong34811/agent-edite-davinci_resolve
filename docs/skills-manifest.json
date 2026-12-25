@@ -11586,7 +11586,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-tighten-recording\\SKILL.md",
       "source_sha256": "3ffa4d3fcb8a136c450a5aa4379e8d937ced440b6e0abbb207c8315bd5ba4243",
       "kind": "editing_skill",
-      "sha256": "55fda3ccc4908f6d2dbbc1cd130088976b08e582d33a77e50a4225b071cd46f4"
+      "sha256": "d3bfba7335934f5793a22bfd1f1abddccb474e14929ebf57f19e702ac36093fe"
     },
     {
       "path": "skills/resolve-trim-to-length/SKILL.md",

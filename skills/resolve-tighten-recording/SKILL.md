@@ -1,7 +1,7 @@
 ---
 name: resolve-tighten-recording
 description: Tightening one long single-take recording — talking-head, screencast, tutorial, podcast video — by removing dead air in the DaVinci Resolve MCP. Apply when asked to tighten a recording, remove silences or dead air, cut the pauses out of a long take, or turn a raw one-take recording into a first cut. The subtractive counterpart to resolve-rough-cut, which selects shots from many clips; this skill removes time from one clip.
-version: 0.3.0
+version: 0.4.0
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -220,6 +220,25 @@ survive every threshold, and each needs a different instrument:
 Report all three as known limits when handing over the variant, instead of
 
 letting the tightened timeline imply "everything removable was removed".
+
+## Thai speech: check the transcript before trusting it (2026-12-25)
+
+Measured on a 212 s Thai talking clip (Resolve 21.2.1, `large-v3`):
+
+- A whole-file Whisper pass skipped full sentences, with VAD and with `--no-vad`.
+  Re-transcribe in windows of 10 s or less (`scripts/asr_words_th.py --window`)
+  before deciding what is a retake, and compare filler hits across passes.
+- After placing the variant, build the cut audio from the same keep ranges,
+  transcribe it again (windowed where lines are missing) and confirm that only
+  the intended words are gone. This needs no render.
+- Exact-zero runs inside speech suggest a gated or already tightened source, so
+  expect a small saving. Cutting pauses of 0.4 s or more with 0.15 s kept on each
+  side removed 8.1 s here, fillers included.
+- `edit_engine` cannot take hand-picked filler cuts. `media_pool
+  create_timeline_from_clips` with positioned `clip_infos` (exclusive
+  `end_frame`, no `media_type`) placed matching video and audio, frame-exact.
+- `project_manager export_project` refuses a path outside the MCP output root
+  (`OUTPUT_PATH_REFUSED`); use `scripts/backup_drp.py` for a `.drp` in `_work`.
 
 ## Common mistakes
 
