@@ -1,8 +1,13 @@
-"""6-frame (3x2) contact sheet per time range; fast input-seek, 320x180 tiles with timestamp burned in."""
+"""6-frame (3x2) contact sheet per time range; PyAV fast-path with ffmpeg input-seek fallback, 320x180 tiles with timestamp burned in."""
 import io, json, pathlib, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
 import config
+
+try:
+    import av  # type: ignore
+except ImportError:
+    av = None
 
 TW, TH = 320, 180
 
@@ -14,12 +19,45 @@ def _frame(src: pathlib.Path, t: float) -> Image.Image:
                         "-vf", f"scale={TW}:{TH}", "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)
     return Image.open(io.BytesIO(p.stdout)).convert("RGB") if p.stdout else Image.new("RGB", (TW, TH), "black")
 
+def _frames_pyav(src: pathlib.Path, times: list[float]) -> list[Image.Image] | None:
+    if av is None:
+        return None
+    try:
+        tiles: list[Image.Image] = []
+        with av.open(str(src)) as container:
+            if not container.streams.video:
+                return None
+            stream = container.streams.video[0]
+            stream.thread_type = "AUTO"
+            tb = float(stream.time_base)
+            for t in times:
+                # Match ffmpeg's `-ss f"{t:.2f}"` rounding so frame selection aligns.
+                t_seek = float(f"{t:.2f}")
+                container.seek(int(t_seek / tb), backward=True, stream=stream)
+                chosen = None
+                for frame in container.decode(stream):
+                    if frame.time is None:
+                        continue
+                    if frame.time >= t_seek - 1e-4:
+                        chosen = frame
+                        break
+                    chosen = frame
+                if chosen is None:
+                    return None
+                tiles.append(chosen.reformat(width=TW, height=TH, format="rgb24").to_image())
+        return tiles
+    except Exception:
+        return None
+
 def make_from_file(src, start_s: float, end_s: float, out: pathlib.Path, n: int = 6) -> pathlib.Path:
     src = pathlib.Path(src); out = pathlib.Path(out); out.parent.mkdir(parents=True, exist_ok=True)
+    times = [start_s + (end_s - start_s) * (i + 0.5) / n for i in range(n)]
+    tiles = _frames_pyav(src, times)
+    if tiles is None or len(tiles) != n:
+        tiles = [_frame(src, t) for t in times]
     sheet = Image.new("RGB", (TW * 3, TH * 2))
-    for i in range(n):
-        t = start_s + (end_s - start_s) * (i + 0.5) / n
-        tile = _frame(src, t); ImageDraw.Draw(tile).text((4, 4), _hms(t), fill="yellow")
+    for i, (t, tile) in enumerate(zip(times, tiles)):
+        ImageDraw.Draw(tile).text((4, 4), _hms(t), fill="yellow")
         sheet.paste(tile, ((i % 3) * TW, (i // 3) * TH))
     sheet.save(out, quality=80)
     return out
