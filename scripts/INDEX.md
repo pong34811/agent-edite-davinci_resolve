@@ -1,6 +1,6 @@
 # scripts/INDEX.md — งาน → script (ค้นที่นี่ก่อนเขียนเครื่องมือใหม่)
 
-ลำดับ: MCP ก่อน → `python scripts/resolve_preflight.py --need <tool.action>` → หา script ในตารางนี้ → ถ้าไม่มีจริงๆ ค่อยเขียนใหม่ใน `scripts/scratch/` (ดู `AGENTS.md`) แล้วโปรโมตเข้า `scripts/` พร้อมเพิ่มแถวที่นี่ (tests/test_agent_entrypoints.py ตรวจว่าทุกไฟล์ใน `scripts/*.py` มีแถวในไฟล์นี้)
+ลำดับ: MCP ก่อน → `uv run scripts/resolve_preflight.py --need <tool.action>` → หา script ในตารางนี้ → ถ้าไม่มีจริงๆ ค่อยเขียนใหม่ใน `scripts/scratch/` (ดู `AGENTS.md`) แล้วโปรโมตเข้า `scripts/` พร้อมเพิ่มแถวที่นี่ (tests/test_agent_entrypoints.py ตรวจว่าทุกไฟล์ใน `scripts/*.py` มีแถวในไฟล์นี้)
 
 คอลัมน์ **ขอบเขต**: `ใช้ซ้ำ` = ใช้กับโปรเจคใดก็ได้ · `p2` / `armigon` / `sakuyako` = เขียนสำหรับโปรเจคนั้น อ่านโค้ดและแก้ค่าคงที่ก่อนใช้กับโปรเจคอื่น · `ครั้งเดียว` = pilot หรือแก้เฉพาะกิจ ใช้เป็นตัวอย่างเท่านั้น
 

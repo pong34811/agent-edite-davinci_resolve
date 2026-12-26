@@ -63,7 +63,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 ### จัดการ `davinci-resolve`
 
 - ติดตั้งเครื่องใหม่: อ่าน [`davinci-mcp-install`](skills/davinci-mcp-install/SKILL.md) ก่อน เพื่อค้นหาตัวติดตั้งเดิมและตั้งค่า path โดยไม่เขียนทับงาน
-- ตรวจและอัปเดต: อ่าน [`davinci-mcp-update`](skills/davinci-mcp-update/SKILL.md); `python scripts/check_mcp_update.py` ตรวจได้อย่างเดียว และเพิ่ม `--apply` เพื่ออัปเดต checkout ที่สะอาด
+- ตรวจและอัปเดต: อ่าน [`davinci-mcp-update`](skills/davinci-mcp-update/SKILL.md); `uv run scripts/check_mcp_update.py` ตรวจได้อย่างเดียว และเพิ่ม `--apply` เพื่ออัปเดต checkout ที่สะอาด
 - เปิด session agent ใหม่หลังติดตั้งหรืออัปเดต แล้วตรวจ `resolve_control get_version`
 - ถ้าเปลี่ยนค่าผ่าน `openbot.save_mcp_server` ไม่ได้เพราะรายการมี keys ที่ป้องกันไว้ ให้แก้เฉพาะรายการ `Marketplace > Apps > davinci-resolve` ด้วยค่าในสกิลติดตั้ง; อย่าลบ checkout เก่าก่อน OpenBot ชี้ไปตัวใหม่
 
@@ -86,7 +86,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 คอลัมน์เวอร์ชันเป็นรุ่นของสกิลแต่ละตัว ไม่ใช่รุ่นของ repo อ่านจาก `version` ใน SKILL.md ถ้าไม่มีใช้ `package.json` ของสกิล
 หรือรุ่นของชุด Superpowers ที่นำเข้า ส่วน `—` คือสกิลไม่ได้ระบุเวอร์ชันไว้
-หลังเพิ่มสกิลหรือเปลี่ยนเวอร์ชัน ให้รัน `python scripts/sync_readme_skills.py`
+หลังเพิ่มสกิลหรือเปลี่ยนเวอร์ชัน ให้รัน `uv run scripts/sync_readme_skills.py`
 
 ### ชุดหลักงานตัดต่อ — 17 ชุด
 
@@ -358,7 +358,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 
 ## เตรียมงานและเกณฑ์ตรวจรับกลาง
 
-ดู [docs/EDIT-WORKFLOW.md](docs/EDIT-WORKFLOW.md): ใช้ `python scripts/prepare_edit.py <source-folder> --out-dir scratch/edit-review`
+ดู [docs/EDIT-WORKFLOW.md](docs/EDIT-WORKFLOW.md): ใช้ `uv run scripts/prepare_edit.py <source-folder> --out-dir scratch/edit-review`
 เพื่อสร้าง intake พร้อม probe cache และแบบร่างแผนตัดต่อ จากนั้นใช้ `scripts/edit_workflow.py`
 ตรวจ source/record frames และหลักฐานส่งงานตาม house style ทั้งหมดทำงาน offline โดยไม่แก้ Resolve
 
@@ -424,15 +424,15 @@ hermes skills trust
 ## ตรวจความครบของชุดและคลังความรู้ LLM Wiki
 
 ```bash
-python -m pytest -q
-python scripts/sync_readme_skills.py       # อัปเดตเวอร์ชันสกิลใน README
-python scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน roles/ หรือ docs/
-python scripts/verify_skill_bundle.py
+uv run --extra dev python -m pytest -q
+uv run scripts/sync_readme_skills.py       # อัปเดตเวอร์ชันสกิลใน README
+uv run scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน roles/ หรือ docs/
+uv run scripts/verify_skill_bundle.py
 python skills/llm-wiki/scripts/lint_vault.py wiki
 python skills/llm-wiki/scripts/lint_vault.py docs/highlight/wiki
 ```
 
-Validator ต้องมี PyYAML, tests ของ contact sheet ต้องมี Pillow (บน Windows ใช้ `py -3.13`)
+จัดการ environment ด้วย `uv` (`pyproject.toml` + `uv.lock`, Python 3.12) แยก optional extras: `media`, `asr`, `dev` (`skills/`, `work/`, `docs/related-skills/` ยังคงรันแบบเดิม)
 ผลตรวจล่าสุดอยู่ที่ `docs/validation-report.json` Checksum ตรวจไบต์จริง ยอมรับเฉพาะความต่าง LF/CRLF ของไฟล์ข้อความ
 
 การตรวจนี้ครอบคลุม **ชุด skills และเอกสาร** ไม่ใช่การตัดต่อคลิปให้เสร็จ สถานะงานตัดต่อต้องตรวจจากหลักฐานของงานนั้นและ Resolve จริง

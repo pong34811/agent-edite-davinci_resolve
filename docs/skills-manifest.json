@@ -2009,13 +2009,13 @@
       "path": "AGENTS.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "0e9fb835c72eb3b9fc87955b90ba1f4b011b9f59e330dae795a1d200a71875cb"
+      "sha256": "ae1693e4379faa96b42dfc00ecd748ba63c33dc208a6000fe9f28537e06c2062"
     },
     {
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "0070060217c4e414e48253dfda5a685f69ec3090807a30b478d0f1366fd1fe51"
+      "sha256": "9cd2951f14859df2402f1f8afac7eb50ad06e65268455f3f6f227bc01408a4d6"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -4109,13 +4109,13 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "8791717629ee17cf2bb4b46bed4a52baef327267a3c5b1767fe30b5276c01e9d"
+      "sha256": "010068fb6c7737558f81d4d63c0dec0dacd6f7f7666fc178950cd420b8660de2"
     },
     {
       "path": "scripts/README.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "1845336093a3358ee36b8d108f5080d977326f43f4e13369f07f557bab756ee0"
+      "sha256": "5eda6e89eb62ca49edeb4819c3a923c70b7cbadd2f33213f79c5af4487552c47"
     },
     {
       "path": "scripts/analyze_review_previews.py",
@@ -4849,7 +4849,7 @@
       "path": "scripts/refresh_skill_manifest.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "6b05e55d5dd7f543d4bc2a2da41bf4249d39c4a60c3f6e07bb93a03ac0669e7e"
+      "sha256": "8e863e0dcd1b10e26235265b33111e10437958e52bbbd24a6908d68cc6532dd5"
     },
     {
       "path": "scripts/release.py",
@@ -4975,7 +4975,7 @@
       "path": "scripts/sync_readme_skills.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "bcc51f200c2e4e0027657e4be98dfb4a5ca54908bc97d3780d978a2b38691541"
+      "sha256": "b450c3390c3de3beb0cd5ed5282971fd5d467e97063e694f77007ab6a70c3441"
     },
     {
       "path": "scripts/verify_review_resume.py",
@@ -4987,7 +4987,7 @@
       "path": "scripts/verify_skill_bundle.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "485f7e65d1637090866f1ff5e5acd439eeb06344406864fca80d7084f98d4fa6"
+      "sha256": "bcf8c7eab3d47f89b0874fe1d98920a6aa5997a803c19be5030352e1310cd36f"
     },
     {
       "path": "scripts/verify_srt_on_timeline.py",

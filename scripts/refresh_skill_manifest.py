@@ -12,6 +12,8 @@ import subprocess
 import sys
 import yaml
 
+_YAML_LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from verify_skill_bundle import checksum_matches, git_ignored  # noqa: E402
 
@@ -61,7 +63,7 @@ def sync_skill_declarations(manifest):
         parts = skill_file.read_text(encoding='utf-8').split('---', 2)
         if len(parts) != 3:
             raise ValueError(f'Invalid skill frontmatter: {relative}')
-        metadata = yaml.safe_load(parts[1]) or {}
+        metadata = yaml.load(parts[1], Loader=_YAML_LOADER) or {}
         if not metadata.get('name') or not metadata.get('description'):
             raise ValueError(f'Missing skill name/description: {relative}')
         if skill_file.parent.name in {'davinci-mcp-install', 'davinci-mcp-update'}:
