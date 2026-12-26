@@ -4519,7 +4519,7 @@
       "path": "scripts/highlight/contact_sheet.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "9c93c0043489732653d9c05b07df03996100606fb5394d15338f9a1fee4ddfeb"
+      "sha256": "0f9ad98d85070dc9dd4bba52d74752374bff2a63ee542a6abd70cee26df87d3e"
     },
     {
       "path": "scripts/highlight/features.py",
@@ -14510,7 +14510,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1986,
+    "manifest_files": 1987,
     "supporting_skills": 157,
     "active_skills": 174
   },

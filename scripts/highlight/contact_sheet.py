@@ -28,7 +28,7 @@ def _frames_pyav(src: pathlib.Path, times: list[float]) -> list[Image.Image] | N
             if not container.streams.video:
                 return None
             stream = container.streams.video[0]
-            stream.thread_type = "AUTO"
+            stream.cctx.thread_type = "AUTO"
             tb = float(stream.time_base)
             for t in times:
                 # Match ffmpeg's `-ss f"{t:.2f}"` rounding so frame selection aligns.
