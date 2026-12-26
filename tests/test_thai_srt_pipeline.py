@@ -1,0 +1,134 @@
+"""Offline unit tests for scripts/thai_srt_pipeline.py."""
+from __future__ import annotations
+
+import json
+import pathlib
+
+import pytest
+
+from scripts import thai_srt_pipeline as tsp
+
+
+def test_multi_keep_ranges_compact_timeline_and_straddle_review():
+    data = {
+        "segments": [{"id": 0, "start": 0.0, "end": 20.0, "avg_logprob": -0.2, "text": "ทดสอบ"}],
+        "words": [
+            {"w": "สวัสดี", "s": 1.0, "e": 1.5, "seg": 0, "prob": 0.95},
+            {"w": "ทุกคน", "s": 1.5, "e": 2.0, "seg": 0, "prob": 0.92},
+            {"w": "เงียบ", "s": 4.0, "e": 4.5, "seg": 0, "prob": 0.90},   # dropped (cut out)
+            {"w": "ข้ามตัด", "s": 9.8, "e": 10.3, "seg": 0, "prob": 0.90},  # straddles 10.0 cut
+            {"w": "กลับมา", "s": 10.5, "e": 11.0, "seg": 0, "prob": 0.91},
+        ],
+    }
+    srt, report = tsp.build_thai_srt(
+        data,
+        keep_ranges=[{"start_s": 0.0, "end_s": 3.0}, {"start_s": 10.0, "end_s": 12.0}],
+        fps=60.0,
+    )
+    assert report["cues"] == 2
+    assert "สวัสดีทุกคน" in srt
+    # The straddling word is kept (never drop speech) and flagged; it starts the second range.
+    assert "ข้ามตัดกลับมา" in srt
+    assert "เงียบ" not in srt
+    # Second kept range [10,12] starts at 3.0 s on the cut timeline and ends the cue at 4.0 s.
+    assert "00:00:03,000 --> 00:00:04,000" in srt
+    assert any(r["reason"] == "word_removed_by_cut" and r["word"] == "เงียบ" for r in report["review"])
+    assert any(r["reason"] == "word_straddles_cut_boundary" and r["word"] == "ข้ามตัด" for r in report["review"])
+    assert report["safe_zone_9x16"]["subtitle_preset"] == "mitr-short"
+
+
+def test_uncertain_words_and_suspect_segments_go_to_review_without_rewriting():
+    data = {
+        "segments": [
+            {"id": 0, "start": 0.0, "end": 2.0, "avg_logprob": -2.5, "text": "ข้อความไม่ชัด"},
+            {"id": 1, "start": 3.0, "end": 5.0, "avg_logprob": -0.2, "text": "สวัสดีครับ"},
+        ],
+        "words": [
+            {"w": "ข้อความไม่ชัด", "s": 0.1, "e": 1.0, "seg": 0, "prob": 0.4},
+            {"w": "สวัสดี", "s": 3.0, "e": 3.6, "seg": 1, "prob": 0.95},
+            {"w": "ครับ", "s": 3.6, "e": 4.0, "seg": 1, "prob": 0.42},
+        ],
+    }
+    srt, report = tsp.build_thai_srt(data, fps=60.0, min_word_prob=0.6)
+    assert "ข้อความไม่ชัด" not in srt
+    # Uncertain word stays intact (not guessed/rewritten) and is flagged in review!
+    assert "สวัสดีครับ" in srt
+    assert report["skipped_segments_count"] == 1
+    assert any(r.get("reason", "").startswith("low_word_prob") and r.get("word") == "ครับ" for r in report["review"])
+
+
+def test_fulltext_tuple_format_and_reading_speed_flag():
+    data = {
+        "segments": [
+            {
+                "id": 0,
+                "start": 0.0,
+                "end": 1.0,
+                "avg_logprob": -0.1,
+                "text": "พูดเร็วมากเลยนะ",
+                "words": [["พูดเร็วมากเลยนะ", 0.0, 0.5, 0.9]],
+            }
+        ]
+    }
+    srt, report = tsp.build_thai_srt(data, fps=60.0, max_cps=18.0)
+    # pythainlp may split the token into words; no text may be lost either way.
+    spoken = "".join(body for _i, _s, _e, body in tsp.caption_lint.parse_srt(srt))
+    assert spoken.replace("\n", "") == "พูดเร็วมากเลยนะ"
+    assert any(r.get("reason", "").startswith("reading_speed_high") for r in report["review"])
+    assert report["verified_on_real_audio"] is False
+    assert report["verified_on_resolve"] is False
+
+
+def test_cli_writes_srt_and_report(tmp_path: pathlib.Path):
+    asr_p = tmp_path / "asr.json"
+    keep_p = tmp_path / "kept.json"
+    out_p = tmp_path / "clip.srt"
+    asr_p.write_text(json.dumps({
+        "segments": [{"id": 0, "start": 0.0, "end": 5.0, "avg_logprob": -0.2, "text": "โอเค"}],
+        "words": [{"w": "โอเค", "s": 1.0, "e": 1.6, "seg": 0, "prob": 0.95}],
+    }, ensure_ascii=False), encoding="utf-8")
+    keep_p.write_text(json.dumps([[0.5, 2.5]]), encoding="utf-8")
+
+    rc = tsp.main([str(asr_p), str(out_p), "--keep-ranges", str(keep_p), "--fps", "30"])
+    assert rc == 0
+    assert out_p.exists()
+    rep = json.loads(out_p.with_suffix(".report.json").read_text(encoding="utf-8"))
+    assert rep["cues"] == 1
+    assert rep["lint_problems"] == []
+    assert "00:00:00,500" in out_p.read_text(encoding="utf-8")
+
+
+def test_normalize_keep_ranges_merges_and_validates():
+    assert tsp.normalize_keep_ranges([[5.0, 8.0], [1.0, 3.0], [2.5, 4.0]]) == [(1.0, 4.0), (5.0, 8.0)]
+    with pytest.raises(ValueError, match="end > start"):
+        tsp.normalize_keep_ranges([[3.0, 3.0]])
+
+
+def test_probability_comes_from_whisper_tokens_when_words_have_none():
+    """`asr_words_th.py` keeps probability on segment tokens, not on the Thai words."""
+    data = {
+        "segments": [{"id": 0, "avg_logprob": -0.1, "words": [
+            {"word": "สวัสดี", "start": 0.0, "end": 0.6, "p": 0.95},
+            {"word": "ครับ", "start": 0.6, "end": 1.0, "p": 0.2},
+        ]}],
+        "words": [{"w": "สวัสดี", "s": 0.0, "e": 0.6, "seg": 0}, {"w": "ครับ", "s": 0.6, "e": 1.0, "seg": 0}],
+    }
+    _srt, report = tsp.build_thai_srt(data)
+    assert [r["word"] for r in report["review"] if r["reason"].startswith("low_word_prob")] == ["ครับ"]
+
+
+def test_one_srt_per_planned_vertical_clip(tmp_path: pathlib.Path):
+    asr = tmp_path / "asr.json"
+    asr.write_text(json.dumps({"words": [
+        {"w": "หนึ่ง", "s": 11.0, "e": 11.5, "seg": 0}, {"w": "สอง", "s": 41.0, "e": 41.5, "seg": 1},
+    ]}, ensure_ascii=False), encoding="utf-8")
+    plan = tmp_path / "plan.json"
+    plan.write_text(json.dumps({"planned": [
+        {"name": "a_01_9x16", "source_id": "v1", "fps": 60, "start_frame": 600, "end_frame": 1800},
+        {"name": "b_02_9x16", "source_id": "v1", "fps": 60, "start_frame": 2400, "end_frame": 3600},
+    ]}), encoding="utf-8")
+    out = tmp_path / "srt"
+    assert tsp.main([str(asr), str(out), "--clips", str(plan), "--fps", "60"]) == 0
+    for name, text in (("a_01_9x16", "หนึ่ง"), ("b_02_9x16", "สอง")):
+        srt = (out / f"{name}.srt").read_text(encoding="utf-8")
+        assert text in srt and "00:00:01,000 --> 00:00:01,500" in srt
