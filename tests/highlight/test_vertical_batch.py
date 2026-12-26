@@ -39,6 +39,9 @@ class _FakeClip:
 
 
 class _FakeItem:
+    end_offset = 0
+    duration_offset = 0
+
     def __init__(self, start_f: int, end_f: int):
         self._s = start_f
         self._e = end_f
@@ -48,7 +51,10 @@ class _FakeItem:
         return self._s
 
     def GetSourceEndFrame(self):
-        return self._e
+        return self._e + self.end_offset
+
+    def GetDuration(self):
+        return self._e - self._s + self.duration_offset
 
     def SetProperty(self, k: str, v):
         self.props[k] = float(v)
@@ -418,3 +424,87 @@ def test_cli_dry_run_never_connects_to_resolve(tmp_path: pathlib.Path):
     data = json.loads(out_p.read_text(encoding="utf-8"))
     assert data["mode"] == "dry-run"
     assert data["planned"][0]["name"] == "ไฮไลต์หนึ่ง_01_9x16"
+
+
+_RANGE_CASES = [
+    pytest.param(0, 0, True, id="end_exclusive"),
+    pytest.param(-1, 0, True, id="end_inclusive"),
+    pytest.param(-2, 0, False, id="end_two_short"),
+    pytest.param(1, 0, False, id="end_one_long"),
+    pytest.param(0, -1, False, id="duration_short_exclusive_end"),
+    pytest.param(-1, -1, False, id="one_frame_missing"),
+    pytest.param(0, 1, False, id="duration_long"),
+]
+
+
+@pytest.mark.parametrize("end_offset,duration_offset,ok", _RANGE_CASES)
+def test_source_range_readback_on_create_and_rerun(monkeypatch, end_offset, duration_offset, ok):
+    vb = _load_vb()
+    monkeypatch.setattr(_FakeItem, "end_offset", end_offset)
+    monkeypatch.setattr(_FakeItem, "duration_offset", duration_offset)
+    src = r"C:\footage\live.mp4"
+    proj = _FakeProject("MY_JOB", root_clips=[_FakeClip(src)])
+    res = _FakeResolve(proj)
+
+    def plan():
+        return vb.plan_vertical_batch(
+            [{"id": "c1", "source_id": "v1", "title_th": "ช่วง", "start_s": 10.0, "end_s": 30.0}],
+            inventory={"v1": {"source_id": "v1", "fps": 60, "width": 1920, "height": 1080, "file": src}},
+        )
+
+    created = vb._apply_plan_to_resolve(plan(), expected_project="MY_JOB", resolve=res)
+    assert created["planned"][0]["status"] == (
+        "applied_needs_framing_review" if ok else "incomplete_after_append"
+    )
+    rerun = vb._apply_plan_to_resolve(plan(), expected_project="MY_JOB", resolve=res)
+    assert rerun["planned"][0]["status"] == ("already_complete" if ok else "incomplete_existing")
+    assert len(proj.timelines) == 1
+
+
+@pytest.mark.parametrize("audio_ch,status", [("0", "already_complete"), ("2", "incomplete_existing")])
+def test_rerun_reads_audio_channels_from_media_pool(audio_ch, status):
+    """No `has_audio` metadata: a video-only timeline is complete only for a silent source."""
+    vb = _load_vb()
+    src = r"C:\footage\clip.mp4"
+    proj = _FakeProject("MY_JOB", root_clips=[_FakeClip(src, audio_ch=audio_ch)])
+
+    def append_video_only(infos):
+        it = _FakeItem(infos[0]["startFrame"], infos[0]["endFrame"])
+        proj.current_timeline.tracks.setdefault(("video", 1), []).append(it)
+        return [it]
+
+    proj.mp.AppendToTimeline = append_video_only
+    res = _FakeResolve(proj)
+
+    def plan():
+        return vb.plan_vertical_batch(
+            [{"id": "c1", "source_id": "v1", "title_th": "เสียง", "start_s": 10.0, "end_s": 30.0}],
+            inventory={"v1": {"source_id": "v1", "fps": 60, "width": 1920, "height": 1080, "file": src}},
+        )
+
+    vb._apply_plan_to_resolve(plan(), expected_project="MY_JOB", resolve=res)
+    out = vb._apply_plan_to_resolve(plan(), expected_project="MY_JOB", resolve=res)
+    assert out["planned"][0]["status"] == status
+    assert proj.mp.imported == []
+
+
+def test_rerun_activates_timeline_before_reading_framing():
+    """Real Resolve scales Pan/Tilt on inactive timelines, so the rerun must activate first."""
+    vb = _load_vb()
+    src = r"C:\footage\live.mp4"
+    proj = _FakeProject("MY_JOB", root_clips=[_FakeClip(src)])
+    res = _FakeResolve(proj)
+
+    def plan():
+        return vb.plan_vertical_batch(
+            [{"id": "c1", "source_id": "v1", "title_th": "ซ้ำ", "start_s": 10.0, "end_s": 30.0, "focus_x": 0.2, "focus_y": 0.5}],
+            inventory={"v1": {"source_id": "v1", "fps": 60, "width": 1920, "height": 1080, "file": src}},
+        )
+
+    vb._apply_plan_to_resolve(plan(), expected_project="MY_JOB", resolve=res)
+    item = proj.timelines[0].tracks[("video", 1)][0]
+    owner = proj.timelines[0]
+    item.GetProperty = lambda k: item.props.get(k) if proj.current_timeline is owner else item.props.get(k, 0) * 0.5
+    proj.current_timeline = None
+    out = vb._apply_plan_to_resolve(plan(), expected_project="MY_JOB", resolve=res)
+    assert out["planned"][0]["status"] == "already_complete"

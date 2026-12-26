@@ -4115,7 +4115,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "8a2365faa6d5b7084452784bebaeb9fda26b7530f604a718deb6b89acccbe4db"
+      "sha256": "1af440912ed72d7c1c0d0a12d256713610056e6a21747f882f5b2cb0b8160c6a"
     },
     {
       "path": "scripts/README.md",
@@ -4633,7 +4633,7 @@
       "path": "scripts/highlight/vertical_batch.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "6dace30c887312fc03dd532d1327746ac2c8bffa007581c20b88b1e4dc161d26"
+      "sha256": "975c52c42cbad9379c0d76d6077ad4fb20bec45cbcaa18a6b300812fda30b667"
     },
     {
       "path": "scripts/highlight/windows.py",
@@ -5012,6 +5012,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "41882ea83c5a5cc1891acb59c88cd9f3ae2658514eddc4f72b3954a6e5c00aa0"
+    },
+    {
+      "path": "scripts/vertical_batch_smoke.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "9d4a250134a1f3d6fbd847e9fdf6dbd298bf892888fe62d63015f963c6d14e34"
     },
     {
       "path": "scripts/vertical_layout_repair_pilot.py",
@@ -13556,7 +13562,7 @@
       "path": "tests/highlight/test_vertical_batch.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "f6dc097e97eddf3a9abef6cdae34fb1f00b1c71de5f1e6c27572b95d7efe7839"
+      "sha256": "3b04bb4531d07a4d04bd7c722e24d0eaa0a76a512bb04a40193864e682497c02"
     },
     {
       "path": "tests/highlight/test_windows.py",
@@ -14007,6 +14013,12 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "88b363207acc22ae828a5f74613d3ce3b1523fff7ffff0cc544d53f2ce023e63"
+    },
+    {
+      "path": "tests/test_vertical_batch_smoke.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "b01c4bace16ec2bc6ec87964b916e9056bae92736a5506c9e946f8033ce39209"
     },
     {
       "path": "tests/test_vertical_layout_repair_pilot.py",
@@ -14534,7 +14546,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1991,
+    "manifest_files": 1993,
     "supporting_skills": 157,
     "active_skills": 174
   },

@@ -30,6 +30,7 @@ import os
 import pathlib
 import re
 import sys
+import time
 from typing import Any, Callable
 
 TARGET_W = 1080
@@ -39,6 +40,7 @@ MAX_DURATION_S = 60.0
 SENTENCE_EPS_S = 0.05
 STRETCH_TOL = 1e-3
 NAME_LIMIT = 60
+ACTIVATE_DELAY_S = 0.5
 _BAD_CHARS = re.compile(r'[\\/:*?"<>|]')
 
 # Order matches scripts/p2_9x16_build.py:RASTER: enable useCustomSettings first.
@@ -463,7 +465,8 @@ def _iter_media_pool_items(folder: Any):
         yield from _iter_media_pool_items(sub)
 
 
-def _find_or_import_media_item(media_pool: Any, source_file: str | None) -> Any:
+def _find_media_item(media_pool: Any, source_file: str | None) -> Any:
+    """Read-only Media Pool lookup by file path."""
     if not source_file:
         return None
     wanted = _norm_path(source_file)
@@ -473,6 +476,15 @@ def _find_or_import_media_item(media_pool: Any, source_file: str | None) -> Any:
             fp = clip.GetClipProperty("File Path") if hasattr(clip, "GetClipProperty") else ""
             if _norm_path(fp) == wanted:
                 return clip
+    return None
+
+
+def _find_or_import_media_item(media_pool: Any, source_file: str | None) -> Any:
+    if not source_file:
+        return None
+    found = _find_media_item(media_pool, source_file)
+    if found is not None:
+        return found
     imported = media_pool.ImportMedia([source_file])
     if imported:
         return imported[0]
@@ -531,7 +543,25 @@ def _compare_clip_props(item: Any, props: dict[str, float]) -> list[str]:
     return issues
 
 
-def _inspect_existing_timeline(tl: Any, entry: dict[str, Any]) -> list[str]:
+def _check_source_range(item: Any, entry: dict[str, Any]) -> list[str]:
+    """Check start frame and length; tolerate either `GetSourceEndFrame()` convention.
+
+    Some Resolve builds/clips report the source end as `end_frame`, others as the last
+    used frame (`end_frame - 1`), so the duration is what proves the range. The timeline
+    frame rate is set to the source rate, so both count in the same frames.
+    """
+    start, end = entry["start_frame"], entry["end_frame"]
+    got_s, got_e = item.GetSourceStartFrame(), item.GetSourceEndFrame()
+    got_d = item.GetDuration()
+    if got_s == start and got_d == end - start and got_e in (end, end - 1):
+        return []
+    return [
+        f"V1 source range={got_s}-{got_e} duration={got_d} "
+        f"(expected start {start}, duration {end - start}, end {end} or {end - 1})"
+    ]
+
+
+def _inspect_existing_timeline(tl: Any, entry: dict[str, Any], mpi: Any = None) -> list[str]:
     """Check whether an already-existing timeline matches raster, V1/A1, range, and framing."""
     issues: list[str] = []
     expected_w = str(entry["timeline_settings"]["width"])
@@ -543,19 +573,14 @@ def _inspect_existing_timeline(tl: Any, entry: dict[str, Any]) -> list[str]:
 
     v_items = tl.GetItemListInTrack("video", 1) or []
     a_items = tl.GetItemListInTrack("audio", 1) or []
-    expect_audio = _source_expects_audio(entry)
+    expect_audio = _source_expects_audio(entry, mpi)
     if not v_items:
         issues.append("missing video item on V1")
     if expect_audio and not a_items:
         issues.append("missing audio item on A1")
     if v_items:
         v0 = v_items[0]
-        got_s, got_e = v0.GetSourceStartFrame(), v0.GetSourceEndFrame()
-        if got_s != entry["start_frame"] or got_e != entry["end_frame"]:
-            issues.append(
-                f"V1 source range={got_s}-{got_e} "
-                f"(expected {entry['start_frame']}-{entry['end_frame']})"
-            )
+        issues.extend(_check_source_range(v0, entry))
         resolve_props = (entry.get("layout") or {}).get("resolve_props") or {}
         if resolve_props:
             issues.extend(_compare_clip_props(v0, resolve_props))
@@ -627,7 +652,14 @@ def _apply_plan_to_resolve(
         for entry in plan["planned"]:
             name = entry["name"]
             if name in existing_by_name:
-                issues = _inspect_existing_timeline(existing_by_name[name], entry)
+                # Inactive timelines report Pan/Tilt scaled by the project raster.
+                project.SetCurrentTimeline(existing_by_name[name])
+                time.sleep(ACTIVATE_DELAY_S)
+                issues = _inspect_existing_timeline(
+                    existing_by_name[name],
+                    entry,
+                    _find_media_item(media_pool, entry.get("source_file")),
+                )
                 if not issues:
                     entry["status"] = "already_complete"
                     already_complete += 1
@@ -691,11 +723,7 @@ def _apply_plan_to_resolve(
                 verify_issues.append("readback missing audio item on A1")
             if v_items:
                 v0 = v_items[0]
-                if v0.GetSourceStartFrame() != entry["start_frame"] or v0.GetSourceEndFrame() != entry["end_frame"]:
-                    verify_issues.append(
-                        f"readback V1 source range={v0.GetSourceStartFrame()}-{v0.GetSourceEndFrame()} "
-                        f"(expected {entry['start_frame']}-{entry['end_frame']})"
-                    )
+                verify_issues.extend(f"readback {issue}" for issue in _check_source_range(v0, entry))
                 resolve_props = (entry.get("layout") or {}).get("resolve_props") or {}
                 verify_issues.extend(_apply_clip_props_and_verify(v0, resolve_props))
 
