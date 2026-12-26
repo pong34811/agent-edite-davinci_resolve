@@ -99,10 +99,10 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`resolve-media-analysis`](skills/resolve-media-analysis/SKILL.md) | 0.3.1 | วิเคราะห์ภาพ เสียง และเนื้อหาฟุตเทจก่อนตัด |
 | [`video-footage-review`](skills/video-footage-review/SKILL.md) | 0.3.2 | ตรวจฟุตเทจ ทำ cutlist และเลือกไฮไลต์ |
 | [`resolve-rough-cut`](skills/resolve-rough-cut/SKILL.md) | 0.3.1 | ประกอบ first pass / rough cut |
-| [`resolve-tighten-recording`](skills/resolve-tighten-recording/SKILL.md) | 0.3.0 | ตัด dead air จากคลิปยาว และสร้าง variant |
+| [`resolve-tighten-recording`](skills/resolve-tighten-recording/SKILL.md) | 0.5.0 | ตัด dead air จากคลิปยาว และสร้าง variant |
 | [`resolve-edit`](skills/resolve-edit/SKILL.md) | 0.3.3 | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
 | [`resolve-audio`](skills/resolve-audio/SKILL.md) | 0.3.4 | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
-| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.6.1 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
+| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.6.2 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
 | [`thai-proofread`](skills/thai-proofread/SKILL.md) | 0.3.0 | ตรวจคำผิดและการสะกดภาษาไทยก่อนนำเข้าซับ |
 | [`resolve-video-enrichment`](skills/resolve-video-enrichment/SKILL.md) | 0.2.7 | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
 | [`resolve-fusion`](skills/resolve-fusion/SKILL.md) | 0.3.2 | Fusion composition / Transform / title / VFX |
@@ -425,6 +425,8 @@ hermes skills trust
 
 ```bash
 uv run --extra dev python -m pytest -q
+# ทางเลือกแบบขนาน (ปรับจำนวน worker ตาม CPU ของเครื่อง เช่นไม่เกินครึ่งหนึ่งของ CPU):
+# uv run --extra dev python -m pytest -q -n 4
 uv run scripts/sync_readme_skills.py       # อัปเดตเวอร์ชันสกิลใน README
 uv run scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน roles/ หรือ docs/
 uv run scripts/verify_skill_bundle.py
