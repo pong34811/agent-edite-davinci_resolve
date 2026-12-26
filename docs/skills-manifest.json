@@ -4519,7 +4519,7 @@
       "path": "scripts/highlight/contact_sheet.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "a7720dcf632efb1a97b0375294c835e9b2e44ac44dd98464a8b0d4050c2c41ce"
+      "sha256": "0f9ad98d85070dc9dd4bba52d74752374bff2a63ee542a6abd70cee26df87d3e"
     },
     {
       "path": "scripts/highlight/features.py",
@@ -13475,6 +13475,12 @@
       "sha256": "4b28ba606eb48e84236bd598d53e12e78d5b30b7317c7972f31a23f73f51ebb9"
     },
     {
+      "path": "tests/highlight/test_contact_sheet_pyav.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "8244c51e2940e7aa701f419196049017df722282d1cd0b75491e478bde8df580"
+    },
+    {
       "path": "tests/highlight/test_features_wav.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14504,7 +14510,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1986,
+    "manifest_files": 1987,
     "supporting_skills": 157,
     "active_skills": 174
   },
