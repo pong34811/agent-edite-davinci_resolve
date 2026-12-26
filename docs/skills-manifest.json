@@ -2036,6 +2036,12 @@
       "sha256": "cb39c4873f1062a0332811f98fbf1f5908f6d0ed19d15e9b6f7ecad0eb4d7946"
     },
     {
+      "path": "docs/MCP-PER-MACHINE-SETUP.md",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "e5fd68e8f49328d4c6f521eae9f9303bd3d1dc59228c6ce7b70a9687f32f3a50"
+    },
+    {
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -4313,7 +4319,7 @@
       "path": "scripts/check_mcp_update.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "9e3897e31f8b1c83f063416ddeb03642d4904f23243861d3f7983add58ef1f82"
+      "sha256": "927408d5715a60a07cae28e8ebe163ae2a278e267eab1b8ad8702083a66d7665"
     },
     {
       "path": "scripts/cleanup_and_rename_timelines.py",
@@ -4885,7 +4891,7 @@
       "path": "scripts/resolve_preflight.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "85c9620fc6ab81f1f093be823f54868dd94d3c62f952b8270a91e4f067c54b90"
+      "sha256": "b9e905419d5472f2ad44e8ec7a9171aa8958db2ac4ef7254d89c8e87a4105a1f"
     },
     {
       "path": "scripts/resolve_recover.py",
@@ -13664,7 +13670,7 @@
       "path": "tests/test_check_mcp_update.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "3a6736c9904eb42566b83ec23f958cea962f723c891654b184d60c13ee433e41"
+      "sha256": "c61d9e22c91a2a718ebb696e078a72bf0e218a812dbb7da96eaabb7ccc8b5872"
     },
     {
       "path": "tests/test_cleanup_and_rename_timelines.py",
@@ -13910,7 +13916,7 @@
       "path": "tests/test_resolve_preflight.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "f3f00ed5f09420b83bc1cc11f5b79324b5caa392376950af02c4ebd55c00656e"
+      "sha256": "b51d71fb769afe72d27b8a449caa13e189aaf4da8274dc58a76bd87920771a85"
     },
     {
       "path": "tests/test_resolve_recover.py",

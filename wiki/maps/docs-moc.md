@@ -17,6 +17,7 @@ confidence: high
 ## Docs Root
 
 - [docs/EDIT-WORKFLOW.md](../../docs/EDIT-WORKFLOW.md)
+- [docs/MCP-PER-MACHINE-SETUP.md](../../docs/MCP-PER-MACHINE-SETUP.md)
 - [docs/OPERATING-NOTES.md](../../docs/OPERATING-NOTES.md)
 - [docs/README.md](../../docs/README.md)
 - [docs/REVIEW.md](../../docs/REVIEW.md)
