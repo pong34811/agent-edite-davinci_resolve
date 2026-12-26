@@ -4235,7 +4235,7 @@
       "path": "scripts/asr_words_th.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "4093686c3ef407e1031112aea041505192d51438fe4428ceee530fc24dded508"
+      "sha256": "7eb46a9554cd6d11fb412c976bbcc9a7d15663efc990d4469a65abfc911ea1d8"
     },
     {
       "path": "scripts/backup_drp.py",
@@ -4999,13 +4999,13 @@
       "path": "scripts/thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "37edf30d8cf1a5fb41ed351b85afcef63671ce3106ea59a4c9551bc039da5921"
+      "sha256": "f0e6e2168740c12a42dc3c8cdaa8cc579fd6e032eb2bf29bb6b6d88276045829"
     },
     {
       "path": "scripts/tighten_silence.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "a5821130c1c9d64ec8793a9de1f43f0f275eeb718606e3df15b143fe941af82e"
+      "sha256": "33cc61b175c426adc2cfdda9ecd868ca63ef5cda91b7af2c6f7b775575cbb20d"
     },
     {
       "path": "scripts/timeline_verify.py",
@@ -14024,13 +14024,13 @@
       "path": "tests/test_thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "eced1667cec5d3d575d3c48d49e36d0161a026198227589a63016cbb97a85f85"
+      "sha256": "2faa02ca7110d8043d1156055f21a38a0b45df1583c25d548c5ba507886ac899"
     },
     {
       "path": "tests/test_tighten_silence.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "6669a8c340d5d9f1733f9968b89fee23dbef8cb5139663c65d23afaa7d8aa5e5"
+      "sha256": "64094aa2cc89bbfe2464c68352e16555141f432259672c586f711aea632a36de"
     },
     {
       "path": "tests/test_timeline_verify.py",

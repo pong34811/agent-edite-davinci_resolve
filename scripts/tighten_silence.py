@@ -51,6 +51,7 @@ DEFAULT_MARGIN_TAIL = 0.25
 DEFAULT_SENTENCE_MARGIN_TAIL = 0.35
 DEFAULT_VISUAL_REVIEW_SECONDS = 15.0
 DEFAULT_MIN_KEEP = 0.2
+SILENCE_JOIN = 0.05  # silencedetect splits one pause on a click of a few ms
 
 
 def _load_words(words_path: str | Path) -> list[dict[str, Any]]:
@@ -73,6 +74,17 @@ def _pause_position(start: float, end: float, words: list[dict[str, Any]], mids:
     if ffmpeg_silence.ends_sentence(prev["word"]) or prev.get("seg") != nxt.get("seg"):
         return "sentence_end"
     return "inside"
+
+
+def _join_silences(silences: list[tuple[float, float]]) -> list[tuple[float, float]]:
+    """Treat pauses separated by a blip as one, so margins do not keep a silent sliver."""
+    joined: list[tuple[float, float]] = []
+    for start, end in sorted(silences):
+        if joined and start - joined[-1][1] <= SILENCE_JOIN:
+            joined[-1] = (joined[-1][0], max(joined[-1][1], end))
+        else:
+            joined.append((start, end))
+    return joined
 
 
 def _subtract_removals(
@@ -122,7 +134,7 @@ def plan_silence_cuts(
     detected_fps = float(fps) if fps else float(probe_frame_rate(meta) or 60.0)
     sound = ffmpeg_silence.sound_span(meta, duration)
 
-    raw_silences = detector(src_str, threshold_db, min_silence)
+    raw_silences = _join_silences(detector(src_str, threshold_db, min_silence))
     words = sorted(words or [], key=lambda w: w["start"] + w["end"])
     mids = [(w["start"] + w["end"]) / 2 for w in words]
 

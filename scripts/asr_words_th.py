@@ -50,6 +50,22 @@ def join_sara_am(chars):
     return out
 
 
+THAI = re.compile(r"[\u0e00-\u0e7f]")
+
+
+def drop_thai_spaces(chars):
+    """Remove spaces between Thai characters: Whisper adds them and they split compound words."""
+    out = []
+    for i, item in enumerate(chars):
+        if item[0].isspace():
+            before = next((c[0] for c in reversed(out) if not c[0].isspace()), "")
+            after = next((c[0] for c in chars[i + 1:] if not c[0].isspace()), "")
+            if THAI.match(before) and THAI.match(after):
+                continue
+        out.append(item)
+    return out
+
+
 def build_words(segments):
     from pythainlp.tokenize import word_tokenize
     out = []
@@ -61,7 +77,7 @@ def build_words(segments):
             span = (w["end"] - w["start"]) / n
             for i, ch in enumerate(tok):
                 chars.append((ch, w["start"] + i * span, w["start"] + (i + 1) * span))
-        chars = join_sara_am([c for c in chars if not FOREIGN.match(c[0])])
+        chars = join_sara_am(drop_thai_spaces([c for c in chars if not FOREIGN.match(c[0])]))
         text = "".join(c[0] for c in chars)
         pos = 0
         for tok in word_tokenize(text, engine="newmm", keep_whitespace=False):

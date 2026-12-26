@@ -132,3 +132,28 @@ def test_one_srt_per_planned_vertical_clip(tmp_path: pathlib.Path):
     for name, text in (("a_01_9x16", "หนึ่ง"), ("b_02_9x16", "สอง")):
         srt = (out / f"{name}.srt").read_text(encoding="utf-8")
         assert text in srt and "00:00:01,000 --> 00:00:01,500" in srt
+
+
+def test_zero_length_word_is_kept_not_reported_as_cut():
+    data = {"words": [{"w": "มาก", "s": 1.0, "e": 1.4, "seg": 0}, {"w": "นะ", "s": 1.4, "e": 1.4, "seg": 0}]}
+    srt, report = tsp.build_thai_srt(data, keep_ranges=[[0.0, 5.0]])
+    assert "มากนะ" in srt
+    assert report["review"] == []
+
+
+def test_stock_phrase_is_kept_and_flagged_but_low_confidence_is_still_skipped():
+    data = {
+        "segments": [
+            {"id": 0, "avg_logprob": -0.4, "text": "กดติดตามแล้ว"},
+            {"id": 1, "avg_logprob": -2.0, "text": "มั่ว"},
+        ],
+        "words": [{"w": "กดติดตาม", "s": 1.0, "e": 1.8, "seg": 0}, {"w": "มั่ว", "s": 3.0, "e": 3.5, "seg": 1}],
+    }
+    srt, report = tsp.build_thai_srt(data)
+    assert "กดติดตาม" in srt and "มั่ว" not in srt
+    assert report["review"][0]["reason"] == "stock_phrase_kept_confirm_by_ear"
+
+
+def test_spaces_between_thai_tokens_are_removed_before_word_splitting():
+    chars = [(c, 0.0, 0.1) for c in "ประชา สัมพันธ์ content ใน"]
+    assert "".join(c[0] for c in tsp.asr_words_th.drop_thai_spaces(chars)) == "ประชาสัมพันธ์ content ใน"

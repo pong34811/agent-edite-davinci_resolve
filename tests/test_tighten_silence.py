@@ -261,3 +261,8 @@ def test_apply_refuses_to_reuse_an_existing_variant_name(tmp_path):
     project.current = project.timelines[0]
     with pytest.raises(RuntimeError, match="already exists"):
         ts.apply_plan_to_variant(resolve, plan, project_name=PROJECT)
+
+
+def test_pauses_split_by_a_click_leave_no_silent_sliver():
+    plan = _plan(None, [(25.0, 27.0), (27.003, 30.0)])
+    assert plan["keep"] == [[0, 1515]]

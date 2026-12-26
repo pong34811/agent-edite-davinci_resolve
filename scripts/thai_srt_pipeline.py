@@ -186,6 +186,7 @@ def map_words_to_keep_ranges(
     flagged: list[dict[str, Any]] = []
     for w in words:
         ws, we = float(w["s"]), float(w["e"])
+        we = max(we, ws + 0.01)  # Whisper emits zero-length words; they were still spoken
         overlap, idx = max((min(we, e) - max(ws, s), i) for i, (s, e) in enumerate(keep_ranges))
         note = {"word": w["w"], "source_start_s": round(ws, 3), "source_end_s": round(we, 3)}
         if overlap <= 1e-4:
@@ -262,7 +263,16 @@ def build_thai_srt(
     skipped_segs: dict[Any, dict[str, Any]] = {}
     for seg in segments:
         reason = w2s.suspect_segment({**seg, "text": str(seg.get("text") or "")}, min_logprob)
-        if reason:
+        if reason == "stock phrase":
+            # A creator's real outro says these too: keep the speech, ask for a listen.
+            review.append({
+                "segment_id": seg.get("id"),
+                "source_start_s": seg.get("start"),
+                "source_end_s": seg.get("end"),
+                "text": seg.get("text", ""),
+                "reason": "stock_phrase_kept_confirm_by_ear",
+            })
+        elif reason:
             sid = seg.get("id")
             rec = {
                 "segment_id": sid,
