@@ -24,8 +24,10 @@ Usage:
 `--keep-ranges` also accepts a `tighten_silence.py` plan file directly.
 `--fps` is the frame rate of the timeline the SRT is imported into.
 
-NOTE: Not yet live-tested against real Thai audio (`asr_words_th.py` / `ctc_align_srt.py`)
-or imported into a running DaVinci Resolve session.
+Numbers, compounds and names given with `--term` / `--terms-file` stay in one cue, and
+cues too brief to read are merged with a neighbour. Misheard words are never corrected.
+
+NOTE: Not yet imported into a running DaVinci Resolve session.
 """
 from __future__ import annotations
 
@@ -57,6 +59,17 @@ GAP_FRAMES = 2
 MAX_CPS = 18.0
 MIN_WORD_PROB = 0.6
 MAX_LINES = 2
+FLASH_S = 0.3  # a cue on screen shorter than this cannot be read
+FLASH_MAX_CHARS = 20  # allowed (two lines) only to get rid of such a flash
+SHORT_CHARS = 3
+WORDLESS_S = 3.0  # longer stretches without any word are listed: Whisper can skip speech unflagged
+# Words the dictionary tokenizer splits but a viewer reads as one. Add names with --term.
+DEFAULT_TERMS = ("ผู้ติดตาม", "ยอดผู้ติดตาม")
+_DIGIT_WORD = "ศูนย์|หนึ่ง|สอง|สาม|สี่|ห้า|หก|เจ็ด|แปด|เก้า|เอ็ด|ยี่"
+_MAGNITUDE = "สิบ|ร้อย|พัน|หมื่น|แสน|ล้าน"
+NUMBER = re.compile(rf"(?:{_DIGIT_WORD}|{_MAGNITUDE}|[0-9][0-9,.]*)+")
+STARTS_MAGNITUDE = re.compile(rf"(?:{_MAGNITUDE})")
+ENDS_MAGNITUDE = re.compile(rf"(?:{_MAGNITUDE})$")
 THAI_CHAR = re.compile(r"[\u0E00-\u0E7F]")
 SAFE_ZONE_9X16: dict[str, Any] = {
     "canvas_width": 1080,
@@ -233,6 +246,107 @@ def wrap_lines(text: str, max_line_chars: int = MAX_CHARS, max_lines: int = MAX_
     return "\n".join(lines[:max_lines])
 
 
+def glue_units(words: list[dict[str, Any]], terms: tuple[str, ...]) -> list[dict[str, Any]]:
+    """Join words that must never be split across cues: numbers, ``terms`` and ``ๆ``.
+
+    Text is only concatenated, never corrected. A pause or a cut always separates.
+    """
+    texts = [str(w["w"]).strip() for w in words]
+
+    def joinable(i: int) -> bool:
+        a, b = words[i - 1], words[i]
+        return a.get("range_idx") == b.get("range_idx") and float(b["s"]) - float(a["e"]) < PAUSE_BREAK_S
+
+    glued: set[int] = set()  # indexes that stick to the word before them
+    for i in range(1, len(words)):
+        a, b = texts[i - 1], texts[i]
+        if b == "ๆ" or (NUMBER.fullmatch(a) and NUMBER.fullmatch(b)
+                        and (STARTS_MAGNITUDE.match(b) or ENDS_MAGNITUDE.search(a))):
+            glued.add(i)
+    offsets, total = [], 0
+    for text in texts:
+        offsets.append(total)
+        total += len(text)
+    joined = "".join(texts)
+    for term in terms:
+        term = "".join(term.split())
+        pos = joined.find(term) if term else -1
+        while pos >= 0:
+            glued.update(i for i, off in enumerate(offsets) if pos < off < pos + len(term))
+            pos = joined.find(term, pos + 1)
+
+    units: list[list[dict[str, Any]]] = []
+    for i, word in enumerate(words):
+        if units and i in glued and joinable(i):
+            units[-1].append(word)
+        else:
+            units.append([word])
+    out = []
+    for parts in units:
+        unit = {**parts[0], "parts": parts}
+        if len(parts) > 1:
+            unit["w"] = w2s.join_words(parts)
+            unit["e"] = parts[-1]["e"]
+            unit["src_e"] = parts[-1].get("src_e", parts[-1]["e"])
+        out.append(unit)
+    return out
+
+
+def merge_short_cues(
+    groups: list[list[dict[str, Any]]], max_chars: int, max_seconds: float, max_cps: float,
+) -> list[list[dict[str, Any]]]:
+    """Fold a cue that is too brief or tiny into a neighbour when the result reads better.
+
+    Within all limits the merge always happens. Over the character limit it happens
+    only to remove a flash (< FLASH_S), up to FLASH_MAX_CHARS on two lines.
+    """
+    groups = [list(g) for g in groups]
+
+    def room(i: int) -> float:
+        start = float(groups[i][0]["s"])
+        if i + 1 < len(groups):
+            return float(groups[i + 1][0]["s"]) - start
+        return max(float(groups[i][-1]["e"]) - start, MIN_SECONDS)
+
+    def cost(a: int) -> tuple[int, int] | None:
+        """Rank for merging groups a and a+1 (lower is better); None when not allowed."""
+        left, right = groups[a], groups[a + 1]
+        if left[-1].get("range_idx") != right[0].get("range_idx"):
+            return None
+        if float(right[0]["s"]) - float(left[-1]["e"]) >= PAUSE_BREAK_S:
+            return None
+        merged = left + right
+        span = float(merged[-1]["e"]) - float(merged[0]["s"])
+        if float(right[0]["s"]) - float(left[0]["s"]) > max_seconds:
+            return None
+        chars = w2s.nchars(w2s.join_words(merged))
+        shown = min(max(span, MIN_SECONDS), max_seconds)
+        if chars <= max_chars and span <= max_seconds and chars / shown <= max_cps:
+            return (0, chars)
+        flash = min(room(a), room(a + 1)) < FLASH_S
+        if flash and chars <= max(FLASH_MAX_CHARS, max_chars) and chars / shown <= max_cps * 1.25:
+            return (1, chars)
+        return None
+
+    i = 0
+    while i < len(groups):
+        short = room(i) < MIN_SECONDS or w2s.nchars(w2s.join_words(groups[i])) <= SHORT_CHARS
+        options = []
+        if short:
+            for a in (i - 1, i):
+                if 0 <= a < len(groups) - 1:
+                    rank = cost(a)
+                    if rank is not None:
+                        options.append((rank, a))
+        if options:
+            a = min(options)[1]
+            groups[a:a + 2] = [groups[a] + groups[a + 1]]
+            i = a
+        else:
+            i += 1
+    return groups
+
+
 def _should_break_cue(cur: list[dict[str, Any]], nxt: dict[str, Any], max_chars: int, max_seconds: float) -> bool:
     if nxt.get("range_idx") != cur[-1].get("range_idx"):
         return True
@@ -254,6 +368,7 @@ def build_thai_srt(
     max_cps: float = MAX_CPS,
     min_word_prob: float = MIN_WORD_PROB,
     min_logprob: float = w2s.MIN_LOGPROB,
+    terms: tuple[str, ...] = (),
 ) -> tuple[str, dict[str, Any]]:
     """Convert timestamped ASR JSON -> (srt_text, report_dict) offline."""
     segments, raw_words = load_words_and_segments(data)
@@ -284,23 +399,42 @@ def build_thai_srt(
             skipped_segs[sid] = rec
             review.append(rec)
 
+    for retry in data.get("retries") or []:
+        for start, end in retry.get("unrecovered") or []:
+            if kept and not any(start < e and s < end for s, e in kept):
+                continue
+            review.append({"source_start_s": start, "source_end_s": end,
+                           "reason": "speech_not_recovered_after_retry_listen"})
+
     active_words = [
         w for w in raw_words
         if w.get("seg") not in skipped_segs and str(w.get("w", "")).strip()
     ]
+    listed = [(r["source_start_s"], r["source_end_s"]) for r in review
+              if r.get("source_start_s") is not None and r.get("source_end_s") is not None]
+    end_of_audio = float(data.get("duration") or max((w["e"] for w in raw_words), default=0.0))
+    reached = 0.0
+    for start, end in sorted((w["s"], w["e"]) for w in active_words) + [(end_of_audio, end_of_audio)]:
+        for a, b in (kept or [(0.0, end_of_audio)]):
+            gap_start, gap_end = max(reached, a), min(start, b)
+            if gap_end - gap_start > WORDLESS_S and not any(gap_start < e and s < gap_end for s, e in listed):
+                review.append({"source_start_s": round(gap_start, 2), "source_end_s": round(gap_end, 2),
+                               "reason": "no_words_check_if_speech"})
+        reached = max(reached, end)
     mapped_words, straddling = map_words_to_keep_ranges(active_words, kept)
     review.extend(straddling)
 
     # Group words into cues without crossing segment, range, pause, duration, or char limits.
     groups: list[list[dict[str, Any]]] = []
     cur: list[dict[str, Any]] = []
-    for w in mapped_words:
+    for w in glue_units(mapped_words, DEFAULT_TERMS + tuple(terms)):
         if cur and _should_break_cue(cur, w, max_chars=max_chars, max_seconds=max_seconds):
             groups.append(cur)
             cur = []
         cur.append(w)
     if cur:
         groups.append(cur)
+    groups = merge_short_cues(groups, max_chars, max_seconds, max_cps)
 
     # Convert to timeline frames (monotonic, 2-frame gap, clamped to max_seconds).
     max_f = int(round(max_seconds * fps))
@@ -333,7 +467,10 @@ def build_thai_srt(
         dur_s = (r["end_f"] - r["start_f"]) / fps
         chars = w2s.nchars(r["text"])
         cps = chars / dur_s if dur_s > 0 else 0.0
-        for w in r["words"]:
+        if chars > max_chars:
+            review.append({"cue": idx, "source_start_s": r["src_s"], "text": r["text"],
+                           "reason": f"over_char_limit_kept_readable ({chars} > {max_chars})"})
+        for w in (part for unit in r["words"] for part in unit["parts"]):
             prob = w.get("prob")
             if prob is not None and float(prob) < min_word_prob:
                 review.append({
@@ -393,12 +530,17 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--max-cps", type=float, default=MAX_CPS)
     ap.add_argument("--min-word-prob", type=float, default=MIN_WORD_PROB)
     ap.add_argument("--min-logprob", type=float, default=w2s.MIN_LOGPROB)
+    ap.add_argument("--term", action="append", default=[], help="Name/compound never split across cues; repeatable")
+    ap.add_argument("--terms-file", type=pathlib.Path, help="UTF-8 file, one term per line")
     args = ap.parse_args(argv)
+    terms = list(args.term)
+    if args.terms_file:
+        terms += [t.strip() for t in args.terms_file.read_text(encoding="utf-8-sig").splitlines() if t.strip()]
 
     data = json.loads(args.asr_json.read_text(encoding="utf-8"))
     options = dict(
         fps=args.fps, max_chars=args.max_chars, max_seconds=args.max_seconds, max_cps=args.max_cps,
-        min_word_prob=args.min_word_prob, min_logprob=args.min_logprob,
+        min_word_prob=args.min_word_prob, min_logprob=args.min_logprob, terms=tuple(terms),
     )
 
     def write(out_srt: pathlib.Path, keep: Any, report_path: pathlib.Path | None = None) -> None:

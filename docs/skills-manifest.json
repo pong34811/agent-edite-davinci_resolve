@@ -2045,7 +2045,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "735a90091336b215d6c785a61d427afe97b779183d4e58d2eaa6e66b0a2d2ec5"
+      "sha256": "2e7a94e428e4debf5daabe6ab1a277a3ac9a69e2c3e83c4a4e4428f31cc7224b"
     },
     {
       "path": "docs/README.md",
@@ -4235,7 +4235,7 @@
       "path": "scripts/asr_words_th.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "7eb46a9554cd6d11fb412c976bbcc9a7d15663efc990d4469a65abfc911ea1d8"
+      "sha256": "60bb29b7533033f3b9e3e63feb37f16d0985ad944cca5019914260d853f9a7fb"
     },
     {
       "path": "scripts/backup_drp.py",
@@ -4999,7 +4999,7 @@
       "path": "scripts/thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "f0e6e2168740c12a42dc3c8cdaa8cc579fd6e032eb2bf29bb6b6d88276045829"
+      "sha256": "cb6852b4f6456994a391b94ad571f50c48ac1468d438b5a5a34cf1bc45324b99"
     },
     {
       "path": "scripts/tighten_silence.py",
@@ -13625,6 +13625,12 @@
       "sha256": "2a82e46deedf67e3876415bef6928d5a5dd581ee14ddaff80bd1987df89506f2"
     },
     {
+      "path": "tests/test_asr_retry.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "bc08525fecfa306daa3d91eb6c3204e1b9868ab9395e6b99cabcef1319a5bdcd"
+    },
+    {
       "path": "tests/test_asr_words_th.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14024,7 +14030,7 @@
       "path": "tests/test_thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "2faa02ca7110d8043d1156055f21a38a0b45df1583c25d548c5ba507886ac899"
+      "sha256": "79efd1095cfbccf64cd25f46e50ea087f59f5d188fee5c18175d08a96765144b"
     },
     {
       "path": "tests/test_tighten_silence.py",
@@ -14582,7 +14588,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1999,
+    "manifest_files": 2000,
     "supporting_skills": 157,
     "active_skills": 174
   },

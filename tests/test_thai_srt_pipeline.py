@@ -157,3 +157,51 @@ def test_stock_phrase_is_kept_and_flagged_but_low_confidence_is_still_skipped():
 def test_spaces_between_thai_tokens_are_removed_before_word_splitting():
     chars = [(c, 0.0, 0.1) for c in "ประชา สัมพันธ์ content ใน"]
     assert "".join(c[0] for c in tsp.asr_words_th.drop_thai_spaces(chars)) == "ประชาสัมพันธ์ content ใน"
+
+
+def _data(words):
+    return {
+        "segments": [{"id": 0, "start": 0.0, "end": 60.0, "avg_logprob": -0.2, "text": "x"}],
+        "words": [{"w": w, "s": s, "e": e, "seg": 0, "prob": 0.9} for w, s, e in words],
+    }
+
+
+def _bodies(srt):
+    return [body.replace("\n", "") for _i, _s, _e, body in tsp.caption_lint.parse_srt(srt)]
+
+
+def test_numbers_compounds_and_names_are_not_split_across_cues():
+    words = [("จะ", 0.0, 0.3), ("มี", 0.3, 0.6), ("คน", 0.6, 0.9), ("สองพันสี่", 0.9, 1.4), ("ร้อย", 1.4, 1.8),
+             ("ยอด", 2.6, 2.9), ("ผู้", 2.9, 3.2), ("ติดตาม", 3.2, 3.8), ("ของ", 3.8, 4.0),
+             ("เก", 4.0, 4.3), ("ที้", 4.3, 4.6)]
+    bodies = _bodies(tsp.build_thai_srt(_data(words), terms=("เกที้",))[0])
+    for whole in ("สองพันสี่ร้อย", "ยอดผู้ติดตาม", "เกที้"):
+        assert any(whole in b for b in bodies), (whole, bodies)
+
+
+def test_counting_is_not_glued_into_one_number():
+    units = tsp.glue_units([{"w": w, "s": i, "e": i + 0.5} for i, w in enumerate(["1", "2", "สอง", "สาม"])], ())
+    assert [u["w"] for u in units] == ["1", "2", "สอง", "สาม"]
+
+
+def test_flash_cue_merges_with_neighbour_and_is_reported_when_over_limit():
+    words = [("สวัสดีทุกคนครับ", 0.0, 1.2), ("เลย", 1.6, 1.7), ("ขอบคุณมากมาย", 1.75, 2.6)]
+    srt, report = tsp.build_thai_srt(_data(words))
+    assert all(e - s >= tsp.FLASH_S for _i, s, e, _b in tsp.caption_lint.parse_srt(srt))
+    assert "".join(_bodies(srt)) == "สวัสดีทุกคนครับเลยขอบคุณมากมาย"
+    assert any(r["reason"].startswith("over_char_limit") for r in report["review"])
+
+
+def test_unrecovered_retry_range_is_listed_for_review():
+    data = _data([("ครับ", 0.0, 0.5)])
+    data["retries"] = [{"start": 10.0, "end": 20.0, "unrecovered": [[12.0, 20.0]]}]
+    review = tsp.build_thai_srt(data)[1]["review"]
+    assert any(r["reason"].startswith("speech_not_recovered") and r["source_end_s"] == 20.0 for r in review)
+
+
+def test_long_wordless_stretch_is_listed_even_without_a_suspect_segment():
+    data = _data([("ครับ", 0.5, 1.0), ("ค่ะ", 9.0, 9.5)])
+    data["duration"] = 20.0
+    gaps = [(r["source_start_s"], r["source_end_s"]) for r in tsp.build_thai_srt(data)[1]["review"]
+            if r["reason"] == "no_words_check_if_speech"]
+    assert gaps == [(1.0, 9.0), (9.5, 20.0)]
