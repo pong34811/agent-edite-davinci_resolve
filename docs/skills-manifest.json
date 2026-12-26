@@ -4115,7 +4115,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "b77019550020d1d3782b2bbc6ddb7d2d4ea65decb2bc07010a5430d6befd4dcd"
+      "sha256": "fa27eb8862934d0422e1b9e32a306b2f812451b38d2576714b3115b88cc7b7b2"
     },
     {
       "path": "scripts/README.md",
@@ -4904,6 +4904,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "2db0864d437b032622c43c40d348c31ece621edc29d345970b4b5fd9ae532c4e"
+    },
+    {
+      "path": "scripts/resolve_smoke_all.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "f790fa25362e21f38758214dbb5089ff4dc0a674b575235873f5748b00a88fd9"
     },
     {
       "path": "scripts/retune_vtuber_zoom.py",
@@ -13961,6 +13967,12 @@
       "sha256": "8f7cdad2cdd6294cacb566dd0c72984fd10c7ff47b10cb3c3ef89b99feae2580"
     },
     {
+      "path": "tests/test_resolve_smoke_all.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "1328e981f6c9bebb6661c6293f12f7dc68ee7cd5b6f7225d8367b065d6bc7bcf"
+    },
+    {
       "path": "tests/test_review_analysis_budget.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14570,7 +14582,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1997,
+    "manifest_files": 1999,
     "supporting_skills": 157,
     "active_skills": 174
   },

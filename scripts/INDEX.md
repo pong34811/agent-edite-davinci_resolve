@@ -195,6 +195,7 @@
 | `highlight/build_timelines.py` | รวม `review/vNN.json` → `candidates.json`, `timeline_plan.json`; `calls <start> <end>` พิมพ์ payload MCP `create_timeline_from_clips` | ใช้ซ้ำ |
 | `highlight/verify_timelines.py` | อ่านกลับทุก timeline ใน `timeline_plan.json` จากโปรเจกต์ปัจจุบัน (read-only, ไม่สลับ timeline) เทียบ clip/source_start/ความยาว/เสียง → `timeline_verification.json` | ใช้ซ้ำ |
 | `highlight/vertical_batch.py` | รับ `candidates.json` แล้วสร้างแผน batch แนวตั้ง 9:16 (`ชื่อคลิป_ลำดับ_9x16`) พร้อม `--dry-run` เป็นค่าเริ่มต้น ตรวจยาว 15–60 วิ / ไม่ตัดกลางประโยค / ไม่ยืดภาพ / ข้ามตัวที่ซ้ำหรือไม่ผ่าน (`--apply` ยังไม่ได้ทดสอบกับ Resolve จริง) | ใช้ซ้ำ |
+| `resolve_smoke_all.py` | คำสั่งเดียวทดสอบจริง 4 เรื่อง (คลิปแนวตั้ง, สำรอง/ตรวจผล, ตัดช่วงเงียบ, ซับไทย) ใน `MCP_SMOKE_TEST`: `uv run --extra asr scripts/resolve_smoke_all.py --run --work <โฟลเดอร์นอก repo>`; ค่าเริ่มต้นเป็น dry-run; ไม่เรนเดอร์ ไม่ลบ | ใช้ซ้ำ |
 | `vertical_batch_smoke.py` | ชุดทดสอบจริงของ `highlight/vertical_batch.py` + `timeline_verify.py`: `--run --work <โฟลเดอร์นอก repo>` สร้างคลิปด้วย ffmpeg, เช็กค่าที่คาด/ได้ และภาพจาก still (ไม่เรนเดอร์); หยุดถ้าโปรเจกต์ไม่ใช่ `MCP_SMOKE_TEST`; ค่าเริ่มต้นเป็น dry-run; ไม่ลบอะไร | ใช้ซ้ำ |
 | `highlight/tools/gpu_smoke.py` | ทดสอบ GPU/whisper กับวิดีโอแรกใน inventory ก่อน `transcribe` | ใช้ซ้ำ |
 | `highlight/tools/lint_vault.py` | wrapper ที่เรียก `skills/llm-wiki/scripts/lint_vault.py` เพื่อตรวจลิงก์/สารบัญ/frontmatter/drift ทั้ง `wiki/` และ `docs/highlight/wiki/` | ใช้ซ้ำ |
