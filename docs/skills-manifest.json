@@ -4115,7 +4115,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "010068fb6c7737558f81d4d63c0dec0dacd6f7f7666fc178950cd420b8660de2"
+      "sha256": "1edb1c2169baad2505aab16a6a2380a6af89331e1079035720c02c05bee1f4f5"
     },
     {
       "path": "scripts/README.md",
@@ -4628,6 +4628,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "c08a047f7cd390526e1666bd42ecdfa78e10bc57daea1e33efd2dfefdee1c15b"
+    },
+    {
+      "path": "scripts/highlight/vertical_batch.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "fdbaa9624db72648ca400c74e78f4d62e2c99b1ab132fea2107f09c7fa126de0"
     },
     {
       "path": "scripts/highlight/windows.py",
@@ -13541,6 +13547,12 @@
       "sha256": "9f50fb29275932b01042f5d79678fc622b6a69e59981d1a68bf7f0b54ab3bfba"
     },
     {
+      "path": "tests/highlight/test_vertical_batch.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "eabbffc563d47e4cdb90ace2654ccc855ae66ca578d224d7f0b5f51702b6f0c0"
+    },
+    {
       "path": "tests/highlight/test_windows.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14510,7 +14522,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1987,
+    "manifest_files": 1989,
     "supporting_skills": 157,
     "active_skills": 174
   },

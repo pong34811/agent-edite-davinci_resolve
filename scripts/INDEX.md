@@ -191,6 +191,7 @@
 | `highlight/resolve_clips.py` | แมป `source_id` → Resolve clip id จาก JSON ของ `media_pool probe_media_pool` (ล้มเมื่อวิดีโอหาย) | ใช้ซ้ำ |
 | `highlight/build_timelines.py` | รวม `review/vNN.json` → `candidates.json`, `timeline_plan.json`; `calls <start> <end>` พิมพ์ payload MCP `create_timeline_from_clips` | ใช้ซ้ำ |
 | `highlight/verify_timelines.py` | อ่านกลับทุก timeline ใน `timeline_plan.json` จากโปรเจกต์ปัจจุบัน (read-only, ไม่สลับ timeline) เทียบ clip/source_start/ความยาว/เสียง → `timeline_verification.json` | ใช้ซ้ำ |
+| `highlight/vertical_batch.py` | รับ `candidates.json` แล้วสร้างแผน batch แนวตั้ง 9:16 (`ชื่อคลิป_ลำดับ_9x16`) พร้อม `--dry-run` เป็นค่าเริ่มต้น ตรวจยาว 15–60 วิ / ไม่ตัดกลางประโยค / ไม่ยืดภาพ / ข้ามตัวที่ซ้ำหรือไม่ผ่าน (`--apply` ยังไม่ได้ทดสอบกับ Resolve จริง) | ใช้ซ้ำ |
 | `highlight/tools/gpu_smoke.py` | ทดสอบ GPU/whisper กับวิดีโอแรกใน inventory ก่อน `transcribe` | ใช้ซ้ำ |
 | `highlight/tools/lint_vault.py` | wrapper ที่เรียก `skills/llm-wiki/scripts/lint_vault.py` เพื่อตรวจลิงก์/สารบัญ/frontmatter/drift ทั้ง `wiki/` และ `docs/highlight/wiki/` | ใช้ซ้ำ |
 
