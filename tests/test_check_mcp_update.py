@@ -40,6 +40,27 @@ def test_install_dir_comes_from_mcp_json(tmp_path):
     assert cmu.install_dir(cfg) == tmp_path / "mcp"
 
 
+def test_install_dir_expands_env_var_when_set(tmp_path, monkeypatch):
+    custom = tmp_path / "custom-mcp"
+    cfg = tmp_path / ".mcp.json"
+    default_dir = tmp_path / "default-mcp"
+    cfg.write_text(json.dumps({"mcpServers": {"davinci-resolve": {
+        "command": "${DAVINCI_RESOLVE_MCP_DIR:-" + str(default_dir) + "}\\venv\\Scripts\\python.exe",
+        "args": ["${DAVINCI_RESOLVE_MCP_DIR:-" + str(default_dir) + "}/src/server.py"]}}}), encoding="utf-8")
+    monkeypatch.setenv("DAVINCI_RESOLVE_MCP_DIR", str(custom))
+    assert cmu.install_dir(cfg) == custom
+
+
+def test_install_dir_uses_default_when_env_var_unset(tmp_path, monkeypatch):
+    default_dir = tmp_path / "default-mcp"
+    cfg = tmp_path / ".mcp.json"
+    cfg.write_text(json.dumps({"mcpServers": {"davinci-resolve": {
+        "command": "${DAVINCI_RESOLVE_MCP_DIR:-" + str(default_dir) + "}/venv/Scripts/python.exe",
+        "args": ["${DAVINCI_RESOLVE_MCP_DIR:-" + str(default_dir) + "}/src/server.py"]}}}), encoding="utf-8")
+    monkeypatch.delenv("DAVINCI_RESOLVE_MCP_DIR", raising=False)
+    assert cmu.install_dir(cfg) == default_dir
+
+
 def test_missing_configured_install_reports_blocked_without_traceback(tmp_path, capsys):
     cfg = tmp_path / ".mcp.json"
     server = tmp_path / "missing-mcp" / "src" / "server.py"

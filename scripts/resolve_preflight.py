@@ -30,6 +30,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MCP_CONFIG = ROOT / ".mcp.json"
 SERVER_NAME = "davinci-resolve"
 
+_SCRIPTS_DIR = str(Path(__file__).resolve().parent)
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+from check_mcp_update import expand_env_vars  # noqa: E402
+
 
 def default_catalog_dir() -> Path:
     env = os.environ.get("RESOLVE_MCP_CATALOG")
@@ -57,8 +62,8 @@ def _server_check(mcp_config: Path):
         server = cfg["mcpServers"][SERVER_NAME]
     except Exception as exc:
         return False, f"MCP server config unreadable ({type(exc).__name__}): {mcp_config}"
-    command = server.get("command", "")
-    args = server.get("args") or []
+    command = expand_env_vars(server.get("command", ""))
+    args = [expand_env_vars(a) for a in (server.get("args") or [])]
     if not command or not Path(command).is_file():
         return False, f"MCP server command not found: {command}"
     if args and not Path(args[0]).is_file():

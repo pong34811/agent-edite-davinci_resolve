@@ -1,6 +1,7 @@
 [mcp_servers.davinci-resolve]
-command = 'D:\mcp-servers\davinci-resolve-mcp\venv\Scripts\python.exe'
-args = ['D:\mcp-servers\davinci-resolve-mcp\src\server.py']
+command = 'powershell.exe'
+args = ['-NoProfile', '-Command', '$d = if ($env:DAVINCI_RESOLVE_MCP_DIR) { $env:DAVINCI_RESOLVE_MCP_DIR } else { "D:\mcp-servers\davinci-resolve-mcp" }; & "$d\venv\Scripts\python.exe" "$d\src\server.py"']
+env_vars = ['DAVINCI_RESOLVE_MCP_DIR']
 
 [mcp_servers.davinci-resolve.env]
 RESOLVE_SCRIPT_API = 'C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Scripting'
