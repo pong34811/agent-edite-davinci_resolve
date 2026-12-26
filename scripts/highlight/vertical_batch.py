@@ -194,13 +194,17 @@ def compute_layout(
         crop_h = min(src_h, target_h / sy)
         crop_x = _clamp(fx * src_w - crop_w / 2.0, 0.0, max(0.0, src_w - crop_w))
         crop_y = _clamp(fy * src_h - crop_h / 2.0, 0.0, max(0.0, src_h - crop_h))
-        # Relative Zoom/Pan/Tilt for Resolve timeline item (fit-width/height baseline).
-        fit_k = min(target_w / src_w, target_h / src_h)
-        zoom = sx / fit_k
-        centre_x = (crop_x + crop_w / 2.0) / src_w
-        centre_y = (crop_y + crop_h / 2.0) / src_h
-        pan = (0.5 - centre_x) * src_w * sx
-        tilt = (centre_y - 0.5) * src_h * sy
+        # Calibrated Resolve 21.1.0.17 transform model (scripts/fix_vtuber2d_9x16.py:place
+        # and scripts/p2_9x16_layout.py): with timelineInputResMismatchBehavior=scaleToFit,
+        # S0 = min(target_w/src_w, target_h/src_h), Pan is 1 canvas px/unit (+right), and
+        # Tilt is TILT_PX = (src_h * S0) / target_h canvas px/unit (+up).
+        s0 = min(target_w / src_w, target_h / src_h)
+        tilt_px = (src_h * s0) / target_h
+        zoom = sx / s0
+        sx_centre = crop_x + crop_w / 2.0
+        sy_centre = crop_y + crop_h / 2.0
+        pan = (target_w / 2.0) - (target_w / 2.0 + (sx_centre - src_w / 2.0) * sx)
+        tilt = ((target_h / 2.0 + (sy_centre - src_h / 2.0) * sy) - (target_h / 2.0)) / tilt_px
     else:
         crop_w, crop_h, crop_x, crop_y = float(src_w), float(src_h), 0.0, 0.0
         zoom, pan, tilt = 1.0, 0.0, 0.0
@@ -414,6 +418,7 @@ def plan_vertical_batch(
             "name": name,
             "source_id": sid,
             "source_file": src_meta.get("file") or c.get("source_file"),
+            "has_audio": c.get("has_audio", src_meta.get("has_audio")),
             "start_s": start_s,
             "end_s": end_s,
             "duration_s": duration_s,
@@ -494,8 +499,40 @@ def _apply_and_verify_settings(tl: Any, fps: float) -> list[str]:
     return mismatches
 
 
+PROP_TOLERANCES: dict[str, float] = {
+    "ZoomX": 0.002,
+    "ZoomY": 0.002,
+    "Pan": 0.5,
+    "Tilt": 1.0,
+}
+
+
+def _source_expects_audio(entry: dict[str, Any], mpi: Any = None) -> bool:
+    """Return False only when the source explicitly declares 0 audio channels."""
+    if "has_audio" in entry and entry["has_audio"] is not None:
+        return bool(entry["has_audio"])
+    if mpi is not None and hasattr(mpi, "GetClipProperty"):
+        raw = str(mpi.GetClipProperty("Audio Ch") or "").strip()
+        if raw.isdigit():
+            return int(raw) > 0
+    return True
+
+
+def _compare_clip_props(item: Any, props: dict[str, float]) -> list[str]:
+    issues: list[str] = []
+    for key, val in props.items():
+        got = item.GetProperty(key)
+        tol = PROP_TOLERANCES.get(key, 0.05)
+        try:
+            if abs(float(got) - float(val)) > tol:
+                issues.append(f"property {key}={got!r} (expected {val}, tol={tol})")
+        except (TypeError, ValueError):
+            issues.append(f"property {key}={got!r} (expected {val})")
+    return issues
+
+
 def _inspect_existing_timeline(tl: Any, entry: dict[str, Any]) -> list[str]:
-    """Check whether an already-existing timeline matches the expected completed clip."""
+    """Check whether an already-existing timeline matches raster, V1/A1, range, and framing."""
     issues: list[str] = []
     expected_w = str(entry["timeline_settings"]["width"])
     expected_h = str(entry["timeline_settings"]["height"])
@@ -506,9 +543,10 @@ def _inspect_existing_timeline(tl: Any, entry: dict[str, Any]) -> list[str]:
 
     v_items = tl.GetItemListInTrack("video", 1) or []
     a_items = tl.GetItemListInTrack("audio", 1) or []
+    expect_audio = _source_expects_audio(entry)
     if not v_items:
         issues.append("missing video item on V1")
-    if not a_items:
+    if expect_audio and not a_items:
         issues.append("missing audio item on A1")
     if v_items:
         v0 = v_items[0]
@@ -518,6 +556,9 @@ def _inspect_existing_timeline(tl: Any, entry: dict[str, Any]) -> list[str]:
                 f"V1 source range={got_s}-{got_e} "
                 f"(expected {entry['start_frame']}-{entry['end_frame']})"
             )
+        resolve_props = (entry.get("layout") or {}).get("resolve_props") or {}
+        if resolve_props:
+            issues.extend(_compare_clip_props(v0, resolve_props))
     return issues
 
 
@@ -527,12 +568,7 @@ def _apply_clip_props_and_verify(item: Any, props: dict[str, float]) -> list[str
         if not item.SetProperty(key, val):
             issues.append(f"SetProperty({key!r}, {val}) returned False")
             continue
-        got = item.GetProperty(key)
-        try:
-            if abs(float(got) - float(val)) > 0.05:
-                issues.append(f"property {key}={got!r} (expected {val})")
-        except (TypeError, ValueError):
-            issues.append(f"property {key}={got!r} (expected {val})")
+    issues.extend(_compare_clip_props(item, props))
     return issues
 
 
@@ -631,11 +667,12 @@ def _apply_plan_to_resolve(
                 continue
 
             project.SetCurrentTimeline(tl)
+            record_frame = int(tl.GetStartFrame()) if hasattr(tl, "GetStartFrame") else 0
             clip_info = {
                 "mediaPoolItem": mpi,
                 "startFrame": entry["start_frame"],
-                "endFrame": entry["end_frame"],
-                "recordFrame": 0,
+                "endFrame": entry["end_frame"],  # exclusive, matches build_timelines.py
+                "recordFrame": record_frame,
             }
             appended = media_pool.AppendToTimeline([clip_info])
             if not appended:
@@ -646,10 +683,11 @@ def _apply_plan_to_resolve(
 
             v_items = tl.GetItemListInTrack("video", 1) or []
             a_items = tl.GetItemListInTrack("audio", 1) or []
+            expect_audio = _source_expects_audio(entry, mpi)
             verify_issues: list[str] = []
             if not v_items:
                 verify_issues.append("readback missing video item on V1")
-            if not a_items:
+            if expect_audio and not a_items:
                 verify_issues.append("readback missing audio item on A1")
             if v_items:
                 v0 = v_items[0]

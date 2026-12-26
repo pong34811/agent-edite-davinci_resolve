@@ -4633,7 +4633,7 @@
       "path": "scripts/highlight/vertical_batch.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "7f5011e0aa5a3dce088f078d02bfa956df82ef1a2d2bcedbe9a67b24c2772c02"
+      "sha256": "3ea235ad895e46396a7556dec95a213778ab0af8c4307f9da3f3dc3bbc10b1a8"
     },
     {
       "path": "scripts/highlight/windows.py",
@@ -13550,7 +13550,7 @@
       "path": "tests/highlight/test_vertical_batch.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "98de8f08865d6b9125d85637b07ff848e62112230a7fc76d8b27032cd9507055"
+      "sha256": "32c04945e4e07f9b63ca313dbf2cb3116fa1623db7030251bffa04beabd41114"
     },
     {
       "path": "tests/highlight/test_windows.py",

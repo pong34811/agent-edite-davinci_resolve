@@ -26,11 +26,16 @@ def _load_vb():
 # Minimal mock Resolve objects for offline --apply verification
 # ---------------------------------------------------------------------------
 class _FakeClip:
-    def __init__(self, path: str):
+    def __init__(self, path: str, audio_ch: str = "2"):
         self._path = path
+        self._audio_ch = audio_ch
 
     def GetClipProperty(self, key: str):
-        return self._path if key == "File Path" else ""
+        if key == "File Path":
+            return self._path
+        if key == "Audio Ch":
+            return self._audio_ch
+        return ""
 
 
 class _FakeItem:
@@ -54,15 +59,19 @@ class _FakeItem:
 
 
 class _FakeTimeline:
-    def __init__(self, name: str, reject_setting: str | None = None):
+    def __init__(self, name: str, reject_setting: str | None = None, start_frame: int = 216000):
         self._name = name
         self._reject = reject_setting
+        self._start_frame = start_frame
         self.settings: dict[str, str] = {"useCustomSettings": "0"}
         self.tracks: dict[tuple[str, int], list[_FakeItem]] = {}
         self.setting_calls: list[tuple[str, str]] = []
 
     def GetName(self):
         return self._name
+
+    def GetStartFrame(self):
+        return self._start_frame
 
     def SetSetting(self, k: str, v: str):
         self.setting_calls.append((k, str(v)))
@@ -307,6 +316,8 @@ def test_apply_inserts_video_audio_sets_custom_settings_and_verifies():
     assert tl.setting_calls[0] == ("useCustomSettings", "1")
     assert tl.GetSetting("timelineResolutionWidth") == "1080"
     assert tl.GetSetting("timelineResolutionHeight") == "1920"
+    # Verify recordFrame uses tl.GetStartFrame() (01:00:00:00 @ 60fps = 216000), not hardcoded 0.
+    assert proj.mp.appended[0]["recordFrame"] == 216000
     assert len(tl.GetItemListInTrack("video", 1)) == 1
     assert len(tl.GetItemListInTrack("audio", 1)) == 1
     v0 = tl.GetItemListInTrack("video", 1)[0]
@@ -318,29 +329,62 @@ def test_apply_detects_incomplete_existing_without_deleting_and_skips_complete()
     vb = _load_vb()
     src = r"C:\footage\live.mp4"
     proj = _FakeProject("MY_JOB", root_clips=[_FakeClip(src)])
-    # Pre-create one complete timeline and one empty (partial failure) timeline.
-    complete_tl = _FakeTimeline("ครบแล้ว_01_9x16")
-    complete_tl.settings.update({"timelineResolutionWidth": "1080", "timelineResolutionHeight": "1920"})
-    complete_tl.tracks[("video", 1)] = [_FakeItem(600, 1800)]
-    complete_tl.tracks[("audio", 1)] = [_FakeItem(600, 1800)]
-    empty_tl = _FakeTimeline("ค้างอยู่_02_9x16")
-    proj.timelines.extend([complete_tl, empty_tl])
-    res = _FakeResolve(proj)
-
     plan = vb.plan_vertical_batch(
         [
             {"id": "c1", "source_id": "v1", "title_th": "ครบแล้ว", "start_s": 10.0, "end_s": 30.0},
             {"id": "c2", "source_id": "v1", "title_th": "ค้างอยู่", "start_s": 40.0, "end_s": 60.0},
+            {"id": "c3", "source_id": "v1", "title_th": "เฟรมผิด", "start_s": 70.0, "end_s": 90.0},
         ],
         inventory={"v1": {"source_id": "v1", "fps": 60, "width": 1920, "height": 1080, "file": src}},
     )
+    # Pre-create one complete timeline, one empty timeline, and one with wrong Zoom/Pan.
+    complete_tl = _FakeTimeline("ครบแล้ว_01_9x16")
+    complete_tl.settings.update({"timelineResolutionWidth": "1080", "timelineResolutionHeight": "1920"})
+    v_ok = _FakeItem(600, 1800)
+    v_ok.props = dict(plan["planned"][0]["layout"]["resolve_props"])
+    complete_tl.tracks[("video", 1)] = [v_ok]
+    complete_tl.tracks[("audio", 1)] = [_FakeItem(600, 1800)]
+    empty_tl = _FakeTimeline("ค้างอยู่_02_9x16")
+    bad_frame_tl = _FakeTimeline("เฟรมผิด_03_9x16")
+    bad_frame_tl.settings.update({"timelineResolutionWidth": "1080", "timelineResolutionHeight": "1920"})
+    v_bad = _FakeItem(4200, 5400)
+    v_bad.props = {"ZoomX": 1.0, "ZoomY": 1.0, "Pan": 0.0, "Tilt": 0.0}
+    bad_frame_tl.tracks[("video", 1)] = [v_bad]
+    bad_frame_tl.tracks[("audio", 1)] = [_FakeItem(4200, 5400)]
+    proj.timelines.extend([complete_tl, empty_tl, bad_frame_tl])
+    res = _FakeResolve(proj)
+
     out = vb._apply_plan_to_resolve(plan, expected_project="MY_JOB", resolve=res)
     assert out["summary"]["already_complete"] == 1
-    assert out["summary"]["incomplete"] == 1
+    assert out["summary"]["incomplete"] == 2
     assert out["summary"]["applied"] == 0
-    assert out["incomplete"][0]["name"] == "ค้างอยู่_02_9x16"
-    assert out["incomplete"][0]["action"] == "left_untouched_do_not_delete"
-    assert len(proj.timelines) == 2  # nothing deleted!
+    inc_names = {x["name"]: x["issues"] for x in out["incomplete"]}
+    assert "ค้างอยู่_02_9x16" in inc_names
+    assert "เฟรมผิด_03_9x16" in inc_names
+    assert any("ZoomX" in iss for iss in inc_names["เฟรมผิด_03_9x16"])
+    assert len(proj.timelines) == 3  # nothing deleted!
+
+
+def test_silent_source_does_not_fail_missing_audio():
+    vb = _load_vb()
+    src = r"C:\footage\silent.mp4"
+    proj = _FakeProject("MY_JOB", root_clips=[_FakeClip(src, audio_ch="0")])
+    # Override append to omit audio track like Resolve does for video-only media.
+    def append_video_only(infos):
+        tl = proj.current_timeline
+        it = _FakeItem(infos[0]["startFrame"], infos[0]["endFrame"])
+        tl.tracks.setdefault(("video", 1), []).append(it)
+        return [it]
+    proj.mp.AppendToTimeline = append_video_only
+    res = _FakeResolve(proj)
+
+    plan = vb.plan_vertical_batch(
+        [{"id": "c1", "source_id": "v1", "title_th": "ไม่มีเสียง", "start_s": 10.0, "end_s": 30.0, "has_audio": False}],
+        inventory={"v1": {"source_id": "v1", "fps": 60, "width": 1920, "height": 1080, "file": src, "has_audio": False}},
+    )
+    out = vb._apply_plan_to_resolve(plan, expected_project="MY_JOB", resolve=res)
+    assert out["summary"]["applied"] == 1
+    assert out["summary"]["incomplete"] == 0
 
 
 def test_apply_fails_when_set_setting_returns_false():
