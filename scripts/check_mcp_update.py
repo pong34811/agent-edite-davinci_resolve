@@ -13,6 +13,7 @@ It never talks to Resolve.
 """
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -22,8 +23,25 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = "https://github.com/samuelgursky/davinci-resolve-mcp.git"
 TAG_RE = re.compile(r"refs/tags/(v\d+\.\d+\.\d+)$")
+ENV_VAR_RE = re.compile(r"\$\{([A-Za-z_][A-Za-z0-9_]*)(?::-([^}]*))?\}")
 
 Decision = namedtuple("Decision", "action reason")
+
+
+def expand_env_vars(value: str, environ=None) -> str:
+    """Expand ${VAR:-default} and ${VAR} placeholders in MCP config strings."""
+    env = os.environ if environ is None else environ
+
+    def _replace(match):
+        name, default = match.group(1), match.group(2)
+        val = env.get(name)
+        if val:
+            return val
+        if default is not None:
+            return default
+        return match.group(0)
+
+    return ENV_VAR_RE.sub(_replace, value)
 
 
 def parse_version(text):
@@ -36,10 +54,10 @@ def latest_tag(ls_remote_output):
     return max(tags, key=parse_version) if tags else None
 
 
-def install_dir(mcp_json=ROOT / ".mcp.json"):
+def install_dir(mcp_json=ROOT / ".mcp.json", environ=None):
     config = json.loads(Path(mcp_json).read_text(encoding="utf-8"))
     server = config["mcpServers"]["davinci-resolve"]["args"][0]
-    return Path(server).parents[1]
+    return Path(expand_env_vars(server, environ=environ)).parents[1]
 
 
 def installed_version(directory):

@@ -84,6 +84,38 @@ class PreflightTests(unittest.TestCase):
     def test_result_is_json_serialisable(self):
         json.dumps(self.run_pf('timeline'))
 
+    def test_server_check_expands_env_var_set_and_unset(self):
+        import os
+        custom = self.tmp / 'custom'
+        custom.mkdir()
+        (custom / 'py.exe').write_text('', encoding='utf-8')
+        (custom / 'srv.py').write_text('', encoding='utf-8')
+        default_dir = self.tmp / 'default'
+        default_dir.mkdir()
+        (default_dir / 'py.exe').write_text('', encoding='utf-8')
+        (default_dir / 'srv.py').write_text('', encoding='utf-8')
+
+        cfg = self.tmp / 'env.mcp.json'
+        cfg.write_text(json.dumps({'mcpServers': {'davinci-resolve': {
+            'command': '${DAVINCI_RESOLVE_MCP_DIR:-' + str(default_dir) + '}/py.exe',
+            'args': ['${DAVINCI_RESOLVE_MCP_DIR:-' + str(default_dir) + '}/srv.py'],
+        }}}), encoding='utf-8')
+
+        old = os.environ.get('DAVINCI_RESOLVE_MCP_DIR')
+        try:
+            os.environ['DAVINCI_RESOLVE_MCP_DIR'] = str(custom)
+            self.assertEqual(self.run_pf('timeline', mcp=cfg)['verdict'], 'USE_MCP')
+            os.environ.pop('DAVINCI_RESOLVE_MCP_DIR', None)
+            self.assertEqual(self.run_pf('timeline', mcp=cfg)['verdict'], 'USE_MCP')
+            os.environ['DAVINCI_RESOLVE_MCP_DIR'] = str(self.tmp / 'missing')
+            r = self.run_pf('timeline', mcp=cfg, api_has=lambda name: True)
+            self.assertEqual(r['verdict'], 'FALLBACK_SCRIPT')
+        finally:
+            if old is None:
+                os.environ.pop('DAVINCI_RESOLVE_MCP_DIR', None)
+            else:
+                os.environ['DAVINCI_RESOLVE_MCP_DIR'] = old
+
 
 if __name__ == '__main__':
     unittest.main()
