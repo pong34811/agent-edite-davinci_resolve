@@ -1,3 +1,4 @@
+import copy
 import json
 import sys
 from pathlib import Path
@@ -19,12 +20,14 @@ class FakeMediaPoolItem:
 
 
 class FakeItem:
-    def __init__(self, name, start, end, mpi_name=None, props=None):
+    def __init__(self, name, start, end, mpi_name=None, props=None, left_offset=0, right_offset=0):
         self._name = name
         self._start = start
         self._end = end
         self._mpi = FakeMediaPoolItem(mpi_name) if mpi_name else None
         self._props = props or {}
+        self._left_offset = left_offset
+        self._right_offset = right_offset
 
     def GetName(self):
         return self._name
@@ -39,10 +42,10 @@ class FakeItem:
         return self._end - self._start
 
     def GetLeftOffset(self):
-        return 0
+        return self._left_offset
 
     def GetRightOffset(self):
-        return 0
+        return self._right_offset
 
     def GetMediaPoolItem(self):
         return self._mpi
@@ -52,7 +55,7 @@ class FakeItem:
 
 
 class FakeTimeline:
-    def __init__(self, name="Main_tl", uid="tl-1", width="1080", height="1920", fps="60", tracks=None):
+    def __init__(self, name="Main_tl", uid="tl-1", width="1080", height="1920", fps="60", tracks=None, fail_setting=False):
         self._name = name
         self._uid = uid
         self._settings = {
@@ -61,6 +64,7 @@ class FakeTimeline:
             "timelineFrameRate": str(fps),
         }
         self._tracks = tracks or {"video": [[]], "audio": [[]], "subtitle": []}
+        self._fail_setting = fail_setting
         self.duplicated = []
 
     def GetName(self):
@@ -79,6 +83,8 @@ class FakeTimeline:
         return "01:00:00:00"
 
     def GetSetting(self, key):
+        if self._fail_setting:
+            raise RuntimeError("Resolve IPC error")
         return self._settings.get(key)
 
     def GetTrackCount(self, ttype):
@@ -107,6 +113,7 @@ class FakeProject:
     def __init__(self, name="MCP_SMOKE_TEST", timeline=None):
         self._name = name
         self._tl = timeline
+        self._timelines = [timeline] if timeline else []
         self.set_current_calls = []
 
     def GetName(self):
@@ -115,8 +122,16 @@ class FakeProject:
     def GetCurrentTimeline(self):
         return self._tl
 
+    def GetTimelineCount(self):
+        return len(self._timelines)
+
+    def GetTimelineByIndex(self, idx):
+        return self._timelines[idx - 1]
+
     def SetCurrentTimeline(self, tl):
         self._tl = tl
+        if tl not in self._timelines:
+            self._timelines.append(tl)
         self.set_current_calls.append(tl.GetName())
         return True
 
@@ -154,14 +169,11 @@ def test_wait_for_resolve_polls_until_ready():
         attempts["n"] += 1
         return "RESOLVE_OBJ" if attempts["n"] >= 4 else None
 
-    def sleep_fn(dt):
-        clock["t"] += dt
-
     res = tv.wait_for_resolve(
         timeout=120.0,
         poll_interval=30.0,
         connector=connector,
-        sleep_fn=sleep_fn,
+        sleep_fn=lambda dt: clock.__setitem__("t", clock["t"] + dt),
         monotonic_fn=lambda: clock["t"],
     )
     assert res == "RESOLVE_OBJ"
@@ -171,33 +183,27 @@ def test_wait_for_resolve_polls_until_ready():
 
 def test_wait_for_resolve_times_out_after_120s():
     clock = {"t": 0.0}
-
-    def sleep_fn(dt):
-        clock["t"] += dt
-
     with pytest.raises(RuntimeError, match="120s"):
         tv.wait_for_resolve(
             timeout=120.0,
             poll_interval=30.0,
             connector=lambda: None,
-            sleep_fn=sleep_fn,
+            sleep_fn=lambda dt: clock.__setitem__("t", clock["t"] + dt),
             monotonic_fn=lambda: clock["t"],
         )
 
 
 def test_require_saved_project_stops_on_untitled_project():
     pm = FakeProjectManager(project=FakeProject(name="Untitled Project"), saved_names=[])
-    resolve = FakeResolve(pm)
     with pytest.raises(RuntimeError, match="Untitled Project"):
-        tv.require_saved_project(resolve)
+        tv.require_saved_project(FakeResolve(pm))
 
 
 def test_require_saved_project_allows_named_project():
     proj = FakeProject(name="MCP_SMOKE_TEST")
     pm = FakeProjectManager(project=proj, saved_names=["MCP_SMOKE_TEST"])
     got_pm, got_proj = tv.require_saved_project(FakeResolve(pm))
-    assert got_pm is pm
-    assert got_proj is proj
+    assert got_pm is pm and got_proj is proj
 
 
 def test_backup_timeline_duplicates_and_restores_active():
@@ -209,51 +215,84 @@ def test_backup_timeline_duplicates_and_restores_active():
     assert proj.set_current_calls == ["smoke_1080x1920"]
 
 
-def test_diff_snapshots_detects_mismatches_and_passes_when_matching():
-    before_tl = FakeTimeline(
-        name="smoke_1080x1920",
-        tracks={"video": [[FakeItem("clip_a.mp4", 0, 120, "clip_a.mp4")]], "audio": [[]], "subtitle": []},
+def test_read_error_is_unverified_not_ok():
+    broken_before = tv.snapshot_timeline(FakeTimeline(fail_setting=True))
+    broken_after = tv.snapshot_timeline(FakeTimeline(fail_setting=True))
+    report = tv.diff_snapshots(broken_before, broken_after)
+    assert report["ok"] is False
+    assert report["status"] == "unverified"
+    assert report["read_error_count"] > 0
+    assert "UNVERIFIED" in tv.format_report(report)
+
+
+def test_diff_snapshots_checks_left_offset_media_pool_and_properties():
+    base_item = FakeItem("clip.mp4", 0, 120, mpi_name="source_A.mp4", props={"ZoomX": 1.0}, left_offset=10)
+    before = tv.snapshot_timeline(
+        FakeTimeline(tracks={"video": [[base_item]], "audio": [[]], "subtitle": []}),
+        include_properties=("ZoomX",),
     )
-    before = tv.snapshot_timeline(before_tl)
 
-    same_report = tv.diff_snapshots(before, tv.snapshot_timeline(before_tl))
-    assert same_report["ok"] is True
-    assert same_report["mismatch_count"] == 0
-
-    after_tl = FakeTimeline(
-        name="smoke_1080x1920",
-        width="1920",
-        height="1080",
-        tracks={"video": [[FakeItem("clip_a.mp4", 0, 118, "clip_a.mp4")]], "audio": [[]], "subtitle": []},
+    # Same range (0..120), but wrong source offset, wrong media pool item, and wrong ZoomX
+    wrong_item = FakeItem("clip.mp4", 0, 120, mpi_name="source_B.mp4", props={"ZoomX": 1.5}, left_offset=25)
+    after = tv.snapshot_timeline(
+        FakeTimeline(tracks={"video": [[wrong_item]], "audio": [[]], "subtitle": []}),
+        include_properties=("ZoomX",),
     )
-    diff_report = tv.diff_snapshots(before, tv.snapshot_timeline(after_tl))
-    assert diff_report["ok"] is False
-    kinds = {m["kind"] for m in diff_report["mismatches"]}
-    assert "setting" in kinds
-    assert "item_end" in kinds
-    assert "item_duration" in kinds
-    assert "MISMATCH" in tv.format_report(diff_report)
+    report = tv.diff_snapshots(before, after)
+    assert report["ok"] is False
+    kinds = {m["kind"] for m in report["mismatches"]}
+    assert "item_left_offset" in kinds
+    assert "item_media_pool_item" in kinds
+    assert "item_property" in kinds
 
 
-def test_verified_timeline_edit_context_manager():
+def test_verified_timeline_edit_supports_expected_mode_and_unchanged_mode():
     tl = FakeTimeline(
         name="smoke_1080x1920",
-        tracks={"video": [[FakeItem("clip_a.mp4", 0, 60)]], "audio": [[]], "subtitle": []},
+        tracks={"video": [[FakeItem("clip_a.mp4", 0, 120, "clip_a.mp4")]], "audio": [[]], "subtitle": []},
     )
     proj = FakeProject(name="MCP_SMOKE_TEST", timeline=tl)
     pm = FakeProjectManager(project=proj, saved_names=["MCP_SMOKE_TEST"])
     resolve = FakeResolve(pm)
 
-    with tv.verified_timeline_edit(
-        resolve,
-        backup_name="smoke_bak_cm",
-        expected_settings={"timelineResolutionWidth": "1080", "timelineResolutionHeight": "1920"},
-    ) as state:
-        # Simulate an unexpected mutation
-        tl._tracks["video"][0].append(FakeItem("extra.mp4", 60, 120))
+    # 1. Expected mode: cut clip_a from 0..120 to 0..90 matches expected -> OK
+    with tv.verified_timeline_edit(resolve, backup_name="bak_expected") as state:
+        exp = copy.deepcopy(state["before"])
+        exp["tracks"]["video"][0]["items"][0]["end"] = 90
+        exp["tracks"]["video"][0]["items"][0]["duration"] = 90
+        state["expected"] = exp
+        tl._tracks["video"][0][0]._end = 90
 
-    assert state["backup"]["backup_timeline"] == "smoke_bak_cm"
-    assert state["report"]["ok"] is False
-    assert any(m["kind"] == "item_count" for m in state["report"]["mismatches"])
-    # Ensure snapshot is JSON serializable
+    assert state["report"]["ok"] is True
+    assert state["report"]["mode"] == "expected"
+    assert state["report"]["status"] == "ok"
+
+    # 2. Unchanged mode: unintended mutation -> MISMATCH
+    with tv.verified_timeline_edit(resolve, backup_name="bak_unchanged") as state2:
+        tl._tracks["video"][0].append(FakeItem("extra.mp4", 90, 120))
+
+    assert state2["report"]["ok"] is False
+    assert state2["report"]["mode"] == "unchanged"
+    assert state2["report"]["status"] == "mismatch"
+
+
+def test_verified_timeline_edit_reads_original_timeline_and_reports_backup_on_crash():
+    orig_tl = FakeTimeline(name="orig_tl", uid="uid-orig", width="1080", height="1920")
+    other_tl = FakeTimeline(name="other_tl", uid="uid-other", width="1920", height="1080")
+    proj = FakeProject(name="MCP_SMOKE_TEST", timeline=orig_tl)
+    pm = FakeProjectManager(project=proj, saved_names=["MCP_SMOKE_TEST"])
+    resolve = FakeResolve(pm)
+
+    # Even if active timeline switches to other_tl, readback must inspect orig_tl
+    with tv.verified_timeline_edit(resolve, timeline=orig_tl, backup_name="orig_bak") as state:
+        proj.SetCurrentTimeline(other_tl)
+
+    assert state["after"]["name"] == "orig_tl"
+    assert state["report"]["ok"] is True
+    assert state["report"]["backup_timeline"] == "orig_bak"
+
+    # Mid-edit crash must report the backup timeline name
+    with pytest.raises(RuntimeError, match="crash_bak"):
+        with tv.verified_timeline_edit(resolve, timeline=orig_tl, backup_name="crash_bak"):
+            raise ValueError("boom")
     json.dumps(state["report"])

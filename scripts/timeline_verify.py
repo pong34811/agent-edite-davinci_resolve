@@ -6,9 +6,10 @@ Reusable guard for scripts that mutate a Resolve timeline:
 3. `backup_timeline`: duplicates the target timeline before editing (and can also
    export a verified `.drp` via `backup_drp.export_verified`).
 4. `snapshot_timeline` / `diff_snapshots`: reads back resolution, track counts,
-   and clip placements after editing and reports every mismatch.
-5. `verified_timeline_edit`: context manager combining backup + before/after
-   readback verification.
+   and clip placements (including `left_offset`, `right_offset`, `media_pool_item`,
+   and `properties`) and reports read errors as unverified rather than passing.
+5. `verified_timeline_edit`: context manager combining backup + before/after or
+   expected-state readback verification on the original target timeline.
 
 Usage:
     uv run scripts/timeline_verify.py --snapshot before.json
@@ -43,6 +44,7 @@ SETTING_KEYS = (
     "timelineResolutionHeight",
     "timelineFrameRate",
 )
+_SENTINEL = object()
 
 
 def wait_for_resolve(
@@ -104,14 +106,34 @@ def require_saved_project(resolve) -> tuple[Any, Any]:
     return pm, project
 
 
-def _safe_call(obj: Any, method: str, *args, default=None):
+def _read_call(
+    obj: Any,
+    method: str,
+    *args,
+    read_errors: list[dict[str, str]],
+    location: str,
+    required: bool = True,
+    default=None,
+):
+    """Invoke a Resolve read method and record failures in `read_errors` instead of hiding them."""
     fn = getattr(obj, method, None)
     if not callable(fn):
-        return default
+        if required:
+            read_errors.append({
+                "location": location,
+                "method": method,
+                "error": f"missing method {method}",
+            })
+        return _SENTINEL if required else default
     try:
         return fn(*args)
-    except Exception:
-        return default
+    except Exception as exc:
+        read_errors.append({
+            "location": location,
+            "method": method,
+            "error": repr(exc),
+        })
+        return _SENTINEL if required else default
 
 
 def backup_timeline(
@@ -159,53 +181,132 @@ def snapshot_timeline(timeline, *, include_properties: tuple[str, ...] = ()) -> 
     if timeline is None:
         raise RuntimeError("No timeline provided to snapshot.")
 
+    read_errors: list[dict[str, str]] = []
     settings: dict[str, Any] = {}
     for key in SETTING_KEYS:
-        val = _safe_call(timeline, "GetSetting", key)
-        if val is not None:
+        val = _read_call(
+            timeline,
+            "GetSetting",
+            key,
+            read_errors=read_errors,
+            location=f"settings.{key}",
+            required=True,
+        )
+        if val is not _SENTINEL and val is not None:
             settings[key] = str(val)
 
     tracks: dict[str, list[dict[str, Any]]] = {}
     for ttype in TRACK_TYPES:
-        count = int(_safe_call(timeline, "GetTrackCount", ttype, default=0) or 0)
+        raw_count = _read_call(
+            timeline,
+            "GetTrackCount",
+            ttype,
+            read_errors=read_errors,
+            location=f"tracks.{ttype}",
+            required=True,
+        )
+        count = 0 if raw_count is _SENTINEL or raw_count is None else int(raw_count)
         track_list: list[dict[str, Any]] = []
         for idx in range(1, count + 1):
-            raw_items = _safe_call(timeline, "GetItemListInTrack", ttype, idx, default=[]) or []
+            track_loc = f"{ttype}[{idx}]"
+            raw_items = _read_call(
+                timeline,
+                "GetItemListInTrack",
+                ttype,
+                idx,
+                read_errors=read_errors,
+                location=track_loc,
+                required=True,
+            )
+            if raw_items is _SENTINEL or raw_items is None:
+                raw_items = []
             items: list[dict[str, Any]] = []
-            for item in raw_items:
-                mpi = _safe_call(item, "GetMediaPoolItem")
+            for item_i, item in enumerate(raw_items):
+                item_loc = f"{track_loc}.item[{item_i}]"
+                mpi = _read_call(
+                    item,
+                    "GetMediaPoolItem",
+                    read_errors=read_errors,
+                    location=f"{item_loc}.media_pool_item",
+                    required=False,
+                    default=None,
+                )
+                mpi_name = None
+                if mpi is not None:
+                    got_mpi = _read_call(
+                        mpi,
+                        "GetName",
+                        read_errors=read_errors,
+                        location=f"{item_loc}.media_pool_item.name",
+                        required=True,
+                    )
+                    mpi_name = None if got_mpi is _SENTINEL else got_mpi
+
+                name_val = _read_call(item, "GetName", read_errors=read_errors, location=f"{item_loc}.name", required=True)
+                start_val = _read_call(item, "GetStart", read_errors=read_errors, location=f"{item_loc}.start", required=True)
+                end_val = _read_call(item, "GetEnd", read_errors=read_errors, location=f"{item_loc}.end", required=True)
+                dur_val = _read_call(item, "GetDuration", read_errors=read_errors, location=f"{item_loc}.duration", required=True)
+                lo_val = _read_call(item, "GetLeftOffset", read_errors=read_errors, location=f"{item_loc}.left_offset", required=False, default=None)
+                ro_val = _read_call(item, "GetRightOffset", read_errors=read_errors, location=f"{item_loc}.right_offset", required=False, default=None)
+
                 entry: dict[str, Any] = {
-                    "name": _safe_call(item, "GetName", default=""),
-                    "start": _safe_call(item, "GetStart"),
-                    "end": _safe_call(item, "GetEnd"),
-                    "duration": _safe_call(item, "GetDuration"),
-                    "left_offset": _safe_call(item, "GetLeftOffset"),
-                    "right_offset": _safe_call(item, "GetRightOffset"),
-                    "media_pool_item": _safe_call(mpi, "GetName") if mpi else None,
+                    "name": "" if name_val is _SENTINEL else name_val,
+                    "start": None if start_val is _SENTINEL else start_val,
+                    "end": None if end_val is _SENTINEL else end_val,
+                    "duration": None if dur_val is _SENTINEL else dur_val,
+                    "left_offset": lo_val,
+                    "right_offset": ro_val,
+                    "media_pool_item": mpi_name,
                 }
                 if include_properties:
                     props: dict[str, Any] = {}
                     for pk in include_properties:
-                        pv = _safe_call(item, "GetProperty", pk)
+                        pv = _read_call(
+                            item,
+                            "GetProperty",
+                            pk,
+                            read_errors=read_errors,
+                            location=f"{item_loc}.properties.{pk}",
+                            required=False,
+                            default=None,
+                        )
                         if pv is not None:
                             props[pk] = pv
                     entry["properties"] = props
                 items.append(entry)
+
+            tname = _read_call(
+                timeline,
+                "GetTrackName",
+                ttype,
+                idx,
+                read_errors=read_errors,
+                location=f"{track_loc}.name",
+                required=False,
+                default="",
+            )
             track_list.append({
                 "index": idx,
-                "name": _safe_call(timeline, "GetTrackName", ttype, idx, default=""),
+                "name": "" if tname is _SENTINEL else tname,
                 "items": items,
             })
         tracks[ttype] = track_list
 
+    tl_name = _read_call(timeline, "GetName", read_errors=read_errors, location="timeline.name", required=True)
+    tl_uid = _read_call(timeline, "GetUniqueId", read_errors=read_errors, location="timeline.unique_id", required=False, default=None)
+    sf = _read_call(timeline, "GetStartFrame", read_errors=read_errors, location="timeline.start_frame", required=False, default=None)
+    ef = _read_call(timeline, "GetEndFrame", read_errors=read_errors, location="timeline.end_frame", required=False, default=None)
+    stc = _read_call(timeline, "GetStartTimecode", read_errors=read_errors, location="timeline.start_timecode", required=False, default=None)
+
     return {
-        "name": _safe_call(timeline, "GetName", default=""),
-        "unique_id": _safe_call(timeline, "GetUniqueId"),
-        "start_frame": _safe_call(timeline, "GetStartFrame"),
-        "end_frame": _safe_call(timeline, "GetEndFrame"),
-        "start_timecode": _safe_call(timeline, "GetStartTimecode"),
+        "name": "" if tl_name is _SENTINEL else tl_name,
+        "unique_id": tl_uid,
+        "start_frame": sf,
+        "end_frame": ef,
+        "start_timecode": stc,
         "settings": settings,
         "tracks": tracks,
+        "read_errors": read_errors,
     }
 
 
@@ -226,6 +327,34 @@ def _add_mismatch(
     })
 
 
+def _compare_frame_field(
+    mismatches: list[dict[str, Any]],
+    kind: str,
+    location: str,
+    ev: Any,
+    av: Any,
+    frame_tolerance: int,
+) -> None:
+    if ev is None or av is None:
+        if ev != av:
+            _add_mismatch(mismatches, kind, location, ev, av, f"{location}: expected {ev!r}, got {av!r}")
+    elif abs(int(ev) - int(av)) > frame_tolerance:
+        _add_mismatch(
+            mismatches,
+            kind,
+            location,
+            ev,
+            av,
+            f"{location}: expected {ev}, got {av} (tol={frame_tolerance})",
+        )
+
+
+def _values_match(a: Any, b: Any, float_tol: float = 1e-4) -> bool:
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)) and not isinstance(a, bool) and not isinstance(b, bool):
+        return abs(float(a) - float(b)) <= float_tol
+    return a == b
+
+
 def diff_snapshots(
     expected_or_before: dict[str, Any],
     after: dict[str, Any],
@@ -233,12 +362,26 @@ def diff_snapshots(
     expected_settings: dict[str, Any] | None = None,
     frame_tolerance: int = 0,
     ignore_name: bool = False,
+    mode: str = "unchanged",
 ) -> dict[str, Any]:
     """Compare `after` against `expected_or_before` (and optional `expected_settings`).
 
-    Returns a structured verification report with `ok` and `mismatches`.
+    Any `read_errors` recorded in either snapshot makes `ok=False` and `status='unverified'`.
     """
     mismatches: list[dict[str, Any]] = []
+
+    all_read_errors = []
+    for side, snap in (("expected", expected_or_before), ("after", after)):
+        for err in snap.get("read_errors") or []:
+            all_read_errors.append({"side": side, **err})
+            _add_mismatch(
+                mismatches,
+                "read_error",
+                err.get("location", side),
+                None,
+                err.get("error"),
+                f"Unverified read ({side} {err.get('location')}.{err.get('method')}): {err.get('error')}",
+            )
 
     if not ignore_name and expected_or_before.get("name") != after.get("name"):
         _add_mismatch(
@@ -306,31 +449,53 @@ def diff_snapshots(
                         ai.get("name"),
                         f"{item_loc} name: expected {ei.get('name')!r}, got {ai.get('name')!r}",
                     )
-                for field in ("start", "end", "duration"):
-                    ev, av = ei.get(field), ai.get(field)
-                    if ev is None or av is None:
-                        if ev != av:
-                            _add_mismatch(
-                                mismatches,
-                                f"item_{field}",
-                                f"{item_loc}.{field}",
-                                ev,
-                                av,
-                                f"{item_loc}.{field}: expected {ev!r}, got {av!r}",
-                            )
-                    elif abs(int(ev) - int(av)) > frame_tolerance:
-                        _add_mismatch(
+                for field in ("start", "end", "duration", "left_offset", "right_offset"):
+                    if field in ei or field in ai:
+                        _compare_frame_field(
                             mismatches,
                             f"item_{field}",
                             f"{item_loc}.{field}",
+                            ei.get(field),
+                            ai.get(field),
+                            frame_tolerance,
+                        )
+                if ei.get("media_pool_item") != ai.get("media_pool_item"):
+                    _add_mismatch(
+                        mismatches,
+                        "item_media_pool_item",
+                        f"{item_loc}.media_pool_item",
+                        ei.get("media_pool_item"),
+                        ai.get("media_pool_item"),
+                        f"{item_loc}.media_pool_item: expected {ei.get('media_pool_item')!r}, got {ai.get('media_pool_item')!r}",
+                    )
+                ei_props = ei.get("properties") or {}
+                ai_props = ai.get("properties") or {}
+                for pk in sorted(set(ei_props) | set(ai_props)):
+                    ev, av = ei_props.get(pk), ai_props.get(pk)
+                    if not _values_match(ev, av):
+                        _add_mismatch(
+                            mismatches,
+                            "item_property",
+                            f"{item_loc}.properties.{pk}",
                             ev,
                             av,
-                            f"{item_loc}.{field}: expected {ev}, got {av} (tol={frame_tolerance})",
+                            f"{item_loc}.properties.{pk}: expected {ev!r}, got {av!r}",
                         )
 
+    if all_read_errors:
+        status = "unverified"
+    elif mismatches:
+        status = "mismatch"
+    else:
+        status = "ok"
+
     return {
-        "ok": len(mismatches) == 0,
+        "ok": status == "ok",
+        "status": status,
+        "mode": mode,
         "mismatch_count": len(mismatches),
+        "read_error_count": len(all_read_errors),
+        "read_errors": all_read_errors,
         "mismatches": mismatches,
         "timeline": after.get("name"),
     }
@@ -338,14 +503,35 @@ def diff_snapshots(
 
 def format_report(report: dict[str, Any]) -> str:
     """Format a `diff_snapshots` report as human-readable text."""
-    if report["ok"]:
-        return f"OK: timeline {report.get('timeline')!r} matches expected state (0 mismatches)."
-    lines = [
-        f"MISMATCH ({report['mismatch_count']}): timeline {report.get('timeline')!r} differs:"
-    ]
+    status = report.get("status", "ok" if report["ok"] else "mismatch")
+    if status == "ok":
+        return f"OK ({report.get('mode', 'unchanged')}): timeline {report.get('timeline')!r} matches expected state (0 mismatches)."
+    header = (
+        f"UNVERIFIED ({report.get('read_error_count', 0)} read errors, {report['mismatch_count']} total)"
+        if status == "unverified"
+        else f"MISMATCH ({report['mismatch_count']})"
+    )
+    lines = [f"{header}: timeline {report.get('timeline')!r}:"]
     for m in report["mismatches"]:
         lines.append(f"  - [{m['kind']}] {m['message']}")
     return "\n".join(lines)
+
+
+def _find_timeline_by_id_or_ref(project, tl, tl_uid: Any):
+    if tl_uid:
+        count = 0
+        try:
+            count = int(project.GetTimelineCount())
+        except Exception:
+            count = 0
+        for i in range(1, count + 1):
+            try:
+                cand = project.GetTimelineByIndex(i)
+                if cand and cand.GetUniqueId() == tl_uid:
+                    return cand
+            except Exception:
+                continue
+    return tl
 
 
 @contextlib.contextmanager
@@ -353,19 +539,29 @@ def verified_timeline_edit(
     resolve,
     timeline=None,
     *,
+    expected_snapshot: dict[str, Any] | None = None,
+    expected_builder: Callable[[dict[str, Any]], dict[str, Any]] | None = None,
     expected_settings: dict[str, Any] | None = None,
     backup_name: str | None = None,
     drp_path: str | Path | None = None,
+    include_properties: tuple[str, ...] = (),
     frame_tolerance: int = 0,
     raise_on_mismatch: bool = False,
 ):
-    """Backup the current timeline, yield a state dict, then read back and compare."""
+    """Backup `timeline`, yield a state dict, then read back that same timeline and compare.
+
+    Modes:
+      - `expected`: compares `after` against `expected_snapshot`, `expected_builder(before)`,
+        or `state['expected']` if set inside the `with` block.
+      - `unchanged`: default when no expected state is supplied; verifies nothing changed.
+    """
     pm, project = require_saved_project(resolve)
     tl = timeline or project.GetCurrentTimeline()
     if tl is None:
         raise RuntimeError("No active timeline in current project.")
 
-    before = snapshot_timeline(tl)
+    before = snapshot_timeline(tl, include_properties=include_properties)
+    tl_uid = before.get("unique_id")
     backup_info = backup_timeline(
         project, tl, backup_name=backup_name, project_manager=pm, drp_path=drp_path
     )
@@ -374,22 +570,45 @@ def verified_timeline_edit(
         "timeline": tl,
         "backup": backup_info,
         "before": before,
+        "expected": expected_snapshot,
         "after": None,
         "report": None,
     }
-    yield state
+    try:
+        yield state
+    except Exception as exc:
+        raise RuntimeError(
+            f"Edit failed on timeline {before.get('name')!r}; "
+            f"rollback backup timeline is {backup_info['backup_timeline']!r}: {exc}"
+        ) from exc
 
-    after = snapshot_timeline(project.GetCurrentTimeline() or tl)
+    target_tl = _find_timeline_by_id_or_ref(project, tl, tl_uid)
+    after = snapshot_timeline(target_tl, include_properties=include_properties)
+
+    if state["expected"] is not None:
+        baseline = state["expected"]
+        mode = "expected"
+    elif expected_builder is not None:
+        baseline = expected_builder(before)
+        mode = "expected"
+    else:
+        baseline = before
+        mode = "unchanged"
+
     report = diff_snapshots(
-        before,
+        baseline,
         after,
         expected_settings=expected_settings,
         frame_tolerance=frame_tolerance,
+        mode=mode,
     )
+    report["backup_timeline"] = backup_info["backup_timeline"]
     state["after"] = after
     state["report"] = report
     if raise_on_mismatch and not report["ok"]:
-        raise RuntimeError(format_report(report))
+        raise RuntimeError(
+            f"{format_report(report)}\nBackup timeline: {backup_info['backup_timeline']!r}"
+        )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -400,6 +619,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--backup-name", help="Explicit name for backup timeline")
     parser.add_argument("--drp-out", help="Optional .drp path when running --backup")
     parser.add_argument("--compare", help="Compare current timeline against baseline JSON")
+    parser.add_argument("--mode", choices=("unchanged", "expected"), default="unchanged")
     parser.add_argument("--frame-tolerance", type=int, default=0)
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args(argv)
@@ -424,7 +644,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.compare:
         baseline = json.loads(Path(args.compare).read_text(encoding="utf-8"))
         current = snapshot_timeline(tl)
-        report = diff_snapshots(baseline, current, frame_tolerance=args.frame_tolerance)
+        report = diff_snapshots(baseline, current, frame_tolerance=args.frame_tolerance, mode=args.mode)
         out["report"] = report
         if not report["ok"]:
             exit_code = 1
