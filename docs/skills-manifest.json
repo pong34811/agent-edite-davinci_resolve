@@ -2015,7 +2015,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "034efd4a040d915f612d03b57cdbebfe44848830af89ea9a56b01477cd504481"
+      "sha256": "c6b4586324dfef4353ef6a42217b032ca687864ce7e31d62770a403c6b310690"
     },
     {
       "path": "RELEASE-NOTES.md",

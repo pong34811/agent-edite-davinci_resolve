@@ -425,6 +425,8 @@ hermes skills trust
 
 ```bash
 uv run --extra dev python -m pytest -q
+# ทางเลือกแบบขนาน (ปรับจำนวน worker ตาม CPU ของเครื่อง เช่นไม่เกินครึ่งหนึ่งของ CPU):
+# uv run --extra dev python -m pytest -q -n 4
 uv run scripts/sync_readme_skills.py       # อัปเดตเวอร์ชันสกิลใน README
 uv run scripts/refresh_skill_manifest.py   # หลังแก้ไฟล์ใน roles/ หรือ docs/
 uv run scripts/verify_skill_bundle.py
