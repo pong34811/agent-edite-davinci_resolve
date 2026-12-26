@@ -4115,7 +4115,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "dcde9fb6b0e6e95057bdae3a845d4732724eb3b771b82c51ab4f7fb80a924876"
+      "sha256": "b77019550020d1d3782b2bbc6ddb7d2d4ea65decb2bc07010a5430d6befd4dcd"
     },
     {
       "path": "scripts/README.md",
@@ -4994,6 +4994,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "37edf30d8cf1a5fb41ed351b85afcef63671ce3106ea59a4c9551bc039da5921"
+    },
+    {
+      "path": "scripts/tighten_silence.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "a5821130c1c9d64ec8793a9de1f43f0f275eeb718606e3df15b143fe941af82e"
     },
     {
       "path": "scripts/timeline_verify.py",
@@ -14009,6 +14015,12 @@
       "sha256": "eced1667cec5d3d575d3c48d49e36d0161a026198227589a63016cbb97a85f85"
     },
     {
+      "path": "tests/test_tighten_silence.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "6669a8c340d5d9f1733f9968b89fee23dbef8cb5139663c65d23afaa7d8aa5e5"
+    },
+    {
       "path": "tests/test_timeline_verify.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14558,7 +14570,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 1995,
+    "manifest_files": 1997,
     "supporting_skills": 157,
     "active_skills": 174
   },
