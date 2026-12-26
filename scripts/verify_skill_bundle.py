@@ -12,6 +12,8 @@ import subprocess
 import sys
 import yaml
 
+_YAML_LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
+
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_CORE_SKILLS = 17
 EXPECTED_ARCHIVE_SKILLS = 6
@@ -99,7 +101,7 @@ def validate():
         if len(parts) != 3 or parts[0] or not parts[2].strip():
             errors.append(f'Invalid frontmatter/body: {path}')
             continue
-        fm = yaml.safe_load(parts[1])
+        fm = yaml.load(parts[1], Loader=_YAML_LOADER)
         if not isinstance(fm, dict) or not fm.get('name') or not fm.get('description'):
             errors.append(f'Missing name/description: {path}')
             continue
@@ -123,7 +125,7 @@ def validate():
         if len(parts) != 3 or parts[0] or not parts[2].strip():
             errors.append(f'Invalid archive frontmatter/body: {path}')
             continue
-        fm = yaml.safe_load(parts[1])
+        fm = yaml.load(parts[1], Loader=_YAML_LOADER)
         # Plugin archive folders are namespaced; preserve upstream frontmatter.
         expected_name = path.parent.name.removeprefix('superpowers-')
         if not isinstance(fm, dict) or fm.get('name') != expected_name or not fm.get('description'):

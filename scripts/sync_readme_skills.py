@@ -11,6 +11,8 @@ import re
 import sys
 import yaml
 
+_YAML_LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
+
 ROOT = Path(__file__).resolve().parents[1]
 ROW = re.compile(r'^\| \[`[^`]+`\]\(((?:skills|docs/related-skills)/[^/]+/SKILL\.md)\) \| ([^|]*) \|', re.M)
 NO_VERSION = '—'
@@ -19,7 +21,7 @@ NO_VERSION = '—'
 def skill_version(path, source=''):
     """Frontmatter version, else package.json, else the upstream pack's version."""
     text = path.read_text(encoding='utf-8-sig')
-    meta = yaml.safe_load(re.match(r'---\r?\n(.*?)\r?\n---', text, re.S)[1])
+    meta = yaml.load(re.match(r'---\r?\n(.*?)\r?\n---', text, re.S)[1], Loader=_YAML_LOADER)
     if meta.get('version'):
         return str(meta['version'])
     metadata = meta.get('metadata')

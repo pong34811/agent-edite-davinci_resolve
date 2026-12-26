@@ -2,7 +2,7 @@
 
 **Start with [`INDEX.md`](INDEX.md)** — it maps each task to a script and its scope. Throwaway scripts go in `scratch/` (gitignored); promote reusable ones here and add them to the index.
 
-Fallback tools for work the `davinci-resolve` MCP does not cover. Order of use (AGENTS.md): MCP, then `python scripts/resolve_preflight.py --need <tool[.action]>`, then a script.
+Fallback tools for work the `davinci-resolve` MCP does not cover. Order of use (AGENTS.md): MCP, then `uv run scripts/resolve_preflight.py --need <tool[.action]>`, then a script.
 
 | Group | Scripts |
 |---|---|
