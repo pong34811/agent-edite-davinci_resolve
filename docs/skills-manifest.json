@@ -2020,13 +2020,13 @@
     {
       "path": "RELEASE-NOTES.md",
       "source": "project-authored",
-      "sha256": "bc81cdac9b014a12b005c6aa853479d55cc2f68658e0c8cfb757e9bedf89bae2",
+      "sha256": "e2b7f0cb42b04ba98da6855307217eaea57b8e285f52d0cfb4744fab25773dd6",
       "kind": "integration_or_validation"
     },
     {
       "path": "VERSION",
       "source": "project-authored",
-      "sha256": "e97dcebb0ee09d9516a48d44b36812d81570a0506c7cd288a141c3bac2239c6c",
+      "sha256": "2ee85f9114ce045b2f19449be1e9aa49298e5ee5ed4b1fb590fc0a4ae0cc69a8",
       "kind": "integration_or_validation"
     },
     {
@@ -14036,7 +14036,7 @@
       "path": "tests/test_tighten_silence.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "959f8b7ba5f7cd4aec604f05acd22a70dc3945441b3bbb7a93db7dfbabf59e72"
+      "sha256": "6b776b81864fecf8fd535ef2805f38a6ebf49d7bc480c82388087d35975aea31"
     },
     {
       "path": "tests/test_timeline_verify.py",
@@ -14592,7 +14592,7 @@
     "supporting_skills": 157,
     "active_skills": 174
   },
-  "bundle_version": "0.23.0",
+  "bundle_version": "0.23.1",
   "excluded_repository_paths": [
     {
       "path": "scripts/scratch/chaiwithjai-review/**",
