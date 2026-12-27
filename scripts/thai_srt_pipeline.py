@@ -486,6 +486,16 @@ def build_thai_srt(
 
     for i in range(len(rows) - 1):
         rows[i]["end_f"] = min(rows[i]["end_f"], rows[i + 1]["start_f"] - GAP_FRAMES)
+    # The minimum cue length must not push a subtitle past the last frame of the cut picture.
+    if kept and rows:
+        total_f = int(round(sum(e - s for s, e in kept) * fps))
+        last = rows[-1]
+        if last["end_f"] > total_f:
+            floor_f = rows[-2]["end_f"] + GAP_FRAMES if len(rows) > 1 else 0
+            last["end_f"] = total_f
+            last["start_f"] = min(last["start_f"], max(floor_f, total_f - min_f))
+            review.append({"source_start_s": last["src_s"], "text": last["text"],
+                           "reason": "cue_moved_to_fit_clip_end_check_timing"})
     for row in rows:
         if row["end_f"] <= row["start_f"] and row["text"]:
             review.append({"source_start_s": row["src_s"], "text": row["text"],
@@ -545,6 +555,21 @@ def build_thai_srt(
         "verified_on_resolve": False,
     }
     return srt_text, report
+
+
+def clip_data(data: dict[str, Any], start: float, end: float) -> dict[str, Any]:
+    """The part of a transcript that touches one clip.
+
+    Speech outside a planned clip was never part of it, so it must not fill the
+    listen list as "removed by cut". Words across a clip edge stay and are flagged.
+    """
+    def touches(a: Any, b: Any) -> bool:
+        return a is None or b is None or (float(a) < end and max(float(b), float(a) + 0.01) > start)
+
+    out = {**data, "segments": [s for s in data.get("segments") or [] if touches(s.get("start"), s.get("end"))]}
+    if isinstance(data.get("words"), list):
+        out["words"] = [w for w in data["words"] if (t := _token(w)) and touches(t["s"], t["e"])]
+    return out
 
 
 def draft_path(path: pathlib.Path) -> pathlib.Path:
@@ -610,8 +635,9 @@ def main(argv: list[str] | None = None) -> int:
         drop_latin=args.drop_latin, keep_latin=tuple(args.keep_latin),
     )
 
-    def write(out_srt: pathlib.Path, keep: Any, report_path: pathlib.Path | None = None) -> None:
-        srt_text, report = build_thai_srt(data=data, keep_ranges=keep, **options)
+    def write(out_srt: pathlib.Path, keep: Any, report_path: pathlib.Path | None = None,
+              source: dict[str, Any] = data) -> None:
+        srt_text, report = build_thai_srt(data=source, keep_ranges=keep, **options)
         out_srt = draft_path(out_srt)
         out_srt.parent.mkdir(parents=True, exist_ok=True)
         out_srt.write_text(srt_text, encoding="utf-8")
@@ -636,8 +662,8 @@ def main(argv: list[str] | None = None) -> int:
         elif len(sources) > 1:
             ap.error(f"the plan has several sources {sorted(sources)}; pass --source-id for this transcript")
         for clip in planned:
-            write(args.out_srt / f"{clip['name']}.srt",
-                  [(clip["start_frame"] / clip["fps"], clip["end_frame"] / clip["fps"])])
+            start, end = clip["start_frame"] / clip["fps"], clip["end_frame"] / clip["fps"]
+            write(args.out_srt / f"{clip['name']}.srt", [(start, end)], source=clip_data(data, start, end))
         return 0
 
     keep_raw = json.loads(args.keep_ranges.read_text(encoding="utf-8")) if args.keep_ranges else None

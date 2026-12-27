@@ -2045,7 +2045,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "f113e3841e55c9f03ee8d2df1438743713680dc32449c4ea08bab2a6cb418266"
+      "sha256": "314478a9b0fb69fb6ce42f7fd9578f183dc1b11b215ee3cd40dc3e1b947917a0"
     },
     {
       "path": "docs/README.md",
@@ -4633,7 +4633,7 @@
       "path": "scripts/highlight/vertical_batch.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "227f708edfabc9e831ee2cc2bd301aa530169410231ce2061f5246b07b79b2ef"
+      "sha256": "84e945d8191545c5897b2956c9bfd68802c96ae3a95ae37df0ccecf38b657130"
     },
     {
       "path": "scripts/highlight/windows.py",
@@ -4999,13 +4999,13 @@
       "path": "scripts/thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "5bfd4029b5f6cbe2ee785a75f63558915bcc3d842cf5671e79bdbf3b0cf2f9b9"
+      "sha256": "790bb08b76a52c1bb5507897b932f0ce5c4c8c745804d9ac92ef5d19068d0ad1"
     },
     {
       "path": "scripts/tighten_silence.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "e11e8f60134568975f98be700316207acbd272243cb973e13e3dbc04d59baba5"
+      "sha256": "9e8cea59fb17ef28de9a5d9e5ca33578a13454a69641783aae30b10e04975a89"
     },
     {
       "path": "scripts/timeline_verify.py",
@@ -14030,13 +14030,13 @@
       "path": "tests/test_thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "c8b7b3e3f064d17bf0d02ee44ccc1b78ee2fc62fa604af6418d9ca8c85a172e0"
+      "sha256": "b5158fb4637984767b218fb1989cd6f7ff498b774d6ab8e78a25f69b96855193"
     },
     {
       "path": "tests/test_tighten_silence.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "64094aa2cc89bbfe2464c68352e16555141f432259672c586f711aea632a36de"
+      "sha256": "066784c793b9155f4ba586ca638c46d8fb626cd7803a670df34ab29cd96c33dd"
     },
     {
       "path": "tests/test_timeline_verify.py",

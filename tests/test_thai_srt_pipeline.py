@@ -232,3 +232,25 @@ def test_cli_marks_output_as_draft_and_writes_listen_list(tmp_path, capsys):
     assert "leave my VTuber" in (tmp_path / "clip.draft.review.txt").read_text(encoding="utf-8")
     assert "DRAFT, needs human review" in capsys.readouterr().out
     assert tsp.draft_path(tmp_path / "clip.draft.srt").name == "clip.draft.srt"
+
+
+def test_clips_mode_does_not_list_speech_outside_the_clip_as_removed(tmp_path):
+    data = _data([("ก่อน", 1.0, 1.5), ("คร่อม", 9.8, 10.4), ("ใน", 11.0, 11.5), ("หลัง", 40.0, 40.5)])
+    asr, plan = tmp_path / "a.json", tmp_path / "plan.json"
+    asr.write_text(json.dumps(data), encoding="utf-8")
+    plan.write_text(json.dumps({"planned": [
+        {"name": "c", "source_id": "v", "start_frame": 600, "end_frame": 1800, "fps": 60}]}), encoding="utf-8")
+    assert tsp.main([str(asr), str(tmp_path / "out"), "--clips", str(plan)]) == 0
+    review = json.loads((tmp_path / "out" / "c.draft.report.json").read_text(encoding="utf-8"))["review"]
+    reasons = [r["reason"] for r in review]
+    assert "word_removed_by_cut" not in reasons
+    assert "word_straddles_cut_boundary" in reasons
+
+
+def test_minimum_cue_length_never_runs_past_the_cut_picture():
+    data = {"duration": 30.0, "segments": [{"id": 0, "start": 19.9, "end": 19.96, "text": "โอเค",
+                                            "words": [{"word": "โอเค", "start": 19.9, "end": 19.96,
+                                                       "probability": 0.99}]}]}
+    srt, report = tsp.build_thai_srt(data, keep_ranges=[(10.0, 20.0)], fps=60.0)
+    assert "00:00:09,500 --> 00:00:10,000" in srt
+    assert any(r["reason"] == "cue_moved_to_fit_clip_end_check_timing" for r in report["review"])

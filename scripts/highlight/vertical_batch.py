@@ -553,7 +553,9 @@ def _check_source_range(item: Any, entry: dict[str, Any]) -> list[str]:
     start, end = entry["start_frame"], entry["end_frame"]
     got_s, got_e = item.GetSourceStartFrame(), item.GetSourceEndFrame()
     got_d = item.GetDuration()
-    if got_s == start and got_d == end - start and got_e in (end, end - 1):
+    # The start can read one frame low at 60 fps; only an exact GetLeftOffset() excuses it.
+    starts = got_s == start or (got_s == start - 1 and "GetLeftOffset" in dir(item) and item.GetLeftOffset() == start)
+    if starts and got_d == end - start and got_e in (end, end - 1):
         return []
     return [
         f"V1 source range={got_s}-{got_e} duration={got_d} "
@@ -817,7 +819,7 @@ def main(argv: list[str] | None = None) -> int:
         "--apply",
         action="store_true",
         default=False,
-        help="Create and populate planned timelines in running Resolve (NOT YET LIVE-TESTED)",
+        help="Create and populate planned timelines in running Resolve (live-tested on Resolve 21.2)",
     )
     args = parser.parse_args(argv)
 

@@ -241,9 +241,20 @@ def _require_single_clip(timeline, plan: dict[str, Any]) -> Any:
     fps = float(timeline.GetSetting("timelineFrameRate"))
     if abs(fps - plan["fps"]) > 0.01:
         raise RuntimeError(f"Timeline is {fps} fps but the plan is {plan['fps']} fps.")
-    if item.GetSourceStartFrame() != 0 or item.GetDuration() < plan["total_frames"] - 2:
+    # Container duration can exceed the video stream (audio runs longer, common in OBS
+    # recordings), so a whole clip is judged against the frames Resolve reports.
+    frames = str(mpi.GetClipProperty("Frames") or "")
+    whole = min(plan["total_frames"], int(frames)) if frames.isdigit() else plan["total_frames"]
+    if item.GetSourceStartFrame() != 0 or item.GetDuration() < whole - 2:
         raise RuntimeError("The timeline clip is already trimmed; plan frames would not line up.")
     return mpi
+
+
+def _starts_at(item, frame: int) -> bool:
+    """`GetSourceStartFrame()` can report one frame low (16378 at 60 fps reads 16377);
+    `GetLeftOffset()` is exact, so it has to confirm such a reading."""
+    got = item.GetSourceStartFrame()
+    return got == frame or (got == frame - 1 and "GetLeftOffset" in dir(item) and item.GetLeftOffset() == frame)
 
 
 def _verify_variant(timeline, keep: list[list[int]], has_audio: bool) -> list[str]:
@@ -261,7 +272,7 @@ def _verify_variant(timeline, keep: list[list[int]], has_audio: bool) -> list[st
                               f"(expected {record}, {end - start})")
             got_s, got_e = item.GetSourceStartFrame(), item.GetSourceEndFrame()
             # Some builds report the source end as the last used frame.
-            if got_s != start or got_e not in (end, end - 1):
+            if not _starts_at(item, start) or got_e not in (end, end - 1):
                 issues.append(f"{kind} #{n} source={got_s}-{got_e} (expected {start}-{end})")
             record += end - start
     return issues

@@ -255,6 +255,13 @@ def test_apply_refuses_timelines_it_would_damage(tmp_path, damage, message):
     assert len(project.timelines) == 1
 
 
+def test_apply_accepts_whole_clip_when_container_outlasts_video(tmp_path):
+    project, resolve, plan = _apply_setup(tmp_path)
+    plan["total_frames"] = 1840  # audio runs past the 1800 video frames
+    result = ts.apply_plan_to_variant(resolve, plan, project_name=PROJECT)
+    assert result["verification"]["ok"], result["verification"]
+
+
 def test_apply_refuses_to_reuse_an_existing_variant_name(tmp_path):
     project, resolve, plan = _apply_setup(tmp_path)
     ts.apply_plan_to_variant(resolve, plan, project_name=PROJECT)
@@ -266,3 +273,19 @@ def test_apply_refuses_to_reuse_an_existing_variant_name(tmp_path):
 def test_pauses_split_by_a_click_leave_no_silent_sliver():
     plan = _plan(None, [(25.0, 27.0), (27.003, 30.0)])
     assert plan["keep"] == [[0, 1515]]
+
+
+def test_source_start_one_frame_low_needs_left_offset_to_agree():
+    class Low:
+        def __init__(self, left):
+            self.left = left
+
+        def GetSourceStartFrame(self):
+            return 16377
+
+        def GetLeftOffset(self):
+            return self.left
+
+    assert ts._starts_at(Low(16378), 16378)
+    assert not ts._starts_at(Low(16377), 16378)
+    assert not ts._starts_at(Low(16379), 16379)
