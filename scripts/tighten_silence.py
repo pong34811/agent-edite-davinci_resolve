@@ -18,7 +18,7 @@ the analysed file (no other layers or subtitles).
 
 Limits: silence is judged by the microphone only, so a long quiet demonstration
 shorter than --visual-review-seconds is still cut; fillers and retakes are not
-detected. Not yet live-tested on Resolve.
+detected. `--apply` was live-tested on Resolve Studio 21.2.0.6 with a generated clip.
 """
 from __future__ import annotations
 

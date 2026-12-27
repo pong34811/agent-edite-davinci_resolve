@@ -81,8 +81,8 @@ class _FakeTimeline:
 
     def SetSetting(self, k: str, v: str):
         self.setting_calls.append((k, str(v)))
-        if k == self._reject:
-            return False
+        if k == self._reject or (k == "timelineFrameRate" and str(v).endswith(".0")):
+            return False  # live Resolve 21.2 refuses "30.0"
         self.settings[k] = str(v)
         return True
 

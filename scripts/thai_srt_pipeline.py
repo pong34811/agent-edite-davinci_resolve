@@ -32,7 +32,8 @@ THE OUTPUT IS A DRAFT that a person must check against the audio: the file is na
 text is always listed (Whisper may invent English); `--drop-latin` removes it, except
 `--keep-latin` words, only when you choose to, because the speaker may really speak English.
 
-NOTE: Not yet imported into a running DaVinci Resolve session.
+SRT import was live-tested on Resolve Studio 21.2.0.6 with a synthetic transcript (`resolve_smoke_all.py`);
+subtitle styling and the `--clips` output were not.
 """
 from __future__ import annotations
 

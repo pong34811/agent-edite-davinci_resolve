@@ -41,7 +41,7 @@
 | `ctc_align_srt.py` | ตรวจ SRT กับเสียงจริงด้วย CTC ไทย + RMS 10 ms: ข้อความที่ไม่ตรงเสียง, คำที่ตกหล่น, เวลาเลื่อน; `--out` เขียน SRT ที่จัดเวลาใหม่ (ด่านบังคับก่อนใส่ซับจาก Whisper หรือ Descript) | ใช้ซ้ำ |
 | `build_dynamic_srt.py` | สร้าง SRT สั้นจากจุดเริ่ม cue ที่คัดแล้ว | ใช้ซ้ำ |
 | `words_to_short_srt.py` | แบ่งคำจาก `asr_words_th.py` เป็น SRT สั้นอัตโนมัติ (≤14 ตัว ≤1.5 วิ, ตัดเมื่อหยุด ≥0.7 วิ) สำหรับ ASR ที่มีเวลาระดับคำ (ผลเป็นร่างเท่านั้น: ผู้ใช้เคยปฏิเสธซับ Whisper ที่ไม่ได้ตรวจว่าไม่ตรงเสียง 2026-11-07 จึงต้องผ่าน `ctc_align_srt.py` ก่อนใส่ซับ; คำสั่ง 2026-12-24 ให้ใช้ Whisper + FFmpeg แทน Descript); ข้าม segment hallucination, `--drop-latin --keep-latin VTuber` ตัดคำแปลอังกฤษที่ Whisper แทรก (ห้ามใช้กับคลิปเกม) | ใช้ซ้ำ |
-| `thai_srt_pipeline.py` | คำสั่งเดียว: JSON คำพูดพร้อมเวลา → SRT ไทย + รายการตรวจ; รับ `--keep-ranges` (หรือไฟล์แผนของ `tighten_silence.py`) และ `--clips` แผนคลิปแนวตั้ง (SRT ต่อคลิป); ไม่แก้ถ้อยคำ; **ผลเป็นฉบับร่างต้องมีคนตรวจ** (`.draft.srt` + รายการฟังซ้ำ `.draft.review.txt`); คำอังกฤษขึ้นรายการเสมอ ตัดออกด้วย `--drop-latin`; ลองกับเสียงจริง 2 คลิปแล้ว ยังไม่ได้ทดสอบกับ Resolve | ใช้ซ้ำ |
+| `thai_srt_pipeline.py` | คำสั่งเดียว: JSON คำพูดพร้อมเวลา → SRT ไทย + รายการตรวจ; รับ `--keep-ranges` (หรือไฟล์แผนของ `tighten_silence.py`) และ `--clips` แผนคลิปแนวตั้ง (SRT ต่อคลิป); ไม่แก้ถ้อยคำ; **ผลเป็นฉบับร่างต้องมีคนตรวจ** (`.draft.srt` + รายการฟังซ้ำ `.draft.review.txt`); คำอังกฤษขึ้นรายการเสมอ ตัดออกด้วย `--drop-latin`; ลองกับเสียงจริง 2 คลิปแล้ว; การนำ SRT เข้า Resolve ทดสอบกับ Resolve Studio 21.2.0.6 ด้วยคลิปที่สร้างขึ้น 2026-12-27 | ใช้ซ้ำ |
 | `caption_lint.py` | ตรวจ SRT ตามกฎ house style (≤14 ตัวอักษร ≤1.5 วิ) | ใช้ซ้ำ |
 | `verify_srt_on_timeline.py` | เทียบ cue บน Subtitle track กับ SRT (ข้อความ + เฟรม) | ใช้ซ้ำ |
 | `load_subtitle_preset.py` | อ่าน/โหลด Subtitle preset (dry-run เท่านั้น ห้ามข้ามบล็อก `--apply`) | ใช้ซ้ำ |
@@ -172,7 +172,7 @@
 
 | Script | ทำอะไร | ขอบเขต |
 |---|---|---|
-| `tighten_silence.py` | วางแผนตัดช่วงเงียบ (ใช้ตัวตรวจความเงียบของ ffmpeg-skill; มี transcript จะไม่ตัดกลางประโยค; ช่วงยาวแยกให้คนตรวจ); ค่าเริ่มต้น dry-run; `--apply --project` สร้างสำเนา `_tightened` จาก timeline คลิปเดียว ไม่แก้ต้นฉบับ; ยังไม่ได้ทดสอบกับ Resolve จริง | ใช้ซ้ำ |
+| `tighten_silence.py` | วางแผนตัดช่วงเงียบ (ใช้ตัวตรวจความเงียบของ ffmpeg-skill; มี transcript จะไม่ตัดกลางประโยค; ช่วงยาวแยกให้คนตรวจ); ค่าเริ่มต้น dry-run; `--apply --project` สร้างสำเนา `_tightened` จาก timeline คลิปเดียว ไม่แก้ต้นฉบับ; ทดสอบกับ Resolve Studio 21.2.0.6 ด้วยคลิปที่สร้างขึ้น 2026-12-27 | ใช้ซ้ำ |
 | `cleanup_and_rename_timelines.py` | ลบ timeline สำรอง + ตั้งชื่อไทยของงาน Tygarina Climbing (dry-run เป็นค่าเริ่มต้น) | ครั้งเดียว |
 
 ---
@@ -194,7 +194,7 @@
 | `highlight/resolve_clips.py` | แมป `source_id` → Resolve clip id จาก JSON ของ `media_pool probe_media_pool` (ล้มเมื่อวิดีโอหาย) | ใช้ซ้ำ |
 | `highlight/build_timelines.py` | รวม `review/vNN.json` → `candidates.json`, `timeline_plan.json`; `calls <start> <end>` พิมพ์ payload MCP `create_timeline_from_clips` | ใช้ซ้ำ |
 | `highlight/verify_timelines.py` | อ่านกลับทุก timeline ใน `timeline_plan.json` จากโปรเจกต์ปัจจุบัน (read-only, ไม่สลับ timeline) เทียบ clip/source_start/ความยาว/เสียง → `timeline_verification.json` | ใช้ซ้ำ |
-| `highlight/vertical_batch.py` | รับ `candidates.json` แล้วสร้างแผน batch แนวตั้ง 9:16 (`ชื่อคลิป_ลำดับ_9x16`) พร้อม `--dry-run` เป็นค่าเริ่มต้น ตรวจยาว 15–60 วิ / ไม่ตัดกลางประโยค / ไม่ยืดภาพ / ข้ามตัวที่ซ้ำหรือไม่ผ่าน (`--apply` ยังไม่ได้ทดสอบกับ Resolve จริง) | ใช้ซ้ำ |
+| `highlight/vertical_batch.py` | รับ `candidates.json` แล้วสร้างแผน batch แนวตั้ง 9:16 (`ชื่อคลิป_ลำดับ_9x16`) พร้อม `--dry-run` เป็นค่าเริ่มต้น ตรวจยาว 15–60 วิ / ไม่ตัดกลางประโยค / ไม่ยืดภาพ / ข้ามตัวที่ซ้ำหรือไม่ผ่าน (`--apply` ทดสอบกับ Resolve Studio 21.2.0.6 ด้วยคลิปที่สร้างขึ้น 2026-12-27) | ใช้ซ้ำ |
 | `resolve_smoke_all.py` | คำสั่งเดียวทดสอบจริง 4 เรื่อง (คลิปแนวตั้ง, สำรอง/ตรวจผล, ตัดช่วงเงียบ, ซับไทย) ใน `MCP_SMOKE_TEST`: `uv run --extra asr scripts/resolve_smoke_all.py --run --work <โฟลเดอร์นอก repo>`; ค่าเริ่มต้นเป็น dry-run; ไม่เรนเดอร์ ไม่ลบ | ใช้ซ้ำ |
 | `vertical_batch_smoke.py` | ชุดทดสอบจริงของ `highlight/vertical_batch.py` + `timeline_verify.py`: `--run --work <โฟลเดอร์นอก repo>` สร้างคลิปด้วย ffmpeg, เช็กค่าที่คาด/ได้ และภาพจาก still (ไม่เรนเดอร์); หยุดถ้าโปรเจกต์ไม่ใช่ `MCP_SMOKE_TEST`; ค่าเริ่มต้นเป็น dry-run; ไม่ลบอะไร | ใช้ซ้ำ |
 | `highlight/tools/gpu_smoke.py` | ทดสอบ GPU/whisper กับวิดีโอแรกใน inventory ก่อน `transcribe` | ใช้ซ้ำ |

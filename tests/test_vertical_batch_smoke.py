@@ -83,6 +83,8 @@ class Timeline:
         return True
 
     def SetSetting(self, key, value):
+        if key == "timelineFrameRate" and str(value).endswith(".0"):
+            return False  # live Resolve 21.2 refuses "30.0"
         self.settings[key] = value
         return True
 

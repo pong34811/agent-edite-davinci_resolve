@@ -2045,7 +2045,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "2e7a94e428e4debf5daabe6ab1a277a3ac9a69e2c3e83c4a4e4428f31cc7224b"
+      "sha256": "f113e3841e55c9f03ee8d2df1438743713680dc32449c4ea08bab2a6cb418266"
     },
     {
       "path": "docs/README.md",
@@ -4115,7 +4115,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "9d943941da0dd46a71a98001616833545d930d6dfb5f0afb126c9ec4d9e0c6c2"
+      "sha256": "80929ab903c6cb3b8471cac6a29050b2a0d1c32a2734b7062267a6571a5aca69"
     },
     {
       "path": "scripts/README.md",
@@ -4633,7 +4633,7 @@
       "path": "scripts/highlight/vertical_batch.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "975c52c42cbad9379c0d76d6077ad4fb20bec45cbcaa18a6b300812fda30b667"
+      "sha256": "227f708edfabc9e831ee2cc2bd301aa530169410231ce2061f5246b07b79b2ef"
     },
     {
       "path": "scripts/highlight/windows.py",
@@ -4999,13 +4999,13 @@
       "path": "scripts/thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "1ea6c2d0130bd2117aaa6b41238643f5e86ce9f4020e3a88509a832e55355df9"
+      "sha256": "5bfd4029b5f6cbe2ee785a75f63558915bcc3d842cf5671e79bdbf3b0cf2f9b9"
     },
     {
       "path": "scripts/tighten_silence.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "33cc61b175c426adc2cfdda9ecd868ca63ef5cda91b7af2c6f7b775575cbb20d"
+      "sha256": "e11e8f60134568975f98be700316207acbd272243cb973e13e3dbc04d59baba5"
     },
     {
       "path": "scripts/timeline_verify.py",
@@ -13580,7 +13580,7 @@
       "path": "tests/highlight/test_vertical_batch.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "3b04bb4531d07a4d04bd7c722e24d0eaa0a76a512bb04a40193864e682497c02"
+      "sha256": "80589795c5534dfe90b544f0bdc0686f1f96dc3458e002cb1fdfec5417f35422"
     },
     {
       "path": "tests/highlight/test_windows.py",
@@ -14060,7 +14060,7 @@
       "path": "tests/test_vertical_batch_smoke.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "b01c4bace16ec2bc6ec87964b916e9056bae92736a5506c9e946f8033ce39209"
+      "sha256": "1fa1f34c3676313e7b69e0afec9bba7c0509c755e65491ad87dae2dc57f65b85"
     },
     {
       "path": "tests/test_vertical_layout_repair_pilot.py",

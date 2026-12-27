@@ -19,8 +19,8 @@ validated before planning:
 does not match. Accepts an optional `backup_hook` callable to plug in the shared
 backup/verify helper once available.
 
-NOTE: The `--apply` Resolve writer path is tested against a mock Resolve API only and has
-NOT been live-tested against a running DaVinci Resolve session yet.
+The `--apply` writer path was live-tested on Resolve Studio 21.2.0.6 (`vertical_batch_smoke.py`,
+generated clips only).
 """
 from __future__ import annotations
 
@@ -493,7 +493,7 @@ def _find_or_import_media_item(media_pool: Any, source_file: str | None) -> Any:
 
 def _apply_and_verify_settings(tl: Any, fps: float) -> list[str]:
     """Set `useCustomSettings` + raster + fps and verify every return value and readback."""
-    settings = list(RASTER_SETTINGS) + [("timelineFrameRate", str(fps))]
+    settings = list(RASTER_SETTINGS) + [("timelineFrameRate", f"{fps:g}")]  # Resolve rejects "30.0"
     mismatches: list[str] = []
     for key, expected in settings:
         ok = bool(tl.SetSetting(key, expected))
@@ -608,7 +608,7 @@ def _apply_plan_to_resolve(
     `backup_hook(resolve, project)` is an optional integration point for the shared
     backup/verify helper being developed separately.
 
-    WARNING: Tested with a mock Resolve API only; not yet live-tested on Resolve.
+    Live-tested with generated clips only (`vertical_batch_smoke.py`).
     """
     if not expected_project or not expected_project.strip():
         raise SystemExit("--apply requires --project <name> to guard against writing to the wrong project")
