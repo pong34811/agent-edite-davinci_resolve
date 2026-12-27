@@ -40,6 +40,7 @@ def format_changelog(version: str, title: str, notes: str, changes: str = "") ->
 
 SKILLS_PREFIX = "skills/"
 BOOKKEEPING = {"VERSION", "RELEASE-NOTES.md"}
+MANIFEST_PATH = "docs/skills-manifest.json"
 MAX_FILES = 40
 STATUS_TH = {"A": "เพิ่ม", "M": "แก้ไข", "D": "ลบ", "R": "เปลี่ยนชื่อ", "C": "คัดลอก", "T": "เปลี่ยนชนิด"}
 
@@ -129,8 +130,12 @@ def publish(version: str, title: str, changelog_entry: str) -> str:
     VERSION_FILE.write_text(version + "\n", encoding="utf-8")
     prior = CHANGELOG_FILE.read_text(encoding="utf-8")
     CHANGELOG_FILE.write_text(prior.replace("# Changelog\n", "# Changelog\n\n" + changelog_entry, 1), encoding="utf-8")
-    run("git", "add", "--", "VERSION", "RELEASE-NOTES.md")
-    run("git", "commit", "--only", "VERSION", "RELEASE-NOTES.md", "-m", f"chore(release): {tag} — {title}")
+    # The manifest records both files' checksums, so refresh it first or the tag fails bundle validation.
+    run(sys.executable, "scripts/refresh_skill_manifest.py")
+    run(sys.executable, "scripts/verify_skill_bundle.py")
+    paths = ("VERSION", "RELEASE-NOTES.md", MANIFEST_PATH)
+    run("git", "add", "--", *paths)
+    run("git", "commit", "--only", *paths, "-m", f"chore(release): {tag} — {title}")
     run("git", "tag", tag)
     run("git", "push", "origin", "main")
     run("git", "push", "origin", tag)

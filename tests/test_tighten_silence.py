@@ -289,3 +289,29 @@ def test_source_start_one_frame_low_needs_left_offset_to_agree():
     assert ts._starts_at(Low(16378), 16378)
     assert not ts._starts_at(Low(16377), 16378)
     assert not ts._starts_at(Low(16379), 16379)
+
+
+def test_cuts_removing_less_than_the_minimum_are_skipped_and_counted():
+    words = [_word("a.", 0.0, 1.0), _word("b.", 4.0, 5.0), _word("c.", 8.0, 9.0), _word("d", 29.0, 30.0)]
+    silences = [(2.0, 2.79), (6.0, 6.8), (10.0, 11.0)]  # 0.5 s of margins: removes 0.29, 0.3, 0.5
+    plan = _plan(words, silences)
+    assert [c["duration"] for c in plan["cuts"]] == [0.3, 0.5]
+    assert plan["skipped_short_count"] == 1
+    assert plan["skipped_short"][0]["raw_start"] == 2.0
+    assert plan["removed_seconds"] == pytest.approx(0.8)
+
+    everything = _plan(words, silences, min_cut=0.0)
+    assert everything["cut_count"] == 3 and everything["skipped_short_count"] == 0
+
+
+def test_min_cut_option_reaches_the_plan(tmp_path, monkeypatch, capsys):
+    seen = {}
+
+    def fake_plan(_source, **kwargs):
+        seen.update(kwargs)
+        return {"keep": []}
+
+    monkeypatch.setattr(ts, "plan_silence_cuts", fake_plan)
+    assert ts.main(["x.mp4", "--min-cut", "0.5"]) == 0 and seen["min_cut"] == 0.5
+    with pytest.raises(SystemExit):
+        ts.main(["x.mp4", "--min-cut", "-1"])

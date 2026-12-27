@@ -12,6 +12,9 @@ With a transcript, a pause is cut only at a boundary: after sentence punctuation
 between two transcript segments (Thai has no punctuation), or before the first /
 after the last word. Pauses inside a segment are listed, not cut.
 
+A cut that would remove less than --min-cut seconds (default 0.3) is skipped and
+counted: it saves little and adds a visible jump. `--min-cut 0` cuts every pause.
+
 Defaults to `--dry-run`. Writing (`--apply`) requires `--project <name>`, works on
 a copy of the timeline, and only accepts a timeline holding one untrimmed clip of
 the analysed file (no other layers or subtitles).
@@ -51,6 +54,7 @@ DEFAULT_MARGIN_TAIL = 0.25
 DEFAULT_SENTENCE_MARGIN_TAIL = 0.35
 DEFAULT_VISUAL_REVIEW_SECONDS = 15.0
 DEFAULT_MIN_KEEP = 0.2
+DEFAULT_MIN_CUT = 0.3  # seconds actually removed; a cut of exactly this length is kept
 SILENCE_JOIN = 0.05  # silencedetect splits one pause on a click of a few ms
 
 
@@ -119,6 +123,7 @@ def plan_silence_cuts(
     visual_review_seconds: float = DEFAULT_VISUAL_REVIEW_SECONDS,
     include_review_lifts: bool = False,
     fps: float | None = None,
+    min_cut: float = DEFAULT_MIN_CUT,
     detect_fn: Callable[[str, float, float], list[tuple[float, float]]] | None = None,
     probe_fn: Callable[[str], dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
@@ -142,6 +147,7 @@ def plan_silence_cuts(
     skipped_mid_sentence: list[dict[str, Any]] = []
     review_required_lifts: list[dict[str, Any]] = []
     removal_spans: list[tuple[float, float]] = []
+    skipped_short: list[dict[str, Any]] = []
 
     for raw_s, raw_e in raw_silences:
         end_clamped = duration if raw_e == float("inf") else min(duration, raw_e)
@@ -184,6 +190,11 @@ def plan_silence_cuts(
             review_required_lifts.append(entry)
             continue
 
+        if entry["duration"] < min_cut:  # rounded to ms, so 0.3 is not read as 0.29999
+            entry["reason"] = f"shorter_than_min_cut_{min_cut:g}s"
+            skipped_short.append(entry)
+            continue
+
         cuts.append(entry)
         removal_spans.append((cut_s, cut_e))
 
@@ -208,6 +219,9 @@ def plan_silence_cuts(
         "cuts": cuts,
         "skipped_mid_sentence": skipped_mid_sentence,
         "review_required_lifts": review_required_lifts,
+        "min_cut_seconds": min_cut,
+        "skipped_short_count": len(skipped_short),
+        "skipped_short": skipped_short,
         "keep_seconds": [[round(s, 3), round(e, 3)] for s, e in keep_seconds],
         "keep": keep_frames,
         "kept_seconds": round(kept_seconds, 3),
@@ -365,6 +379,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--words", help="Optional transcript JSON with word timings")
     parser.add_argument("--threshold", type=float, default=DEFAULT_THRESHOLD_DB)
     parser.add_argument("--min-silence", type=float, default=DEFAULT_MIN_SILENCE)
+    parser.add_argument("--min-cut", type=float, default=DEFAULT_MIN_CUT,
+                        help="Skip cuts removing less than this many seconds (0 cuts all)")
     parser.add_argument("--margin-lead", type=float, default=DEFAULT_MARGIN_LEAD)
     parser.add_argument("--margin-tail", type=float, default=DEFAULT_MARGIN_TAIL)
     parser.add_argument("--sentence-margin-tail", type=float, default=DEFAULT_SENTENCE_MARGIN_TAIL)
@@ -383,6 +399,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.apply and not args.project:
         parser.error("--apply requires --project <name>.")
+    if not args.min_cut >= 0:
+        parser.error("--min-cut must be 0 or more.")
 
     words = _load_words(args.words) if args.words else None
     plan = plan_silence_cuts(
@@ -397,6 +415,7 @@ def main(argv: list[str] | None = None) -> int:
         visual_review_seconds=args.visual_review_seconds,
         include_review_lifts=args.include_review_lifts,
         fps=args.fps,
+        min_cut=args.min_cut,
     )
 
     if args.plan_out:

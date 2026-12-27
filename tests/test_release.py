@@ -205,3 +205,20 @@ def test_preflight_stops_when_gh_is_logged_out(monkeypatch, tmp_path):
         assert "GitHub login" in str(exc)
     else:
         raise AssertionError("logged-out gh should be rejected before anything is pushed")
+
+
+def test_publish_commits_a_refreshed_manifest_before_tagging(monkeypatch, tmp_path):
+    version, changelog = tmp_path / "VERSION", tmp_path / "RELEASE-NOTES.md"
+    changelog.write_text("# Changelog\n", encoding="utf-8")
+    calls = []
+    monkeypatch.setattr(release, "VERSION_FILE", version)
+    monkeypatch.setattr(release, "CHANGELOG_FILE", changelog)
+    monkeypatch.setattr(release, "preflight", lambda *_a: None)
+    monkeypatch.setattr(release, "run", lambda *args, cwd=None: calls.append(args) or "")
+    release.publish("1.0.1", "ทดสอบ", "## v1.0.1\n\n### รายละเอียด\n- ทดสอบ\n")
+    steps = [next((a for a in c[1:] if "manifest" in a or "bundle" in a), c[1]) if c[0] != "git" else c[1]
+             for c in calls]
+    assert steps[:6] == ["scripts/refresh_skill_manifest.py", "scripts/verify_skill_bundle.py",
+                         "add", "commit", "tag", "push"]
+    commit = calls[3]
+    assert release.MANIFEST_PATH in commit and "VERSION" in commit
