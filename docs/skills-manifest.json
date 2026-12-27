@@ -11434,7 +11434,7 @@
       "source": "C:\\Users\\warit\\Desktop\\davinci-resolve-mcp\\.agents\\skills\\resolve-audio\\SKILL.md",
       "source_sha256": "3734a5f38e8c01063e37258bdb516676d5c2ec09096512075016e9767ea5e0fb",
       "kind": "editing_skill",
-      "sha256": "154afdc1a648db9a339d9ef693d684920d94297da61a4f1206f941c70115d2ca"
+      "sha256": "5c7f77976d678861e169dcdac03ad07008726f9f9353980e138b0bd0fb870589"
     },
     {
       "path": "skills/resolve-batch-export/SKILL.md",

@@ -1,7 +1,7 @@
 ---
 name: resolve-audio
 description: Audio and Fairlight work in the DaVinci Resolve MCP. Apply when setting audio properties, syncing audio, isolating voice, generating subtitles, balancing a rough mix, or measuring loudness. Routes to the live audio tools, the file-based mix and loudness tools, and the Fairlight kernel.
-version: 0.3.4
+version: 0.3.5
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -141,6 +141,14 @@ with remedies and are never auto-corrected — report them, do not paper over th
   speech-free pauses (one pause -15.9 LUFS). `OutputGain` read back 0.0 after the set
   and 2.0 on a later read (re-applied, it then held through a render at -14.0 LUFS): re-read it right before a render. Always confirm with a render. The leveler keys are
   "[Active Timeline Only]": on an inactive timeline they all read `False`; activate first.
+- **No limiter, hot VOD peaks (KT404 9:16 `-v2`, PONG34811-31, 2026-12-28).** Split A1
+  into contiguous source pieces and lower `AudioVolume` only on frames whose source
+  peak would pass about -1.8 dBTP; solve the trim offline with `ebur128` first
+  (the render came out ~0.9 LU quieter than the voice-only simulation). Result on
+  6 clips: -14.0 to -14.3 LUFS on four, -15.6/-15.8 on two that hit a 14 dB cut.
+  Fix the last over-ceiling frame by lowering only the SFX or A1 piece covering it.
+  Dialogue Leveler did not help (-20.3 LUFS / -4.2 dBTP, same PLR). ~100 A1 pieces
+  made each Deliver start take minutes; keep render loops resumable.
 - **SaveProject is slow on a large project.** On a ~100-timeline project in a
   Google Drive library, each activate + set + `SaveProject` took about 30-60 s.
   Windows showed Resolve as "Not responding" the whole time, but the log kept
