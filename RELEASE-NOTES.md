@@ -1,5 +1,106 @@
 # Changelog
 
+## v0.23.0 — เครื่องมือแนวตั้ง สำรองไทม์ไลน์ ตัดช่วงเงียบ และซับไทยฉบับร่าง
+
+### รายละเอียด
+- [ยืนยันแล้ว] ย้ายการจัดการแพ็กเกจและการรันเครื่องมือ Python มาใช้ `uv` (`pyproject.toml`, `uv.lock`, Python 3.12) บน `pc-server` ติดตั้งส่วนถอดเสียงได้และ PyTorch มองเห็นการ์ดจอ เทสต์ทั้งชุดผ่าน 614 รายการ ข้าม 35 ไม่มี fail
+- [ยืนยันด้วยเทสต์เท่านั้น] ทำภาพรวมคลิปไฮไลต์ผ่าน PyAV โดยยังถอยไปใช้ ffmpeg ได้ และกำหนดที่ติดตั้ง `davinci-resolve-mcp` แยกตามเครื่องด้วย `DAVINCI_RESOLVE_MCP_DIR`
+- [ยืนยันแล้ว] ตัดช่วงเงียบ: `tighten_silence.py` วางแผนได้บนเสียงจริง 2 คลิป (Katy404 ตัดได้ 2.8 จาก 84.9 วินาที ส่วน day42 ไม่พบช่วงเงียบ) ยังไม่มีคนฟังยืนยันจุดตัด และยังไม่ได้ลองไฟล์ดิบที่เงียบยาว
+- [ยืนยันแล้ว] ซับไทยเป็นเครื่องมือทำ **ฉบับร่าง** เท่านั้น ต้องมีคนฟังตรวจก่อนใช้: `thai_srt_pipeline.py` ให้ไฟล์ `.draft.srt` พร้อมรายการฟังซ้ำ `.draft.review.txt` ไม่แก้ถ้อยคำเอง และรายการตรวจจับจุดผิดได้ไม่ครบ
+- [ยืนยันแล้ว] ท่อนถอดเสียงที่น่าสงสัยจะถูกถอดซ้ำอัตโนมัติ ช่วงเดิมของ day42 ที่หาย 21 วินาทีกู้คำกลับมาได้ บางรอบยังมีช่วงที่กู้ไม่ได้ ซึ่งจะขึ้นในรายการตรวจ
+- [ยืนยันแล้ว] ข้อความอังกฤษในซับขึ้นรายการตรวจเสมอ เลือกตัดออกได้ด้วย `--drop-latin` (ผู้พูดอาจพูดอังกฤษจริง จึงไม่ตัดเอง)
+- [ยืนยันแล้ว] เพิ่มโหมดเร็ว `asr_words_th.py --fast` (turbo + int8_float16) ค่าเริ่มต้นคงเดิม วัดโหมดละ 1 รอบบน GTX 1650: 25/82 วินาที เทียบกับ 132/246 วินาที และใช้หน่วยความจำการ์ดจอน้อยกว่า แต่คลิปหนึ่งมีช่วงไม่มีคำ 16.2 วินาที เทียบกับ 6.5 วินาที ผลถอดเสียงต่างกันได้ทุกรอบ
+- [ยืนยันกับ Resolve แล้ว] ชุดทดสอบจริงบน Resolve Studio 21.2.0.6 ผ่านครบ 77 รายการ ไม่มี fail ใช้คลิปที่สร้างขึ้นและบทพูดจำลองในโปรเจกต์ `MCP_SMOKE_TEST` ไม่ได้เรนเดอร์ และยังไม่ได้ลองกับฟุตเทจจริงของช่อง
+- [ยืนยันกับ Resolve แล้ว] สร้างคลิปแนวตั้ง 9:16 เป็นชุดด้วย `highlight/vertical_batch.py` 3 แบบ (30/60 fps มีเสียงและไม่มีเสียง) ตรวจเฟรมจาก still และรันซ้ำไม่สร้างซ้ำ
+- [ยืนยันกับ Resolve แล้ว] แก้บั๊กที่พบจากการทดสอบจริง: ตั้ง frame rate ของไทม์ไลน์แนวตั้งไม่ได้เพราะส่งค่า `30.0` แทน `30`
+- [ยืนยันกับ Resolve แล้ว] สำรองและตรวจไทม์ไลน์ด้วย `timeline_verify.py` จับการเปลี่ยน Pan ได้
+- [ยืนยันกับ Resolve แล้ว] ตัดช่วงเงียบบนสำเนาไทม์ไลน์โดยต้นฉบับไม่เปลี่ยน และนำ SRT เข้าแทร็กซับ ข้อความกับเฟรมเริ่มตรง (ยังไม่ได้ตรวจสไตล์ซับ `mitr-short` และ SRT แบบหลายคลิป `--clips`)
+- [งานอื่นที่รวมอยู่ใน release นี้] `main` มีงานก่อนหน้างานนี้ตั้งแต่ v0.22.0 รวมอยู่ด้วย เช่น ใช้ Whisper ในเครื่องเป็นเส้นทางทำซับหลัก เพิ่มการตรวจรอยตัด อัปเดตสกิล pop-kinetic และ Thai subtitles แก้สคริปต์ไม่ให้เขียนทับไฟล์ผู้ใช้ และลบสกิล gif-search กับไฟล์ที่ไม่ได้ใช้ งานส่วนนี้ไม่ได้ตรวจซ้ำในรอบนี้นอกจากเทสต์ทั้งชุด รายชื่อสกิลและไฟล์ด้านล่างจึงมีมากกว่างานรอบนี้
+
+### Skill ที่อัปเดต
+- `agent-edite-skills-catalog` (แก้ไข): `SKILL.md`, `references/task-recipe-skills.md`, `references/thai-vtuber-skills.md`, `references/utility-tool-skills.md`, `scripts/inventory_skills.py`
+- `agent-skill-repo-release` (แก้ไข): `SKILL.md`
+- `gif-search` (ลบ): `SKILL.md`
+- `hermes-mcp-setup` (แก้ไข): `SKILL.md`, `scripts/verify_mcp_config.py`
+- `house-style` (แก้ไข): `SKILL.md`
+- `katy404-canva-thumbnails` (แก้ไข): `references/jpg-render-notes.md`
+- `katy404-day41-workflow` (แก้ไข): `SKILL.md`
+- `katy404-minecraft-editing` (แก้ไข): `SKILL.md`
+- `katy404-series-workflow` (แก้ไข): `SKILL.md`
+- `llm-wiki` (แก้ไข): `SKILL.md`
+- `long-video-highlight-clipping` (แก้ไข): `SKILL.md`, `templates/reviewer_brief.md`
+- `openbot-channel-task` (แก้ไข): `SKILL.md`
+- `pop-kinetic-chapter-gap` (แก้ไข): `SKILL.md`
+- `project-learning` (แก้ไข): `SKILL.md`
+- `resolve-batch-export` (แก้ไข): `SKILL.md`
+- `resolve-clip-editing` (แก้ไข): `SKILL.md`, `references/assembly-and-tightening.md`, `references/live-cut-operations.md`
+- `resolve-delivery` (แก้ไข): `SKILL.md`
+- `resolve-edit` (แก้ไข): `SKILL.md`
+- `resolve-highlight-batch-production` (แก้ไข): `SKILL.md`
+- `resolve-mcp` (แก้ไข): `SKILL.md`
+- `resolve-mitr-subtitle-presets` (แก้ไข): `SKILL.md`
+- `resolve-recon-readback` (แก้ไข): `SKILL.md`
+- `resolve-session` (แก้ไข): `SKILL.md`
+- `resolve-smart-edit` (แก้ไข): `SKILL.md`
+- `resolve-tighten-recording` (แก้ไข): `SKILL.md`
+- `resolve-trim-to-length` (แก้ไข): `SKILL.md`
+- `resolve-video-enrichment` (แก้ไข): `SKILL.md`, `references/asset-library-and-cues.md`, `references/horizontal-gif-placement.md`, `references/hyperframes-illustration-workflow.md`, `references/offline-media-repair.md`
+- `sfx-library-manager` (แก้ไข): `SKILL.md`
+- `subtitle-analyzer` (แก้ไข): `SKILL.md`
+- `talking-avatar-vertical-copy` (แก้ไข): `SKILL.md`
+- `thai-subtitles-resolve` (แก้ไข): `SKILL.md`, `references/ctc-retime-delivery.md`, `references/local-whisper-route.md`, `references/srt-insertion-and-presets.md`
+- `thai-vtuber-clip-team-pipeline` (แก้ไข): `SKILL.md`
+- `vertical-video-reframing` (แก้ไข): `SKILL.md`
+- `video-footage-review` (แก้ไข): `SKILL.md`, `references/whisper-transcription.md`
+- `vtuber-content-curriculum` (แก้ไข): `SKILL.md`, `references/audio-and-subtitles.md`, `references/intelligence-automation.md`, `references/platform-editing.md`, `references/quality-safety.md`, `references/video-production.md`, `references/visual-elements.md`
+- `vtuber-cover-source-video` (แก้ไข): `SKILL.md`, `scripts/character_free_bg.py`
+- `vtuber-thumbnail-layout` (แก้ไข): `SKILL.md`
+- `vtuber-thumbnail-qc` (แก้ไข): `SKILL.md`, `scripts/qc_previews.py`
+- `youtube-content` (แก้ไข): `SKILL.md`, `scripts/fetch_transcript.py`
+
+### ไฟล์ที่เปลี่ยน
+- แก้ไข `.codex/config.toml`
+- แก้ไข `.mcp.json`
+- เพิ่ม `.python-version`
+- แก้ไข `AGENTS.md`
+- แก้ไข `README.md`
+- ลบ `check_skills.py`
+- แก้ไข `docs/EDIT-WORKFLOW.md`
+- เพิ่ม `docs/MCP-PER-MACHINE-SETUP.md`
+- แก้ไข `docs/OPERATING-NOTES.md`
+- แก้ไข `docs/channels/laffy.md`
+- แก้ไข `docs/skills-manifest.json`
+- แก้ไข `docs/validation-report.json`
+- ลบ `out.txt`
+- เพิ่ม `pyproject.toml`
+- แก้ไข `roles/README.md`
+- แก้ไข `roles/producer-lead.md`
+- แก้ไข `roles/resolve-editor.md`
+- แก้ไข `scripts/INDEX.md`
+- แก้ไข `scripts/README.md`
+- แก้ไข `scripts/apply_vdo_preset.py`
+- ลบ `scripts/armigon_9x16_fractional_probe.py`
+- ลบ `scripts/armigon_9x16_snapshot.py`
+- แก้ไข `scripts/asr_words_th.py`
+- แก้ไข `scripts/backup_drp.py`
+- แก้ไข `scripts/build_wiki_graph.py`
+- แก้ไข `scripts/check_mcp_update.py`
+- แก้ไข `scripts/cleanup_and_rename_timelines.py`
+- แก้ไข `scripts/consolidate_project_media.py`
+- แก้ไข `scripts/cover_pairs.py`
+- เพิ่ม `scripts/ctc_align_srt.py`
+- แก้ไข `scripts/drt_add_native_subtitle.py`
+- แก้ไข `scripts/drt_set_subtitle_preset.py`
+- ลบ `scripts/fix_t3_9x16.py`
+- ลบ `scripts/focus_qc_all.py`
+- แก้ไข `scripts/highlight/contact_sheet.py`
+- ลบ `scripts/highlight/tools/make_timelines.py`
+- เพิ่ม `scripts/highlight/vertical_batch.py`
+- ลบ `scripts/inspect_t3.py`
+- ลบ `scripts/katy_9x16.py`
+- แก้ไข `scripts/load_subtitle_preset.py`
+- ... และอีก 124 ไฟล์ (ดู `git diff --name-status` ของ tag นี้)
+
 ## v0.22.0 — สกิลทำปกคู่ 16:9 และ 9:16 พร้อมปรับกฎและหน้าที่ทีมให้ตรงกัน
 
 ### รายละเอียด
