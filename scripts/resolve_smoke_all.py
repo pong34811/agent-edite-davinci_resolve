@@ -137,7 +137,7 @@ def run_edit_smoke(
 
             data = {"words": [{"w": w["word"], "s": w["start"], "e": w["end"], "seg": w["seg"]} for w in WORDS]}
             srt_text, report = tsp.build_thai_srt(data, keep_ranges={**plan, "keep": result["keep"]}, fps=FPS)
-            srt = folder / f"{run_id}.srt"
+            srt = folder / f"{run_id}.draft.srt"
             srt.write_text(srt_text, encoding="utf-8")
             checks.add("subtitles", "lint and review", 0,
                        len(report["lint_problems"]) + report["review_count"],

@@ -91,8 +91,9 @@ def test_cli_writes_srt_and_report(tmp_path: pathlib.Path):
 
     rc = tsp.main([str(asr_p), str(out_p), "--keep-ranges", str(keep_p), "--fps", "30"])
     assert rc == 0
+    out_p = tmp_path / "clip.draft.srt"
     assert out_p.exists()
-    rep = json.loads(out_p.with_suffix(".report.json").read_text(encoding="utf-8"))
+    rep = json.loads((tmp_path / "clip.draft.report.json").read_text(encoding="utf-8"))
     assert rep["cues"] == 1
     assert rep["lint_problems"] == []
     assert "00:00:00,500" in out_p.read_text(encoding="utf-8")
@@ -130,7 +131,7 @@ def test_one_srt_per_planned_vertical_clip(tmp_path: pathlib.Path):
     out = tmp_path / "srt"
     assert tsp.main([str(asr), str(out), "--clips", str(plan), "--fps", "60"]) == 0
     for name, text in (("a_01_9x16", "หนึ่ง"), ("b_02_9x16", "สอง")):
-        srt = (out / f"{name}.srt").read_text(encoding="utf-8")
+        srt = (out / f"{name}.draft.srt").read_text(encoding="utf-8")
         assert text in srt and "00:00:01,000 --> 00:00:01,500" in srt
 
 
@@ -205,3 +206,29 @@ def test_long_wordless_stretch_is_listed_even_without_a_suspect_segment():
     gaps = [(r["source_start_s"], r["source_end_s"]) for r in tsp.build_thai_srt(data)[1]["review"]
             if r["reason"] == "no_words_check_if_speech"]
     assert gaps == [(1.0, 9.0), (9.5, 20.0)]
+
+
+LATIN_WORDS = [("ครับ", 0.0, 0.5), ("leave", 0.6, 0.7), ("my", 0.7, 0.8), ("VTuber", 0.8, 1.2), ("ค่ะ", 1.3, 1.8)]
+
+
+def test_latin_text_is_kept_by_default_and_always_listed():
+    srt, report = tsp.build_thai_srt(_data(LATIN_WORDS))
+    assert "leave" in srt and report["status"] == "draft_needs_human_review"
+    assert [r["text"] for r in report["review"] if r["reason"] == "latin_text_confirm_by_ear"] == ["leave my VTuber"]
+
+
+def test_drop_latin_removes_only_unlisted_words_and_still_lists_them():
+    srt, report = tsp.build_thai_srt(_data(LATIN_WORDS), drop_latin=True, keep_latin=("vtuber",))
+    assert "leave" not in srt and "VTuber" in srt
+    reasons = {r["text"]: r["reason"] for r in report["review"] if r["reason"].startswith("latin")}
+    assert reasons == {"leave my": "latin_text_dropped_confirm_by_ear", "VTuber": "latin_text_confirm_by_ear"}
+
+
+def test_cli_marks_output_as_draft_and_writes_listen_list(tmp_path, capsys):
+    asr = tmp_path / "a.json"
+    asr.write_text(json.dumps(_data(LATIN_WORDS)), encoding="utf-8")
+    assert tsp.main([str(asr), str(tmp_path / "clip.srt")]) == 0
+    assert (tmp_path / "clip.draft.srt").exists() and not (tmp_path / "clip.srt").exists()
+    assert "leave my VTuber" in (tmp_path / "clip.draft.review.txt").read_text(encoding="utf-8")
+    assert "DRAFT, needs human review" in capsys.readouterr().out
+    assert tsp.draft_path(tmp_path / "clip.draft.srt").name == "clip.draft.srt"

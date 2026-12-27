@@ -27,6 +27,11 @@ Usage:
 Numbers, compounds and names given with `--term` / `--terms-file` stay in one cue, and
 cues too brief to read are merged with a neighbour. Misheard words are never corrected.
 
+THE OUTPUT IS A DRAFT that a person must check against the audio: the file is named
+`<name>.draft.srt`, with `<name>.draft.review.txt` listing what to listen to. Latin-script
+text is always listed (Whisper may invent English); `--drop-latin` removes it, except
+`--keep-latin` words, only when you choose to, because the speaker may really speak English.
+
 NOTE: Not yet imported into a running DaVinci Resolve session.
 """
 from __future__ import annotations
@@ -369,6 +374,8 @@ def build_thai_srt(
     min_word_prob: float = MIN_WORD_PROB,
     min_logprob: float = w2s.MIN_LOGPROB,
     terms: tuple[str, ...] = (),
+    drop_latin: bool = False,
+    keep_latin: tuple[str, ...] = (),
 ) -> tuple[str, dict[str, Any]]:
     """Convert timestamped ASR JSON -> (srt_text, report_dict) offline."""
     segments, raw_words = load_words_and_segments(data)
@@ -423,6 +430,28 @@ def build_thai_srt(
         reached = max(reached, end)
     mapped_words, straddling = map_words_to_keep_ranges(active_words, kept)
     review.extend(straddling)
+
+    allowed = {w.lower() for w in keep_latin}
+    kept_words: list[dict[str, Any]] = []
+    run_item: dict[str, Any] | None = None  # consecutive Latin words make one listen item
+    for w in mapped_words:
+        text = str(w["w"]).strip()
+        if not w2s.LATIN_WORD.search(text):
+            run_item = None
+            kept_words.append(w)
+            continue
+        dropped = drop_latin and text.lower() not in allowed
+        reason = "latin_text_dropped_confirm_by_ear" if dropped else "latin_text_confirm_by_ear"
+        if run_item and run_item["reason"] == reason and w["src_s"] - run_item["source_end_s"] < PAUSE_BREAK_S:
+            run_item["text"] += " " + text
+            run_item["source_end_s"] = round(w["src_e"], 3)
+        else:
+            run_item = {"source_start_s": round(w["src_s"], 3), "source_end_s": round(w["src_e"], 3),
+                        "text": text, "reason": reason}
+            review.append(run_item)
+        if not dropped:
+            kept_words.append(w)
+    mapped_words = kept_words
 
     # Group words into cues without crossing segment, range, pause, duration, or char limits.
     groups: list[list[dict[str, Any]]] = []
@@ -501,6 +530,7 @@ def build_thai_srt(
         for cue_idx, msg in caption_lint.lint(srt_text, max_chars=max_chars, max_seconds=max_seconds)
     ]
     report = {
+        "status": "draft_needs_human_review",
         "cues": len(rows),
         "fps": fps,
         "keep_ranges": [[s, e] for s, e in kept],
@@ -514,6 +544,36 @@ def build_thai_srt(
         "verified_on_resolve": False,
     }
     return srt_text, report
+
+
+def draft_path(path: pathlib.Path) -> pathlib.Path:
+    """`clip.srt` -> `clip.draft.srt`, so the file itself says it is unchecked."""
+    stem = path.stem if path.suffix.lower() == ".srt" else path.name
+    return path.with_name(stem.removesuffix(".draft") + ".draft.srt")
+
+
+def format_review(srt_text: str, review: list[dict[str, Any]]) -> str:
+    """Plain list of places to listen to, in source-audio order."""
+    cues = {index: (start, end) for index, start, end, _body in caption_lint.parse_srt(srt_text)}
+
+    def clock(seconds: float) -> str:
+        return f"{int(seconds // 60):02d}:{seconds % 60:04.1f}"
+
+    def at(item: dict[str, Any]) -> float:
+        return float(item.get("source_start_s") or 0.0)
+
+    lines = ["ฉบับร่าง: ต้องฟังตรวจก่อนใช้ รายการนี้ไม่รับประกันว่าจับจุดผิดได้ครบ",
+             "เวลาแรกคือเวลาในไฟล์เสียงต้นฉบับ (นาที:วินาที)", ""]
+    for item in sorted(review, key=at):
+        where = clock(at(item))
+        if item.get("source_end_s") is not None:
+            where += "-" + clock(float(item["source_end_s"]))
+        cue = str(item.get("cue", ""))
+        if cue in cues:
+            where += f" (ซับบรรทัด {cue} ที่ {clock(cues[cue][0])})"
+        what = str(item.get("word") or item.get("text") or "").replace("\n", "").strip()
+        lines.append(f"{where} | {item['reason']}" + (f" | {what}" if what else ""))
+    return "\n".join(lines) + "\n"
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -532,7 +592,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--min-logprob", type=float, default=w2s.MIN_LOGPROB)
     ap.add_argument("--term", action="append", default=[], help="Name/compound never split across cues; repeatable")
     ap.add_argument("--terms-file", type=pathlib.Path, help="UTF-8 file, one term per line")
+    ap.add_argument("--drop-latin", action="store_true",
+                    help="Remove Latin-script words (still listed); not for speakers who use real English")
+    ap.add_argument("--keep-latin", action="append", default=[], help="With --drop-latin: real word to keep")
     args = ap.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="replace")  # Thai on a non-Thai console must not crash
     terms = list(args.term)
     if args.terms_file:
         terms += [t.strip() for t in args.terms_file.read_text(encoding="utf-8-sig").splitlines() if t.strip()]
@@ -541,18 +606,23 @@ def main(argv: list[str] | None = None) -> int:
     options = dict(
         fps=args.fps, max_chars=args.max_chars, max_seconds=args.max_seconds, max_cps=args.max_cps,
         min_word_prob=args.min_word_prob, min_logprob=args.min_logprob, terms=tuple(terms),
+        drop_latin=args.drop_latin, keep_latin=tuple(args.keep_latin),
     )
 
     def write(out_srt: pathlib.Path, keep: Any, report_path: pathlib.Path | None = None) -> None:
         srt_text, report = build_thai_srt(data=data, keep_ranges=keep, **options)
+        out_srt = draft_path(out_srt)
         out_srt.parent.mkdir(parents=True, exist_ok=True)
         out_srt.write_text(srt_text, encoding="utf-8")
         report_path = report_path or out_srt.with_suffix(".report.json")
         report_path.parent.mkdir(parents=True, exist_ok=True)
         report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        listen = out_srt.with_suffix(".review.txt")
+        listen.write_text(format_review(srt_text, report["review"]), encoding="utf-8")
         print(
-            f"{out_srt.name}: {report['cues']} cue(s), {report['review_count']} review item(s), "
-            f"{len(report['lint_problems'])} lint problem(s)"
+            f"DRAFT, needs human review: {out_srt.name}: {report['cues']} cue(s), "
+            f"{report['review_count']} review item(s), {len(report['lint_problems'])} lint problem(s); "
+            f"listen list: {listen.name}"
         )
 
     if args.clips:

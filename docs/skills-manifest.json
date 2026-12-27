@@ -2015,7 +2015,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "c6b4586324dfef4353ef6a42217b032ca687864ce7e31d62770a403c6b310690"
+      "sha256": "3052b9c07654269567ff1e951dbfd15cf99860aa81e2e54bd69714d15310833a"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -4115,7 +4115,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "fa27eb8862934d0422e1b9e32a306b2f812451b38d2576714b3115b88cc7b7b2"
+      "sha256": "9d943941da0dd46a71a98001616833545d930d6dfb5f0afb126c9ec4d9e0c6c2"
     },
     {
       "path": "scripts/README.md",
@@ -4235,7 +4235,7 @@
       "path": "scripts/asr_words_th.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "60bb29b7533033f3b9e3e63feb37f16d0985ad944cca5019914260d853f9a7fb"
+      "sha256": "9354db0a1e100852dcae0a10bd78ac692226fefb4cf51e72db12a1c5efc6a857"
     },
     {
       "path": "scripts/backup_drp.py",
@@ -4909,7 +4909,7 @@
       "path": "scripts/resolve_smoke_all.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "f790fa25362e21f38758214dbb5089ff4dc0a674b575235873f5748b00a88fd9"
+      "sha256": "7115e5c0989211a134c3c895340e53acd07d8bced2801531853373bcd0682830"
     },
     {
       "path": "scripts/retune_vtuber_zoom.py",
@@ -4999,7 +4999,7 @@
       "path": "scripts/thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "cb6852b4f6456994a391b94ad571f50c48ac1468d438b5a5a34cf1bc45324b99"
+      "sha256": "1ea6c2d0130bd2117aaa6b41238643f5e86ce9f4020e3a88509a832e55355df9"
     },
     {
       "path": "scripts/tighten_silence.py",
@@ -12978,7 +12978,7 @@
       "source_sha256": "13a8673442d604f220e61c0681bfcf5a370be131cd623295e1313385a2a8a49b",
       "kind": "editing_skill",
       "local_amendment": "House-style 1.5s cue cap; bare SRT payload; conservative structural mutation pacing; native-only migration reference; current-state readback and explicit style/SQL scope.",
-      "sha256": "71bbbcebde09834445bbdf85786cbda9200812cfc91b8c764d4848b6bfbd080a"
+      "sha256": "0fa57b3c04240b95a0b5f65691e8a4ba8815b8befd2fbac6e0aebd2514147ada"
     },
     {
       "path": "skills/thai-subtitles-resolve/references/ctc-retime-delivery.md",
@@ -13628,7 +13628,7 @@
       "path": "tests/test_asr_retry.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "bc08525fecfa306daa3d91eb6c3204e1b9868ab9395e6b99cabcef1319a5bdcd"
+      "sha256": "705ac5b4bc6943fd19e084b0033b3544f76030ab33ffb1ee53871c2415bb18a4"
     },
     {
       "path": "tests/test_asr_words_th.py",
@@ -14030,7 +14030,7 @@
       "path": "tests/test_thai_srt_pipeline.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "79efd1095cfbccf64cd25f46e50ea087f59f5d188fee5c18175d08a96765144b"
+      "sha256": "c8b7b3e3f064d17bf0d02ee44ccc1b78ee2fc62fa604af6418d9ca8c85a172e0"
     },
     {
       "path": "tests/test_tighten_silence.py",

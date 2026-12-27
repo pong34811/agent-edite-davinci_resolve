@@ -102,7 +102,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`resolve-tighten-recording`](skills/resolve-tighten-recording/SKILL.md) | 0.5.0 | ตัด dead air จากคลิปยาว และสร้าง variant |
 | [`resolve-edit`](skills/resolve-edit/SKILL.md) | 0.3.3 | ตัด ย้าย คัดลอกช่วง ปรับ pacing และโครงสร้างไทม์ไลน์ |
 | [`resolve-audio`](skills/resolve-audio/SKILL.md) | 0.3.4 | Fairlight การมิกซ์ การถอดเสียง และขอบเขต API |
-| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.6.2 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
+| [`thai-subtitles-resolve`](skills/thai-subtitles-resolve/SKILL.md) | 0.6.3 | ถอดเสียงไทย ใส่ SRT ลง Subtitle track จัดฟอนต์ด้วย preset และตรวจ readback |
 | [`thai-proofread`](skills/thai-proofread/SKILL.md) | 0.3.0 | ตรวจคำผิดและการสะกดภาษาไทยก่อนนำเข้าซับ |
 | [`resolve-video-enrichment`](skills/resolve-video-enrichment/SKILL.md) | 0.2.7 | จังหวะมุก/ซับ/เสียง เติม SFX/BGM/GIF จัดเฟรม และวัดผล YouTube |
 | [`resolve-fusion`](skills/resolve-fusion/SKILL.md) | 0.3.2 | Fusion composition / Transform / title / VFX |

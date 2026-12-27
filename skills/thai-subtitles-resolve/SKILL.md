@@ -1,7 +1,7 @@
 ---
 name: thai-subtitles-resolve
 description: Transcribe locally, insert, style, and CTC-sync Thai subtitles in Resolve.
-version: 0.6.2
+version: 0.6.3
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -101,6 +101,20 @@ are in `references/local-whisper-route.md`: read it before the first run.
    import only `final.srt`. Read back with `scripts/verify_srt_on_timeline.py`.
 
 Report the flags you accepted and why, and say whether anyone listened. Lint and readback do not prove the words.
+
+## One-command DRAFT for cut clips (`scripts/thai_srt_pipeline.py`)
+
+A drafting aid, not a delivery route: its output is unchecked and a person must listen before it is used
+(user decision 2026-12-27). It writes `<name>.draft.srt` and `<name>.draft.review.txt` (places to listen to).
+Tell the user it is a draft and hand over the listen list; the list does not catch every error.
+
+- Input: the JSON from `asr_words_th.py`. `--term`/`--terms-file` keep names on one cue.
+- English is always listed. `--drop-latin --keep-latin VTuber` removes it; use only when the speaker is
+  not really speaking English.
+- `asr_words_th.py --fast` (turbo + int8_float16) is for quick passes such as finding highlights, not for the
+  transcript of a delivered subtitle. Measured once per mode on two clips on a GTX 1650: 25/82 s against
+  132/246 s for the default, but 16.2 s against 6.5 s without words on one clip. Output varies between runs.
+- Measured draft quality: one 85 s clip had 79 review items for 80 cues (large-v3).
 
 ## Verified end-to-end route (Resolve Studio 21.1.0.17, 60 fps, 16:9)
 

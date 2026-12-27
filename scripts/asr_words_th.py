@@ -4,10 +4,15 @@ Writes <out>.json: segments + per-word spans built per thai-subtitles-resolve §
 join Whisper tokens, spread time across characters, tokenize with pythainlp newmm,
 drop foreign-script glyphs together with their time span.
 
-Usage: python scripts/asr_words_th.py <wav> <out.json> [--model large-v3-turbo]
+Usage: python scripts/asr_words_th.py <wav> <out.json> [--fast] [--model large-v3-turbo]
        [--compute-type int8_float16]   less GPU memory (about half of float16)
        [--window 40 52 --window 70 80 --beam-size 8 --no-vad]   re-transcribe only these
        ranges in one model load; times stay absolute
+
+--fast = large-v3-turbo + int8_float16 (the default is turbo + float16). Measured once per
+mode on two clips (GTX 1650 4 GB, model load excluded): 25 s vs 132 s and 82 s vs 246 s,
+1.8 vs 2.6 GB VRAM, but 16.2 s vs 6.5 s without words on one clip. One run each and output
+varies between runs, so treat these as indications, not accuracy figures.
 
 A segment that looks hallucinated (low avg_logprob or long repetition) is transcribed
 again on its own without VAD and merged back; `retries` in the output lists every such
@@ -27,6 +32,8 @@ if __package__ in (None, ""):
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scripts.words_to_short_srt import suspect_segment  # noqa: E402
 
+DEFAULT_MODEL, DEFAULT_COMPUTE = "large-v3-turbo", "float16"
+FAST_MODEL, FAST_COMPUTE = "large-v3-turbo", "int8_float16"
 RETRY_PAD_S = 0.5
 RETRY_GAP_S = 3.0  # a longer wordless stretch inside a retried range is reported
 
@@ -209,21 +216,33 @@ def retry_suspects(segments, run):
     return [{**s, "id": i} for i, s in enumerate(out)], log
 
 
-def main(argv=None):
+def parse_args(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("wav")
     ap.add_argument("out")
-    ap.add_argument("--model", default="large-v3-turbo")
+    ap.add_argument("--model", help="default %s" % DEFAULT_MODEL)
+    ap.add_argument("--fast", action="store_true",
+                    help="turbo + int8_float16: several times faster and less VRAM, but more speech was "
+                         "missing on one of two test clips (one run each); for finding highlights")
     ap.add_argument("--no-vad", action="store_true",
                     help="decode the whole file; use when VAD drops real speech (quiet or music-covered talk)")
     ap.add_argument("--vad-silence-ms", type=int, default=400)
     ap.add_argument("--device", choices=("cuda", "cpu"), default="cuda",
                     help="cpu runs int8; use it when a game or OBS holds the GPU memory")
-    ap.add_argument("--compute-type", default="float16", help="CUDA only: float16 or int8_float16")
+    ap.add_argument("--compute-type", help="CUDA only: float16 (default) or int8_float16")
     ap.add_argument("--beam-size", type=int, default=5)
     ap.add_argument("--window", type=float, nargs=2, metavar=("START", "END"), action="append",
                     help="transcribe only this range in seconds; repeat for more ranges")
     args = ap.parse_args(argv)
+    if args.fast and (args.model or args.compute_type):
+        ap.error("--fast already sets --model and --compute-type")
+    args.model = args.model or (FAST_MODEL if args.fast else DEFAULT_MODEL)
+    args.compute_type = args.compute_type or (FAST_COMPUTE if args.fast else DEFAULT_COMPUTE)
+    return args
+
+
+def main(argv=None):
+    args = parse_args(argv)
     audio = load_audio(args.wav)
     parts = [cut_window(audio, w) for w in args.window or [None]]
     began = time.monotonic()

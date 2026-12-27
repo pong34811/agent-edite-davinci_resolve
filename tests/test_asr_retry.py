@@ -1,6 +1,8 @@
 """Offline tests for the automatic re-transcription of suspect segments."""
 from __future__ import annotations
 
+import pytest
+
 from scripts import asr_words_th as asr
 
 
@@ -43,3 +45,11 @@ def test_normal_and_stock_phrase_segments_are_not_retried():
 
     segs, log = asr.retry_suspects([_seg(0, 3), _seg(3, 6, "ขอบคุณที่รับชม")], run)
     assert log == [] and len(segs) == 2
+
+
+def test_fast_flag_selects_int8_and_default_is_unchanged():
+    plain, fast = asr.parse_args(["a.wav", "o.json"]), asr.parse_args(["a.wav", "o.json", "--fast"])
+    assert (plain.model, plain.compute_type) == ("large-v3-turbo", "float16")
+    assert (fast.model, fast.compute_type) == ("large-v3-turbo", "int8_float16")
+    with pytest.raises(SystemExit):
+        asr.parse_args(["a.wav", "o.json", "--fast", "--model", "large-v3"])
