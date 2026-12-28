@@ -47,7 +47,7 @@ def test_other_job_folder_is_only_a_maybe_and_bad_container_is_an_error(tmp_path
     (work / "job").mkdir(parents=True)
     (work / "job" / "a.wav").write_bytes(b"a")
     drt = container(tmp_path, "X:/ep2/_work/job/a.wav")
-    bad = tmp_path / "bad.db"
+    bad = tmp_path / "Project.db"
     bad.write_bytes(b"not a database" * 100)
     result = work_refs.scan([work], [drt, bad])
     assert result["containers"] == {}
