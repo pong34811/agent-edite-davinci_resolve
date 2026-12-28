@@ -2045,7 +2045,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "3673d461d27a896b50462ba33c58dfac95277a918b910643436c89c108a92ad0"
+      "sha256": "e090b7bdd615ea75379591bd4df43fb38c4d4cab74a1039f9e87f9db87dbb85f"
     },
     {
       "path": "docs/README.md",
@@ -8415,7 +8415,7 @@
       "path": "skills/katy404-canva-thumbnails/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "ba8c516575681aed1059b1837a96c2e721159706d3bf42da8291d1d5eba21020"
+      "sha256": "41f998ff59793104ebcf46433381b7a943fc4e8eddad66cf377795ecb5fd902e"
     },
     {
       "path": "skills/katy404-canva-thumbnails/agents/openai.yaml",
