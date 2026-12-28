@@ -58,3 +58,24 @@ def test_custom_vertical_suffix_and_cover_pattern():
 def test_default_cover_file_is_timeline_name():
     assert cover_file_for("A-vdo_9x16") == "A-vdo_9x16.jpg"
 
+
+
+class _Project:
+    def __init__(self):
+        self.loads = 0
+
+    def LoadRenderPreset(self, name):
+        self.loads += 1
+        return True
+
+
+@pytest.mark.parametrize("once, expected", [(False, 3), (True, 2)])
+def test_preset_once_loads_once_per_connection(monkeypatch, once, expected):
+    import scripts.p2_export_final as export
+
+    monkeypatch.setattr(export, "PRESET_ONCE", once)
+    monkeypatch.setattr(export, "_PRESET_LOADED_ON", None)
+    project, first, reconnected = _Project(), object(), object()
+    for connection in (first, first, reconnected):
+        assert export.load_preset(connection, project)
+    assert project.loads == expected

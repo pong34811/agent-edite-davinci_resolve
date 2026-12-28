@@ -1,7 +1,7 @@
 ---
 name: resolve-batch-export
 description: Use when batch-exporting Resolve timelines with a preset.
-version: 0.1.2
+version: 0.1.3
 platforms: [windows]
 ---
 
@@ -63,6 +63,14 @@ Never judge by filename: a same-named reserve project is common. Follow `referen
 read-only proofs, strongest first, starting with `GetRenderJobList()` of every candidate project).
 
 ## Traps
+- **Project library on Google Drive makes queueing crawl** (KT404 Highlights 2026-11, 112 timelines,
+  PONG34811-31, 2026-12-28): `AddRenderJob` took 97-224 s per job while Resolve did about 1 GB of 4 KB
+  reads with almost no network traffic. Offline-syncing the source media did not help. After the owner
+  approved a `.drp` copy into `Local Database` it took 3-47 s per job (112 jobs in 30 min). Time the first
+  3 jobs; if slow, ask before moving libraries, keep the Drive project as backup, compare every timeline's
+  item signature after import, and tell the owner that later edits belong to the local copy.
+- After such a copy the same project name exists in two libraries: check `GetCurrentDatabase()` before
+  any write, including after `resolve_recover.py`.
 - Interrupting a running batch (the user says stop, or you spot a wrong setting): kill the process, then clean up
   BEFORE re-running. Read the queue, `DeleteRenderJob` only the ids you created, delete every `__cover_tmp` timeline
   you made (~1.4s sleep each), delete the partial outputs already written, `SaveProject()`, and confirm

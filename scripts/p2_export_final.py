@@ -12,8 +12,11 @@ the original name). Starts ONLY the jobs it creates (the project queue holds old
 Run from repo root (dry-run by default):
   python -m scripts.p2_export_final [--project NAME] [--covers DIR] [--out DIR] [--preset NAME] [--require-cover]
                                     [--apply] [--only "out_name,out_name"] [--limit N] [--verify]
-                                    [--prepend-cover-frames N] [--chunk N]
+                                    [--prepend-cover-frames N] [--chunk N] [--preset-once]
 
+`--preset-once` loads the render preset once per Resolve connection instead of before every job: on a project with
+hundreds of saved presets one `LoadRenderPreset` took 267 s. Every job still sets target, name, size, fps and burn-in,
+and every output is still verified.
 `--chunk N` (default 1) renders N clips at a time and writes progress after each chunk, so a
 crash/close costs at most one chunk and a rerun resumes from `done.jsonl`. Before every chunk the
 script checks that Resolve still answers and that the render folder is still mounted; if either is
@@ -61,6 +64,8 @@ SUBTITLE_BURN_IN = {"ExportSubtitle": True, "SubtitleFormat": "BurnIn"}
 
 BAD_GIF = "Anime - Shocked Reaction.gif"
 GIF_TRIM = 5
+PRESET_ONCE = False
+_PRESET_LOADED_ON = None  # the Resolve connection that already holds PRESET (--preset-once)
 
 
 def _bad_gifs(tl):
@@ -338,7 +343,7 @@ def state_dir(render_dir, project):
 
 
 def main():
-    global VDO, PROJECT, PRESET, OUT, VERTICAL_SUFFIX, COVER_PATTERN, COVER_BIN
+    global VDO, PROJECT, PRESET, OUT, VERTICAL_SUFFIX, COVER_PATTERN, COVER_BIN, PRESET_ONCE
     argv = sys.argv[1:]
     covers = _arg(argv, "--covers", VDO)  # folder holding the cover jpgs
     VDO = _arg(argv, "--out", covers)  # render destination (default: same folder as the covers)
@@ -347,6 +352,7 @@ def main():
     VERTICAL_SUFFIX = _arg(argv, "--vertical-suffix", VERTICAL_SUFFIX)
     COVER_PATTERN = _arg(argv, "--cover-pattern", COVER_PATTERN)
     COVER_BIN = _arg(argv, "--cover-bin", COVER_BIN)
+    PRESET_ONCE = "--preset-once" in argv
     OUT = state_dir(VDO, PROJECT)
     if "--verify" in argv:
         sys.exit(0 if verify(OUT / "jobs.json", covers) else 1)
@@ -414,6 +420,17 @@ def ensure_alive(r, pm, project, out_dir=None):
         r = connect_resolve()
         pm = r.GetProjectManager() if r else None
     raise RuntimeError(f"Resolve did not come back for {project!r}")
+
+
+def load_preset(r, project):
+    """LoadRenderPreset, skipped under --preset-once when this connection already loaded it."""
+    global _PRESET_LOADED_ON
+    if PRESET_ONCE and _PRESET_LOADED_ON is r:
+        return True
+    ok = project.LoadRenderPreset(PRESET)
+    if ok:
+        _PRESET_LOADED_ON = r
+    return ok
 
 
 def _render_chunk(r, pm, p, mp, batch, pool_covers, prepend, record, jobs_file, done, covers):
@@ -484,7 +501,7 @@ def _render_chunk(r, pm, p, mp, batch, pool_covers, prepend, record, jobs_file, 
                     time.sleep(GAP * (k + 1))
                 raise AssertionError(f"{what} failed {j['out_name']}: {last}")
 
-            assert _retry(lambda: p.LoadRenderPreset(PRESET), "LoadRenderPreset")
+            assert _retry(lambda: load_preset(r, p), "LoadRenderPreset")
             assert _retry(lambda: p.SetRenderSettings({"SelectAllFrames": True, "TargetDir": VDO, "CustomName": j["out_name"],
                                                        "FormatWidth": 1080 if j["vertical"] else 1920,
                                                        "FormatHeight": 1920 if j["vertical"] else 1080,
