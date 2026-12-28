@@ -1,7 +1,7 @@
 ---
 name: katy404-clip-cover-template
 description: ใช้เมื่อต้องทำปกคลิปของช่อง KATY404 จากคลิปที่ export แล้ว (แนวนอน 1920×1080 และแนวตั้ง 1080×1920) เป็นไฟล์ JPG ตาม template V3 ที่ผู้ใช้อนุมัติ โดยเฉพาะงานหลายคลิป ("ทำปกคลิป", "ใช้ template ปก V3")
-version: 0.1.0
+version: 0.1.1
 ---
 
 # KATY404 Clip Cover Template (V3)
@@ -18,14 +18,14 @@ Template ที่ผู้ใช้อนุมัติใน PONG34811-32 (20
 2. **เขียนข้อความ** 2 บรรทัดสั้น ๆ จากสิ่งที่พูดหรือเห็นจริง ห้ามแต่งเหตุการณ์ ถ้าอาศัยถอดเสียงอัตโนมัติอย่างเดียว ให้บอกผู้ใช้
 3. **เลือกเฟรม** จากคลิปเอง (เฟรมที่สว่าง คม เห็นเหตุการณ์) ถ้าคลิป export เป็นจอดำ ให้แจ้งผู้ใช้ และใช้ `"frame": "burst"` ห้ามเอาภาพจากคลิปอื่นมาแทน
 4. **เบลอข้อมูลส่วนตัว** เปิดเฟรมต้นทางเต็มขนาด (ภาพย่อมองไม่เห็นชื่อสีจาง) แล้วใส่กรอบ `redact` ให้ชื่อผู้เล่น แชต รายชื่อเพื่อนในล็อบบี้ และชื่อบัญชีในเกมที่ไม่ใช่ชื่อช่อง จากนั้นตั้ง `privacy_checked` เป็น `true` เปลี่ยนเฟรมเมื่อใด ต้องหาพิกัดใหม่
-5. **ทำตัวอย่าง 2–4 คลิปให้ผู้ใช้ดูก่อน** (`--only ... --out <_work>/samples`) รออนุมัติแล้วจึงทำทั้งชุด
+5. **ทำตัวอย่าง 2–4 คลิปให้ผู้ใช้ดูก่อน** (`--only ... --out %LOCALAPPDATA%/Temp/agent-edite/<job>/samples`) รออนุมัติแล้วจึงทำทั้งชุด
 6. **Render** ลงโฟลเดอร์ `vdo` ข้างคลิป
 7. **เปิดดูทุกใบ** ทั้งสองแนว: ข้อความไม่ล้นไม่ทับหน้า ไม่มีแถบดำ ไม่มีชื่อหลุด ตัวละครไม่ขาด ไม่มี avatar บนสตรีมโผล่ซ้อน
 
 ## คำสั่ง
 
 ```bash
-uv run --with pillow --with opencv-python-headless python scripts/katy404_clip_covers.py "<footage>/_work/<job>/covers.json" --only "<ชื่อคลิป>" --out "<footage>/_work/<job>/samples"
+uv run --with pillow --with opencv-python-headless python scripts/katy404_clip_covers.py "<footage>/_work/<job>/covers.json" --only "<ชื่อคลิป>" --out "$LOCALAPPDATA/Temp/agent-edite/<job>/samples"
 uv run --with pillow --with opencv-python-headless python scripts/katy404_clip_covers.py "<footage>/_work/<job>/covers.json"
 ```
 
@@ -33,7 +33,7 @@ Job file อยู่ใน `<footage>/_work/<job>/` path แบบ relative น
 
 ```json
 {
-  "font": "G:/My Drive/Projects/Katy404/2026-11/_work/2026-11/covers/Mitr-Bold.ttf",
+  "font": "G:/My Drive/Projects/Katy404/fonts/Mitr-Bold.ttf",
   "character_dir": "G:/My Drive/Projects/Katy404/1.picture",
   "out_dir": "G:/My Drive/Projects/Katy404/2026-11/vdo",
   "suffix": "_cover",
@@ -59,6 +59,8 @@ Job file อยู่ใน `<footage>/_work/<job>/` path แบบ relative น
 
 Pose: `soft heart hh q48 q49 pq hl hlt angry peace cheek neutral shade laughsh sq sqs money happy pout shock wink winkp` เลือกให้สีหน้าตรงกับเหตุการณ์ ไฟล์คือ `katy404_*.png` ใน `character_dir` ใช้ตามต้นฉบับ ไม่วาดใหม่
 
+ชุดปก 2026-11 ที่อนุมัติแล้ว (56 คลิป) เก็บค่าครบไว้ที่ [references/jobs/2026-11-v3.json](references/jobs/2026-11-v3.json) ดึงเฟรมจาก livestream ต้นทาง จึง render ซ้ำได้โดยไม่ต้องเก็บภาพไว้ (ใช้ `--out` ชี้โฟลเดอร์ชั่วคราว)
+
 ## ค่าของ template
 
 | ส่วน | แนวนอน 1920×1080 | แนวตั้ง 1080×1920 |
@@ -79,3 +81,7 @@ Pose: `soft heart hh q48 q49 pq hl hlt angry peace cheek neutral shade laughsh s
 - ภาพเกมสว่างและคม ไม่มีแถบดำ
 - ข้อความสั้นและตรงกับคลิป หลีกเลี่ยงคำหยาบจนกว่าผู้ใช้จะยืนยัน
 - ท่าใหม่ที่ไม่อยู่ในรายการ ต้องวัดจุดกลางหน้า ระดับตา และความกว้างผม บนภาพที่ครอป alpha แล้วย่อกว้าง 400px แล้วเพิ่มใน `POSES`
+
+## ไฟล์ชั่วคราว
+
+ไฟล์ชั่วคราวที่สร้างใหม่ได้ (เฟรม, QC still, render ทดลอง, preview, เสียงวิเคราะห์) ไม่เก็บใน `_work` บน Drive: ใช้โฟลเดอร์ชั่วคราวในเครื่องและลบเมื่องานผ่านการตรวจ ตาม `resolve-project-media-storage` หัวข้อ Throwaway files

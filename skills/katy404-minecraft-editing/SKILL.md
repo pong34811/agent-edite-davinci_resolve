@@ -1,7 +1,7 @@
 ---
 name: katy404-minecraft-editing
 description: ใช้เมื่อตัดต่อคลิปเกม Minecraft ช่อง KATY404 (ซีรีส์ "ปลูกข้าวจนกว่าจะ 10K ผู้ติดตาม") ทั้ง 16:9 Clean Master และ 9:16 Shorts/TikTok ใน DaVinci Resolve — ครอบคลุมการจัดโครงสร้างแทร็ก, ค่า Geometry/Scale, Preset ซับไตเติล Mitr, การวาง Focus Zoom, กลยุทธ์การตัดต่อเพิ่มยอดวิว/Retention, และการแก้ Bug/Trap ทางเทคนิค (DRT XML In-offset, Live DRT Preset patch, Loudness -13.2 LUFS)
-version: 0.5.6
+version: 0.5.7
 author: Warit (pong34811), Hermes Agent
 license: MIT
 platforms: [windows]
@@ -369,3 +369,6 @@ user-invocable: true
   - ตัวเลขสำคัญ (`44`, `10,000`, `2,430`, `เทค 2`) ให้ cross-check ข้าม 3 โมเดล (`large-v3`, `medium`, `large-v3-turbo`) แต่ยังคงสถานะ `ear-check` จนกว่าคนจะฟังยืนยัน
   - ใน FFmpeg Pass 2 `loudnorm` (`-c:v copy`) ต้องระบุ `-c:a aac -ar 48000` เสมอ (Day 44 16:9 ที่ไม่ใส่ `-ar 48000` ออกเป็น `96 kHz`) — เป็นบันทึกขั้นตอนเดิมของ Day 44 ดูหมายเหตุ superseded ที่ §11.3/§12.3
 
+## ไฟล์ชั่วคราว
+
+ไฟล์ชั่วคราวที่สร้างใหม่ได้ (เฟรม, QC still, render ทดลอง, preview, เสียงวิเคราะห์) ไม่เก็บใน `_work` บน Drive: ใช้โฟลเดอร์ชั่วคราวในเครื่องและลบเมื่องานผ่านการตรวจ ตาม `resolve-project-media-storage` หัวข้อ Throwaway files

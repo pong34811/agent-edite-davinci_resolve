@@ -2018,7 +2018,7 @@
       "path": "AGENTS.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "973326a22e5985dba6f8ff0b4e4f51ff94cecfdc1170091f85834796ad426ce3"
+      "sha256": "a751129858cbe85d1f88c2542051a83c110937d68dca859a879d0c0779232864"
     },
     {
       "path": "README.md",
@@ -4124,7 +4124,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "26038ae28999488ec511ae2c7605d44292ba83c6f84386991545f5479cec3ddc"
+      "sha256": "1591569a91b355b6ce0c253d59c3cac8e1847b2c88aeb8bc352179003e02f5ea"
     },
     {
       "path": "scripts/README.md",
@@ -4678,7 +4678,7 @@
       "path": "scripts/katy404_clip_covers.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "1c573361f5aa33ba834f2d0262b09a961061acdb48cbeb26c1dffa7611ccc933"
+      "sha256": "3cd3019102164fcb1c6dac2a7f75e907da1d82adc2309fb2a8294dd60f4cc2f2"
     },
     {
       "path": "scripts/load_subtitle_preset.py",
@@ -5075,6 +5075,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "7324c72be8ce519afbf308cb53289223fb11b0dc55cd584d08497353a4f09550"
+    },
+    {
+      "path": "scripts/work_refs.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "995f702bc77c2af338ef53f845ef946fbd512b372faf32af4b59e50869124afe"
     },
     {
       "path": "scripts/zoom_variant_stills.py",
@@ -6352,7 +6358,7 @@
       "path": "skills/highlight/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "b5344b3bd484260aa0cf3716e4b1137c52126ebeaedc7700a3afc3151296186a"
+      "sha256": "1902308dd57c493419684df5242462ce1cd4cbd6921e6b650ec4ba0f6607d382"
     },
     {
       "path": "skills/highlight/references/qc-retro-per-game.md",
@@ -8424,7 +8430,7 @@
       "path": "skills/katy404-bunny-girl-vertical/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "71cf3187aea8dcfc25581207a79e079c73d67adb6b3b75be535b06fddab1deef"
+      "sha256": "e7877b69d76f5a92f9a0a2355c0e6059cd020f6ad5cf34be8e77bd2694293436"
     },
     {
       "path": "skills/katy404-canva-thumbnails/SKILL.md",
@@ -8496,7 +8502,13 @@
       "path": "skills/katy404-clip-cover-template/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "6021fa7ff61cbeb285aecde1c14d062e28214f135c40f9aab347d892704b33e9"
+      "sha256": "c97dc0e62ab702a6615d72fafae02c9d862d5ea30969b8e387dabdb727146bbc"
+    },
+    {
+      "path": "skills/katy404-clip-cover-template/references/jobs/2026-11-v3.json",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "57c27de95bf4de587ff02e945eb7f69755a4f51f724c6374c4ab9bee0ceab03c"
     },
     {
       "path": "skills/katy404-clip-cover-template/references/previews/sample_16x9.jpg",
@@ -8514,19 +8526,19 @@
       "path": "skills/katy404-day41-workflow/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "7197d519b5c6f6e40c5e8dcda68f371613d1e05f5b25bad86b3dc94c6c000d51"
+      "sha256": "7fd8a949e3c72059e7da6c429fa97ca759824d73cc5009c97e819823b94a3c98"
     },
     {
       "path": "skills/katy404-minecraft-editing/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "d7c072ff44c3940fb86ba52c03dd70c5ac6413cca3aa5e3c2a0ddf3fa8bc6661"
+      "sha256": "c588bdbec1a4b34c97a36229951bc65094cc488727ba7184f888e33b054be2e7"
     },
     {
       "path": "skills/katy404-series-workflow/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "f1074287f6223b7ac4dc6f7e458c90b10cdc3a7a1bd73bf9f35b00a076fe7829"
+      "sha256": "120e6243c8e6f9b3152665514162752b997334a79241ec7cd4334f4b12f0b877"
     },
     {
       "path": "skills/kinetic-typography/README.md",
@@ -11620,7 +11632,7 @@
       "path": "skills/resolve-project-media-storage/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "eae99961551afce1fb395bde3451960bfee38d69c64769c64fe750b8dd8f27a2"
+      "sha256": "806a02be83c0f518be5dd6dc1ea360e175b32f54330d9e89532b8b987e1641f9"
     },
     {
       "path": "skills/resolve-recon-readback/SKILL.md",
@@ -14118,6 +14130,12 @@
       "source": "project-authored",
       "kind": "integration_or_validation",
       "sha256": "3208a775f1a2e7b993c230fb14db53d4f08cc2930683c43df86338bfb44ebcf7"
+    },
+    {
+      "path": "tests/test_work_refs.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "78c9cc4962d43d21459f51fd9e50a2a7ec9c25a9f07ba5193216a2ee648b46a2"
     }
   ],
   "historical_variants": [
@@ -14627,7 +14645,7 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 2005,
+    "manifest_files": 2008,
     "supporting_skills": 158,
     "active_skills": 175
   },

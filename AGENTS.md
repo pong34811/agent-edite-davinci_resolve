@@ -24,7 +24,8 @@ User rule: every file of a job lives in the same folder tree as that job's foota
 
 - **Footage folder** = the folder that holds the job's source clips, wherever it really is (`G:\My Drive\Projects\<channel>\<job>\`, `Z:\armigon\<job>\`, ...). Read it from the live project or the user; do not guess it.
 - **Media a timeline uses** goes in kind subfolders: `<footage folder>\<kind>\` (`illustrations/`, `gif/`, `bgm/`, `sfx/`, `subtitles/`, ...), as the skill describes.
-- **Working files** go in `<footage folder>\_work\<job>\`: `job.json`, transcripts, analysis audio and frames, contact sheets, temporary renders, previews, `.drp`/`.drt` backups, readbacks, reports and work logs.
+- **Records** go in `<footage folder>\_work\<job>\`: `job.json`, transcripts, `.drp`/`.drt` backups, readbacks, reports and work logs.
+- **Throwaway files** that can be made again (frames, contact sheets, QC stills, trial renders, previews, analysis audio) go in the local `%LOCALAPPDATA%\Temp\agent-edite\<job>\`, not on Drive. Keep one version and delete that folder once the work passes review (only folders this job created). Scripts still never live there. Details: `skills/resolve-project-media-storage/SKILL.md`.
 - **Never create job files in this repository**: not in `.hermes/projects/`, `work/`, `exports/` or `scripts/scratch/`. `scripts/scratch/` holds code only; a scratch script takes its output folder as an argument pointing into `_work`.
 - **Source footage is never edited or deleted.** Creating `_work` and the kind subfolders beside it is allowed.
 - Footage folder unknown, offline or not writable: stop and ask. Do not fall back to the repository.

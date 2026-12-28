@@ -1,7 +1,7 @@
 ---
 name: katy404-bunny-girl-vertical
 description: Use when building Katy404 Bunny Girl 9:16 vertical cuts in Resolve.
-version: 0.1.3
+version: 0.1.4
 author: Hermes
 license: MIT
 platforms: [windows]
@@ -115,3 +115,7 @@ ep11 one-off scripts (git-ignored scratch folder `bunny_ep11/`, so they exist on
 - `Timeline 1` (16:9 master) matches baseline signature 100% (untouched).
 - `Timeline 1_9x16` is `1080x1920 @ 60 fps`, V1/V2/A1–A3/`Subtitle 1` match master timing, `Subtitle 1` carries `mitr-short`, V3 items match `v3_layout.json` record ranges and durations, and `ProjectManager.SaveProject()` succeeds.
 - QC stills confirm card centering, high-res circular avatar sharpness, and zero unintended black bands; open items (`mitr-short` burn-in overlap check, top-card ear overlap, audio/loudness check) are explicitly reported as deferred unless rendered on user request.
+
+## ไฟล์ชั่วคราว
+
+ไฟล์ชั่วคราวที่สร้างใหม่ได้ (เฟรม, QC still, render ทดลอง, preview, เสียงวิเคราะห์) ไม่เก็บใน `_work` บน Drive: ใช้โฟลเดอร์ชั่วคราวในเครื่องและลบเมื่องานผ่านการตรวจ ตาม `resolve-project-media-storage` หัวข้อ Throwaway files

@@ -1,7 +1,7 @@
 ---
 name: katy404-day41-workflow
 description: "Day 41 Katy404 edit, review, and delivery workflow."
-version: 0.1.2
+version: 0.1.3
 author: Hermes Agent
 license: MIT
 metadata:
@@ -129,3 +129,7 @@ End-to-end recipe for the Katy404 "Day 41 Grow Rice Until 10K Followers" video: 
 Acceptance check: every bullet in the team brief has an evidence-backed Pass, or an explicitly reported Fail/Deferred. An edit needs saved-state readback and restoration; a render needs actual file/stream/pixel/audio evidence; the QC report needs full per-round detail and final file lines.
 
 No verification script exists yet. Check the brief, final file lines, revision-round chain and QC report sections by hand with `read_file`, and report each item as Pass, Fail or Deferred with its evidence path.
+
+## ไฟล์ชั่วคราว
+
+ไฟล์ชั่วคราวที่สร้างใหม่ได้ (เฟรม, QC still, render ทดลอง, preview, เสียงวิเคราะห์) ไม่เก็บใน `_work` บน Drive: ใช้โฟลเดอร์ชั่วคราวในเครื่องและลบเมื่องานผ่านการตรวจ ตาม `resolve-project-media-storage` หัวข้อ Throwaway files

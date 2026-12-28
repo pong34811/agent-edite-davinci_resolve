@@ -13,6 +13,7 @@
 | Script | ทำอะไร | ขอบเขต |
 |---|---|---|
 | `katy404_clip_covers.py` | render ปกคลิป KATY404 template V3 ทั้ง 16:9 และ 9:16 จาก job JSON (`--only`, `--out`); ไม่เขียนทับไฟล์เดิม — skill `katy404-clip-cover-template` | ใช้ซ้ำ |
+| `work_refs.py` | บอกว่าไฟล์ใน `_work` ตัวไหนที่ Project.db / `.drp` / `.drt` ยังอ้างถึง (อ่านอย่างเดียว, `--scan`, `--json`) — รันก่อนลบไฟล์ใน `_work` | ใช้ซ้ำ |
 | `cover_pairs.py` | ประกอบปกคู่ JPG จากแผน JSON และ PNG โปร่งใส (`--font`, `--out`) | ใช้ซ้ำ |
 | `resolve_common.py` | `connect_resolve`, `require_resolve`, `preserved_state`, `api_has_method` — import เท่านั้น | ใช้ซ้ำ |
 | `resolve_preflight.py` | ตัดสิน `USE_MCP` / `FALLBACK_SCRIPT` / `BLOCKED` (`--need`, `--list-tools`, `--probe-api`) | ใช้ซ้ำ |

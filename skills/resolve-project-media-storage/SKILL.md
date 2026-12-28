@@ -1,7 +1,7 @@
 ---
 name: resolve-project-media-storage
 description: Keep job files and edit assets beside the footage.
-version: 0.2.0
+version: 0.3.0
 author: Hermes
 platforms: [windows]
 metadata:
@@ -28,7 +28,8 @@ clip's footage, not in this repository.
 | What | Where |
 |---|---|
 | Media a timeline uses | `<footage folder>\<kind>\` (kinds in Quick Reference) |
-| Working files: `job.json`, transcripts, analysis audio/frames, contact sheets, temporary renders, previews, `.drp`/`.drt` backups, readbacks, reports, logs, caches | `<footage folder>\_work\<job>\` |
+| Records needed to redo or recover the job: `job.json`, transcripts, `.drp`/`.drt` backups, readbacks, reports, logs | `<footage folder>\_work\<job>\` |
+| Throwaway files that can be made again: extracted frames, contact sheets, QC stills, trial and test renders, previews, analysis audio, caches | `%LOCALAPPDATA%\Temp\agent-edite\<job>\` on this machine, never on Drive |
 | Code, tests, skills, docs | this repository |
 
 - The footage folder is wherever the source clips really are (`G:\`, `Z:\`, ...).
@@ -38,6 +39,22 @@ clip's footage, not in this repository.
 - Source footage is never edited or deleted; creating `_work` and kind folders
   beside it is allowed.
 - Media that a timeline uses does not belong in `_work`; put it in a kind folder.
+
+## Throwaway files (user rule 2026-12-28: no junk left in `_work`)
+
+`_work` had grown to 18 GB of trial renders, QC stills and analysis audio on Drive. Therefore:
+
+- Write anything you can regenerate to the local temp folder of the job, not to `_work`.
+- Keep one version: overwrite the previous trial instead of adding `_v2`, `_v3`, `r1`...
+- When the work passes review, delete that job's temp folder. Delete only folders this job created; never a parent folder, another job's folder or source footage.
+- Anything Resolve imports (media, SRT, overlays) is not throwaway: it goes in a kind folder beside the footage, so it cannot go offline.
+- To remove older files already in `_work`, first list what Resolve still refers to (read-only), then ask the user which groups to delete:
+
+  ```
+  uv run --with zstandard python scripts/work_refs.py "<footage folder>/_work" --scan "<project library>" "<footage folder>/_work"
+  ```
+
+  A file with no match is not proof it is unused. Deleting on Google Drive moves files to the Drive trash.
 
 ## When to Use
 

@@ -170,6 +170,11 @@ def load_frame(clip, base):
         raise ValueError(f"{clip['name']}: frame is black; check the clip, or use \"frame\": \"burst\"")
     if im.size != (1920, 1080):
         im = im.resize((1920, 1080), Image.LANCZOS)
+    if clip.get("inpaint"):  # e.g. a mouse cursor in a still splash
+        mask = np.zeros((1080, 1920), np.uint8)
+        for x, y, w, h in clip["inpaint"]:
+            mask[y:y + h, x:x + w] = 255
+        im = Image.fromarray(cv2.inpaint(np.array(im), mask, 5, cv2.INPAINT_TELEA))
     for x, y, w, h in clip.get("redact", []):
         box = (x, y, x + w, y + h)
         im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(22)), box)

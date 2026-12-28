@@ -1,7 +1,7 @@
 ---
 name: highlight
 description: Entry point for finding the interesting moments in long livestream/VOD files (2-3 h mp4, Thai audio) and turning them into one Resolve timeline per clip. Use when the user runs /highlight, gives a footage folder and asks to find highlights, "หาช่วงน่าสนใจ", "ตัดไฮไลต์", or asks to resume a highlight job. Works the same in Claude Code, Codex and Hermes.
-version: 0.4.1
+version: 0.4.2
 ---
 
 # /highlight
@@ -87,3 +87,7 @@ When you do it yourself, write exactly the JSON file the brief names, and nothin
 - Never edit or delete source footage; `_work` beside it is the only thing this pipeline adds. Approved `review/<id>.json` files are the user's decisions, so do not overwrite them without asking.
 
 Details and traps for each stage are in `long-video-highlight-clipping`. Load it before step 8, or when a stage fails.
+
+## ไฟล์ชั่วคราว
+
+ไฟล์ชั่วคราวที่สร้างใหม่ได้ (เฟรม, QC still, render ทดลอง, preview, เสียงวิเคราะห์) ไม่เก็บใน `_work` บน Drive: ใช้โฟลเดอร์ชั่วคราวในเครื่องและลบเมื่องานผ่านการตรวจ ตาม `resolve-project-media-storage` หัวข้อ Throwaway files
