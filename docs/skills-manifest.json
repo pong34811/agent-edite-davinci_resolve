@@ -2045,7 +2045,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "314478a9b0fb69fb6ce42f7fd9578f183dc1b11b215ee3cd40dc3e1b947917a0"
+      "sha256": "3673d461d27a896b50462ba33c58dfac95277a918b910643436c89c108a92ad0"
     },
     {
       "path": "docs/README.md",
@@ -4747,7 +4747,7 @@
       "path": "scripts/p2_export_final.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "f855ab93c2fd87c15c783ec0d16c8276fd18d2cb0811c8d42dc2b63bd310fcb7"
+      "sha256": "07af353a79825e1fb135269d4266adeaf59df22dde94f76c7bb2f55f41c57345"
     },
     {
       "path": "scripts/p2_fix_captions.py",
@@ -13910,7 +13910,7 @@
       "path": "tests/test_p2_export_final.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "4045b7c9f2fd954045db89ce8d99321595bb8c354795f20614096d65bd90fa9a"
+      "sha256": "f80d6d34d22b829a385dabf367e4b9d9e38257a909c9290a171ca2ae5fa6844d"
     },
     {
       "path": "tests/test_patch_subtitle_preset_offline.py",

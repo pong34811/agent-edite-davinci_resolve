@@ -387,3 +387,5 @@ Official Hermes reference: https://hermes-agent.nousresearch.com/docs/user-guide
 - 2026-12-27 (vertical subtitles on a real clip): check the last cue against the picture length, not only against the SRT; a minimum cue duration once pushed it 26 frames past the end. Resolve returns line breaks in subtitle names as `U+2028`.
 
 - 2026-12-27 (ภาพ still ค้างตอนรีวิวหลายไทม์ไลน์ — KT404, PONG34811-31): `SetCurrentTimecode` แล้ว `ExportCurrentFrameAsStill` ทันทีอาจได้เฟรมของตำแหน่งก่อนหน้า (ฟุตเทจบน Google Drive) เทียบ hash ของ still ที่ติดกันก่อนอ้าง timecode จากภาพ และอ้างเวลาเอฟเฟกต์จากข้อมูล timeline item แทน
+
+- 2026-12-28 (ปกคลิปจากไลฟ์ Katy404, PONG34811-32): ก่อนทำปกให้สุ่มเฟรมจาก **ไฟล์ export** ด้วย ไม่ใช่แค่ต้นฉบับ คลิป `ไฟต์สวยเพื่อน` (League) export ออกมาเป็นจอดำมีแต่อวาตาร์ทั้ง 16:9 และ 9:16 เพราะช่วงต้นฉบับที่ใช้ไม่มีภาพเกม อวาตาร์บนสตรีมอยู่มุมขวาล่าง ให้ครอปพื้นหลัง 16:9 ไม่เกิน x≈1420 และเบลอชื่อผู้เล่น/แชต/รายชื่อปาร์ตี้ก่อนครอป
