@@ -571,6 +571,15 @@
       "history_sessions": 0
     },
     {
+      "name": "katy404-clip-cover-template",
+      "tier": "supporting",
+      "path": "skills/katy404-clip-cover-template/SKILL.md",
+      "source": "profile skill sync (commit 10370a1)",
+      "history_evidence": [],
+      "history_loads": 0,
+      "history_sessions": 0
+    },
+    {
       "name": "katy404-day41-workflow",
       "tier": "supporting",
       "path": "skills/katy404-day41-workflow/SKILL.md",
@@ -2015,7 +2024,7 @@
       "path": "README.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "3052b9c07654269567ff1e951dbfd15cf99860aa81e2e54bd69714d15310833a"
+      "sha256": "4ea134d0ed491d6b114c9cd43feff4861b5f41396f4457980e681e8ab4a7b3eb"
     },
     {
       "path": "RELEASE-NOTES.md",
@@ -4115,7 +4124,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "c8299e6de73c3fdf0525bea4001fe2e2759a43bbc9299e8792639583c0c85d60"
+      "sha256": "26038ae28999488ec511ae2c7605d44292ba83c6f84386991545f5479cec3ddc"
     },
     {
       "path": "scripts/README.md",
@@ -4664,6 +4673,12 @@
       "source": "project-authored",
       "kind": "project_helper",
       "sha256": "e88b09a55ca190df58e8a43bfd928ec7cbe98f270cf50ff2cd13b370c1247a1a"
+    },
+    {
+      "path": "scripts/katy404_clip_covers.py",
+      "source": "project-authored",
+      "kind": "project_helper",
+      "sha256": "1c573361f5aa33ba834f2d0262b09a961061acdb48cbeb26c1dffa7611ccc933"
     },
     {
       "path": "scripts/load_subtitle_preset.py",
@@ -8415,7 +8430,7 @@
       "path": "skills/katy404-canva-thumbnails/SKILL.md",
       "source": "project-authored",
       "kind": "editing_skill",
-      "sha256": "41f998ff59793104ebcf46433381b7a943fc4e8eddad66cf377795ecb5fd902e"
+      "sha256": "4c980274fdb7cf4d8d826d45d45f536d0b955187d3bd1709454de5326bab6100"
     },
     {
       "path": "skills/katy404-canva-thumbnails/agents/openai.yaml",
@@ -8476,6 +8491,24 @@
       "source": "project-authored",
       "kind": "editing_skill_reference",
       "sha256": "9d3f0dc66d24f83d24e09c769a5e46e9aa5a43c1c74fab5253c0844e19d1fa26"
+    },
+    {
+      "path": "skills/katy404-clip-cover-template/SKILL.md",
+      "source": "project-authored",
+      "kind": "editing_skill",
+      "sha256": "6021fa7ff61cbeb285aecde1c14d062e28214f135c40f9aab347d892704b33e9"
+    },
+    {
+      "path": "skills/katy404-clip-cover-template/references/previews/sample_16x9.jpg",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "e1f79ddd42400e97286ed62fcec11653d83f344cd85e88c0bdd94ff67a71a900"
+    },
+    {
+      "path": "skills/katy404-clip-cover-template/references/previews/sample_9x16.jpg",
+      "source": "project-authored",
+      "kind": "editing_skill_reference",
+      "sha256": "93017a3608c7be64313837b21e23e408b7fd530eba67a951ac02b9f8b923aff2"
     },
     {
       "path": "skills/katy404-day41-workflow/SKILL.md",
@@ -13871,6 +13904,12 @@
       "sha256": "f1ec5fbfe5e342a957f39c97803fba0facd26f3b05036eb07b8f37c2ba667a18"
     },
     {
+      "path": "tests/test_katy404_clip_covers.py",
+      "source": "project-authored",
+      "kind": "integration_or_validation",
+      "sha256": "26f105e7c3d1a7f82a77c3325c21b28e1851d5b72e1d4922602a912abc01fd93"
+    },
+    {
       "path": "tests/test_lint_vault.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
@@ -14588,9 +14627,9 @@
     "editing_skills": 17,
     "related_archive_skills": 6,
     "history_evidenced_editing_skills": 14,
-    "manifest_files": 2000,
-    "supporting_skills": 157,
-    "active_skills": 174
+    "manifest_files": 2005,
+    "supporting_skills": 158,
+    "active_skills": 175
   },
   "bundle_version": "0.23.1",
   "excluded_repository_paths": [

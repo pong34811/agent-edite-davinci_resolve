@@ -156,6 +156,7 @@ work/ backups/ exports/ ข้อมูลงานเก่า; งานให
 | [`katy404-series-workflow`](skills/katy404-series-workflow/SKILL.md) | 0.1.2 | ขั้นตอนตัด ตรวจ ส่งงานซีรีส์ปลูกข้าวรายวัน |
 | [`katy404-day41-workflow`](skills/katy404-day41-workflow/SKILL.md) | 0.1.2 | ขั้นตอนตัด ตรวจ ส่งงานเฉพาะ Day 41 |
 | [`katy404-bunny-girl-vertical`](skills/katy404-bunny-girl-vertical/SKILL.md) | 0.1.3 | ตัด Bunny Girl แนวตั้ง 9:16 |
+| [`katy404-clip-cover-template`](skills/katy404-clip-cover-template/SKILL.md) | 0.1.0 | ปกคลิป KATY404 template V3 (16:9 + 9:16) จากคลิปที่ export แล้ว |
 | [`katy404-canva-thumbnails`](skills/katy404-canva-thumbnails/SKILL.md) | — | ทำปกคลิปเกม Shorts และ LIVE สไตล์ KATY404 |
 | [`kt404-youtube-upload`](skills/kt404-youtube-upload/SKILL.md) | — | อัปโหลด/ตั้งเวลาวิดีโอขึ้น YouTube ด้วย uploader ในเครื่อง |
 | [`vtuber-cover-pairs`](skills/vtuber-cover-pairs/SKILL.md) | 1.0.0 | ประกอบปกคู่ 16:9 และ 9:16 เป็นชุดจากภาพนิ่ง |
