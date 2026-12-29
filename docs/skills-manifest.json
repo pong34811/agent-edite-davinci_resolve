@@ -2054,7 +2054,7 @@
       "path": "docs/OPERATING-NOTES.md",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "e090b7bdd615ea75379591bd4df43fb38c4d4cab74a1039f9e87f9db87dbb85f"
+      "sha256": "778073e0ce170889817ffc8e4b161093cb6d20c5d8dbae1cbe7f7de106397f76"
     },
     {
       "path": "docs/README.md",
@@ -4124,7 +4124,7 @@
       "path": "scripts/INDEX.md",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "1591569a91b355b6ce0c253d59c3cac8e1847b2c88aeb8bc352179003e02f5ea"
+      "sha256": "de14d9b82834c8d64a2a81c8130fabb102fdee1571edbe383f14eac4f60dbaa9"
     },
     {
       "path": "scripts/README.md",
@@ -5080,7 +5080,7 @@
       "path": "scripts/work_refs.py",
       "source": "project-authored",
       "kind": "project_helper",
-      "sha256": "995f702bc77c2af338ef53f845ef946fbd512b372faf32af4b59e50869124afe"
+      "sha256": "a2d694817d42cd535810922accf5ab229f0fd8c18c16f92de5272b975965adae"
     },
     {
       "path": "scripts/zoom_variant_stills.py",
@@ -14135,7 +14135,7 @@
       "path": "tests/test_work_refs.py",
       "source": "project-authored",
       "kind": "integration_or_validation",
-      "sha256": "78c9cc4962d43d21459f51fd9e50a2a7ec9c25a9f07ba5193216a2ee648b46a2"
+      "sha256": "226536db3d693cb224664c6e6cba7eff17b244bf3c8fb89cde391403e2b84f88"
     }
   ],
   "historical_variants": [
